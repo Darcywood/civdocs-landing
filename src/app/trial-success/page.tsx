@@ -79,18 +79,12 @@ function TrialSuccessContent() {
           </Link>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+        <div className="flex justify-center">
           <Link
             href="/"
             className="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-gray-200 text-[#1E1E1E] font-semibold text-lg rounded-full hover:border-[#FF8C32] hover:text-[#FF8C32] transition-all duration-300"
           >
             ← Back to home
-          </Link>
-          <Link
-            href="/pricing"
-            className="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-gray-200 text-[#1E1E1E] font-semibold text-lg rounded-full hover:border-[#FF8C32] hover:text-[#FF8C32] transition-all duration-300"
-          >
-            View pricing
           </Link>
         </div>
 
