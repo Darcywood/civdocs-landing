@@ -78,7 +78,7 @@ function quizSizeLabel(value?: string) {
   return QUIZ_SIZE_LABEL[value] || value;
 }
 
-export async function sendAdminSignupNotification({
+export async function sendAdminTrialRequestNotification({
   email,
   fullName,
   company,
@@ -108,8 +108,8 @@ export async function sendAdminSignupNotification({
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
-      <h2 style="color: #FF8C32;">🎉 New Trial Signup!</h2>
-      <p>Someone just started a free trial on CivDocs.</p>
+      <h2 style="color: #FF8C32;">New trial request</h2>
+      <p>Someone has requested access to CivDocs. They can't log in until you approve them in superadmin.</p>
 
       <div style="background: linear-gradient(135deg, #fff5eb 0%, #ffe8d6 100%); border: 2px solid #FF8C32; border-radius: 12px; padding: 16px 20px; margin: 20px 0;">
         <p style="margin: 0 0 6px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #9a3412;">Source</p>
@@ -125,7 +125,7 @@ export async function sendAdminSignupNotification({
         <p style="margin: 5px 0;"><strong>Type of Company:</strong> ${companyType === 'civil' ? 'Civil Contractor' : 'Plant Hire Company'}</p>
         ${machineLabel ? `<p style="margin: 5px 0;"><strong>Machines:</strong> ${escapeHtml(machineLabel)}</p>` : ''}
         ${employeeLabel ? `<p style="margin: 5px 0;"><strong>Employees:</strong> ${escapeHtml(employeeLabel)}</p>` : ''}
-        <p style="margin: 5px 0;"><strong>Signed up:</strong> ${new Date().toLocaleString('en-AU', { timeZone: 'Australia/Sydney' })}</p>
+        <p style="margin: 5px 0;"><strong>Requested:</strong> ${new Date().toLocaleString('en-AU', { timeZone: 'Australia/Sydney' })}</p>
       </div>
       
       <p style="color: #666; font-size: 12px;">This is an automated notification from your CivDocs landing page.</p>
@@ -137,7 +137,7 @@ export async function sendAdminSignupNotification({
   return resend.emails.send({
     from: process.env.FROM_EMAIL!,
     to: 'darcy@civdocs.com.au',
-    subject: `🚀 New trial: ${subjectCompany} — ${sourceDisplay}`,
+    subject: `Trial request: ${subjectCompany} — ${sourceDisplay}`,
     html,
   });
 }

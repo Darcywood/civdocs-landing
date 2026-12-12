@@ -124,6 +124,11 @@ export default function StartTrialQuizForm() {
         return;
       }
 
+      if (data.alreadyRequested) {
+        window.location.href = `/trial-success?email=${encodeURIComponent(email.trim())}&already=1`;
+        return;
+      }
+
       if (data.ok || data.success) {
         if (typeof window !== 'undefined') {
           const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
@@ -144,7 +149,7 @@ export default function StartTrialQuizForm() {
               fbq('track', 'StartTrial', {
                 value: 0,
                 currency: 'AUD',
-                subscription_id: data.organizationId || '',
+                subscription_id: data.requestId || '',
                 predicted_ltv: 20,
               });
               await new Promise((resolve) => setTimeout(resolve, 500));
@@ -153,13 +158,7 @@ export default function StartTrialQuizForm() {
             }
           }
         }
-        if (data.magicLink) {
-          localStorage.setItem('showSpinner', 'true');
-          localStorage.setItem('spinnerMessage', 'Getting your org setup');
-          window.location.href = data.magicLink;
-        } else {
-          window.location.href = `/trial-success?email=${encodeURIComponent(email.trim())}`;
-        }
+        window.location.href = `/trial-success?email=${encodeURIComponent(email.trim())}`;
         return;
       }
       setError(data.error || 'An error occurred');

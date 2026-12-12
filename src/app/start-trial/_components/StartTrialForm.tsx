@@ -89,6 +89,11 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
         return;
       }
 
+      if (data.alreadyRequested) {
+        window.location.href = `/trial-success?email=${encodeURIComponent(formData.email)}&already=1`;
+        return;
+      }
+
       if (data.ok || data.success) {
         /* Google Ads: successful signup from "Create Organisation" (form submit), before redirect */
         if (typeof window !== 'undefined') {
@@ -111,7 +116,7 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
             (window as unknown as { fbq: (...args: unknown[]) => void }).fbq('track', 'StartTrial', {
               value: 0,
               currency: 'AUD',
-              subscription_id: data.organizationId || '',
+              subscription_id: data.requestId || '',
               predicted_ltv: 20,
             });
             await new Promise((r) => setTimeout(r, 500));
@@ -120,13 +125,7 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
           }
         }
 
-        if (data.magicLink) {
-          localStorage.setItem('showSpinner', 'true');
-          localStorage.setItem('spinnerMessage', 'Getting your org setup');
-          window.location.href = data.magicLink;
-        } else {
-          window.location.href = `/trial-success?email=${encodeURIComponent(formData.email)}`;
-        }
+        window.location.href = `/trial-success?email=${encodeURIComponent(formData.email)}`;
       } else {
         alert('⚠️ ' + (data.error || 'An error occurred'));
         setLoading(false);
