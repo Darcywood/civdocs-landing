@@ -35,7 +35,7 @@ export const featuresQuarry: ContentPageData = {
     {
       id: 'quarry-dockets-step-by-step',
       h2: 'Quarry dockets, step by step',
-      body: "1. Put in the truck's rego.\n2. Select the client it's going to.\n3. Put in the exact tonnes. That's how the charge is worked out. Tonnes are typed in by hand, or can come off the weighbridge.\n4. The driver signs off, and the customer can sign off too, so everyone's signature is on it.\n5. Save as a draft, or send it straight away.\n\nOnce a docket is sent, the customer gets a copy straight away by email and SMS, and it goes onto the quarry page as a charge, ready for the admin to invoice. More on dockets is on [quarry dockets](/industries/quarries/quarry-dockets).",
+      body: "1. Put in the truck's rego.\n2. Select the client it's going to.\n3. Put in the exact tonnes. That's how the charge is worked out. Tonnes are typed in by hand, or can come off the weighbridge.\n4. The driver signs off, and the customer can sign off too, so everyone's signature is on it.\n5. Save as a draft, or send it straight away.\n\nOnce a docket is sent, the customer gets a copy straight away by email and SMS, and it goes onto the quarry page as a charge, ready for the admin to invoice. More on dockets is on [quarry dockets](/industries/quarries/quarry-dockets).\n\nFor the screens quarry operators use, see [creating quarry dockets in CivDocs](/features/quarry/quarry-dockets).",
       screenshot: wave2Screenshots.quarryTrucks,
     },
     {

@@ -48,7 +48,7 @@ export const featuresScheduling: ContentPageData = {
     {
       id: "releasing-the-schedule-by-sms",
       h2: "Releasing the schedule by SMS",
-      body: "Nothing goes out until you click Release (or Release all), so you're in full control. Employees get an SMS with where they're going, the start time, a Google Maps pin, the supervisor's name and number from the job or project, and the site contact's number in case they get lost on site.",
+      body: "Nothing goes out until you click Release (or Release all), so you're in full control. Employees get an SMS with where they're going, the start time, a Google Maps pin, the supervisor's name and number from the job or project, and the site contact's number in case they get lost on site.\n\nMore on [crew dispatch by SMS](/features/scheduling/sms-dispatch).",
       screenshot: {
         src: "/images/pages/wave2-scheduling.webp",
         alt: "CivDocs Scheduling screen showing the December 2026 calendar, employee and equipment panels, and Add event",

@@ -178,6 +178,10 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Timesheets and leave</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Crew timesheets, sign-off and leave requests</p>
                         </a>
+                        <a href="/features/employees-and-onboarding" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Employees and onboarding</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Employees, tickets and licences, and new starter onboarding</p>
+                        </a>
                         <a href="/features/quarry" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Quarry</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Quarry dockets and monthly invoicing</p>
@@ -573,6 +577,14 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Timesheets and leave</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Crew timesheets, sign-off and leave requests</p>
+                        </a>
+                        <a
+                          href="/features/employees-and-onboarding"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Employees and onboarding</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Employees, tickets and licences, and new starter onboarding</p>
                         </a>
                         <a
                           href="/features/quarry"
