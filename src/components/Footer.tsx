@@ -9,7 +9,7 @@ export default function Footer() {
           {/* Footer Links - Two Column Layout */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
             {/* Left Column */}
-            <div className="grid grid-cols-2 gap-8">
+            <div className="space-y-8">
               {/* Product */}
               <div>
                 <h3 className="text-sm font-semibold text-gray-900 mb-4 uppercase tracking-wide">Product</h3>
@@ -27,6 +27,58 @@ export default function Footer() {
                   <li>
                     <a href="/crank-ai" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Crank.ai
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Features */}
+              <div>
+                <h3 className="text-sm font-semibold text-gray-900 mb-4 uppercase tracking-wide">Features</h3>
+                <ul className="grid grid-cols-2 gap-2">
+                  <li>
+                    <a href="/features/logbook" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Logbook
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/logbook/day-dockets" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Day dockets
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/invoicing" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Invoicing
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/prestarts" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Prestarts
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/plant-and-equipment" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Plant and equipment
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/payroll" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Payroll
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/dashboard" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Dashboard
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Integrations
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations/xero" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Xero integration
                     </a>
                   </li>
                 </ul>
