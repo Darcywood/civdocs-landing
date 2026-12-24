@@ -1,256 +1,316 @@
-// MAINTENANCE: Review quarterly. Last updated: 2026-06-27.
-// Source dossier: public/competitorresearch/civdocs-vs-simpro.md
+// Comparison copy refreshed 2026-12-24 from the CivDocs vs Simpro brief.
 import type { ComparisonData } from './types';
 
 const simpro: ComparisonData = {
   slug: 'civdocs-vs-simpro',
   competitor: 'Simpro',
   competitorShort: 'Simpro',
-  titleTag: 'CivDocs vs Simpro (2026): Honest Comparison for Civil Contractors',
+  titleTag: 'CivDocs vs Simpro (2026): Civil and Plant Hire Software Compared',
   metaDescription:
-    'CivDocs vs Simpro: an honest 2026 comparison. Simpro is built for service trades (electrical, plumbing, HVAC). CivDocs is built for civil contractors and plant hire. Free trial, no lock-in, 50% annual discount. See which fits your business.',
-  h1: 'CivDocs vs Simpro: Civil Contractor or Trades Tool — Which Is Right for You?',
+    'CivDocs vs Simpro for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
+  h1: 'CivDocs vs Simpro: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
-    'Simpro is a mature, Australian-founded field service management platform built for service and maintenance trades — electrical, plumbing, HVAC, fire protection, and similar. CivDocs is an Australian-native platform built specifically for civil contractors and plant hire businesses, with plant hire logbooks, machine-hour costing, AI-powered estimating (Crank AI), and civil-shaped job costing as core features. The fundamental difference is fit: a civil contractor on Simpro is using a tool shaped around dispatch, inventory, and recurring service jobs — not earthworks, plant hire, and civil site admin. CivDocs offers a free trial, transparent pricing, monthly or annual billing (annual is 50% less), and no lock-in; Simpro is quote-only with contract lock-in reported by users in reviews.',
+    'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nSimpro is field service management software. Its site lists industries like electrical, plumbing, HVAC, security and fire protection, and covers quoting, scheduling, dispatch, inventory, invoicing and job costing, with its Simpro Lightning AI features. It connects with Xero, MYOB and QuickBooks, and instead of a self-serve trial it offers a guided demo with a consultant.',
+  quickAnswer:
+    'CivDocs suits Australian civil contractors and plant hire businesses whose work is machines, hours, dockets, loads and progress claims. Simpro suits service trade businesses such as electrical, plumbing, HVAC, security and fire protection.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Simpro is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Simpro in December 2026 by reviewing Simpro\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Simpro for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies whose work is machines, hours, dockets, loads and progress claims.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Built for civil and plant hire, with logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+        'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Service trade businesses. Simpro\'s site lists electrical, plumbing, HVAC, security and fire protection, with scheduling, dispatch and inventory at the centre.',
+      pricing: 'Simpro does not publish prices on its pricing page. It lists a base plan plus add-ons such as Digital Forms, Data Feed and Maintenance Planner, and asks you to book a demo with a consultant.',
+      strengths: [
+        'Quoting, scheduling, dispatch, inventory, invoicing and job costing for field service work.',
+        'Connects with Xero, MYOB and QuickBooks.',
+        'Simpro Lightning AI features such as JustAsk, JobScribe and JobBrief.',
+      ],
+      limits: [
+        'Simpro says it offers a guided journey rather than a self-serve software trial.',
+        'Plant hire logbooks, master day dockets, attachments, float fees, combos, truck loads and quarry dockets are not listed on their site.',
+      ],
+    },
+  },
+  tableNote:
+    'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Simpro facts come from Simpro\'s own public pages, checked 24 December 2026. "Not listed on their site" means Simpro\'s site didn\'t mention it, not that Simpro can\'t do it.',
   tableRows: [
     {
       dimension: 'Built for',
-      civdocs: { value: 'Civil contractors + plant hire', note: 'Earthworks, infrastructure, plant hire' },
-      competitor: { value: 'Service & maintenance trades', note: 'Electrical, plumbing, HVAC, fire, solar' },
+      civdocs: { value: 'Australian civil contractors and plant hire companies: earthmoving, excavation, grader hire, concreting, piling, trucks, floats and quarries. Two view modes, plant hire and civil contractor' },
+      competitor: { value: 'Field service businesses. Industries listed include electrical, plumbing, HVAC, security and fire protection' },
     },
     {
-      dimension: 'Australian-founded',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Both are Australian-founded — no difference here' },
+      dimension: 'Try before you buy',
+      civdocs: { value: '14 day free trial, no credit card required. Set up in a day' },
+      competitor: { value: 'Guided demo with a consultant. Simpro says it offers a guided journey rather than a self-serve software trial' },
     },
     {
-      dimension: 'Free trial',
-      civdocs: { value: '✓', note: 'Self-serve, start today' },
-      competitor: { value: '✗', note: 'No free trial; quote-only' },
+      dimension: 'Pricing',
+      civdocs: { value: 'Priced for each business based on its size, crew, fleet and the modules it needs' },
+      competitor: { value: 'Base plan plus add-ons such as Digital Forms, Data Feed and Maintenance Planner. No prices published on the pricing page' },
     },
     {
-      dimension: 'Transparent pricing',
-      civdocs: { value: '✓', note: '✓ Transparent flat pricing' },
-      competitor: { value: '✗', note: 'Custom quote; no public pricing' },
-
+      dimension: 'Owner\'s dashboard',
+      civdocs: { value: 'Ready to claim, ready to invoice with the age of the oldest unbilled work, 1, 3 or 6 month revenue forecast, budget tracking showing projects on target, running hot or over budget, machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings' },
+      competitor: { value: 'Reporting and business intelligence' },
     },
     {
-      dimension: 'No multi-year lock-in',
-      civdocs: { value: '✓', note: 'Monthly or annual billing; cancel anytime; no minimum-user commitments' },
-      competitor: { value: 'Reported', note: 'According to user reviews: 3–5 year contracts with CPI+5%–8% annual escalators and minimum-user commitments offered; treated as user experiences, not stated vendor policy' },
+      dimension: 'Plant hire logbook',
+      civdocs: { value: 'Prestart, hours, work completed, attachments, labour and travel, the client\'s own docket, and materials and charges. Up to 10 jobs in one day. Supervisor signs on the phone, or by SMS or email if he\'s off site' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'No annual price escalators',
-      civdocs: { value: '✓', note: 'Price never rises automatically' },
-      competitor: { value: 'Reported', note: 'According to user reviews: 8–12% annual increases and minimum-user commitments reported' },
+      dimension: 'Day dockets',
+      civdocs: { value: 'Branded PDF day dockets emailed automatically to each job\'s own recipient list. Voided dockets are re-sent with an explanation of which one replaces them' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Civil-specific workflows',
-      civdocs: { value: '✓', note: 'Plant logbooks, machine-hour costing, earthworks job costing, civil dockets' },
-      competitor: { value: '✗', note: 'One Simpro customer (civil business) stated: "Simpro was in effect made for electricians and plumbers"' },
+      dimension: 'Master day docket',
+      civdocs: { value: 'For hourly hire sites with lots of machines. Operators just log hours, and the admin builds one docket for the whole site with every machine and hour already there, plus truck loads, floats, attachments and materials. Invoice a whole month of master dockets in one go' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Plant hire logbooks',
-      civdocs: { value: '✓' },
-      competitor: { value: '✗', note: 'No plant-hire-specific logbook workflows' },
+      dimension: 'Attachments',
+      civdocs: { value: 'GPS, UTS, hammers and more, charged at a flat daily or hourly rate. Operators add them in the logbook and they roll onto the docket, the job and the invoice. Dry hire available' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Machine-hour costing',
-      civdocs: { value: '✓' },
-      competitor: { value: '✗' },
+      dimension: 'Float fees',
+      civdocs: { value: 'Float charges with a flat rate, a per-km rate past a distance threshold and waiting time. Distance is worked out from the job pins. When a machine moves between jobs, CivDocs asks the operator if they want to add a float' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Pre-starts / SWMS',
-      civdocs: { value: '✓', note: 'Supervisor sign-off with digital signature; SMS alert to designated mechanic' },
-      competitor: { value: 'Add-on', note: 'Available via Digital Forms add-on (additional cost)' },
+      dimension: 'Plant combos',
+      civdocs: { value: 'Plant that goes out together, like a truck and tag trailer with an excavator and posi track, charged at one combo rate, with a prestart for every item in the combo' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'EBA payroll (site/crib/meal allowances)',
-      civdocs: { value: '✓', note: 'Site allowance, crib allowance, meal allowance auto-calculated' },
-      competitor: { value: '✗', note: 'Trades-focused payroll; not civil EBA' },
+      dimension: 'Per-client rates',
+      civdocs: { value: 'Different machine and labour rates per client, plus payment terms and fuel levies as a percentage or against a budgeted fuel rate' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Timesheets',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'GPS-prompted clock in/out; strong for trades dispatch' },
+      dimension: 'Materials and charges',
+      civdocs: { value: 'Anything you charge, priced per tonne, per item or per load. Operators add it in the logbook and it lands on the docket and the job for invoicing' },
+      competitor: { value: 'Real-time inventory management and purchasing' },
     },
     {
-      dimension: 'Job costing',
-      civdocs: { value: '✓', note: 'Civil-shaped; machine-hour costing built in' },
-      competitor: { value: '✓', note: 'Real-time job costing; strong for trades quoting' },
+      dimension: 'Truck loads',
+      civdocs: { value: 'Truck Tracking counts every load by number plate, time stamped, with an optional docket photo. Loads are worked out from truck capacity and charged to the job, or costed to the project scope and taken off the quantity still to come in' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'AI-powered estimating',
-      civdocs: { value: '✓', note: 'Crank AI — AI estimating, live' },
-      competitor: { value: '✓', note: 'Simpro Lightning / Cooper AI; trades-focused' },
+      dimension: 'Quarries',
+      civdocs: { value: 'Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS. Per-client material prices and fuel levies, and one-click monthly invoicing per client' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Quoting / estimating',
-      civdocs: { value: '✓', note: 'Crank AI for civil estimates' },
-      competitor: { value: '✓', note: 'Best-in-class quoting for trades; frequently praised in reviews' },
+      dimension: 'Prestarts',
+      civdocs: { value: '3-step prestart on the phone with about 19 checklist items, photos and notes, and machine hours checked against the last prestart. A fault alerts the mechanic and stays on the dashboard until it\'s fixed. Custom prestarts for each machine type' },
+      competitor: { value: 'Digital Forms add-on for field data collection' },
     },
     {
-      dimension: 'Inventory / stock management',
-      civdocs: { value: '✗', note: 'Not CivDocs\' focus' },
-      competitor: { value: '✓', note: 'Comprehensive for trades parts/materials management' },
+      dimension: 'Light vehicles and site equipment',
+      civdocs: { value: 'Ute prestarts with odometer readings and km-based service reminders. Site equipment like DPUs, jumping jacks and water trailers checked in and out on the phone with a full audit history, plus a test and tag register with email warnings' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Dispatch / recurring service jobs',
-      civdocs: { value: '✗', note: 'Not civil operators\' core need' },
-      competitor: { value: '✓', note: 'Core FSM feature; built for service dispatch workflows' },
+      dimension: 'Machine profit and servicing',
+      civdocs: { value: 'Earnings and upkeep for any time frame: what each machine earned, minus servicing, repayments or hire-in cost and fuel, owned or hired in. Service reminder emails before a machine is due by hours or km' },
+      competitor: { value: 'Maintenance Planner add-on' },
+    },
+    {
+      dimension: 'Scheduling',
+      civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with the site, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
+      competitor: { value: 'Field and contractor scheduling, dynamic dispatching' },
+    },
+    {
+      dimension: 'Timesheets and leave',
+      civdocs: { value: 'Civil crews log hours against the project and project scope, split a day across scopes, and submit the week for sign-off or rejection with notes. Leave requests with medical certificates, approved leave blocks scheduling' },
+      competitor: { value: 'GPS time tracking' },
     },
     {
       dimension: 'Invoicing',
-      civdocs: { value: '✓', note: 'Civil-shaped invoicing' },
-      competitor: { value: '✓' },
+      civdocs: { value: 'Pick a date range, Select all, and every logbook day, material, charge and float on the job comes in. Lands as a draft in Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks. Anything already invoiced is marked so it isn\'t billed twice. Civil contractors can invoice hourly work straight from a project' },
+      competitor: { value: 'Invoicing and payments, service billing' },
     },
     {
-      dimension: 'Xero / MYOB',
-      civdocs: { value: '✓', note: 'Both' },
-      competitor: { value: '✓', note: '100+ integrations including Xero, MYOB, QuickBooks' },
+      dimension: 'Civil projects and progress claims',
+      civdocs: { value: 'Site diary for docket photos, notes, photos, plant, labour and materials, with hours from prestarts and timesheets landing on the right project scope. Ready to claim tracks progress claims, retention and variations. Projects shown on target, running hot or over budget' },
+      competitor: { value: 'Progress claims based on work completed, retention, project WIP and profitability' },
     },
     {
-      dimension: 'Mobile app',
-      civdocs: { value: '✓', note: 'Fast, responsive; field crews rate it highly; full scheduling on mobile' },
-      competitor: { value: '✓', note: 'Mobile app available; reviewers note limited parity with desktop' },
+      dimension: 'Purchase orders and suppliers',
+      civdocs: { value: 'POs against a project cost, a machine or the business. Upload a supplier\'s PDF quote and it fills in the line items. Approval over a set dollar limit, supplier invoices matched against the PO, and POs pushed into Xero' },
+      competitor: { value: 'Purchasing' },
     },
     {
-      dimension: 'Learning curve',
-      civdocs: { value: 'Low', note: 'Self-serve adoption; designed for site crews' },
-      competitor: { value: 'Steep', note: 'Reviewers cite: "clunky," "multiple clicks," "requires full-time inputter," significant training needed' },
+      dimension: 'SWMS and safety forms',
+      civdocs: { value: 'AI writes a SWMS from a job description, or fill in your own Word SWMS inside CivDocs. Crew sign SWMS by QR code and the supervisor downloads the sign-off record. Custom form builder, plus recurring forms that block the timesheet until they\'re done' },
+      competitor: { value: 'Digital Forms add-on' },
     },
     {
-      dimension: 'Dev team location & responsiveness',
-      civdocs: { value: '✓', note: 'In-house Melbourne team; feature requests shipped within 24 hours' },
-      competitor: { value: 'Australia (Brisbane)', note: 'Now part of global Simpro Group; enterprise release cycles' },
+      dimension: 'Accounting',
+      civdocs: { value: 'Xero, MYOB and QuickBooks for invoicing and payroll' },
+      competitor: { value: 'Connects with QuickBooks, Xero and MYOB' },
+    },
+    {
+      dimension: 'AI',
+      civdocs: { value: 'Crank.ai turns the prestarts, timesheets, plant hours, attachments and invoices CivDocs already captures into answers for owners while the job is still running' },
+      competitor: { value: 'Simpro Lightning AI features such as JustAsk, JobScribe and JobBrief' },
+    },
+    {
+      dimension: 'Customer results',
+      civdocs: { value: 'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day' },
+      competitor: { value: 'Not listed on their site' },
     },
   ],
   differentiationThesis: {
-    heading: 'The core difference between CivDocs and Simpro: civil vs trades',
+    heading: 'Where CivDocs goes further',
     intro:
-      'Simpro is a well-built, mature platform — for service and maintenance trades. CivDocs is built for civil construction and plant hire. That difference shapes everything: the workflows, the costing models, the mobile experience, and what the system treats as a first-class feature. A civil contractor on Simpro is using a tool shaped around service dispatch and parts inventory, not plant logbooks and earthworks job costing.',
-    sections: [
-      {
-        h3: 'Civil-native workflows vs trades-native workflows',
-        body:
-          'Civil construction and service trades have fundamentally different operational rhythms. Simpro is architected around quoting, dispatching technicians, managing parts inventory, and billing recurring service jobs — the workflows of an electrical or plumbing business. CivDocs is architected around plant hire logbooks, machine-hour costing, civil dockets, pre-starts with supervisor sign-off, EBA payroll with site/crib/meal allowances, and civil job costing. One Capterra reviewer — a civil construction business customer on Simpro — put it directly: "We are a civil construction business, and Simpro was in effect made for electricians and plumbers." That sentence is the whole comparison.',
-      },
-      {
-        h3: 'Free trial, no lock-in, and annual billing at 50% less',
-        body:
-          'CivDocs offers a free trial you can start without a sales call, and provides monthly or annual billing — no lock-in, with no lock-in. According to user reviews on Capterra, some Simpro customers have reported being offered multi-year contracts (3–5 years) with annual price escalators (CPI+5% to 8–12% annually) and minimum-user commitments, with difficulty exiting when the platform was not working for them. These are user-reported experiences, not Simpro\'s stated policy — but they represent a real risk to weigh before signing.',
-      },
-      {
-        h3: 'Crank AI estimating vs trades-AI',
-        body:
-          'CivDocs includes Crank AI — an AI-powered estimating tool built for civil work. It is live and part of the platform today. Simpro has invested heavily in AI (Simpro Lightning, Cooper AI, JustAsk NL reporting) — but Simpro\'s AI is shaped around service trade workflows: technician scheduling, parts estimation, and reactive maintenance. The tools are different because the work is different.',
-      },
-      {
-        h3: 'Operational simplicity for civil crews vs feature-rich but complex',
-        body:
-          'Simpro is a 20+ year platform with enormous feature depth. For a trades business, that depth is an asset. For a civil contractor, it often means navigating features that do not apply — inventory management, service dispatch, recurring maintenance workflows — while the civil-specific tools you need are absent or bolt-on. Reviewers repeatedly describe Simpro as "clunky," "requiring a full-time inputter," and demanding significant training. CivDocs is designed to be picked up by site crews without IT support.',
-      },
-    ],
+      'Simpro is built around service and trade work: quoting, dispatching techs, parts and service jobs. CivDocs is built around machines, hours, dockets and loads, and getting every one of them onto an invoice.',
+    sections: [],
   },
   featureDeepDive: {
-    heading: 'Feature by feature: CivDocs vs Simpro for civil and plant hire',
+    heading: '',
     sections: [
       {
-        h3: 'Plant hire logbooks and machine-hour costing',
+        h3: 'Plant hire charges that stop getting missed',
         body:
-          'CivDocs includes plant hire logbooks and machine-hour costing as first-class features — built around the reality of operating a fleet of excavators, graders, rollers, and trucks. These workflows do not exist in Simpro. Simpro\'s inventory management is excellent for a trades business tracking parts and materials; it does not map to plant hire operational management.',
+          'Operators do their prestart, log hours, then add attachments, labour and travel, the client\'s own docket, and materials and charges like a load of topsoil or 30 metres of kerb. Attachments such as GPS, UTS and hammers are charged at a flat daily or hourly rate, and combos let you charge a truck, tag trailer and machines that go out together at one combo rate.\n\nFloats are the big one for a lot of hire companies. CivDocs works out the driving distance between jobs from the job pins, charges a flat rate plus a per-km rate past a threshold and waiting time, and when a machine moves between jobs it asks the operator if they want to add a float. The float goes on the day\'s docket with its own receipt and lands on the job ready to invoice.',
       },
       {
-        h3: 'Pre-starts and the mechanic SMS alert',
+        h3: 'Dockets and supervisor sign-off',
         body:
-          'Both platforms support pre-start checklists. In CivDocs, pre-starts include supervisor sign-off with digital signature and an SMS alert sent automatically to the designated mechanic in your company. This means defects flagged on a pre-start go straight to the person who needs to act — no phone calls, no paperwork delays. In Simpro, safety forms are available via the Digital Forms add-on — a paid extra on top of the base subscription, without the civil-specific maintenance-alert workflow.',
+          'The supervisor signs on the phone, or the operator sends the sign-off by SMS or email if he\'s off site. The day docket is a branded PDF emailed automatically to that job\'s own recipient list, so each job\'s dockets only go to the right people. On big hourly hire sites, the master day docket puts every machine and hour on site into one docket for the client, and you can invoice a whole month of master dockets in one go.',
       },
       {
-        h3: 'EBA payroll and allowances',
+        h3: 'End of month invoicing',
         body:
-          'CivDocs automatically calculates site allowance, crib allowance, and meal allowance as part of EBA-compliant payroll — the specific civil-award entitlements that matter for Australian civil crews. This is not a Simpro feature; Simpro\'s payroll focus is on service trade billing (per-call-out rates, parts, technician time), not civil-award allowances.',
+          'Open the job, pick the date range, click Select all, and every logbook day, material, charge and float comes in with its docket number. The invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks. Anything already invoiced is marked, and CivDocs flags it if something would be billed twice. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
       },
       {
-        h3: 'Timesheets',
+        h3: 'Rates set per client',
         body:
-          'Both platforms have timesheet functionality. Simpro\'s GPS-prompted time tracking and AI-verified clock in/out are strong features for service dispatch workflows. CivDocs\' timesheets are designed around the civil site model: daily timesheet capture by crew, supervisor sign-off with digital signature, and export to payroll. Both are capable; the fit depends on your workflow.',
+          'Set different machine and labour rates for each client. If your grader is normally $160 an hour, Client A can be $150 and Client B $180, and CivDocs charges the right rate on any job linked to that client. You can also set payment terms and fuel levies per client, either as a percentage or against a budgeted fuel rate.',
       },
       {
-        h3: 'Estimating and AI',
+        h3: 'Knowing what each machine makes you',
         body:
-          'CivDocs includes Crank AI for civil estimating — live and built in. Simpro\'s quoting is frequently praised in reviews for trades businesses: fast quote-to-job-to-invoice flow, cost-centre breakdowns, digital takeoff templates. Both have AI; the question is whether the AI is shaped for your workflow.',
+          'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
       },
       {
-        h3: 'Invoicing and job costing',
+        h3: 'Civil projects, truck loads and quarries',
         body:
-          'Both platforms handle invoicing and job costing. CivDocs\' job costing is shaped around civil cost structures: labour, plant hours, materials, and machine time all feeding into a civil job P&L. Simpro\'s job costing is excellent for service trade cost structures (technician time, parts, call-out fees). The workflows diverge at the level of what costs you are tracking.',
+          'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
+      },
+      {
+        h3: 'Payroll, overtime and allowances',
+        body:
+          'Once the supervisor signs off, hours from the logbook or civil timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. You set overtime the way your company pays it, daily or weekly, and public holidays, RDOs, inclement weather, night shift and custom rates are all covered. Allowances like long-distance travel are worked out from the yard by distance, and you can charge allowances back to chosen clients at your own rate.',
+      },
+      {
+        h3: 'The owner\'s morning check',
+        body:
+          'The dashboard pulls together what the crew logs on site and shows what\'s ready to claim, what\'s ready to invoice and how old the oldest unbilled work is, a 1, 3 or 6 month revenue forecast, and which projects are on target, running hot or over budget. It also shows machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings. You can approve leave, create an invoice or deal with a fault without leaving the page.',
       },
     ],
   },
   pricing: {
-    heading: 'How CivDocs and Simpro price differently',
+    heading: 'Pricing and getting started',
     body:
-      'Simpro does not publish pricing. Custom quotes are tailored to team size and add-ons selected. Core features are included, but civil-relevant extras (Digital Forms for pre-starts/SWMS, Simtrac GPS fleet tracking, Data Feeds, Maintenance Planner) cost extra. According to user reviews on Capterra, some customers have reported multi-year contracts (3–5 years) with annual price escalators (reported at CPI+5% to 12% annually) and minimum-user commitments. One reviewer described being held to a "binding contract" after agreeing to part ways. These are user experiences cited from public reviews, not Simpro\'s stated terms — verify any contract terms carefully before signing.\n\nCivDocs publishes transparent flat tiers: transparent, flat pricing with no lock-in and no minimum-user commitments. A free trial is available today.',
+      'Simpro doesn\'t publish prices on its pricing page. It lists a base plan plus add-ons such as Digital Forms, Data Feed and Maintenance Planner, and asks you to book a demo with a consultant.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'When Simpro is the better choice',
-    bullets: [
-      'Your business is in service or maintenance trades — electrical, plumbing, HVAC, fire protection, solar, or facilities management. Simpro was built for exactly this and is genuinely excellent at it.',
-      'Fast, template-driven quoting-to-invoice is your primary workflow and you need a mature, proven quoting engine for trades work.',
-      'You manage significant parts and materials inventory and need a robust stock/warehouse management system.',
-      'You run recurring maintenance contracts and need strong service dispatch and scheduling for a field technician team.',
-    ],
+    heading: 'When Simpro is the better pick',
+    body:
+      'Simpro\'s site lists electrical, plumbing, HVAC, security and fire protection as its industries, with scheduling, dispatch and inventory at the centre. If you run a service trade business like those, that\'s what it\'s built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your work is machines, hours, dockets, loads and progress claims, it\'s the better fit.',
+    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
+    bullets: [],
   },
   whyCivdocsWins: {
-    heading: 'Why civil contractors choose CivDocs over Simpro',
-    body:
-      'Civil contractors who evaluate Simpro often discover they are fighting the tool — trying to map plant hire, earthworks, and civil-site workflows onto a system shaped around electrical service calls and parts inventory. CivDocs removes that friction by being built around civil from the start.',
+    heading: 'Why civil and plant hire businesses choose CivDocs',
+    body: '',
     bullets: [
-      'Civil-native workflows: plant hire logbooks, machine-hour costing, civil dockets, EBA payroll with allowances, pre-starts — all first-class, not add-ons.',
-      'Free trial available today — start immediately without a sales call or contract commitment.',
-      'Transparent, flat pricing — no lock-in, no hidden fees.',
-      'Crank AI estimating — AI-powered civil estimating, live and built in.',
-      'Pre-start SMS alerts to your designated mechanic — field to maintenance automatically.',
-      'Fast, responsive mobile app that site crews actually enjoy using.',
-      'In-house Melbourne dev team — feature requests shipped within 24 hours.',
-      '75+ Australian civil and plant hire companies already running CivDocs.',
+      'Built for civil and plant hire, with logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+      'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
+      'Per-client machine and labour rates, so the right rate is charged on every job.',
+      'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+      'Real profit per machine, and projects shown on target, running hot or over budget.',
+      'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Simpro to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {
+      question: 'What is the main difference between CivDocs and Simpro?',
+      answer:
+        'Simpro is field service management software built around service trades like electrical, plumbing and HVAC. CivDocs is built for civil contractors and plant hire companies, with logbooks, master day dockets, attachment and float charges, combos, per-client rates, truck loads and quarry dockets that all feed straight into invoicing.',
+    },
+    {
       question: 'Is Simpro good for civil contractors?',
       answer:
-        'Simpro is a strong platform — for service and maintenance trades. For civil contractors, the fit is limited: Simpro is built around service dispatch, parts inventory, and recurring maintenance workflows that do not map to civil construction. One Capterra reviewer from a civil business stated: "Simpro was in effect made for electricians and plumbers." CivDocs is purpose-built for civil contractors and plant hire businesses.',
+        'Simpro\'s site lists service trades such as electrical, plumbing, HVAC, security and fire protection. CivDocs is built specifically for civil contractors and plant hire, so plant hire logbooks, day dockets, floats, attachments, truck loads and progress claims are part of the core system.',
     },
     {
       question: 'Does Simpro have a free trial?',
       answer:
-        'No. Simpro does not offer a free trial. Evaluation requires a demo and custom quote process. CivDocs offers a free trial you can start today without a sales call.',
+        'Simpro\'s pricing page points you to a guided demo with a consultant rather than a self-serve software trial. CivDocs has a 14 day free trial with no credit card required.',
     },
     {
       question: 'Does Simpro have plant hire logbooks?',
       answer:
-        'No. Simpro does not have plant hire logbook workflows. It is built around service trade operations, not plant hire or earthworks management. CivDocs includes plant hire logbooks and machine-hour costing as first-class features.',
+        'Plant hire logbooks aren\'t listed on Simpro\'s site. CivDocs has a plant hire logbook where operators do their prestart, log hours, add attachments, floats, labour, travel and materials, get supervisor sign-off and create a branded day docket.',
     },
     {
-      question: 'Does Simpro integrate with Xero and MYOB?',
+      question: 'Does CivDocs work with MYOB and QuickBooks as well as Xero?',
       answer:
-        'Yes, Simpro integrates with both Xero and MYOB, as well as 100+ other integrations. CivDocs also integrates with both Xero and MYOB as core features.',
+        'Yes. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours go into Xero, MYOB or QuickBooks payroll as a draft timesheet.',
     },
     {
-      question: 'What are Simpro\'s contract terms?',
+      question: 'Does CivDocs handle plant hire charges like attachments and floats?',
       answer:
-        'Simpro does not publish contract terms publicly. According to user reviews on Capterra, some customers have reported being offered multi-year contracts (3–5 years) with annual price escalators and minimum-user commitments. These are user-reported experiences; verify all contract terms directly with Simpro before signing. CivDocs has no lock-in — monthly or annual billing, cancel anytime, with annual billing 50% cheaper.',
+        'Yes. Attachments like GPS, UTS and hammers are charged at a flat daily or hourly rate, float fees can include a per-km rate and waiting time, and CivDocs prompts the operator to add a float when a machine moves between jobs. Combos let you charge plant that goes out together at one rate.',
     },
     {
-      question: 'Can CivDocs replace Simpro for a civil business?',
+      question: 'Does CivDocs do progress claims and job costing?',
       answer:
-        'For civil construction and plant hire workflows — yes. CivDocs covers timesheets, pre-starts, plant hire logbooks, machine-hour costing, Crank AI estimating, job costing, invoicing, Xero/MYOB integration, and scheduling. If your civil business also relies on Simpro\'s service dispatch, inventory management, or quoting-for-trades features, evaluate those gaps separately.',
+        'Yes. The dashboard shows what\'s ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.',
+    },
+    {
+      question: 'Does CivDocs work offline?',
+      answer:
+        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-06-27',
+  dateModified: '2026-12-24',
 };
 
 export default simpro;
-

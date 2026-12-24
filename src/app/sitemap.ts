@@ -90,15 +90,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const compareEntries: MetadataRoute.Sitemap = [
     {
       url: `${SITE}/compare`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.85,
+      lastModified: new Date('2026-12-24'),
     },
     ...comparisons.map((c) => ({
       url: `${SITE}/compare/${c.slug}`,
       lastModified: new Date(c.dateModified),
-      changeFrequency: 'monthly' as const,
-      priority: 0.85,
     })),
   ];
 

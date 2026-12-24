@@ -1,5 +1,5 @@
 // Comparison page data types
-// MAINTENANCE: Review and update all comparison pages quarterly — competitor pricing,
+// MAINTENANCE: Review and update all comparison pages quarterly. Competitor pricing,
 // features, and CivDocs claims drift. Update dateModified when refreshed.
 
 export type CellValue = '✓' | '✗' | 'Limited' | 'Add-on' | string;
@@ -25,6 +25,13 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface OptionProfile {
+  bestFor: string;
+  pricing: string;
+  strengths: string[];
+  limits: string[];
+}
+
 export interface ComparisonData {
   slug: string;
   competitor: string;
@@ -34,9 +41,30 @@ export interface ComparisonData {
   metaDescription: string;
   /** Exact H1, must include exact target query */
   h1: string;
-  /** 2–4 sentence standalone capsule — factual, no fluff, AI-liftable */
+  /** Standalone capsule. Paragraphs may be separated by blank lines. */
   summary: string;
+  /** Who each option suits. Shown on the first screen when present. */
+  quickAnswer?: string;
+  /** Verified CivDocs proof shown on the first screen when present. */
+  proof?: string;
+  /** Plain note that CivDocs makes one of the products being compared. */
+  disclosure?: string;
+  /** Visible checked-by line. Do not import founder.ts for this. */
+  checkedBy?: string;
+  /** Visible last-checked date, for example December 2026. */
+  lastChecked?: string;
+  /** Source note shown under the feature comparison heading */
+  tableNote?: string;
   tableRows: ComparisonRow[];
+  howWeCompared?: {
+    heading: string;
+    body: string;
+  };
+  optionProfiles?: {
+    heading?: string;
+    civdocs: OptionProfile;
+    competitor: OptionProfile;
+  };
   differentiationThesis: {
     heading: string;
     intro: string;
@@ -46,15 +74,21 @@ export interface ComparisonData {
     heading: string;
     sections: DiffSection[];
   };
-  pricing: {
+  pricing?: {
     heading: string;
     body: string;
   };
   whenCompetitorWins: {
     heading: string;
+    body?: string;
+    quote?: string;
     bullets: string[];
   };
-  whyCivdocsWins: {
+  howToSwitch?: {
+    heading: string;
+    body: string;
+  };
+  whyCivdocsWins?: {
     heading: string;
     body: string;
     bullets: string[];

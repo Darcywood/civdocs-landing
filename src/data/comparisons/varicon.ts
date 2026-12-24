@@ -1,235 +1,317 @@
-// MAINTENANCE: Review quarterly. Last updated: 2026-06-27.
-// Source dossier: public/competitorresearch/civdocs-vs-varicon.md
+// Comparison copy refreshed 2026-12-24 from the CivDocs vs Varicon brief.
 import type { ComparisonData } from './types';
 
 const varicon: ComparisonData = {
   slug: 'civdocs-vs-varicon',
   competitor: 'Varicon',
   competitorShort: 'Varicon',
-  titleTag: 'CivDocs vs Varicon (2026): Honest Comparison for Australian Civil Contractors',
+  titleTag: 'CivDocs vs Varicon (2026): Civil and Plant Hire Software Compared',
   metaDescription:
-    'CivDocs vs Varicon: an honest 2026 comparison for Australian civil contractors. Both are AU-native civil tools — but Varicon leads with cost control, while CivDocs is the all-in-one operational platform with transparent pricing and a free trial.',
-  h1: 'CivDocs vs Varicon: Which Australian Civil Software Is Right for Your Business?',
+    'CivDocs vs Varicon for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
+  h1: 'CivDocs vs Varicon: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
-    'Varicon and CivDocs are both Australian-built platforms for civil contractors — this is the closest head-to-head comparison in the market. Varicon leads with deep cost-control and accounts-payable automation, positioning itself as a financial management layer for civil projects. CivDocs is the all-in-one operational platform built around how civil sites run day to day: timesheets, plant hire logbooks, EBA payroll with site/crib/meal allowances, machine-hour costing, AI estimating (Crank AI), invoicing, scheduling, and job costing in a single system. CivDocs offers transparent tiered pricing, monthly or annual billing (annual is 50% less), no lock-in, and a self-serve free trial; Varicon requires a demo and custom quote. Choose based on whether your primary need is financial cost control or full operational management.',
+    'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nVaricon is Australian software for civil contractors. Its site lists timesheets and payroll, site diary, daywork records, progress claims and variations, cost management, accounts payable, crew and equipment scheduling, site dockets, pre-starts and forms, and plant and equipment. It connects with Xero and MYOB, and you go through a demo and guided onboarding with their team.',
+  quickAnswer:
+    'CivDocs suits Australian civil and plant hire businesses that do project work and hire work, or want to know which machines are making money. Varicon suits civil contractors whose work is all project based and who want guided onboarding from Varicon\'s team.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Varicon is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Varicon in December 2026 by reviewing Varicon\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Varicon for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies that do project work and hire work, or want to know which machines are making money.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire and civil projects in one system, with logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+        'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables.',
+      pricing: 'Varicon does not publish prices. Its pricing page says pricing depends on team size and how the business works, every package includes the full platform and unlimited users, and you book a demo to get a quote.',
+      strengths: [
+        'Timesheets and payroll, site diary, daywork records, progress claims and variations, cost management and accounts payable.',
+        'Crew and equipment scheduling, site dockets, pre-starts and forms, and plant and equipment.',
+        'Connects with Xero and MYOB.',
+      ],
+      limits: [
+        'No free trial is listed on the site. You book a demo.',
+        'Master day dockets, attachments, float fees, combos, per-client rates, truck loads and quarry dockets are not listed on their site.',
+        'Varicon\'s site lists Xero and MYOB. QuickBooks is not listed there.',
+      ],
+    },
+  },
+  tableNote:
+    'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Varicon facts come from Varicon\'s own public pages, checked 24 December 2026. "Not listed on their site" means Varicon\'s site didn\'t mention it, not that Varicon can\'t do it.',
   tableRows: [
     {
-      dimension: 'Built for Australian civil',
-      civdocs: { value: '✓', note: 'Civil-native; built by a civil operator in Melbourne' },
-      competitor: { value: '✓', note: 'Genuinely civil-native; Australian-built' },
+      dimension: 'Built for',
+      civdocs: { value: 'Australian civil contractors and plant hire companies: earthmoving, excavation, grader hire, concreting, piling, trucks, floats and quarries. Two view modes, plant hire and civil contractor' },
+      competitor: { value: 'Civil contractors with crews on site and a small office behind them' },
     },
     {
-      dimension: 'Free trial',
-      civdocs: { value: '✓', note: 'Self-serve, start today' },
-      competitor: { value: '✗', note: 'Demo-gated; book a call for a quote' },
+      dimension: 'Try before you buy',
+      civdocs: { value: '14 day free trial, no credit card required. Set up in a day' },
+      competitor: { value: 'Book a demo. No free trial listed on the site' },
     },
     {
-      dimension: 'Transparent pricing',
-      civdocs: { value: '✓', note: '✓ Transparent flat pricing' },
-      competitor: { value: '✗', note: '"Pricing depends on team size and features. Book a demo."' },
-
+      dimension: 'Pricing',
+      civdocs: { value: 'Priced for each business based on its size, crew, fleet and the modules it needs' },
+      competitor: { value: 'Depends on team size and how your business works. Every package includes the full platform and unlimited users. Quote after a demo' },
     },
     {
-      dimension: 'No lock-in or minimum commitments',
-      civdocs: { value: '✓', note: 'Monthly or annual billing; cancel anytime' },
-      competitor: { value: 'Unknown', note: 'No public contract terms; demo required' },
+      dimension: 'Setup',
+      civdocs: { value: 'Set up in a day' },
+      competitor: { value: 'Guided onboarding with their team, most contractors start with timesheets and payroll' },
     },
     {
-      dimension: 'Core positioning',
-      civdocs: { value: 'All-in-one operational platform', note: 'Day-to-day site operations + finance' },
-      competitor: { value: 'Cost control & financial management', note: 'AP automation, PO/invoice matching, cost dashboards' },
+      dimension: 'Owner\'s dashboard',
+      civdocs: { value: 'Ready to claim, ready to invoice with the age of the oldest unbilled work, 1, 3 or 6 month revenue forecast, budget tracking showing projects on target, running hot or over budget, machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings' },
+      competitor: { value: 'See where you are making and losing money while the job is running' },
     },
     {
-      dimension: 'Plant hire logbooks',
-      civdocs: { value: '✓', note: 'First-class feature' },
-      competitor: { value: 'Not marketed', note: 'Not a primary feature — verify directly with Varicon' },
+      dimension: 'Plant hire logbook',
+      civdocs: { value: 'Prestart, hours, work completed, attachments, labour and travel, the client\'s own docket, and materials and charges. Up to 10 jobs in one day. Supervisor signs on the phone, or by SMS or email if he\'s off site' },
+      competitor: { value: 'Crew logs activity on site, including daywork records' },
     },
     {
-      dimension: 'Machine-hour costing',
-      civdocs: { value: '✓' },
-      competitor: { value: 'Not marketed' },
+      dimension: 'Day dockets',
+      civdocs: { value: 'Branded PDF day dockets emailed automatically to each job\'s own recipient list. Voided dockets are re-sent with an explanation of which one replaces them' },
+      competitor: { value: 'Site dockets captured on delivery' },
     },
     {
-      dimension: 'Timesheets',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Mobile + tablet kiosk; bulk supervisor approval' },
+      dimension: 'Master day docket',
+      civdocs: { value: 'For hourly hire sites with lots of machines. Operators just log hours, and the admin builds one docket for the whole site with every machine and hour already there, plus truck loads, floats, attachments and materials. Invoice a whole month of master dockets in one go' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'EBA payroll (site/crib/meal allowances)',
-      civdocs: { value: '✓', note: 'Site allowance, crib allowance, meal allowance auto-calculated' },
-      competitor: { value: '✓', note: 'EBA compliance calculator; exports to Xero, MYOB, Employment Hero' },
+      dimension: 'Attachments',
+      civdocs: { value: 'GPS, UTS, hammers and more, charged at a flat daily or hourly rate. Operators add them in the logbook and they roll onto the docket, the job and the invoice. Dry hire available' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Pre-starts / SWMS',
-      civdocs: { value: '✓', note: 'Supervisor sign-off; digital signatures; SMS alert to designated mechanic' },
-      competitor: { value: '✓', note: 'Digital forms capture' },
+      dimension: 'Float fees',
+      civdocs: { value: 'Float charges with a flat rate, a per-km rate past a distance threshold and waiting time. Distance is worked out from the job pins. When a machine moves between jobs, CivDocs asks the operator if they want to add a float' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Job costing',
-      civdocs: { value: '✓', note: 'Civil-shaped; machine-hour costing built in' },
-      competitor: { value: '✓', note: 'Flagship strength; real-time cost dashboards' },
+      dimension: 'Plant combos',
+      civdocs: { value: 'Plant that goes out together, like a truck and tag trailer with an excavator and posi track, charged at one combo rate, with a prestart for every item in the combo' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Accounts payable / invoice automation',
-      civdocs: { value: '✓', note: 'AP automation supported' },
-      competitor: { value: '✓', note: 'Match supplier invoices to contracts/POs; AP automation is a core differentiator' },
+      dimension: 'Per-client rates',
+      civdocs: { value: 'Different machine and labour rates per client, plus payment terms and fuel levies as a percentage or against a budgeted fuel rate' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'AI-powered estimating',
-      civdocs: { value: '✓', note: 'Crank AI — AI civil estimating, live' },
-      competitor: { value: '✓', note: 'Natural-language document search; cost-overrun prediction (marketing claims: "40% better decision accuracy")' },
+      dimension: 'Materials and charges',
+      civdocs: { value: 'Anything you charge, priced per tonne, per item or per load. Operators add it in the logbook and it lands on the docket and the job for invoicing' },
+      competitor: { value: 'Materials against budget, per job' },
+    },
+    {
+      dimension: 'Truck loads',
+      civdocs: { value: 'Truck Tracking counts every load by number plate, time stamped, with an optional docket photo. Loads are worked out from truck capacity and charged to the job, or costed to the project scope and taken off the quantity still to come in' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Quarries',
+      civdocs: { value: 'Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS. Per-client material prices and fuel levies, and one-click monthly invoicing per client' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Prestarts',
+      civdocs: { value: '3-step prestart on the phone with about 19 checklist items, photos and notes, and machine hours checked against the last prestart. A fault alerts the mechanic and stays on the dashboard until it\'s fixed. Custom prestarts for each machine type' },
+      competitor: { value: 'Pre-starts, forms and records filed against the job' },
+    },
+    {
+      dimension: 'Machine profit and servicing',
+      civdocs: { value: 'Earnings and upkeep for any time frame: what each machine earned, minus servicing, repayments or hire-in cost and fuel, owned or hired in. Service reminder emails before a machine is due by hours or km' },
+      competitor: { value: 'Service reminders by engine hours or date, defects tracked to the fix, machine documents via QR code' },
     },
     {
       dimension: 'Scheduling',
-      civdocs: { value: '✓', note: 'Mature, mobile-friendly drag-to-assign scheduling; field crews love it' },
-      competitor: { value: 'Beta', note: 'Crew/equipment scheduler launched in beta late 2025 — newer feature' },
+      civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with the site, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
+      competitor: { value: 'Crew and equipment scheduling on one calendar' },
     },
     {
-      dimension: 'Licence/competency expiry alerts',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Via digital forms and compliance tools' },
+      dimension: 'Timesheets and leave',
+      civdocs: { value: 'Civil crews log hours against the project and project scope, split a day across scopes, and submit the week for sign-off or rejection with notes. Leave requests with medical certificates, approved leave blocks scheduling' },
+      competitor: { value: 'Timesheets, with a kiosk mode for a shared tablet on site' },
     },
     {
-      dimension: 'Xero / MYOB',
-      civdocs: { value: '✓', note: 'Both' },
-      competitor: { value: '✓', note: 'Xero, MYOB, QuickBooks, Employment Hero' },
+      dimension: 'Payroll',
+      civdocs: { value: 'Signed-off hours from the logbook or timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. Overtime set the way your company pays it, daily or weekly. Public holidays, RDOs, inclement weather, night shift and custom rates' },
+      competitor: { value: 'Approved hours to payroll in your accounting system, once pay rules are set up with their team' },
     },
     {
-      dimension: 'Reporting depth',
-      civdocs: { value: '✓', note: 'Site diary, job reports, pre-start history, cost reports' },
-      competitor: { value: 'Limited', note: 'Reviewers note "reporting is somewhat limited"; AI tools in development to address this' },
+      dimension: 'Invoicing',
+      civdocs: { value: 'Pick a date range, Select all, and every logbook day, material, charge and float on the job comes in. Lands as a draft in Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks. Anything already invoiced is marked so it isn\'t billed twice. Civil contractors can invoice hourly work straight from a project' },
+      competitor: { value: 'Progress claims sync to Xero as invoices' },
     },
     {
-      dimension: 'Established customer base',
-      civdocs: { value: '75+ AU companies' },
-      competitor: { value: '500+ AU companies', note: 'More established market presence' },
+      dimension: 'Civil projects and progress claims',
+      civdocs: { value: 'Site diary for docket photos, notes, photos, plant, labour and materials, with hours from prestarts and timesheets landing on the right project scope. Ready to claim tracks progress claims, retention and variations. Projects shown on target, running hot or over budget' },
+      competitor: { value: 'Progress claims and variations, daywork records, cost management for labour, plant, subbies and materials against budget' },
     },
     {
-      dimension: 'Dev team location & responsiveness',
-      civdocs: { value: '✓', note: 'In-house Melbourne team; feature requests shipped within 24 hours' },
-      competitor: { value: 'Australia', note: 'Australian company; standard release cycle' },
+      dimension: 'Purchase orders and suppliers',
+      civdocs: { value: 'POs against a project cost, a machine or the business. Upload a supplier\'s PDF quote and it fills in the line items. Approval over a set dollar limit, supplier invoices matched against the PO, and POs pushed into Xero' },
+      competitor: { value: 'Purchase orders and supplier bills sync to Xero and MYOB. Accounts payable checks invoices against POs and site dockets' },
+    },
+    {
+      dimension: 'Accounting',
+      civdocs: { value: 'Xero, MYOB and QuickBooks for invoicing and payroll' },
+      competitor: { value: 'Xero and MYOB' },
+    },
+    {
+      dimension: 'Customer results',
+      civdocs: { value: 'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day' },
+      competitor: { value: 'Not listed on their site' },
     },
   ],
   differentiationThesis: {
-    heading: 'CivDocs vs Varicon: operational platform vs cost-control layer',
+    heading: 'Where CivDocs goes further',
     intro:
-      'Both CivDocs and Varicon are genuinely built for Australian civil contractors — and a savvy civil contractor who has trialled both will spot the difference quickly. Varicon leads with financial cost control: AP automation, PO/invoice matching, real-time cost dashboards. CivDocs leads with operational breadth: the complete day-to-day platform for running a civil or plant hire business from site to office.',
-    sections: [
-      {
-        h3: 'All-in-one operational platform vs cost-control-first software',
-        body:
-          'Varicon positions itself as a cost-control and financial management layer — deep AP automation, PO matching, EBA payroll, and cost dashboards. These are real, mature strengths for a contractor whose primary pain is financial visibility and margin leakage. CivDocs covers all of that and more: timesheets, pre-starts with mechanic SMS alerts, plant hire logbooks, machine-hour costing, Crank AI estimating, dockets, scheduling, invoicing, and job costing — the full stack of day-to-day civil operations in one place. If your primary need is granular financial control over project costs, Varicon is strong. If your need is a single system that runs your whole business from first pre-start of the day to end-of-month invoice, CivDocs is built for that.',
-      },
-      {
-        h3: 'Self-serve free trial vs demo-gated quote process',
-        body:
-          'One of the most practical differences: CivDocs offers a free trial you can start today, from the pricing page, without speaking to a salesperson. Varicon requires you to book a demo and receive a custom quote. CivDocs prices are published: flat, transparent tiers — and, with no lock-in. You know the number before you commit.',
-      },
-      {
-        h3: 'Scheduling: mature and mobile-first vs beta',
-        body:
-          'Varicon\'s crew and equipment scheduler launched in beta in late 2025 — a newer, less mature module. CivDocs\' scheduling is a core feature: drag-to-assign, mobile-friendly, and well-regarded by the civil foremen who use it daily. For a business where the scheduler is a primary tool for the supervisor, the maturity gap is worth evaluating.',
-      },
-      {
-        h3: 'In-house Melbourne development: built-in responsiveness',
-        body:
-          'CivDocs is built and maintained by an in-house team in Melbourne, Australia. If you need a feature — a new report format, a workflow tweak, a custom field — it can be built and shipped within 24 hours. This is not a standard software vendor promise; it is a structural advantage of a founder-led, in-house development team. Varicon is also an Australian company with a responsive team, but the development cadence of a larger, more established product is naturally slower.',
-      },
-    ],
+      'Varicon covers a lot of the civil contractor side: timesheets, site diary, claims and costs. CivDocs covers that too, and adds the plant hire side in the same system, so hire charges, dockets and machine profit sit next to your project costs.',
+    sections: [],
   },
   featureDeepDive: {
-    heading: 'Feature by feature: CivDocs vs Varicon for civil contractors',
+    heading: '',
     sections: [
       {
-        h3: 'Cost control and job costing',
+        h3: 'Plant hire charges that stop getting missed',
         body:
-          'Varicon\'s cost control is its flagship. Real-time cost dashboards, AP automation matching supplier invoices to POs and contracts, and granular budget-vs-actual visibility are mature, well-reviewed features. CivDocs has civil-shaped job costing with machine-hour costing, AP automation, and Crank AI estimating built in. Both platforms are strong here; the question is whether you need more of Varicon\'s pure financial-control depth or more of CivDocs\' operational breadth tied to the same data.',
+          'Operators do their prestart, log hours, then add attachments, labour and travel, the client\'s own docket, and materials and charges like a load of topsoil or 30 metres of kerb. Attachments such as GPS, UTS and hammers are charged at a flat daily or hourly rate, and combos let you charge a truck, tag trailer and machines that go out together at one combo rate.\n\nFloats are the big one for a lot of hire companies. CivDocs works out the driving distance between jobs from the job pins, charges a flat rate plus a per-km rate past a threshold and waiting time, and when a machine moves between jobs it asks the operator if they want to add a float. The float goes on the day\'s docket with its own receipt and lands on the job ready to invoice.',
       },
       {
-        h3: 'EBA payroll and allowances',
+        h3: 'Dockets and supervisor sign-off',
         body:
-          'Both platforms handle EBA-compliant payroll. Varicon includes an EBA compliance calculator with export to Xero, MYOB, and Employment Hero. CivDocs auto-calculates site allowance, crib allowance, and meal allowance as part of the payroll workflow — the specific civil-award entitlements that matter for Australian civil crews.',
+          'The supervisor signs on the phone, or the operator sends the sign-off by SMS or email if he\'s off site. The day docket is a branded PDF emailed automatically to that job\'s own recipient list, so each job\'s dockets only go to the right people. On big hourly hire sites, the master day docket puts every machine and hour on site into one docket for the client, and you can invoice a whole month of master dockets in one go.',
       },
       {
-        h3: 'Pre-starts and the mechanic SMS alert',
+        h3: 'Rates set per client',
         body:
-          'CivDocs pre-starts include supervisor sign-off with digital signature and an SMS alert sent automatically to the designated mechanic in your company. This closes the loop between the field crew and your maintenance team without any manual follow-up. Varicon has digital forms capture for pre-starts. The mechanic-alert workflow is a specific CivDocs differentiator.',
+          'Set different machine and labour rates for each client. If your grader is normally $160 an hour, Client A can be $150 and Client B $180, and CivDocs charges the right rate on any job linked to that client. You can also set payment terms and fuel levies per client, either as a percentage or against a budgeted fuel rate.',
       },
       {
-        h3: 'Reporting',
+        h3: 'End of month invoicing',
         body:
-          'A Capterra reviewer flagged Varicon\'s reporting as "somewhat limited," noting that AI tools were in development to address this. CivDocs includes site diary, job-level cost reports, pre-start history, and scheduling reports as standard — giving supervisors and managers the visibility they need without needing additional tools.',
+          'Open the job, pick the date range, click Select all, and every logbook day, material, charge and float comes in with its docket number. The invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks. Anything already invoiced is marked, and CivDocs flags it if something would be billed twice. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
       },
       {
-        h3: 'Support and onboarding',
+        h3: 'Knowing what each machine makes you',
         body:
-          'Varicon reviewers consistently praise the onboarding experience — one-on-one staged rollout, proactive support, and a genuine "partnership" feel. CivDocs is self-serve and designed to be running quickly, with support available. If you need a feature or a workflow change, CivDocs\' Melbourne team can turn it around within 24 hours — a different kind of partnership.',
+          'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
+      },
+      {
+        h3: 'Civil projects, truck loads and quarries',
+        body:
+          'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
+      },
+      {
+        h3: 'The owner\'s morning check',
+        body:
+          'The dashboard pulls together what the crew logs on site and shows what\'s ready to claim, what\'s ready to invoice and how old the oldest unbilled work is, a 1, 3 or 6 month revenue forecast, and which projects are on target, running hot or over budget. It also shows machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings. You can approve leave, create an invoice or deal with a fault without leaving the page.',
+      },
+      {
+        h3: 'Payroll, overtime and allowances',
+        body:
+          'Once the supervisor signs off, hours from the logbook or civil timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. You set overtime the way your company pays it, daily or weekly, and public holidays, RDOs, inclement weather, night shift and custom rates are all covered. Allowances like long-distance travel are worked out from the yard by distance, and you can charge allowances back to chosen clients at your own rate.',
       },
     ],
   },
   pricing: {
-    heading: 'CivDocs vs Varicon: pricing and commitment',
+    heading: 'Pricing and getting started',
     body:
-      'Varicon does not publish pricing. "Pricing depends on your team size and the features you need. Book a demo and we\'ll tailor a quote." Onboarding and setup are included, with a stated go-live time of typically 2–3 weeks. No free trial is available.\n\nCivDocs publishes transparent flat tiers: flat, transparent tiers. Annual billing is 50% less than monthly — no lock-in, cancel anytime. A free trial is available today — start without a sales call.',
+      'Varicon doesn\'t publish prices. Its pricing page says pricing depends on your team size and how your business works, every package includes the full platform and unlimited users, and you book a demo to get a quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'When Varicon is the better choice',
-    bullets: [
-      'Your primary pain is financial visibility and margin leakage — Varicon\'s AP automation, PO/invoice matching, and real-time cost dashboards are mature and well-reviewed for exactly this problem.',
-      'You want a high-touch, one-on-one staged onboarding experience with dedicated support through go-live.',
-      'You are an established mid-size civil contractor with 500+ peer companies on the platform and prefer a demo-led evaluation with a tailored quote.',
-      'Your accounting workflows are complex enough to need a more mature AP automation engine.',
-    ],
+    heading: 'When Varicon is the better pick',
+    body:
+      'Varicon says it builds for civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables. If your work is all project based and you want guided onboarding from their team, that\'s how it\'s set up.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you do project work and hire work, or want to know which machines are making money, it\'s the better fit.',
+    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
+    bullets: [],
   },
   whyCivdocsWins: {
-    heading: 'Why civil contractors choose CivDocs over Varicon',
-    body:
-      'Contractors who choose CivDocs over Varicon tend to need the full operational stack — not just financial control, but the complete day-to-day system for running a civil or plant hire business. They also value being able to evaluate the product themselves, on their own schedule, without a sales process.',
+    heading: 'Why civil and plant hire businesses choose CivDocs',
+    body: '',
     bullets: [
-      'All-in-one operational platform: timesheets, pre-starts, plant hire logbooks, machine-hour costing, Crank AI estimating, dockets, scheduling, invoicing, and job costing in one system.',
-      'Self-serve free trial: start today without a demo or quote process.',
-      'Transparent, flat pricing — no lock-in, no hidden fees.',
-      'Mature, mobile-first scheduling vs Varicon\'s beta scheduler — foremen can schedule crews and plant from their phone.',
-      'Pre-start SMS alerts to your designated mechanic — automatic, no follow-up phone calls.',
-      'In-house Melbourne dev team — feature requests built and shipped within 24 hours.',
-      '75+ Australian civil and plant hire companies already on the platform.',
+      'Plant hire and civil projects in one system, with logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+      'Per-client machine and labour rates, so the right rate is charged on every job.',
+      'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+      'Real profit per machine, owned or hired in, from Earnings and upkeep.',
+      'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
+      'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Varicon to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {
-      question: 'Is Varicon better than CivDocs for civil contractors?',
+      question: 'What is the main difference between CivDocs and Varicon?',
       answer:
-        'Both are genuinely built for Australian civil — the answer depends on your primary need. If financial cost control, AP automation, and PO/invoice matching are your core requirement, Varicon is strong at that. If you need a complete operational platform covering plant hire logbooks, machine-hour costing, Crank AI estimating, scheduling, and timesheets — with a free trial, published pricing, and annual billing at 50% less — CivDocs is built for that.',
+        'Both are Australian software for civil contractors. CivDocs also covers plant hire in the same system, with logbooks, master day dockets, attachment and float charges, combos, per-client rates, truck loads and quarry dockets feeding straight into invoicing, plus real profit per machine. CivDocs also pushes invoices and payroll hours into QuickBooks as well as Xero and MYOB.',
+    },
+    {
+      question: 'Is CivDocs a good Varicon alternative?',
+      answer:
+        'Yes, if you run a civil contracting, earthmoving, plant hire or quarry business in Australia. CivDocs covers timesheets, site diaries, progress claims, job costs and purchase orders for civil projects, and plant hire logbooks, day dockets and invoicing for hire work.',
+    },
+    {
+      question: 'Can I try CivDocs before paying?',
+      answer:
+        'Yes. CivDocs has a 14 day free trial with no credit card required, and it\'s set up in a day.',
     },
     {
       question: 'Does Varicon have a free trial?',
       answer:
-        'No. Varicon is demo-gated — you book a call and receive a custom quote. CivDocs offers a free trial you can start today without a sales call.',
-    },
-    {
-      question: 'How much does Varicon cost?',
-      answer:
-        'Varicon does not publish pricing. Pricing is tailored by team size and features selected; requires a demo to get a quote. CivDocs publishes transparent tiers: flat, transparent tiers — with.',
-    },
-    {
-      question: 'Does CivDocs have the cost-control features Varicon is known for?',
-      answer:
-        'Yes. CivDocs includes civil job costing, machine-hour costing, AP automation, and Crank AI estimating. Varicon\'s AP automation and PO/invoice matching are more mature as standalone financial-control features. Both are strong on job costing; the right choice depends on whether you also need CivDocs\' operational breadth (scheduling, plant logbooks, pre-starts, EBA payroll).',
+        'Varicon\'s site asks you to book a demo, and no free trial is listed. CivDocs has a 14 day free trial with no credit card required.',
     },
     {
       question: 'Does Varicon integrate with Xero and MYOB?',
       answer:
-        'Yes, Varicon integrates with Xero and MYOB, as well as QuickBooks and Employment Hero. CivDocs also integrates with both Xero and MYOB.',
+        'Yes. Varicon\'s site says it integrates with Xero and MYOB, with progress claims syncing to Xero as invoices and purchase orders and bills syncing to Xero and MYOB. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours into Xero, MYOB or QuickBooks payroll.',
     },
     {
-      question: 'How long does it take to set up CivDocs?',
+      question: 'Does CivDocs handle plant hire charges like attachments and floats?',
       answer:
-        'CivDocs is self-serve — start a free trial today and begin configuring your account immediately. If you need a feature built or a workflow customised, the in-house Melbourne development team can turn it around within 24 hours. Varicon offers a one-on-one staged onboarding process with a stated go-live time of typically 2–3 weeks.',
+        'Yes. Attachments like GPS, UTS and hammers are charged at a flat daily or hourly rate, float fees can include a per-km rate and waiting time, and CivDocs prompts the operator to add a float when a machine moves between jobs. Combos let you charge plant that goes out together at one rate.',
+    },
+    {
+      question: 'Does CivDocs do progress claims and job costing?',
+      answer:
+        'Yes. The dashboard shows what\'s ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.',
+    },
+    {
+      question: 'Does CivDocs track what each machine is making?',
+      answer:
+        'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
+    },
+    {
+      question: 'Does CivDocs work offline?',
+      answer:
+        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-06-27',
+  dateModified: '2026-12-24',
 };
 
 export default varicon;
-

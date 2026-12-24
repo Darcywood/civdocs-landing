@@ -1,254 +1,336 @@
-// MAINTENANCE: Review quarterly. Last updated: 2026-06-27.
-// Source dossier: public/competitorresearch/civdocs-vs-procore.md
+// Comparison copy refreshed 2026-12-24 from the CivDocs vs Procore brief.
 import type { ComparisonData } from './types';
 
 const procore: ComparisonData = {
   slug: 'civdocs-vs-procore',
   competitor: 'Procore',
   competitorShort: 'Procore',
-  titleTag: 'CivDocs vs Procore (2026): Honest Comparison for Civil Contractors',
+  titleTag: 'CivDocs vs Procore (2026): Civil and Plant Hire Software Compared',
   metaDescription:
-    'CivDocs vs Procore: an honest 2026 comparison for Australian civil contractors. Transparent flat pricing and a free trial vs revenue-based ACV pricing with no trial. See who wins for civil and plant hire businesses.',
-  h1: 'CivDocs vs Procore: Which Is Right for Australian Civil Contractors?',
+    'CivDocs vs Procore for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
+  h1: 'CivDocs vs Procore: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
-    'Procore is a global enterprise construction management platform built for large general contractors running multi-million-dollar project volumes — and priced on annual construction revenue (ACV). CivDocs is an Australian-native all-in-one platform built specifically for civil contractors and plant hire businesses, with transparent flat-tier pricing and a free trial you can start today. If you need enterprise document control, unlimited users across dozens of stakeholders, and preconstruction tools, Procore is purpose-built for that. If you need timesheets, plant hire logbooks, job costing, invoicing, and pre-starts built around Australian civil workflows — at a predictable price that does not rise as your revenue grows — CivDocs is built for you.',
+    'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nProcore is a global construction management platform. Its site lists project management, financials, quality and safety, and equipment visibility, with unlimited users, and says it works with owners, head contractors, subcontractors and government. Pricing is an upfront annual fee by product and based on your Annual Construction Volume, and you start with a custom quote.',
+  quickAnswer:
+    'CivDocs suits Australian civil contractors and plant hire businesses that need logbooks, dockets, payroll, invoicing and job costs in one system. Procore suits teams coordinating documents and stakeholders across a large head contractor project.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Procore is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Procore in December 2026 by reviewing Procore\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Procore for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+        'Real profit per machine, owned or hired in, plus services due and open faults on the dashboard.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Owners, head contractors, subcontractors and government coordinating documents and stakeholders across a large project.',
+      pricing: 'Procore does not publish prices. Its pricing page says it charges an upfront annual fee by product, based on Annual Construction Volume, and asks you to request a custom quote.',
+      strengths: [
+        'Project management, financials, quality and safety, and equipment visibility, with unlimited users.',
+        'Document storage and management.',
+        'Works with owners, head contractors, subcontractors and government.',
+      ],
+      limits: [
+        'No free trial is listed on the pricing page. You start with a custom quote.',
+        'Plant hire logbooks, master day dockets, attachments, float fees, combos, truck loads and quarry dockets are not listed on their site.',
+      ],
+    },
+  },
+  tableNote:
+    'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Procore facts come from Procore\'s own public pages, checked 24 December 2026. "Not listed on their site" means Procore\'s site didn\'t mention it, not that Procore can\'t do it.',
   tableRows: [
     {
       dimension: 'Built for',
-      civdocs: { value: 'Australian civil contractors + plant hire' },
-      competitor: { value: 'Enterprise GCs, large specialty contractors' },
+      civdocs: { value: 'Australian civil contractors and plant hire companies: earthmoving, excavation, grader hire, concreting, piling, trucks, floats and quarries. Two view modes, plant hire and civil contractor' },
+      competitor: { value: 'Owners, head contractors, subcontractors and government, working together on projects' },
     },
     {
-      dimension: 'Pricing model',
-      civdocs: { value: 'Flat tiers (Bronze / Silver / Gold)', note: 'Transparent, predictable; monthly or annual billing' },      competitor: { value: 'ACV — revenue-based annual fee', note: 'Price rises as your revenue grows; sales-gated' },
+      dimension: 'Try before you buy',
+      civdocs: { value: '14 day free trial, no credit card required. Set up in a day' },
+      competitor: { value: 'Start with a custom quote. No free trial listed on the pricing page' },
     },
     {
-      dimension: 'Free trial',
-      civdocs: { value: '✓', note: 'Self-serve, no sales call needed' },
-      competitor: { value: '✗', note: 'No free trial, no self-serve; demo/sales required' },
+      dimension: 'Pricing',
+      civdocs: { value: 'Priced for each business based on its size, crew, fleet and the modules it needs' },
+      competitor: { value: 'Upfront annual fee by product, based on Annual Construction Volume. Custom quote' },
     },
     {
-      dimension: 'Transparent public pricing',
-      civdocs: { value: '✓' },
-      competitor: { value: '✗', note: 'Quote-only; no Australian public pricing' },
-
+      dimension: 'Users',
+      civdocs: { value: 'Every user your business needs, set by your plan' },
+      competitor: { value: 'Unlimited users' },
     },
     {
-      dimension: 'Flat pricing — no revenue-based increases',
-      civdocs: { value: '✓', note: 'Win more work, pay the same — price never rises with revenue' },
-      competitor: { value: '✗', note: 'ACV model — higher revenue = higher bill' },
+      dimension: 'Owner\'s dashboard',
+      civdocs: { value: 'Ready to claim, ready to invoice with the age of the oldest unbilled work, 1, 3 or 6 month revenue forecast, budget tracking showing projects on target, running hot or over budget, machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'No lock-in or minimum commitments',
-      civdocs: { value: '✓', note: 'Monthly or annual billing; cancel anytime' },
-      competitor: { value: '✗', note: 'Multi-year volume pools and enterprise contract structures are standard' },
+      dimension: 'Plant hire logbook',
+      civdocs: { value: 'Prestart, hours, work completed, attachments, labour and travel, the client\'s own docket, and materials and charges. Up to 10 jobs in one day. Supervisor signs on the phone, or by SMS or email if he\'s off site' },
+      competitor: { value: 'Equipment visibility, including owned and rented equipment' },
     },
     {
-      dimension: 'Australian-native (GST, variations, local workflows)',
-      civdocs: { value: '✓', note: 'Built for AU civil from day one' },
-      competitor: { value: 'Limited', note: 'US-built; AU/NZ presence but US conventions; requires workarounds for CCA progress claims, GST' },
+      dimension: 'Day dockets',
+      civdocs: { value: 'Branded PDF day dockets emailed automatically to each job\'s own recipient list. Voided dockets are re-sent with an explanation of which one replaces them' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Xero / MYOB integration',
-      civdocs: { value: '✓', note: 'Both Xero and MYOB' },
-      competitor: { value: 'Limited', note: 'Marketplace integrations; US accounting-centric (Sage, QuickBooks); verify native AU accounting depth' },
+      dimension: 'Master day docket',
+      civdocs: { value: 'For hourly hire sites with lots of machines. Operators just log hours, and the admin builds one docket for the whole site with every machine and hour already there, plus truck loads, floats, attachments and materials. Invoice a whole month of master dockets in one go' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Timesheets → payroll',
-      civdocs: { value: '✓' },
-      competitor: { value: 'Limited', note: 'Available but criticised in reviews as "not feasible" for timesheet-heavy teams' },
+      dimension: 'Attachments',
+      civdocs: { value: 'GPS, UTS, hammers and more, charged at a flat daily or hourly rate. Operators add them in the logbook and they roll onto the docket, the job and the invoice. Dry hire available' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'EBA payroll (site/crib/meal allowances)',
-      civdocs: { value: '✓', note: 'Site allowance, crib allowance, meal allowance auto-calculated' },
-      competitor: { value: '✗', note: 'Not a native AU civil payroll feature' },
+      dimension: 'Float fees',
+      civdocs: { value: 'Float charges with a flat rate, a per-km rate past a distance threshold and waiting time. Distance is worked out from the job pins. When a machine moves between jobs, CivDocs asks the operator if they want to add a float' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Plant hire logbooks',
-      civdocs: { value: '✓', note: 'First-class feature' },
-      competitor: { value: '✗', note: 'No plant-hire-specific logbook workflows' },
+      dimension: 'Plant combos',
+      civdocs: { value: 'Plant that goes out together, like a truck and tag trailer with an excavator and posi track, charged at one combo rate, with a prestart for every item in the combo' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Machine-hour costing',
-      civdocs: { value: '✓' },
-      competitor: { value: 'Limited', note: 'Generic equipment tracking; not plant-hire-specific' },
+      dimension: 'Per-client rates',
+      civdocs: { value: 'Different machine and labour rates per client, plus payment terms and fuel levies as a percentage or against a budgeted fuel rate' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Pre-starts / SWMS',
-      civdocs: { value: '✓', note: 'With supervisor sign-off and digital signatures; SMS alert to designated mechanic' },
-      competitor: { value: '✓', note: 'Via daily logs and quality/safety modules' },
+      dimension: 'Materials and charges',
+      civdocs: { value: 'Anything you charge, priced per tonne, per item or per load. Operators add it in the logbook and it lands on the docket and the job for invoicing' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Estimating / quoting',
-      civdocs: { value: '✓', note: 'Crank AI — AI-powered estimating, live' },
-      competitor: { value: '✓', note: 'Full preconstruction + estimating suite' },
+      dimension: 'Truck loads',
+      civdocs: { value: 'Truck Tracking counts every load by number plate, time stamped, with an optional docket photo. Loads are worked out from truck capacity and charged to the job, or costed to the project scope and taken off the quantity still to come in' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Document control / RFIs / submittals',
-      civdocs: { value: 'Limited', note: 'Not CivDocs\' primary focus' },
-      competitor: { value: '✓', note: 'Best-in-class enterprise document management' },
+      dimension: 'Quarries',
+      civdocs: { value: 'Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS. Per-client material prices and fuel levies, and one-click monthly invoicing per client' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Preconstruction / bid management',
-      civdocs: { value: '✗' },
-      competitor: { value: '✓', note: 'Full preconstruction suite' },
+      dimension: 'Prestarts',
+      civdocs: { value: '3-step prestart on the phone with about 19 checklist items, photos and notes, and machine hours checked against the last prestart. A fault alerts the mechanic and stays on the dashboard until it\'s fixed. Custom prestarts for each machine type' },
+      competitor: { value: 'Quality and safety tools' },
     },
     {
-      dimension: 'Integration marketplace',
-      civdocs: { value: 'Focused', note: 'Xero, MYOB, key civil integrations' },
-      competitor: { value: '✓', note: 'Hundreds of integrations (Sage, Autodesk, DocuSign, etc.)' },
+      dimension: 'Light vehicles and site equipment',
+      civdocs: { value: 'Ute prestarts with odometer readings and km-based service reminders. Site equipment like DPUs, jumping jacks and water trailers checked in and out on the phone with a full audit history, plus a test and tag register with email warnings' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Mobile app (scheduling, field ops)',
-      civdocs: { value: '✓', note: 'Fast, responsive; field crews love it; full scheduling on mobile' },
-      competitor: { value: '✓', note: 'Mature mobile app; reviewers note slower navigation than desktop' },
+      dimension: 'Machine profit and servicing',
+      civdocs: { value: 'Earnings and upkeep for any time frame: what each machine earned, minus servicing, repayments or hire-in cost and fuel, owned or hired in. Service reminder emails before a machine is due by hours or km' },
+      competitor: { value: 'Visibility of owned and rented equipment to help reduce downtime and rental costs' },
     },
     {
-      dimension: 'Offline capability',
-      civdocs: { value: '✗', note: 'Requires connectivity' },
-      competitor: { value: 'Limited', note: 'Partial offline; requires reconnection to sync' },
+      dimension: 'Scheduling',
+      civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with the site, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Users per plan',
-      civdocs: { value: 'Bronze: 5 · Silver: 10 · Gold: 75', note: 'Per-tier included users; Enterprise: unlimited' },
-      competitor: { value: 'Unlimited', note: 'Unlimited users/data included in ACV fee' },
+      dimension: 'Timesheets and leave',
+      civdocs: { value: 'Civil crews log hours against the project and project scope, split a day across scopes, and submit the week for sign-off or rejection with notes. Leave requests with medical certificates, approved leave blocks scheduling' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Learning curve / setup',
-      civdocs: { value: '✓', note: 'Self-serve; no dedicated admin required' },
-      competitor: { value: 'Steep', note: 'Needs dedicated admin; reviewers cite months to fully adopt' },
+      dimension: 'Payroll',
+      civdocs: { value: 'Signed-off hours from the logbook or timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. Overtime set the way your company pays it, daily or weekly. Public holidays, RDOs, inclement weather, night shift and custom rates' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Dev team location & responsiveness',
-      civdocs: { value: '✓', note: 'In-house Melbourne team; feature requests built and shipped within 24 hours' },
-      competitor: { value: 'Global HQ', note: 'US HQ; enterprise release cycles' },
+      dimension: 'Allowances',
+      civdocs: { value: 'Long-distance travel worked out automatically from the yard, yard fuel against pay, standard and custom allowances, and allowances charged back to chosen clients at your own rate' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Invoicing',
+      civdocs: { value: 'Pick a date range, Select all, and every logbook day, material, charge and float on the job comes in. Lands as a draft in Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks. Anything already invoiced is marked so it isn\'t billed twice. Civil contractors can invoice hourly work straight from a project' },
+      competitor: { value: 'Project financials, managing costs from estimating to final payment' },
+    },
+    {
+      dimension: 'Civil projects and progress claims',
+      civdocs: { value: 'Site diary for docket photos, notes, photos, plant, labour and materials, with hours from prestarts and timesheets landing on the right project scope. Ready to claim tracks progress claims, retention and variations. Projects shown on target, running hot or over budget' },
+      competitor: { value: 'Project financials and cost control' },
+    },
+    {
+      dimension: 'Purchase orders and suppliers',
+      civdocs: { value: 'POs against a project cost, a machine or the business. Upload a supplier\'s PDF quote and it fills in the line items. Approval over a set dollar limit, supplier invoices matched against the PO, and POs pushed into Xero' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'SWMS and safety forms',
+      civdocs: { value: 'AI writes a SWMS from a job description, or fill in your own Word SWMS inside CivDocs. Crew sign SWMS by QR code and the supervisor downloads the sign-off record. Custom form builder, plus recurring forms that block the timesheet until they\'re done' },
+      competitor: { value: 'Quality and safety tools' },
+    },
+    {
+      dimension: 'Site docs and survey',
+      civdocs: { value: 'Plans, TGSs, TMPs, Dial Before You Dig, permits and survey files on each job, with old versions kept. Survey CSV to KML for GDA94 and GDA2020, control points on a map for total station setup, and machine control files pulled onto the machine tablet through the browser' },
+      competitor: { value: 'Document storage and management' },
+    },
+    {
+      dimension: 'AI',
+      civdocs: { value: 'Crank.ai turns the prestarts, timesheets, plant hours, attachments and invoices CivDocs already captures into answers for owners while the job is still running' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Customer results',
+      civdocs: { value: 'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day' },
+      competitor: { value: 'Not listed on their site' },
     },
   ],
   differentiationThesis: {
-    heading: 'How CivDocs and Procore are fundamentally different products',
+    heading: 'Where CivDocs goes further',
     intro:
-      'Procore is the global enterprise leader in construction management — and it is genuinely excellent at what it was built for. The question for an Australian civil contractor is not whether Procore is good software. It is whether Procore is the right fit, at the right price, for a business like yours.',
-    sections: [
-      {
-        h3: 'Pricing that grows with you vs pricing that penalises growth',
-        body:
-          'Procore charges an annual fee based on your Annual Construction Volume (ACV) — the total dollar value of construction work you do. The more revenue you earn, the higher your software bill, regardless of how many features you use or how efficiently you run your jobs. For a civil contractor where a strong year of revenue does not always mean a strong year of margin, this is a structural mismatch. CivDocs charges flat, transparent tiers (flat, transparent tiers) — win more work, pay the same. Annual billing brings the price down by 50%. No revenue-based escalation. No sales call to find out the number. Start a free trial today.',
-      },
-      {
-        h3: 'Australian-native vs US-built with AU translation',
-        body:
-          'Procore was built in the United States and has genuine AU/NZ market presence — but the product DNA is American. "Change orders" not "variations," US tax conventions, American document workflows. According to third-party Australian analysis, CCA-compliant progress claims, GST handling, AS/NZS standards, and AU-native data residency are not built into Procore\'s core product; they require configuration or workarounds. CivDocs is built from the ground up for Australian civil work: GST, AU terminology, EBA payroll with site allowance, crib allowance, and meal allowance auto-calculated, plus Xero/MYOB as first-class integrations.',
-      },
-      {
-        h3: 'Plant hire logbooks and civil-specific costing vs generic enterprise tools',
-        body:
-          'CivDocs was built by someone who ran civil crews and plant hire operations. Plant hire logbooks, machine-hour costing, civil job costing, material delivery tracking, and travel allowance are not afterthoughts — they are core workflows. Procore has equipment tracking and cost management built for enterprise general contractors, but plant-hire-specific logbook workflows are not part of its offering. For an operator managing a fleet of excavators, graders, or trucks, that difference matters every day.',
-      },
-      {
-        h3: 'Operational simplicity vs enterprise implementation weight',
-        body:
-          'Procore is designed for firms with IT and operations resources to support a rollout. Reviewers consistently note it "takes time to learn" and that onboarding external subcontractors and field crews is a significant undertaking. CivDocs is designed to be running in days, not months — no dedicated admin team, no six-month implementation project, no enterprise contract to negotiate before you can find out if it works for you. And if you want a feature built, CivDocs\' Melbourne-based in-house team can ship it within 24 hours.',
-      },
-    ],
+      'Procore is built to run projects across owners, head contractors and subcontractors. CivDocs is built to get a civil or plant hire business paid for every hour, load and charge, and to show the owner where the money is going.',
+    sections: [],
   },
   featureDeepDive: {
-    heading: 'Feature-by-feature: CivDocs vs Procore for civil contractors',
+    heading: '',
     sections: [
       {
-        h3: 'Timesheets, EBA payroll, and allowances',
+        h3: 'Plant hire charges that stop getting missed',
         body:
-          'Procore includes timesheet functionality — crew/individual timesheets with budgeted-vs-actual hours. However, it is not a payroll-first tool, and reviewers have flagged its timesheet module as problematic for teams where timesheets are a daily core workflow. CivDocs handles the full civil timesheet workflow: mobile daily capture, supervisor sign-off with digital signature, and EBA payroll with site allowance, crib allowance, and meal allowance automatically calculated. For a contractor whose crew submits timesheets every day, that depth matters.',
+          'Operators do their prestart, log hours, then add attachments, labour and travel, the client\'s own docket, and materials and charges like a load of topsoil or 30 metres of kerb. Attachments such as GPS, UTS and hammers are charged at a flat daily or hourly rate, and combos let you charge a truck, tag trailer and machines that go out together at one combo rate.\n\nFloats are the big one for a lot of hire companies. CivDocs works out the driving distance between jobs from the job pins, charges a flat rate plus a per-km rate past a threshold and waiting time, and when a machine moves between jobs it asks the operator if they want to add a float. The float goes on the day\'s docket with its own receipt and lands on the job ready to invoice.',
       },
       {
-        h3: 'Job costing and financials',
+        h3: 'Dockets and supervisor sign-off',
         body:
-          'Procore\'s financial suite is best-in-class for enterprise: budgets, commitments (POs, subcontracts), progress claims, change orders, forecasting, real-time budget-vs-actual by cost code. It is genuinely excellent at enterprise-scale financial control. CivDocs\' job costing is purpose-built for civil contractors: civil-shaped cost codes, machine-hour costing built in, Crank AI estimating, and direct Xero/MYOB sync. If you need enterprise subcontract management across dozens of concurrent projects, Procore wins. If you need civil job costing that ties your plant hours, labour, and materials together and pushes to Xero or MYOB — CivDocs is the right fit.',
+          'The supervisor signs on the phone, or the operator sends the sign-off by SMS or email if he\'s off site. The day docket is a branded PDF emailed automatically to that job\'s own recipient list, so each job\'s dockets only go to the right people. On big hourly hire sites, the master day docket puts every machine and hour on site into one docket for the client, and you can invoice a whole month of master dockets in one go.',
       },
       {
-        h3: 'Estimating and Crank AI',
+        h3: 'End of month invoicing',
         body:
-          'CivDocs includes Crank AI — an AI-powered estimating tool, live and built into the platform. For a civil contractor who spends hours on job estimates, Crank AI brings speed and consistency to the quoting process. Procore has a full preconstruction and estimating suite designed for enterprise GC scale — more comprehensive but also more complex and expensive.',
+          'Open the job, pick the date range, click Select all, and every logbook day, material, charge and float comes in with its docket number. The invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks. Anything already invoiced is marked, and CivDocs flags it if something would be billed twice. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
       },
       {
-        h3: 'Pre-starts and safety compliance',
+        h3: 'Rates set per client',
         body:
-          'CivDocs pre-starts include supervisor sign-off with digital signature and an SMS alert sent automatically to the designated mechanic in your company when a pre-start is submitted. This closes the loop between the field crew and your maintenance team without any manual follow-up. Procore handles safety and quality through its daily logs and inspection workflows — thorough for enterprise GCs, but not shaped around the plant-maintenance-alert workflow a civil operator needs.',
+          'Set different machine and labour rates for each client. If your grader is normally $160 an hour, Client A can be $150 and Client B $180, and CivDocs charges the right rate on any job linked to that client. You can also set payment terms and fuel levies per client, either as a percentage or against a budgeted fuel rate.',
       },
       {
-        h3: 'Document control',
+        h3: 'Knowing what each machine makes you',
         body:
-          'Procore\'s document and drawing management is category-leading. RFIs, submittals, drawing version control, meeting minutes — this is the core reason large GCs adopt Procore. CivDocs does not attempt to compete here. If document control at enterprise depth is your primary requirement, that is a genuine Procore strength to weigh seriously.',
+          'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
       },
       {
-        h3: 'Mobile app',
+        h3: 'Civil projects, truck loads and quarries',
         body:
-          'Both products have iOS and Android apps. CivDocs\' mobile app is fast and responsive — the field crews who use it rate it highly, and it supports full scheduling on mobile. There is no offline capability; connectivity is required. Procore\'s mobile app is mature and feature-rich but reviewers note it is slower to navigate than desktop.',
+          'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
+      },
+      {
+        h3: 'Payroll, overtime and allowances',
+        body:
+          'Once the supervisor signs off, hours from the logbook or civil timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. You set overtime the way your company pays it, daily or weekly, and public holidays, RDOs, inclement weather, night shift and custom rates are all covered. Allowances like long-distance travel are worked out from the yard by distance, and you can charge allowances back to chosen clients at your own rate.',
+      },
+      {
+        h3: 'Survey, plans and site safety',
+        body:
+          'Site Docs keeps plans, TGSs, TMPs, Dial Before You Dig, permits and survey files on each job, with old versions kept. Upload a survey CSV and CivDocs builds a KML for GDA94 or GDA2020, with control points on a map for setting up the total station, and machine control files can be pulled onto the machine\'s tablet through the browser. AI can write a SWMS from a job description, or you can fill in your own Word SWMS inside CivDocs, and the crew sign on by QR code.',
       },
     ],
   },
   pricing: {
-    heading: 'How CivDocs and Procore price differently — and why it matters',
+    heading: 'Pricing and getting started',
     body:
-      'Procore has no public pricing in Australia. It is sold through a sales team, with annual fees based on Annual Construction Volume (ACV) — the aggregate dollar value of construction you complete. Multi-year volume pools and enterprise contract structures are the norm. No free trial is available; you commit before you can evaluate. The structural implication: a contractor who has a strong revenue year pays more, even if margins are thin. According to Australian industry analysis, this model is "a structural mismatch for how mid-tier builders actually run" because revenue can grow without margin growing.\n\nCivDocs publishes transparent flat tiers: flat, transparent tiers. No lock-in, no minimum commitments. A free trial is available today — no sales call required. Your pricing does not change because you won more work this year.',
+      'Procore doesn\'t publish prices. Its pricing page says it charges an upfront annual fee by product and based on Annual Construction Volume, the total dollar value of construction work across your projects, and asks you to request a custom quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'When Procore is the better choice',
-    bullets: [
-      'You are a mid-to-large general contractor managing multiple simultaneous projects across document control, RFIs, submittals, preconstruction, and financials — Procore is purpose-built for that workflow.',
-      'Your team already includes IT and operations staff to manage a software rollout, and you need enterprise-grade security certifications (FedRAMP, SOC, ISO 27001).',
-      'You run a high-volume subcontractor supply chain that requires Procore\'s integration marketplace (Sage, Autodesk, DocuSign, Primavera, etc.).',
-      'You need preconstruction capabilities — bid management, estimating, quantity takeoff, prequalification — at enterprise depth.',
-    ],
+    heading: 'When Procore is the better pick',
+    body:
+      'Procore says it works with owners, head contractors, subcontractors and government, with unlimited users across everyone on a project. If your main job is coordinating documents and stakeholders across a large head contractor project, that\'s where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want to see every charge from site turn into an invoice without retyping, and know which machines are making money, it\'s the better fit.',
+    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
+    bullets: [],
   },
   whyCivdocsWins: {
-    heading: 'Why Australian civil contractors choose CivDocs over Procore',
-    body:
-      'The civil contractors who choose CivDocs over Procore are not settling. They are choosing the right tool for their business — one that speaks their language, fits their scale, and does not charge more because they had a good year.',
+    heading: 'Why civil and plant hire businesses choose CivDocs',
+    body: '',
     bullets: [
-      'Flat, predictable pricing that does not rise with revenue — Bronze / Silver / Gold.',
-      'Free trial you can start today — no sales call, no six-month evaluation, no upfront contract.',
-      'Built for Australian civil: GST, AU terminology, EBA payroll with site/crib/meal allowances auto-calculated, Xero and MYOB as first-class integrations.',
-      'Plant hire logbooks, machine-hour costing, and Crank AI estimating — not retrofitted onto a US enterprise platform.',
-      'Pre-start SMS alerts to your designated mechanic — field to maintenance in real time, automatically.',
-      'In-house Melbourne development team: if you need a feature, it can be built and shipped within 24 hours.',
-      '75+ Australian civil and plant hire companies already running CivDocs.',
+      'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+      'Per-client machine and labour rates, so the right rate is charged on every job.',
+      'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+      'Real profit per machine, owned or hired in, plus services due and open faults on the dashboard.',
+      'Progress claims, retention and variations tracked, with projects shown on target, running hot or over budget.',
+      'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Procore to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {
-      question: 'Is Procore better than CivDocs for civil contractors?',
+      question: 'What is the main difference between CivDocs and Procore?',
       answer:
-        'Procore is the better choice if you are a large general contractor running enterprise project volumes with complex document control, preconstruction, and subcontract management needs. CivDocs is the better choice if you are a Australian civil contractor or plant hire business that needs timesheets, plant logbooks, job costing, invoicing, and pre-starts at a flat price you can trial for free today — without enterprise pricing that rises with your revenue.',
+        'Procore is a global construction management platform that works with owners, head contractors and subcontractors. CivDocs is Australian software built for civil contractors and plant hire companies, and goes deep into how they get paid: logbooks, master day dockets, attachment and float charges, combos, per-client rates, truck loads and quarry dockets all feed straight into invoicing, and invoices and payroll hours push into Xero, MYOB or QuickBooks.',
     },
     {
-      question: 'Does Procore have a free trial?',
+      question: 'Is CivDocs a good Procore alternative for civil contractors?',
       answer:
-        'No. Procore does not offer a free trial or self-serve sign-up in Australia. Evaluation requires a demo with a sales team. CivDocs offers a free trial you can start today without a sales call.',
+        'Yes, if you run a civil contracting, earthmoving, plant hire or quarry business in Australia. CivDocs covers prestarts, logbooks, day dockets, timesheets, scheduling, plant, progress claims, job costs and invoicing, built around how those crews and office teams actually work.',
     },
     {
-      question: 'How does Procore\'s pricing work in Australia?',
+      question: 'Can I try CivDocs before paying?',
       answer:
-        'Procore does not publish pricing in Australia. Fees are based on Annual Construction Volume (ACV) — the total value of construction work you complete each year. As your revenue grows, your Procore bill grows. CivDocs charges flat tiers (flat, transparent tiers) with annual billing 50% cheaper — no lock-in.',
+        'Yes. CivDocs has a 14 day free trial with no credit card required, and it\'s set up in a day.',
     },
     {
-      question: 'Does Procore integrate with Xero and MYOB?',
+      question: 'How does Procore\'s pricing work?',
       answer:
-        'Procore has a large integration marketplace, but its accounting integrations are primarily US-centric (Sage, QuickBooks). Xero and MYOB integration may require third-party connectors; verify for your specific use case. CivDocs integrates directly with both Xero and MYOB as core features.',
+        'Procore doesn\'t publish prices. Its pricing page says it charges an upfront annual fee by product and based on Annual Construction Volume, the total dollar value of construction work across your projects. CivDocs is priced for each business based on its size, crew, fleet and the modules it needs.',
     },
     {
-      question: 'Does CivDocs have plant hire logbooks like I need for civil work?',
+      question: 'Does CivDocs work with MYOB and QuickBooks as well as Xero?',
       answer:
-        'Yes. Plant hire logbooks and machine-hour costing are first-class features in CivDocs, built specifically for civil and plant hire operations. Procore has generic equipment tracking but does not offer plant-hire-specific logbook workflows.',
+        'Yes. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours go into Xero, MYOB or QuickBooks payroll as a draft timesheet.',
     },
     {
-      question: 'Can a small civil contractor use Procore?',
+      question: 'Does CivDocs handle plant hire charges like attachments and floats?',
       answer:
-        'Technically yes, but Procore\'s pricing model (ACV-based) and implementation weight (steep learning curve, admin resources required) mean it is widely described by reviewers as "not for small companies." CivDocs is built and priced specifically for civil contractors and plant hire businesses, with 75+ Australian companies already on the platform.',
+        'Yes. Attachments like GPS, UTS and hammers are charged at a flat daily or hourly rate, float fees can include a per-km rate and waiting time, and CivDocs prompts the operator to add a float when a machine moves between jobs. Combos let you charge plant that goes out together at one rate.',
+    },
+    {
+      question: 'Does CivDocs do progress claims and job costing?',
+      answer:
+        'Yes. The dashboard shows what\'s ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.',
+    },
+    {
+      question: 'Does CivDocs track what each machine is making?',
+      answer:
+        'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
+    },
+    {
+      question: 'Does CivDocs work offline?',
+      answer:
+        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-06-27',
+  dateModified: '2026-12-24',
 };
 
 export default procore;
-

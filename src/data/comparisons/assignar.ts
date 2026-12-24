@@ -1,242 +1,306 @@
-// MAINTENANCE: Review quarterly. Last updated: 2026-06-27.
-// Source dossier: public/competitorresearch/civdocs-vs-assignar.md
+// Comparison copy refreshed 2026-12-24 from the CivDocs vs Assignar brief.
 import type { ComparisonData } from './types';
 
 const assignar: ComparisonData = {
   slug: 'civdocs-vs-assignar',
   competitor: 'Assignar',
   competitorShort: 'Assignar',
-  titleTag: 'CivDocs vs Assignar (2026): Honest Comparison for Civil Contractors',
+  titleTag: 'CivDocs vs Assignar (2026): Civil and Plant Hire Software Compared',
   metaDescription:
-    'CivDocs vs Assignar: an honest 2026 comparison for Australian civil subcontractors. Assignar targets mid-to-enterprise with no free trial and annual upfront contracts. CivDocs is built for civil and plant hire businesses of all sizes with a free trial and no lock-in.',
-  h1: 'CivDocs vs Assignar: Which Is Right for Your Civil or Plant Hire Business?',
+    'CivDocs vs Assignar for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
+  h1: 'CivDocs vs Assignar: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
-    'Assignar is an Australian-founded operations platform for civil and construction subcontractors, with best-in-class crew and equipment scheduling, compliance management, and geo-located timesheet capture. It is well-suited to mid-sized and larger civil firms that need heavy crew coordination. CivDocs is the all-in-one platform built for civil contractors and plant hire businesses — covering timesheets, EBA payroll (with site/crib/meal allowances), pre-starts, plant hire logbooks, machine-hour costing, Crank AI estimating, invoicing, job costing, and mobile scheduling, with transparent flat-tier pricing, no lock-in, and a free trial you can start today. Assignar requires an upfront annual contract and offers no free trial.',
+    'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nAssignar is operations software for civil contractors. Its site covers scheduling crews and equipment, tracking time and work, digital forms, reporting and integrations, and equipment allocation, prestarts and defects, utilisation and hire rates. It syncs field data to accounting systems, pricing is tailored with a custom quote after a demo, and it offers a test drive booked through a demo.',
+  quickAnswer:
+    'CivDocs suits Australian civil and plant hire businesses that want every attachment, float, load and material charged and invoiced without retyping. Assignar suits civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Assignar is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Assignar in December 2026 by reviewing Assignar\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Assignar for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies that want every attachment, float, load and material charged and invoiced without retyping.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+        'CivDocs prompts the operator to add a float when a machine moves between jobs, so floats stop getting missed.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre.',
+      pricing: 'Assignar does not publish prices. Its pricing page says pricing is tailored to the team\'s needs and asks you to book a demo for a custom quote.',
+      strengths: [
+        'Scheduling crews and equipment, tracking time and work, digital forms, reporting and integrations.',
+        'Equipment allocation, prestarts and defects, utilisation and hire rates.',
+        'A test drive booked through a demo.',
+      ],
+      limits: [
+        'No self-serve free trial is listed. A test drive is booked through a demo.',
+        'Master day dockets, attachments, float fees, combos, materials and charges, truck loads and quarry dockets are not listed on their site.',
+      ],
+    },
+  },
+  tableNote:
+    'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Assignar facts come from Assignar\'s own public pages, checked 24 December 2026. "Not listed on their site" means Assignar\'s site didn\'t mention it, not that Assignar can\'t do it.',
   tableRows: [
     {
-      dimension: 'Built for Australian civil',
-      civdocs: { value: '✓', note: 'Civil + plant hire native' },
-      competitor: { value: '✓', note: 'Australian-founded; deeply civil/subcontractor focused' },
+      dimension: 'Built for',
+      civdocs: { value: 'Australian civil contractors and plant hire companies: earthmoving, excavation, grader hire, concreting, piling, trucks, floats and quarries. Two view modes, plant hire and civil contractor' },
+      competitor: { value: 'Civil contractors managing crews, equipment, compliance and project performance' },
     },
     {
-      dimension: 'Target size',
-      civdocs: { value: 'Civil contractors and plant hire businesses', note: 'civil and plant hire businesses of all sizes' },
-      competitor: { value: 'Mid-to-enterprise', note: 'Strong fit for larger firms with significant crew + plant' },
+      dimension: 'Try before you buy',
+      civdocs: { value: '14 day free trial, no credit card required. Set up in a day' },
+      competitor: { value: 'Test drive booked through a demo. No self-serve free trial listed' },
     },
     {
-      dimension: 'Free trial',
-      civdocs: { value: '✓', note: 'Start today, no sales call' },
-      competitor: { value: '✗', note: 'No free trial — confirmed in reviews: "No free trial, had to sign up full amount"' },
+      dimension: 'Pricing',
+      civdocs: { value: 'Priced for each business based on its size, crew, fleet and the modules it needs' },
+      competitor: { value: 'Tailored pricing, custom quote after a demo' },
     },
     {
-      dimension: 'Transparent pricing',
-      civdocs: { value: '✓', note: '✓ Transparent flat pricing' },
-      competitor: { value: '✗', note: 'Sales-gated; demo required for quote' },
-
+      dimension: 'Owner\'s dashboard',
+      civdocs: { value: 'Ready to claim, ready to invoice with the age of the oldest unbilled work, 1, 3 or 6 month revenue forecast, budget tracking showing projects on target, running hot or over budget, machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings' },
+      competitor: { value: 'Margin vs budget, updated daily' },
     },
     {
-      dimension: 'No upfront annual contract',
-      civdocs: { value: '✓', note: 'Monthly or annual billing; no lock-in; cancel anytime' },
-      competitor: { value: '✗', note: 'Annual fee paid upfront — one reviewer: "No free trial, had to sign up full amount"' },
+      dimension: 'Plant hire logbook',
+      civdocs: { value: 'Prestart, hours, work completed, attachments, labour and travel, the client\'s own docket, and materials and charges. Up to 10 jobs in one day. Supervisor signs on the phone, or by SMS or email if he\'s off site' },
+      competitor: { value: 'Timesheets and dockets submitted from the cab or the trench' },
     },
     {
-      dimension: 'Scheduling (crew + plant)',
-      civdocs: { value: '✓', note: 'Mature, mobile-friendly drag-to-assign; crews love it' },
-      competitor: { value: '✓', note: 'Best-in-class for larger operations; mature drag-and-drop crew + equipment calendar' },
+      dimension: 'Day dockets',
+      civdocs: { value: 'Branded PDF day dockets emailed automatically to each job\'s own recipient list. Voided dockets are re-sent with an explanation of which one replaces them' },
+      competitor: { value: 'Dockets captured in the field' },
     },
     {
-      dimension: 'Mobile scheduling',
-      civdocs: { value: '✓', note: 'Full scheduling on mobile — works great on-site' },
-      competitor: { value: 'Limited', note: 'Reviewer noted "near impossible to schedule works from an app" on the admin side' },
+      dimension: 'Master day docket',
+      civdocs: { value: 'For hourly hire sites with lots of machines. Operators just log hours, and the admin builds one docket for the whole site with every machine and hour already there, plus truck loads, floats, attachments and materials. Invoice a whole month of master dockets in one go' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Timesheets',
-      civdocs: { value: '✓', note: 'Supervisor sign-off with digital signatures' },
-      competitor: { value: '✓', note: 'Geo-located, per-activity pay rates, meal/travel allowances' },
+      dimension: 'Attachments',
+      civdocs: { value: 'GPS, UTS, hammers and more, charged at a flat daily or hourly rate. Operators add them in the logbook and they roll onto the docket, the job and the invoice. Dry hire available' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'EBA payroll (site/crib/meal allowances)',
-      civdocs: { value: '✓', note: 'Site allowance, crib allowance, meal allowance auto-calculated' },
-      competitor: { value: '✓', note: 'Per-activity pay rates; geo-located timesheet data' },
+      dimension: 'Float fees',
+      civdocs: { value: 'Float charges with a flat rate, a per-km rate past a distance threshold and waiting time. Distance is worked out from the job pins. When a machine moves between jobs, CivDocs asks the operator if they want to add a float' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Licence/competency expiry alerts',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Licence/competency expiry alerts, induction tracking; note: manual compliance-check step per third-party review' },
+      dimension: 'Plant combos',
+      civdocs: { value: 'Plant that goes out together, like a truck and tag trailer with an excavator and posi track, charged at one combo rate, with a prestart for every item in the combo' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Pre-starts / SWMS / custom forms',
-      civdocs: { value: '✓', note: 'Supervisor sign-off; digital signatures; SMS alert to designated mechanic' },
-      competitor: { value: '✓', note: 'SWMS, machine pre-starts, safety inspections, leave forms' },
+      dimension: 'Per-client rates',
+      civdocs: { value: 'Different machine and labour rates per client, plus payment terms and fuel levies as a percentage or against a budgeted fuel rate' },
+      competitor: { value: 'Award, bargaining agreement and plant hire rates applied automatically' },
     },
     {
-      dimension: 'Plant hire logbooks',
-      civdocs: { value: '✓', note: 'First-class feature' },
-      competitor: { value: 'Limited', note: 'Crew/field-ops first; plant-hire-specific logbook workflows are not a primary feature' },
+      dimension: 'Materials and charges',
+      civdocs: { value: 'Anything you charge, priced per tonne, per item or per load. Operators add it in the logbook and it lands on the docket and the job for invoicing' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Machine-hour costing',
-      civdocs: { value: '✓' },
-      competitor: { value: 'Limited', note: 'Docket capture + cost codes; not plant-hire-specific costing' },
+      dimension: 'Truck loads',
+      civdocs: { value: 'Truck Tracking counts every load by number plate, time stamped, with an optional docket photo. Loads are worked out from truck capacity and charged to the job, or costed to the project scope and taken off the quantity still to come in' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'AI-powered estimating',
-      civdocs: { value: '✓', note: 'Crank AI — live' },
-      competitor: { value: '✗', note: 'Not a current feature' },
+      dimension: 'Quarries',
+      civdocs: { value: 'Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS. Per-client material prices and fuel levies, and one-click monthly invoicing per client' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Prestarts',
+      civdocs: { value: '3-step prestart on the phone with about 19 checklist items, photos and notes, and machine hours checked against the last prestart. A fault alerts the mechanic and stays on the dashboard until it\'s fixed. Custom prestarts for each machine type' },
+      competitor: { value: 'Prestarts and defects, with compliance and condition history tied to the asset' },
+    },
+    {
+      dimension: 'Machine profit and servicing',
+      civdocs: { value: 'Earnings and upkeep for any time frame: what each machine earned, minus servicing, repayments or hire-in cost and fuel, owned or hired in. Service reminder emails before a machine is due by hours or km' },
+      competitor: { value: 'Utilisation, idle plant, standby hours, and wet, dry, standby and travel hire rates' },
+    },
+    {
+      dimension: 'Scheduling',
+      civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with the site, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
+      competitor: { value: 'Drag-and-drop scheduling of people and equipment, conflicts caught before the float is booked' },
+    },
+    {
+      dimension: 'Timesheets and leave',
+      civdocs: { value: 'Civil crews log hours against the project and project scope, split a day across scopes, and submit the week for sign-off or rejection with notes. Leave requests with medical certificates, approved leave blocks scheduling' },
+      competitor: { value: 'Clock in and out, timesheets by workers or by supervisors for a whole crew, activities and breaks' },
     },
     {
       dimension: 'Invoicing',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'T&M to invoice automation is a recent push' },
+      civdocs: { value: 'Pick a date range, Select all, and every logbook day, material, charge and float on the job comes in. Lands as a draft in Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks. Anything already invoiced is marked so it isn\'t billed twice. Civil contractors can invoice hourly work straight from a project' },
+      competitor: { value: 'T&M to invoice generation, payroll and invoicing off the same record' },
     },
     {
-      dimension: 'Job costing',
-      civdocs: { value: '✓', note: 'Civil-shaped; machine-hour costing built in' },
-      competitor: { value: '✓', note: 'Cost codes applied through the day; daily cost reporting' },
+      dimension: 'Civil projects and progress claims',
+      civdocs: { value: 'Site diary for docket photos, notes, photos, plant, labour and materials, with hours from prestarts and timesheets landing on the right project scope. Ready to claim tracks progress claims, retention and variations. Projects shown on target, running hot or over budget' },
+      competitor: { value: 'Job costing, variations, margin vs budget' },
     },
     {
-      dimension: 'Xero / MYOB',
-      civdocs: { value: '✓', note: 'Both Xero and MYOB' },
-      competitor: { value: '✓', note: 'Xero (payroll/accounting); MYOB not confirmed' },
+      dimension: 'SWMS and safety forms',
+      civdocs: { value: 'AI writes a SWMS from a job description, or fill in your own Word SWMS inside CivDocs. Crew sign SWMS by QR code and the supervisor downloads the sign-off record. Custom form builder, plus recurring forms that block the timesheet until they\'re done' },
+      competitor: { value: 'Customisable digital forms' },
     },
     {
-      dimension: 'App reliability',
-      civdocs: { value: '✓', note: 'Fast, responsive; field crews rate it highly' },
-      competitor: { value: 'Mixed', note: 'Multiple reviewers cite app bugs: "constant complaints daily from employees… so many glitches"' },
+      dimension: 'Accounting',
+      civdocs: { value: 'Xero, MYOB and QuickBooks for invoicing and payroll' },
+      competitor: { value: 'Syncs field data to existing ERP and accounting systems' },
     },
     {
-      dimension: 'Dev team location & responsiveness',
-      civdocs: { value: '✓', note: 'In-house Melbourne team; feature requests shipped within 24 hours' },
-      competitor: { value: 'Australia/Global', note: 'Australian-founded; now international; standard release cycles' },
+      dimension: 'Customer results',
+      civdocs: { value: 'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day' },
+      competitor: { value: 'Not listed on their site' },
     },
   ],
   differentiationThesis: {
-    heading: 'CivDocs vs Assignar: built for civil contractors vs enterprise-oriented crew ops',
+    heading: 'Where CivDocs goes further',
     intro:
-      'Assignar is a serious, well-funded, genuinely civil-native platform — and its scheduling and compliance tools are best-in-class for mid-to-large civil subcontractors. The differentiation for a civil or plant hire business comes down to three things: fit for your size, trial and pricing model, and the breadth of operational tools you need day to day.',
-    sections: [
-      {
-        h3: 'Built for civil contractors vs enterprise crew-ops weight',
-        body:
-          'Assignar is designed for mid-sized and larger civil subcontractors managing significant crews and plant. A third-party review describes it as "a practical choice for mid-sized firms that need scheduling and compliance documentation without a large implementation effort" — meaning it is positioned above small-operator scale. CivDocs is built for the civil or plant hire business: all the operational tools you actually use, without the implementation overhead of an enterprise platform.',
-      },
-      {
-        h3: 'Try before you buy vs upfront annual contract',
-        body:
-          'CivDocs offers a free trial you can start today without a sales call. Assignar does not offer a free trial — one Capterra reviewer stated directly: "No free trial, had to sign up full amount." Assignar\'s annual fee is paid upfront. CivDocs offers monthly or annual billing — no lock-in — with no lock-in. For a small civil contractor evaluating options, the ability to trial CivDocs yourself before committing is a concrete, practical difference.',
-      },
-      {
-        h3: 'Mobile scheduling that works on-site',
-        body:
-          'CivDocs\' scheduling is designed to be used on mobile — foremen can drag-and-assign crews and plant from their phone on-site, on the fly. One Assignar reviewer noted that scheduling from the mobile app is "near impossible" on the admin side. For a supervisor who needs to make real-time changes to the crew allocation, that difference matters every day.',
-      },
-      {
-        h3: 'All-in-one operational coverage including plant hire vs crew-ops focus',
-        body:
-          'Assignar excels at crew scheduling, compliance, and geo-located field-data capture. CivDocs covers the complete operational stack for a civil/plant hire business: timesheets with digital signatures, pre-starts with mechanic SMS alerts, plant hire logbooks, machine-hour costing, Crank AI estimating, invoicing, job costing, and accounting sync. Plant hire logbooks and machine-hour costing are not central to Assignar\'s offering.',
-      },
-    ],
+      'Assignar is strong on scheduling crews and equipment and capturing time and dockets in the field. CivDocs takes what the crew logs and carries it all the way through to the charges, the invoice and what each machine is making.',
+    sections: [],
   },
   featureDeepDive: {
-    heading: 'Feature by feature: CivDocs vs Assignar',
+    heading: '',
     sections: [
       {
-        h3: 'Scheduling and resource allocation',
+        h3: 'Plant hire charges that stop getting missed',
         body:
-          'Assignar\'s scheduling module is mature and well-reviewed — drag-and-drop crew and equipment allocation into a calendar, instant notification, and tracking against qualified and available workers. It is a genuine Assignar strength for large crews. CivDocs\' scheduling is mature and mobile-first — built so foremen can manage their crews and plant from a phone on-site, not just from a desktop. One Assignar reviewer noted that scheduling from the mobile app is "near impossible" on the admin side.',
+          'Operators do their prestart, log hours, then add attachments, labour and travel, the client\'s own docket, and materials and charges like a load of topsoil or 30 metres of kerb. Attachments such as GPS, UTS and hammers are charged at a flat daily or hourly rate, and combos let you charge a truck, tag trailer and machines that go out together at one combo rate.\n\nFloats are the big one for a lot of hire companies. CivDocs works out the driving distance between jobs from the job pins, charges a flat rate plus a per-km rate past a threshold and waiting time, and when a machine moves between jobs it asks the operator if they want to add a float. The float goes on the day\'s docket with its own receipt and lands on the job ready to invoice.',
       },
       {
-        h3: 'Compliance and licence management',
+        h3: 'Dockets and supervisor sign-off',
         body:
-          'Both platforms handle licence and competency expiry alerts. Assignar\'s compliance module — induction tracking, SWMS, real-time docket and timesheet capture — is a core strength and a primary reason civil firms adopt it. A third-party review notes that Assignar\'s compliance linking to scheduling requires a manual check step. CivDocs handles licence/competency expiry alerting as a built-in feature.',
+          'The supervisor signs on the phone, or the operator sends the sign-off by SMS or email if he\'s off site. The day docket is a branded PDF emailed automatically to that job\'s own recipient list, so each job\'s dockets only go to the right people. On big hourly hire sites, the master day docket puts every machine and hour on site into one docket for the client, and you can invoice a whole month of master dockets in one go.',
       },
       {
-        h3: 'Timesheets and EBA payroll',
+        h3: 'End of month invoicing',
         body:
-          'Assignar\'s timesheets are sophisticated: geo-located submissions, per-activity pay rates, meal and travel allowances, breaks, and docket integration. CivDocs handles timesheets with supervisor sign-off and digital signature, EBA payroll including automatic calculation of site allowance, crib allowance, and meal allowance, and export to payroll. Both are capable; Assignar has more granular geo-location features for larger crews.',
+          'Open the job, pick the date range, click Select all, and every logbook day, material, charge and float comes in with its docket number. The invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks. Anything already invoiced is marked, and CivDocs flags it if something would be billed twice. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
       },
       {
-        h3: 'Pre-starts and the mechanic SMS alert',
+        h3: 'Rates set per client',
         body:
-          'Both platforms handle pre-start checklists with digital capture. CivDocs\' pre-starts include supervisor sign-off with digital signature and an SMS alert automatically sent to the designated mechanic in your company — closing the loop between field crews and maintenance without phone calls or manual follow-up. This is a specific CivDocs workflow that Assignar does not replicate.',
+          'Set different machine and labour rates for each client. If your grader is normally $160 an hour, Client A can be $150 and Client B $180, and CivDocs charges the right rate on any job linked to that client. You can also set payment terms and fuel levies per client, either as a percentage or against a budgeted fuel rate.',
       },
       {
-        h3: 'Plant hire logbooks and machine-hour costing',
+        h3: 'Knowing what each machine makes you',
         body:
-          'CivDocs includes plant hire logbooks and machine-hour costing as first-class features — built for plant hire operators and civil businesses managing fleets. Assignar is a crew and field-ops platform; plant-hire-specific logbook workflows are not a primary feature.',
+          'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
       },
       {
-        h3: 'App reliability',
+        h3: 'Civil projects, truck loads and quarries',
         body:
-          'Multiple Assignar reviewers have cited app bugs and reliability issues, with one noting "constant complaints daily from employees… so many glitches." CivDocs\' app is fast, responsive, and well-rated by the field crews who use it daily. These are user-reported experiences and may not reflect Assignar\'s current state, but reliability is worth validating during any trial.',
+          'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
+      },
+      {
+        h3: 'The owner\'s morning check',
+        body:
+          'The dashboard pulls together what the crew logs on site and shows what\'s ready to claim, what\'s ready to invoice and how old the oldest unbilled work is, a 1, 3 or 6 month revenue forecast, and which projects are on target, running hot or over budget. It also shows machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings. You can approve leave, create an invoice or deal with a fault without leaving the page.',
+      },
+      {
+        h3: 'Payroll, overtime and allowances',
+        body:
+          'Once the supervisor signs off, hours from the logbook or civil timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. You set overtime the way your company pays it, daily or weekly, and public holidays, RDOs, inclement weather, night shift and custom rates are all covered. Allowances like long-distance travel are worked out from the yard by distance, and you can charge allowances back to chosen clients at your own rate.',
       },
     ],
   },
   pricing: {
-    heading: 'CivDocs vs Assignar: pricing and commitment',
+    heading: 'Pricing and getting started',
     body:
-      'Assignar does not publish pricing. A demo is required for a quote, and the annual fee is paid upfront. One Capterra reviewer noted that after paying the annual fee upfront, "we never got the support promised." A separate reviewer who switched to a competitor reported doing so at "a 3rd of the price" — reflecting that Assignar is perceived as expensive relative to lighter alternatives for smaller operators. These are individual user experiences.\n\nCivDocs publishes transparent flat tiers: transparent, flat pricing with no lock-in and no upfront annual commitment. A free trial is available today — start without a sales call.',
+      'Assignar doesn\'t publish prices. Its pricing page says pricing is tailored to your team\'s needs and asks you to book a demo for a custom quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'When Assignar is the better choice',
-    bullets: [
-      'You are a mid-sized or larger civil subcontractor with significant crew and plant to coordinate — Assignar\'s scheduling and compliance module is best-in-class for exactly that.',
-      'You already run Procore and want a field-scheduling layer that integrates directly with it.',
-      'Licence/competency management and induction tracking are mission-critical and you need them at enterprise depth across many simultaneous subcontractors.',
-      'You need sophisticated per-activity pay-rate and geo-location timesheet features for large, distributed crews.',
-    ],
+    heading: 'When Assignar is the better pick',
+    body:
+      'Assignar\'s site is aimed at civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre. If that is the main job you need the software to do, that\'s where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it\'s the better fit.',
+    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
+    bullets: [],
   },
   whyCivdocsWins: {
-    heading: 'Why civil contractors choose CivDocs over Assignar',
-    body:
-      'Civil contractors and plant hire businesses that evaluate Assignar often find it sized for a bigger operation than theirs — both in price and implementation weight. CivDocs gives them the full operational stack at a transparent price they can trial before committing.',
+    heading: 'Why civil and plant hire businesses choose CivDocs',
+    body: '',
     bullets: [
-      'Free trial: evaluate CivDocs yourself today — no sales call, no upfront annual commitment.',
-      'Transparent, flat pricing — no lock-in, no hidden fees.',
-      'Mobile scheduling that works: foremen can drag-assign crews and plant from a phone on-site.',
-      'Plant hire logbooks and machine-hour costing as first-class, built-in features.',
-      'EBA payroll with site/crib/meal allowances auto-calculated.',
-      'Pre-start SMS alerts to your designated mechanic — automatic, no follow-up phone calls.',
-      'Crank AI estimating — live and built into the platform.',
-      'In-house Melbourne dev team — feature requests shipped within 24 hours.',
-      '75+ Australian civil and plant hire companies already running CivDocs.',
+      'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+      'CivDocs prompts the operator to add a float when a machine moves between jobs, so floats stop getting missed.',
+      'Per-client machine and labour rates, so the right rate is charged on every job.',
+      'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+      'Real profit per machine, owned or hired in, from Earnings and upkeep.',
+      'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Assignar to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {
-      question: 'Is Assignar better than CivDocs for civil subcontractors?',
+      question: 'What is the main difference between CivDocs and Assignar?',
       answer:
-        'Assignar is the stronger choice for mid-to-large civil subcontractors with heavy crew-scheduling and compliance requirements, particularly if they already use Procore. CivDocs is the stronger choice for civil and plant hire businesses that need an all-in-one operational platform — including plant hire logbooks, machine-hour costing, Crank AI estimating, and mobile scheduling — at a transparent price with a free trial and no lock-in.',
+        'Both cover civil and plant operations like scheduling, timesheets, dockets and prestarts. CivDocs goes deeper into the plant hire charges and invoicing side: master day dockets, attachment and float charges, combos, per-client rates, truck loads and quarry dockets all feed straight into invoicing, and invoices and payroll hours push into Xero, MYOB or QuickBooks.',
+    },
+    {
+      question: 'Is CivDocs a good Assignar alternative?',
+      answer:
+        'Yes, if you run a civil contracting, earthmoving, plant hire or quarry business in Australia. CivDocs covers scheduling, prestarts, logbooks, day dockets, timesheets, plant, job costs and invoicing, and you can start a 14 day free trial yourself.',
+    },
+    {
+      question: 'Can I try CivDocs before paying?',
+      answer:
+        'Yes. CivDocs has a 14 day free trial with no credit card required, and it\'s set up in a day.',
     },
     {
       question: 'Does Assignar have a free trial?',
       answer:
-        'No. Assignar does not offer a free trial — one Capterra reviewer noted: "No free trial, had to sign up full amount." The annual fee is paid upfront. CivDocs offers a free trial you can start today without a sales call, with monthly or annual billing (no lock-in) and no lock-in.',
+        'Assignar\'s pricing page says you can do a test drive, booked through a demo. CivDocs has a 14 day free trial you can start yourself with no credit card required.',
     },
     {
-      question: 'Does Assignar have plant hire logbooks?',
+      question: 'Does Assignar handle plant hire?',
       answer:
-        'Assignar is primarily a crew scheduling and field-operations platform. Plant-hire-specific logbook workflows are not a central feature. CivDocs includes plant hire logbooks and machine-hour costing as first-class features.',
+        'Yes. Assignar\'s site lists equipment allocation, prestarts and defects, utilisation, and wet, dry, standby and travel hire rates. CivDocs adds plant hire charges like attachments, float fees, combos and materials, master day dockets, and invoicing straight into Xero, MYOB or QuickBooks.',
     },
     {
-      question: 'Does Assignar integrate with Xero?',
+      question: 'Does CivDocs work with MYOB and QuickBooks as well as Xero?',
       answer:
-        'Yes, Assignar integrates with Xero for payroll and accounting. CivDocs integrates with both Xero and MYOB.',
+        'Yes. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours go into Xero, MYOB or QuickBooks payroll as a draft timesheet.',
     },
     {
-      question: 'Can you schedule jobs from a mobile phone in CivDocs?',
+      question: 'Does CivDocs handle plant hire charges like attachments and floats?',
       answer:
-        'Yes. CivDocs\' scheduling is mobile-first — foremen can drag-and-assign crews and plant from a phone on-site. One Assignar reviewer noted that scheduling from the mobile app was "near impossible" on the admin side.',
+        'Yes. Attachments like GPS, UTS and hammers are charged at a flat daily or hourly rate, float fees can include a per-km rate and waiting time, and CivDocs prompts the operator to add a float when a machine moves between jobs. Combos let you charge plant that goes out together at one rate.',
     },
     {
-      question: 'Can a small civil contractor use Assignar?',
+      question: 'Does CivDocs track what each machine is making?',
       answer:
-        'Technically yes, but Assignar is described by third-party reviewers as suited to mid-sized firms and up. Its pricing model (upfront annual, no trial) and implementation weight can be significant for a small operator. CivDocs is built and priced specifically for civil and plant hire businesses, with 75+ Australian companies on the platform.',
+        'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
+    },
+    {
+      question: 'Does CivDocs work offline?',
+      answer:
+        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-06-27',
+  dateModified: '2026-12-24',
 };
 
 export default assignar;
-
