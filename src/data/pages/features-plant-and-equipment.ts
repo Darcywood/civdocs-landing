@@ -59,7 +59,7 @@ export const featuresPlantAndEquipment: ContentPageData = {
     {
       id: "combos",
       h2: "Combos",
-      body: "A combo is a set of plant that goes out together, with its own combo charge-out rate. For example, a truck and tag trailer carrying an excavator and a posi track, set up as one combo with one rate. Revenue sits on the combo, not split back to each machine.\n\nOn the day, the operator taps Add prestart and, if combos are set up, can choose Combination. Pick a pre-made combo and a prestart pops up for each item in the combo, all required. Or the operator can create their own combo, which flags to the admins so they can put a rate in for that combo on that job. Combos are set up in Plant > Combos.",
+      body: "A combo is a set of plant that goes out together, with its own combo charge-out rate. For example, a truck and tag trailer carrying an excavator and a posi track, set up as one combo with one rate. Revenue sits on the combo, not split back to each machine.\n\nOn the day, the operator taps Add prestart and, if combos are set up, can choose Combination. Pick a pre-made combo and a prestart pops up for each item in the combo, all required. Or the operator can create their own combo, which flags to the admins so they can put a rate in for that combo on that job. Combos are set up in Plant > Combos. For how combos are set up, used on the day and rated, see [plant combos](/features/plant-and-equipment/combos).",
     },
     {
       id: "float-fees",
@@ -137,6 +137,11 @@ export const featuresPlantAndEquipment: ContentPageData = {
       href: "/features/plant-and-equipment/float-fees",
       title: "Float fees",
       text: "Float shift charges with distance and waiting time, flagged when a machine moves between jobs.",
+    },
+    {
+      href: "/features/plant-and-equipment/combos",
+      title: "Combos",
+      text: "Plant that goes out together, like a truck and tag trailer with machines, charged at one combo rate.",
     },
   ],
   dateModified: '2026-12-24',

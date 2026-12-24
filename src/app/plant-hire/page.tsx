@@ -802,6 +802,9 @@ export default function PlantHirePage() {
               { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, survey files and machine control files kept with the job.' },
               { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop scheduling for crews, machines, trucks and floats, with the schedule released to the crew by SMS.' },
               { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, with SWMS sign-on by QR code.' },
+              { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
+              { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, with supplier quotes turned into line items.' },
+              { href: '/features/plant-and-equipment/combos', title: 'Plant combos', description: 'A truck, trailer and machines sent out together, charged at one combo rate.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a

@@ -35,13 +35,13 @@ export const featuresSiteDocs: ContentPageData = {
     {
       id: 'plan-viewer',
       h2: 'Plan viewer',
-      body: "There's a viewer for plans like drainage and pavement makeups. You can zoom in really far, so plans are a lot easier to read on site.",
+      body: "There's a viewer for plans like drainage and pavement makeups. You can zoom in really far, so plans are a lot easier to read on site. See [plan viewer and versions](/features/site-docs/plan-viewer-and-versions).",
       screenshot: wave2Screenshots.siteDocs,
     },
     {
       id: 'versions',
       h2: 'Versions',
-      body: 'Old versions are kept. A new upload becomes V2, V3 and so on, so you can still find the earlier version of a plan.',
+      body: 'Old versions are kept. A new upload becomes V2, V3 and so on, so you can still find the earlier version of a plan. See [plan viewer and versions](/features/site-docs/plan-viewer-and-versions).',
     },
     {
       id: 'survey-files-csv-to-kml',
@@ -87,5 +87,12 @@ export const featuresSiteDocs: ContentPageData = {
     h2: 'Get the current plans onto every phone on site',
     body: "Start a 14 day free trial and put your next job's plans, permits and survey files into Site Docs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/features/site-docs/plan-viewer-and-versions',
+      title: 'Plan viewer and versions',
+      text: 'Plans zoomed in on site, with old versions kept as V2, V3 and so on.',
+    },
+  ],
   dateModified: '2026-12-24',
 };
