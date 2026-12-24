@@ -16,6 +16,13 @@ export const integrations: ContentPageData = {
     text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
     attribution: "Harry, HLM Earthworks",
   },
+  screenshot: {
+    src: "/images/pages/integrations.webp",
+    alt: "CivDocs Integrations screen with Xero connected and options to sync invoices and timesheets",
+    caption: "CivDocs Integrations, showing a connected accounting organisation and sync options.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "what-connects-to-civdocs",

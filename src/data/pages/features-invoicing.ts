@@ -17,6 +17,13 @@ export const featuresInvoicing: ContentPageData = {
     text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
     attribution: "Harry, HLM Earthworks",
   },
+  screenshot: {
+    src: "/images/pages/features-invoicing.webp",
+    alt: "CivDocs Ready to invoice panel listing plant hire jobs with earned, invoiced and owed amounts",
+    caption: "Ready to invoice on the CivDocs dashboard, with each job's earned and owed amounts.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "what-end-of-month-used-to-look-like",

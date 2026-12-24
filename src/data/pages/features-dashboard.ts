@@ -17,6 +17,13 @@ export const featuresDashboard: ContentPageData = {
     text: "\"Being able to track costs between the earthworks and concrete sides of a project, so I can see exactly where we're making money.\"",
     attribution: "Riley, RMF Concreting",
   },
+  screenshot: {
+    src: "/images/pages/features-dashboard.webp",
+    alt: "CivDocs owner dashboard showing ready to claim, ready to invoice, forecast to claim and jobs over budget",
+    caption: "The CivDocs dashboard month to date, with claims, invoices and job budgets on one screen.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "the-spreadsheets-it-replaces",

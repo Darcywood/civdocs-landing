@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ContentPageJsonLd from '@/components/marketing/ContentPageJsonLd';
@@ -73,6 +74,25 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
                 Last updated <time dateTime={data.dateModified}>{lastUpdated}</time>
               </p>
             </div>
+
+            {data.screenshot ? (
+              <figure className="mt-8 max-w-5xl">
+                <div className="overflow-hidden rounded-2xl border border-orange-100 bg-white shadow-sm">
+                  <Image
+                    src={data.screenshot.src}
+                    alt={data.screenshot.alt}
+                    width={data.screenshot.width}
+                    height={data.screenshot.height}
+                    priority
+                    className="h-auto w-full"
+                    sizes="(max-width: 1024px) 100vw, 1024px"
+                  />
+                </div>
+                {data.screenshot.caption ? (
+                  <figcaption className="mt-3 text-sm text-gray-500">{data.screenshot.caption}</figcaption>
+                ) : null}
+              </figure>
+            ) : null}
           </div>
         </section>
 

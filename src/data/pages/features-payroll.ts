@@ -17,6 +17,13 @@ export const featuresPayroll: ContentPageData = {
     text: "\"CivDocs saves us around 30 hours of admin every week, I can spend that time on site instead of stuck behind a desk.\"",
     attribution: "Ryan, Campbell Earthmoving",
   },
+  screenshot: {
+    src: "/images/pages/features-payroll.webp",
+    alt: "CivDocs weekly timesheet showing total hours, hours by project, day by day entries and a sync button",
+    caption: "A weekly CivDocs timesheet with hours by project, ready to sync to payroll.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "no-more-typing-timesheets-into-payroll",

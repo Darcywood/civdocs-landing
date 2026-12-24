@@ -16,6 +16,13 @@ export const featuresPlantAndEquipment: ContentPageData = {
   proof: {
     text: "Reece at Glade Civil says CivDocs means they can be certain they aren't missing float fees or attachments.",
   },
+  screenshot: {
+    src: "/images/pages/features-plant-and-equipment.webp",
+    alt: "CivDocs Plant machines list showing current hours, next service and last prestart for each machine",
+    caption: "The CivDocs Plant screen, with machines, hours and service dates in one list.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "where-it-lives",

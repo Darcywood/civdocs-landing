@@ -17,6 +17,13 @@ export const featuresPrestarts: ContentPageData = {
     text: "\"I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way.\"",
     attribution: "Jacko, Elev8 Earthworks",
   },
+  screenshot: {
+    src: "/images/pages/features-prestarts.webp",
+    alt: "CivDocs Forms screen listing completed prestarts for machines and a truck, with view and share buttons",
+    caption: "Completed prestarts in CivDocs Forms, ready to open or share.",
+    width: 1440,
+    height: 804,
+  },
   sections: [
     {
       id: "faults-caught-before-the-machine-starts",

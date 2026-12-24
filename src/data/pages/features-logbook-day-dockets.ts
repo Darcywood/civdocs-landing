@@ -14,6 +14,13 @@ export const featuresLogbookDayDockets: ContentPageData = {
   h1: "Branded PDF day dockets, emailed to the right people on each job",
   topAnswer: "CivDocs day dockets are branded PDF dockets created from the plant hire logbook or as master day dockets. Each docket is emailed automatically to the people listed as day docket recipients on that job, so supervisors, engineers and office staff get a copy without anyone chasing paper.",
   audience: "For Australian plant hire companies and civil contractors that send day dockets to clients and site staff.",
+  screenshot: {
+    src: "/images/pages/features-logbook-day-dockets.webp",
+    alt: "CivDocs day dockets list for a plant hire job, showing docket numbers, machine hours, labour and revenue",
+    caption: "Day dockets on a CivDocs job, with docket numbers, hours and amounts ready to check.",
+    width: 1440,
+    height: 804,
+  },
   proof: {
     text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
     attribution: "Harry, HLM Earthworks",

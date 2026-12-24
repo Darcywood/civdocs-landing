@@ -31,6 +31,14 @@ export interface ContentProof {
   attribution?: string;
 }
 
+export interface ContentScreenshot {
+  src: string;
+  alt: string;
+  caption?: string;
+  width: number;
+  height: number;
+}
+
 export interface ContentPageData {
   slug: string;
   route: string;
@@ -41,6 +49,7 @@ export interface ContentPageData {
   topAnswer: string;
   audience: string;
   proof: ContentProof;
+  screenshot?: ContentScreenshot;
   sections: ContentSection[];
   faqs: ContentFaq[];
   cta: ContentCta;
