@@ -1,58 +1,12 @@
-'use client';
-
-import { useState } from 'react';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ComparisonTable from '@/components/compare/ComparisonTable';
-import type { ComparisonData } from '@/data/comparisons/types';
+import type { ComparisonData, OptionProfile } from '@/data/comparisons/types';
 import { comparisons } from '@/data/comparisons/index';
 
 interface ComparisonPageProps {
   data: ComparisonData;
-}
-
-function ChevronIcon({ open }: { open: boolean }) {
-  return (
-    <svg
-      className={`w-5 h-5 text-gray-500 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
-      fill="none"
-      viewBox="0 0 24 24"
-      stroke="currentColor"
-      strokeWidth={2}
-    >
-      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-    </svg>
-  );
-}
-
-function FaqItem({ question, answer }: { question: string; answer: string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="border border-gray-200 rounded-xl overflow-hidden">
-      <button
-        onClick={() => setOpen(!open)}
-        className="w-full flex items-center justify-between px-5 py-4 text-left bg-white hover:bg-gray-50 transition-colors"
-        aria-expanded={open}
-      >
-        <span className="font-semibold text-gray-900 text-sm sm:text-base pr-4">{question}</span>
-        <ChevronIcon open={open} />
-      </button>
-      <div
-        className={`px-5 border-t border-gray-100 overflow-hidden transition-all duration-200 ${
-          open ? 'max-h-96 py-4' : 'max-h-0 py-0'
-        }`}
-        aria-hidden={!open}
-      >
-        <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{answer}</p>
-      </div>
-      <noscript>
-        <div className="px-5 py-4 border-t border-gray-100 bg-gray-50">
-          <p className="text-gray-700 text-sm leading-relaxed">{answer}</p>
-        </div>
-      </noscript>
-    </div>
-  );
 }
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
@@ -69,7 +23,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
   );
 }
 
-function TrialCta({ label = 'Start your 14 day free trial' }: { label?: string }) {
+function TrialCta({ label = 'Start Free Trial' }: { label?: string }) {
   return (
     <Link
       href="/signup"
@@ -86,7 +40,7 @@ function BookCallCta() {
       href="/book"
       className="inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-[#1E1E1E] font-semibold rounded-xl hover:border-[#FF8C32] hover:text-[#FF8C32] transition-colors text-sm sm:text-base"
     >
-      Book a call
+      Book a Call
     </Link>
   );
 }
@@ -115,18 +69,99 @@ function Paragraphs({ text, className }: { text: string; className?: string }) {
   );
 }
 
+function OptionCard({ name, profile }: { name: string; profile: OptionProfile }) {
+  return (
+    <div className="border border-gray-200 rounded-2xl p-6 bg-white">
+      <h3 className="text-lg font-semibold text-[#1E1E1E] mb-4">{name}</h3>
+      <p className="text-sm text-gray-700 mb-3">
+        <span className="font-semibold text-[#1E1E1E]">Best for: </span>
+        {profile.bestFor}
+      </p>
+      <p className="text-sm text-gray-700 mb-3">
+        <span className="font-semibold text-[#1E1E1E]">Pricing: </span>
+        {profile.pricing}
+      </p>
+      <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Strengths</p>
+      <ul className="space-y-2 mb-4">
+        {profile.strengths.map((item) => (
+          <li key={item} className="text-sm text-gray-700 leading-relaxed">
+            {item}
+          </li>
+        ))}
+      </ul>
+      <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Limits</p>
+      <ul className="space-y-2">
+        {profile.limits.map((item) => (
+          <li key={item} className="text-sm text-gray-700 leading-relaxed">
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function fallbackOptionProfiles(data: ComparisonData): NonNullable<ComparisonData['optionProfiles']> {
+  const paragraphs = (data.whenCompetitorWins.body ?? '').split(/\n\n+/).filter(Boolean);
+  return {
+    heading: 'Each option',
+    civdocs: {
+      bestFor:
+        paragraphs[0] ??
+        'Australian civil contractors and plant hire companies that want logbooks, dockets, payroll, invoicing and job costs in one system.',
+      pricing:
+        data.pricing?.body.split('\n\n').slice(-1)[0] ??
+        'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: data.whyCivdocsWins?.bullets ?? [
+        'Plant hire logbooks, day dockets, payroll, invoicing and job costs in one system.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: paragraphs[1] ?? `${data.competitor} is covered in the comparison table on this page.`,
+      pricing:
+        data.pricing?.body.split('\n\n')[0] ??
+        `See the comparison table for the ${data.competitor} pricing facts checked for this page.`,
+      strengths: [
+        `${data.competitor} facts on this page come from its public product pages, checked in December 2026.`,
+      ],
+      limits: [
+        `Where ${data.competitor}'s site did not mention a feature, the table says so. That does not mean ${data.competitor} cannot do it.`,
+      ],
+    },
+  };
+}
+
 export default function ComparisonPage({ data }: ComparisonPageProps) {
   const otherComparisons = comparisons.filter((c) => c.slug !== data.slug);
   const deepDiveSections = [
     ...data.differentiationThesis.sections,
     ...data.featureDeepDive.sections,
   ];
+  const disclosure =
+    data.disclosure ??
+    `We make CivDocs. We have noted where ${data.competitor} is the better fit, and we checked the facts on this page against public product docs as of December 2026.`;
+  const checkedBy = data.checkedBy ?? 'Checked by Darcy Wood, Founder of CivDocs';
+  const lastChecked = data.lastChecked ?? 'December 2026';
+  const howWeCompared = data.howWeCompared ?? {
+    heading: 'How we compared them',
+    body: `We compared CivDocs and ${data.competitor} in December 2026 by reviewing ${data.competitor}'s public website and product pages, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of ${data.competitor} for this page, and we have not published hands-on benchmarks.`,
+  };
+  const optionProfiles = data.optionProfiles ?? fallbackOptionProfiles(data);
+  const howToSwitch = data.howToSwitch ?? {
+    heading: `How to switch from ${data.competitor} to CivDocs`,
+    body: `Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.`,
+  };
+  const proof =
+    data.proof ??
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.';
 
   return (
     <div className="min-h-screen bg-[#FFFEFB]">
       <Header />
       <main className="pt-20">
-        {/* Hero / H1 + Summary */}
         <section className="bg-white border-b border-gray-100 py-12 sm:py-16 lg:py-20">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <nav className="flex items-center gap-2 text-xs text-gray-400 mb-6" aria-label="Breadcrumb">
@@ -141,10 +176,28 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               {data.h1}
             </h1>
 
+            {data.quickAnswer ? (
+              <p className="text-base sm:text-lg text-gray-800 leading-relaxed mb-4 max-w-3xl font-medium">
+                {data.quickAnswer}
+              </p>
+            ) : null}
+
             <Paragraphs
               text={data.summary}
-              className="mb-8 max-w-3xl [&_p]:text-base sm:[&_p]:text-lg"
+              className="mb-6 max-w-3xl [&_p]:text-base sm:[&_p]:text-lg"
             />
+
+            <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 max-w-3xl">
+              {proof}
+            </p>
+
+            <p className="text-sm text-gray-600 leading-relaxed mb-3 max-w-3xl">
+              {disclosure}
+            </p>
+
+            <p className="text-sm text-gray-500 mb-8">
+              {`${checkedBy} · Last checked ${lastChecked}`}
+            </p>
 
             <div className="flex flex-col sm:flex-row gap-3">
               <TrialCta />
@@ -153,7 +206,6 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* Comparison Table */}
         <section className="py-12 sm:py-16" aria-labelledby="comparison-table-heading">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -161,6 +213,9 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
                 CivDocs vs {data.competitor}: feature comparison
               </span>
             </SectionHeading>
+            <p className="text-gray-600 text-sm sm:text-base mb-3">
+              {`Facts checked ${lastChecked}.`}
+            </p>
             {data.tableNote ? (
               <p className="text-gray-600 text-sm sm:text-base mb-8">{data.tableNote}</p>
             ) : null}
@@ -168,7 +223,27 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* Differentiation Thesis */}
+        <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="how-compared-heading">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <SectionHeading>
+              <span id="how-compared-heading">{howWeCompared.heading}</span>
+            </SectionHeading>
+            <Paragraphs text={howWeCompared.body} />
+          </div>
+        </section>
+
+        <section className="py-12 sm:py-16" aria-labelledby="each-option-heading">
+          <div className="max-w-5xl mx-auto px-6 lg:px-8">
+            <SectionHeading>
+              <span id="each-option-heading">{optionProfiles.heading ?? 'Each option'}</span>
+            </SectionHeading>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <OptionCard name="CivDocs" profile={optionProfiles.civdocs} />
+              <OptionCard name={data.competitor} profile={optionProfiles.competitor} />
+            </div>
+          </div>
+        </section>
+
         <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="diff-thesis-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -186,7 +261,6 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* Pricing */}
         {data.pricing ? (
           <section className="py-12 sm:py-16" aria-labelledby="pricing-heading">
             <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -196,13 +270,12 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               <Paragraphs text={data.pricing.body} />
 
               <div className="mt-8">
-                <TrialCta label="Start Free Trial, No Credit Card" />
+                <TrialCta />
               </div>
             </div>
           </section>
         ) : null}
 
-        {/* Who each one is built for */}
         <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="when-competitor-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -229,7 +302,19 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* Why CivDocs Wins */}
+        <section className="py-12 sm:py-16" aria-labelledby="how-to-switch-heading">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <SectionHeading>
+              <span id="how-to-switch-heading">{howToSwitch.heading}</span>
+            </SectionHeading>
+            <Paragraphs text={howToSwitch.body} />
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <TrialCta />
+              <BookCallCta />
+            </div>
+          </div>
+        </section>
+
         {data.whyCivdocsWins ? (
           <section className="bg-[#1E1E1E] py-12 sm:py-16" aria-labelledby="why-civdocs-heading">
             <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -257,7 +342,6 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </section>
         ) : null}
 
-        {/* FAQ */}
         <section className="py-12 sm:py-16" aria-labelledby="faq-heading">
           <div className="max-w-3xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -266,14 +350,26 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               </span>
             </SectionHeading>
             <div className="space-y-3">
-              {data.faq.map((item, i) => (
-                <FaqItem key={i} question={item.question} answer={item.answer} />
+              {data.faq.map((item) => (
+                <details
+                  key={item.question}
+                  className="border border-gray-200 rounded-xl overflow-hidden bg-white"
+                >
+                  <summary className="cursor-pointer list-none px-5 py-4 font-semibold text-gray-900 text-sm sm:text-base">
+                    {item.question}
+                  </summary>
+                  <div className="px-5 py-4 border-t border-gray-100">
+                    <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{item.answer}</p>
+                  </div>
+                </details>
               ))}
+            </div>
+            <div className="mt-8">
+              <TrialCta />
             </div>
           </div>
         </section>
 
-        {/* Internal links to other comparisons */}
         <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <h2 className="text-xl font-semibold text-gray-900 mb-2">
@@ -300,7 +396,6 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* Final CTA */}
         <section className="bg-white border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1E1E] mb-4">
@@ -310,7 +405,10 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               Start a 14 day free trial today, no credit card required. Built for
               Australian civil contractors and plant hire businesses.
             </p>
-            <TrialCta label="Start Free Trial" />
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+              <TrialCta />
+              <BookCallCta />
+            </div>
           </div>
         </section>
       </main>

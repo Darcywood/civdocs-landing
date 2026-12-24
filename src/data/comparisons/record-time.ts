@@ -11,6 +11,48 @@ const recordTime: ComparisonData = {
   h1: 'CivDocs vs Record TIME: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nRecord TIME is Australian job management software built around digital forms and dockets. Its site lists digital forms and dockets, plant and asset management, custom invoicing, job scheduling and job site management, and it sells to construction and civil as well as cleaning, delivery and field teams. Pricing is modular, with each module charged per month plus extra seats.',
+  quickAnswer:
+    'CivDocs suits Australian civil and plant hire businesses that want dockets to turn into invoices, payroll and job costs without retyping. Record TIME suits teams that mainly want a digital docket and forms app, including construction, civil, cleaning, delivery and field teams.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Record TIME is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Record TIME in December 2026 by reviewing Record TIME\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Record TIME for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies that want dockets to turn into invoices, payroll and job costs without retyping.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+        'Progress claims, truck loads and a quarry module for civil and quarry businesses.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Teams that mainly want a digital docket and forms app. Record TIME\'s site lists construction and civil, cleaning, delivery and courier, and field teams.',
+      pricing: 'Record TIME publishes modular pricing. Its pricing page lists Docketing at $25 a month, Scheduling at $25, Plant Management at $25 and Invoicing at $10, each plus a fee per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. It notes further module fees may apply and prices are indicative of minimum cost.',
+      strengths: [
+        'Digital forms and dockets, plant and asset management, custom invoicing, job scheduling and job site management.',
+        'Record TIME says dockets stored in its app work offline and sync when the connection returns.',
+        'Xero integration in its Invoicing module, and custom integrations for payroll, accounting and ERP.',
+      ],
+      limits: [
+        'A free trial is not listed on their pricing page.',
+        'Master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets and progress claims are not listed on their site.',
+      ],
+    },
+  },
   tableNote:
     'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Record TIME facts come from Record TIME\'s own public pages, checked 24 December 2026. "Not listed on their site" means Record TIME\'s site didn\'t mention it, not that Record TIME can\'t do it.',
   tableRows: [
@@ -187,9 +229,9 @@ const recordTime: ComparisonData = {
       'Record TIME publishes modular pricing. Its pricing page lists Docketing at $25 a month, Scheduling at $25, Plant Management at $25 and Invoicing at $10, each plus a fee per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. It notes further module fees may apply and prices are indicative of minimum cost.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: 'When Record TIME is the better pick',
     body:
-      'CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to turn into invoices, payroll and job costs without retyping, it\'s the better fit.\n\nRecord TIME\'s site says it\'s used from construction and civil to cleaning and trade, and lists cleaning, delivery and courier, and field teams alongside construction. If you mainly want a digital docket and forms app, that\'s what it\'s built around.',
+      'Record TIME\'s site says it\'s used from construction and civil to cleaning and trade, and lists cleaning, delivery and courier, and field teams alongside construction. If you mainly want a digital docket and forms app, that\'s what it\'s built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to turn into invoices, payroll and job costs without retyping, it\'s the better fit.',
     quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
     bullets: [],
   },
@@ -205,6 +247,11 @@ const recordTime: ComparisonData = {
       'Progress claims, truck loads and a quarry module for civil and quarry businesses.',
       'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Record TIME to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {

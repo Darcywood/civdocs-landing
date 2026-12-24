@@ -38,32 +38,7 @@ function CellContent({ value, note }: { value: string; note?: string }) {
 export default function ComparisonTable({ rows, competitorName }: ComparisonTableProps) {
   return (
     <div className="w-full overflow-x-auto -mx-1 px-1">
-      {/* Mobile: stacked cards */}
-      <div className="block sm:hidden space-y-3">
-        {rows.map((row, i) => (
-          <div
-            key={i}
-            className="border border-gray-200 rounded-xl overflow-hidden bg-white shadow-sm"
-          >
-            <div className="bg-gray-50 px-4 py-3 border-b border-gray-200">
-              <p className="font-semibold text-gray-900 text-sm">{row.dimension}</p>
-            </div>
-            <div className="grid grid-cols-2 divide-x divide-gray-200">
-              <div className="px-4 py-3">
-                <p className="text-xs font-semibold text-[#FF8C32] mb-1.5">CivDocs</p>
-                <CellContent value={row.civdocs.value} note={row.civdocs.note} />
-              </div>
-              <div className="px-4 py-3">
-                <p className="text-xs font-semibold text-gray-500 mb-1.5">{competitorName}</p>
-                <CellContent value={row.competitor.value} note={row.competitor.note} />
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-
-      {/* Desktop: full table */}
-      <table className="hidden sm:table w-full border-collapse text-sm">
+      <table className="w-full border-collapse text-sm min-w-[640px]">
         <thead>
           <tr className="border-b-2 border-gray-200">
             <th

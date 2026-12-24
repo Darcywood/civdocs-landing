@@ -11,6 +11,49 @@ const varicon: ComparisonData = {
   h1: 'CivDocs vs Varicon: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nVaricon is Australian software for civil contractors. Its site lists timesheets and payroll, site diary, daywork records, progress claims and variations, cost management, accounts payable, crew and equipment scheduling, site dockets, pre-starts and forms, and plant and equipment. It connects with Xero and MYOB, and you go through a demo and guided onboarding with their team.',
+  quickAnswer:
+    'CivDocs suits Australian civil and plant hire businesses that do project work and hire work, or want to know which machines are making money. Varicon suits civil contractors whose work is all project based and who want guided onboarding from Varicon\'s team.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Varicon is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Varicon in December 2026 by reviewing Varicon\'s public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Varicon for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies that do project work and hire work, or want to know which machines are making money.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire and civil projects in one system, with logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+        'Per-client machine and labour rates, so the right rate is charged on every job.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+        'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables.',
+      pricing: 'Varicon does not publish prices. Its pricing page says pricing depends on team size and how the business works, every package includes the full platform and unlimited users, and you book a demo to get a quote.',
+      strengths: [
+        'Timesheets and payroll, site diary, daywork records, progress claims and variations, cost management and accounts payable.',
+        'Crew and equipment scheduling, site dockets, pre-starts and forms, and plant and equipment.',
+        'Connects with Xero and MYOB.',
+      ],
+      limits: [
+        'No free trial is listed on the site. You book a demo.',
+        'Master day dockets, attachments, float fees, combos, per-client rates, truck loads and quarry dockets are not listed on their site.',
+        'Varicon\'s site lists Xero and MYOB. QuickBooks is not listed there.',
+      ],
+    },
+  },
   tableNote:
     'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Varicon facts come from Varicon\'s own public pages, checked 24 December 2026. "Not listed on their site" means Varicon\'s site didn\'t mention it, not that Varicon can\'t do it.',
   tableRows: [
@@ -197,9 +240,9 @@ const varicon: ComparisonData = {
       'Varicon doesn\'t publish prices. Its pricing page says pricing depends on your team size and how your business works, every package includes the full platform and unlimited users, and you book a demo to get a quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: 'When Varicon is the better pick',
     body:
-      'CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you do project work and hire work, or want to know which machines are making money, it\'s the better fit.\n\nVaricon says it builds for civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables. If your work is all project based and you want guided onboarding from their team, that\'s how it\'s set up.',
+      'Varicon says it builds for civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables. If your work is all project based and you want guided onboarding from their team, that\'s how it\'s set up.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you do project work and hire work, or want to know which machines are making money, it\'s the better fit.',
     quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
     bullets: [],
   },
@@ -214,6 +257,11 @@ const varicon: ComparisonData = {
       'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
       'A 14 day free trial with no credit card, set up in a day.',
     ],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Varicon to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {

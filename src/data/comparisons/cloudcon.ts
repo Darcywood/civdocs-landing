@@ -11,6 +11,49 @@ const cloudcon: ComparisonData = {
   h1: 'CivDocs vs Cloudcon: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nCloudcon is Australian civil construction software covering timesheets, dockets, prestarts, safety forms, plant and job costs, with a built-in EBA interpreter and telematics feeds from machine manufacturers. It syncs approved data to Xero and exports CSVs for MYOB, QuickBooks and other systems, and their team sets it up around your business after a demo.',
+  quickAnswer:
+    'CivDocs suits Australian civil and plant hire businesses that want every charge from site to turn into an invoice without retyping, and want to know which machines are making money. Cloudcon suits Australian civil and hire businesses that want engine hours and location pulled from OEM telematics.',
+  proof:
+    'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
+  disclosure:
+    'We make CivDocs. We have noted where Cloudcon is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
+  checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
+  lastChecked: 'December 2026',
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      'We compared CivDocs and Cloudcon in December 2026 by reviewing Cloudcon\'s public pages, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Cloudcon for this page, and we have not published hands-on benchmarks.',
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: 'Australian civil contractors and plant hire companies that want every charge from site to turn into an invoice without retyping, and want to know which machines are making money.',
+      pricing: 'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: [
+        'Plant hire logbooks, master day dockets, attachments, float fees and combos feeding straight into invoicing.',
+        'Per-client machine and labour rates, truck loads and a quarry module.',
+        'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
+        'A 14 day free trial you can start yourself, with no credit card.',
+      ],
+      limits: [
+        'The CivDocs logbook needs reception, so it does not work offline.',
+      ],
+    },
+    competitor: {
+      bestFor: 'Australian civil and hire businesses from small crews to enterprise, including wet, dry and crane hire, mining, utilities and infrastructure.',
+      pricing: 'Cloudcon pricing is not compared on this page.',
+      strengths: [
+        'Timesheets, dockets, prestarts, safety forms, plant and job costs, with a built-in EBA interpreter.',
+        'Telematics feeds from machine manufacturers.',
+        'Approved data syncs to Xero, with CSV exports listed for MYOB, QuickBooks and other systems.',
+      ],
+      limits: [
+        'No free trial is mentioned on the site. Their team sets it up after a demo.',
+        'Cloudcon says its forms, dockets and timesheets work with no signal and sync later. CivDocs logbook needs reception.',
+        'Master day dockets, float fees, combos, truck loads and quarry dockets are marked not compared here where Cloudcon\'s site did not cover them.',
+      ],
+    },
+  },
   tableNote:
     'CivDocs facts come from the CivDocs feature docs in Notion and the live site. Cloudcon facts come from Cloudcon\'s own pages. "Not compared here" means Cloudcon\'s site didn\'t cover it, not that Cloudcon can\'t do it.',
   tableRows: [
@@ -212,11 +255,16 @@ const cloudcon: ComparisonData = {
     ],
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: 'When Cloudcon is the better pick',
     body:
-      'CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want to see every charge from site turn into an invoice without retyping, and know which machines are making money, it\'s the better fit.\n\nCloudcon says it\'s built for Australian civil and hire businesses from small crews to enterprise, including wet, dry and crane hire, mining, utilities and infrastructure. If pulling engine hours and location straight from OEM telematics is the main thing you\'re after, that\'s one of its listed strengths.',
+      'Cloudcon says it\'s built for Australian civil and hire businesses from small crews to enterprise, including wet, dry and crane hire, mining, utilities and infrastructure. If pulling engine hours and location straight from OEM telematics is the main thing you\'re after, that\'s one of its listed strengths.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want to see every charge from site turn into an invoice without retyping, and know which machines are making money, it\'s the better fit.',
     quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
     bullets: [],
+  },
+  howToSwitch: {
+    heading: 'How to switch from Cloudcon to CivDocs',
+    body:
+      'Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
   },
   faq: [
     {
