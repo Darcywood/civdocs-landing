@@ -1,3 +1,5 @@
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import { FREE_TOOL_DATA_NOTES } from '@/lib/legalNotices';
 import { Marquee } from '@/components/ui/marquee';
 import { PulsatingButton } from '@/components/ui/pulsating-button';
 import { TestimonialCard } from './_components/TestimonialCard';
@@ -48,6 +50,11 @@ export default function CapabilityStatementLandingPage() {
             <h1 className="text-3xl font-semibold tracking-tight text-[#1E1E1E] sm:text-4xl lg:text-5xl">
               Get a tender-ready capability statement in 5 minutes
             </h1>
+            <LegalDisclaimer
+              kind="freeTool"
+              dataNote={FREE_TOOL_DATA_NOTES.capabilityStatement}
+              className="mt-6 max-w-3xl"
+            />
             <p className="mt-4 max-w-2xl text-lg text-gray-600">
               Answer a few simple questions and we&apos;ll generate a clean PDF that matches what councils, builders, and Tier-1s expect. Built for Australian civil contractors and plant hire.
             </p>

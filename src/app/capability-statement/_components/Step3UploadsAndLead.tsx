@@ -1,4 +1,3 @@
-// @ts-nocheck
 'use client';
 
 import { useState } from 'react';
@@ -9,6 +8,7 @@ import { step3LeadSchema, type Step3Data } from '@/lib/capability-statement/sche
 import FormField from './FormField';
 import UploadDropzone from './UploadDropzone';
 import ColourPicker from './ColourPicker';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 export interface Step3Uploads {
   logo: File | null;
@@ -165,6 +165,7 @@ export default function Step3UploadsAndLead({
         <input type="text" tabIndex={-1} autoComplete="off" {...register('_gotcha')} />
       </div>
 
+      <CollectionNotice />
       <button
         type="submit"
         disabled={isGenerating}

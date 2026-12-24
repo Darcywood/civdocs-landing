@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 interface FAQItem {
   question: string;
@@ -333,6 +334,7 @@ function SupportPageContent() {
                   </div>
                 )}
 
+                <CollectionNotice />
                 <div className="flex justify-end pt-2">
                   <button
                     type="submit"

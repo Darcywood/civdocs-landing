@@ -1,9 +1,12 @@
 import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import TrademarkNotice from '@/components/legal/TrademarkNotice';
 import ContentPageJsonLd from '@/components/marketing/ContentPageJsonLd';
 import ContentPageMarkdown from '@/components/marketing/ContentPageMarkdown';
 import type { ContentPageData, PageScreenshot } from '@/data/pages/types';
+import { contentPageNotices } from '@/lib/legalNotices';
 
 const trialButtonClass =
   'inline-flex items-center justify-center px-7 py-3 bg-gradient-to-r from-[#FF8C32] to-[#F5B041] text-white font-semibold rounded-full hover:shadow-lg hover:scale-[1.02] transition-all';
@@ -65,6 +68,7 @@ function ScreenshotCard({
 
 export default function ContentPage({ data }: { data: ContentPageData }) {
   const lastUpdated = formatLastUpdated(data.dateModified);
+  const notices = contentPageNotices(data.route);
 
   return (
     <div className="min-h-screen bg-[#FFFEFB]">
@@ -108,6 +112,9 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
               <p className="mt-2 text-sm text-gray-500">
                 Last updated <time dateTime={data.dateModified}>{lastUpdated}</time>
               </p>
+              {notices.whs ? <LegalDisclaimer kind="whs" className="mt-6" /> : null}
+              {notices.payroll ? <LegalDisclaimer kind="payroll" className="mt-6" /> : null}
+              {notices.trademark ? <TrademarkNotice className="mt-6" /> : null}
             </div>
 
             {data.screenshot ? (

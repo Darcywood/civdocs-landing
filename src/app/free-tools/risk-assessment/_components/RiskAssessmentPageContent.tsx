@@ -3,6 +3,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import { FREE_TOOL_DATA_NOTES } from '@/lib/legalNotices';
 import { Marquee } from '@/components/ui/marquee';
 import { TestimonialCard } from '@/app/capability-statement/_components/TestimonialCard';
 import RiskAssessmentHero from './RiskAssessmentHero';
@@ -51,6 +53,16 @@ export default function RiskAssessmentPageContent() {
       <Header />
       <div className="pt-20">
         <RiskAssessmentHero />
+        <div className="px-4 pb-6" style={{ background: '#F7F3EC' }}>
+          <div className="mx-auto w-full max-w-[1200px] space-y-3">
+            <LegalDisclaimer kind="whs" className="max-w-3xl" />
+            <LegalDisclaimer
+              kind="freeTool"
+              dataNote={FREE_TOOL_DATA_NOTES.riskAssessment}
+              className="max-w-3xl"
+            />
+          </div>
+        </div>
 
         {/* Scroll scrub — between hero and Problem section */}
         <section className="relative z-0 w-full px-4">
@@ -164,7 +176,7 @@ export default function RiskAssessmentPageContent() {
                 Your report. On the machine. Always accessible.
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Once your report is generated, we'll host it securely and give you a unique QR code linked directly to it.
+                Once your report is generated, we&apos;ll host it securely and give you a unique QR code linked directly to it.
               </p>
               <p className="text-gray-600 mb-8">
                 Print it out and stick it on the machine. When a safety auditor or principal contractor wants to see the risk assessment, they scan the code — no paperwork, no searching through folders, no emailing PDFs back and forth.

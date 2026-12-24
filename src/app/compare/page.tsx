@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import TrademarkNotice from '@/components/legal/TrademarkNotice';
 import { comparisons } from '@/data/comparisons/index';
 import { escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
 
@@ -281,9 +282,11 @@ export default function ComparePage() {
               We make CivDocs. Each comparison notes where the other product is the better fit, and we
               checked the facts against public product docs as of December 2026.
             </p>
-            <p className="text-sm text-gray-500 mb-8">
+            <p className="text-sm text-gray-500 mb-2">
               Checked by Darcy Wood, Founder of CivDocs · Last checked December 2026
             </p>
+            <p className="text-sm font-medium text-gray-600 mb-3">Last verified: December 2026</p>
+            <TrademarkNotice className="mb-8 max-w-3xl" />
 
             <div className="flex flex-col sm:flex-row gap-3">
               <Link

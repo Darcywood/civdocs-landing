@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 const STATES = [
   { id: 'QLD', label: 'Queensland' },
@@ -566,6 +567,7 @@ export default function BookCallButton({ children, className }: BookCallButtonPr
                         {formError}
                       </p>
                     )}
+                    <CollectionNotice className="mb-3" />
                     <button
                       type="button"
                       onClick={book}

@@ -1,4 +1,5 @@
 import BookCallButton from '@/components/marketing/BookCallButton';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 import { Marquee } from '@/components/ui/marquee';
 import { TestimonialCard } from '@/app/capability-statement/_components/TestimonialCard';
 import BookFAQ from './_components/BookFAQ';
@@ -54,6 +55,7 @@ export default function BookPage() {
                 Book a Call
               </BookCallButton>
             </div>
+            <CollectionNotice className="mx-auto mt-5 max-w-2xl text-center" />
           </section>
 
           {/* ── Testimonials ────────────────────────────────────────── */}

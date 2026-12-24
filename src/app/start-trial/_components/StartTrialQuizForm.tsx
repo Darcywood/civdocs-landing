@@ -8,6 +8,7 @@ import FancySpinner from '@/components/fancyspinner/FancySpinner';
 import { isAustralianPhone } from '@/lib/australianPhone';
 import { getStoredAttributionForSignup } from '@/lib/marketingAttribution';
 import { trackTrialExperiment } from '@/lib/trialExperimentClient';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 const MACHINE_SIZES = [
   { value: '1', label: '1' },
@@ -359,6 +360,7 @@ export default function StartTrialQuizForm() {
                 </span>
               </label>
               {error && <p className="text-sm text-red-600">{error}</p>}
+              <CollectionNotice />
               <div className="flex items-center gap-3 pt-2">
                 <button
                   type="button"

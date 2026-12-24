@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
 
 interface QuestionCategory {
   title: string;
@@ -184,6 +185,7 @@ export default function CrankAICheatSheetPage() {
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto text-center">
               Click any question to copy it to your clipboard, then paste it into Crank AI for instant answers about your projects.
             </p>
+            <LegalDisclaimer kind="ai" className="mx-auto mt-6 max-w-2xl text-left" />
           </div>
         </section>
 
