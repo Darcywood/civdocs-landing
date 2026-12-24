@@ -13,6 +13,10 @@ interface JsonLdProps {
   pageUrl: string;
 }
 
+export function escapeJsonLd(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c');
+}
+
 export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
   const graph: Record<string, unknown>[] = [
     {
@@ -79,12 +83,14 @@ export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
       '@type': 'Article',
       '@id': `${pageUrl}#article`,
       headline: data.h1,
-      description: data.summary,
+      description: data.quickAnswer ?? data.summary,
       url: pageUrl,
       datePublished: data.datePublished,
       dateModified: data.dateModified,
       author: {
-        '@id': 'https://www.civdocs.com.au/#organization',
+        '@type': 'Person',
+        name: 'Darcy Wood',
+        jobTitle: 'Founder of CivDocs',
       },
       publisher: {
         '@id': 'https://www.civdocs.com.au/#organization',
@@ -92,8 +98,6 @@ export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
       mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
     },
     {
-      // FAQPage schema. Google retired SERP chips in May 2026,
-      // but AI engines (ChatGPT/Perplexity/Gemini) still parse Q&A structure for citation.
       '@type': 'FAQPage',
       '@id': `${pageUrl}#faq`,
       mainEntity: data.faq.map((item) => ({
@@ -107,7 +111,7 @@ export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
     },
   ];
 
-  return JSON.stringify({
+  return escapeJsonLd({
     '@context': 'https://schema.org',
     '@graph': graph,
   });

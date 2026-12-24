@@ -1,6 +1,5 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import { comparisons, comparisonsBySlug } from '@/data/comparisons/index';
 import ComparisonPage from '@/components/compare/ComparisonPage';
 import { buildComparisonJsonLd } from '@/components/compare/ComparisonJsonLd';
@@ -29,6 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url,
       type: 'article',
       siteName: 'CivDocs',
+      locale: 'en_AU',
     },
     twitter: {
       card: 'summary_large_image',
@@ -48,10 +48,8 @@ export default async function ComparisonSlugPage({ params }: Props) {
 
   return (
     <>
-      <Script
-        id={`jsonld-${slug}`}
+      <script
         type="application/ld+json"
-        strategy="beforeInteractive"
         dangerouslySetInnerHTML={{ __html: jsonLd }}
       />
       <ComparisonPage data={data} />

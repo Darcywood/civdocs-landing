@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { comparisons } from '@/data/comparisons/index';
+import { escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
 
 const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
 const HUB_DESCRIPTION =
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     url: HUB_URL,
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   },
 };
 
-const hubJsonLd = JSON.stringify({
+const hubJsonLd = escapeJsonLd({
   '@context': 'https://schema.org',
   '@graph': [
     {
@@ -133,10 +134,8 @@ const pricingRows = [
 export default function ComparePage() {
   return (
     <div className="min-h-screen bg-[#FFFEFB]">
-      <Script
-        id="jsonld-compare-hub"
+      <script
         type="application/ld+json"
-        strategy="beforeInteractive"
         dangerouslySetInnerHTML={{ __html: hubJsonLd }}
       />
       <Header />
@@ -155,11 +154,27 @@ export default function ComparePage() {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1E1E1E] leading-tight tracking-tight mb-6">
               CivDocs vs the Competition: Civil and Plant Hire Software Compared
             </h1>
-            <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl">
+            <p className="text-base sm:text-lg text-gray-800 leading-relaxed mb-4 max-w-3xl font-medium">
+              CivDocs suits Australian civil contractors and plant hire businesses that want logbooks,
+              dockets, payroll, invoicing and job costs in one system. Each comparison page says who
+              the other product is built for.
+            </p>
+            <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4 max-w-3xl">
               Seven detailed comparisons between CivDocs and other software used by Australian civil
               contractors and plant hire businesses. Each page puts the features side by side, from
               plant hire logbooks and day dockets to payroll, invoicing and job costs, so you can see
               which one fits how your business gets paid.
+            </p>
+            <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 max-w-3xl">
+              Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week.
+              Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.
+            </p>
+            <p className="text-sm text-gray-600 leading-relaxed mb-3 max-w-3xl">
+              We make CivDocs. Each comparison notes where the other product is the better fit, and we
+              checked the facts against public product docs as of December 2026.
+            </p>
+            <p className="text-sm text-gray-500 mb-8">
+              Checked by Darcy Wood, Founder of CivDocs · Last checked December 2026
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3">
@@ -167,7 +182,13 @@ export default function ComparePage() {
                 href="/signup"
                 className="inline-flex items-center justify-center px-6 py-3 bg-[#FF8C32] text-white font-semibold rounded-xl hover:bg-[#e67d2a] transition-colors text-sm sm:text-base"
               >
-                Start your 14 day free trial
+                Start Free Trial
+              </Link>
+              <Link
+                href="/book"
+                className="inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-[#1E1E1E] font-semibold rounded-xl hover:border-[#FF8C32] hover:text-[#FF8C32] transition-colors text-sm sm:text-base"
+              >
+                Book a Call
               </Link>
             </div>
           </div>
@@ -231,8 +252,11 @@ export default function ComparePage() {
             <h2 className="text-2xl font-semibold text-[#1E1E1E] mb-3">
               Free trials and pricing: CivDocs vs alternatives
             </h2>
-            <p className="text-gray-600 text-sm mb-6">
+            <p className="text-gray-600 text-sm mb-2">
               How each one lets you try it, and how pricing works.
+            </p>
+            <p className="text-gray-600 text-sm mb-6">
+              Facts checked December 2026.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-sm min-w-[500px]">
@@ -261,6 +285,21 @@ export default function ComparePage() {
           </div>
         </section>
 
+        <section className="py-12 sm:py-16 border-b border-gray-100">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <h2 className="text-2xl font-semibold text-[#1E1E1E] mb-4">
+              How we compared them
+            </h2>
+            <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
+              We compared CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME and
+              Cloudcon in December 2026 by reviewing each competitor&apos;s public website and product
+              or pricing pages, and by checking those points against CivDocs features that are live in
+              the product. We did not run paid trials of the other products for these pages, and we
+              have not published hands-on benchmarks.
+            </p>
+          </div>
+        </section>
+
         {/* Final CTA */}
         <section className="py-12 sm:py-16">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
@@ -276,7 +315,13 @@ export default function ComparePage() {
                 href="/signup"
                 className="inline-flex items-center justify-center px-8 py-4 bg-[#FF8C32] text-white font-bold rounded-xl hover:bg-[#e67d2a] transition-colors text-base"
               >
-                Start your 14 day free trial
+                Start Free Trial
+              </Link>
+              <Link
+                href="/book"
+                className="inline-flex items-center justify-center px-8 py-4 border border-gray-300 text-[#1E1E1E] font-bold rounded-xl hover:border-[#FF8C32] hover:text-[#FF8C32] transition-colors text-base"
+              >
+                Book a Call
               </Link>
             </div>
           </div>
