@@ -7,7 +7,7 @@ import { comparisons } from '@/data/comparisons/index';
 
 const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
 const HUB_DESCRIPTION =
-  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME and Cloudcon. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
+  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME, Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench, Plant Assessor, SafetyCulture, Baseplan, QuarryLink and MyTrucking. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
 const HUB_URL = 'https://www.civdocs.com.au/compare';
 
 export const metadata: Metadata = {
@@ -69,6 +69,30 @@ const competitorBlurbs: Record<string, string> = {
     'Record TIME is job management software built around digital forms and dockets. CivDocs turns dockets into invoices, payroll and job costs, with plant hire charges, progress claims and machine profit in the same system.',
   'civdocs-vs-cloudcon':
     'Cloudcon is Australian civil construction software with an EBA interpreter and telematics feeds. CivDocs goes deeper on plant hire charges, master day dockets, floats, combos, per-client rates, truck loads and quarries, and pushes invoices and payroll into Xero, MYOB or QuickBooks.',
+  'civdocs-vs-docketbook':
+    'Digital dockets and purchase-to-pay software for civil, plant hire and transport. See how CivDocs carries dockets through to floats, attachments, payroll and invoicing.',
+  'civdocs-vs-kynection':
+    "Kynection's KIM platform covers civil construction jobs, scheduling, compliance and timesheets. See how CivDocs goes further on plant hire charges, dockets, payroll and invoicing.",
+  'civdocs-vs-neo-intelligence':
+    'Subcontractor operations software for scheduling, timesheets, EBA payroll and site diaries. See how CivDocs adds plant hire logbooks, dockets, floats and invoicing.',
+  'civdocs-vs-prestartr':
+    'Software for civil and mining contractors covering timesheets, dockets, fleet, work orders and wet and dry hire. See how CivDocs goes further on plant hire charges and invoicing.',
+  'civdocs-vs-equipr':
+    'Operated plant hire software for allocations, mobile dockets, compliance and invoicing. See how CivDocs adds floats, attachments, combos, payroll and quarry dockets.',
+  'civdocs-vs-civilpro':
+    'Lot-based QA software for civil construction, with progress claims from conformed lots. See how CivDocs covers the field side: logbooks, dockets, prestarts, payroll and invoicing.',
+  'civdocs-vs-workbench':
+    'Job costing, plant charges and progress claims for civil contractors. See how CivDocs adds field logbooks, day dockets, floats, attachments and payroll.',
+  'civdocs-vs-plant-assessor':
+    'Ideagen Plant Assessor covers machinery risk assessments and prestarts. See how CivDocs adds logbooks, dockets, timesheets, payroll, invoicing and job costs.',
+  'civdocs-vs-safetyculture':
+    'SafetyCulture, now called Mitti, is an inspections, training and compliance app used for prestarts and site checks. See how CivDocs links prestarts to logbooks, dockets, payroll and invoicing.',
+  'civdocs-vs-baseplan':
+    'Equipment rental ERP for hire, service, parts and finance. See how CivDocs covers operated plant hire: logbooks, day dockets, floats, attachments, payroll and invoicing.',
+  'civdocs-vs-quarrylink':
+    'Quarry management software for quotes, dispatch, weighbridge dockets and invoicing. See how CivDocs covers quarry dockets alongside plant hire, trucks and civil work.',
+  'civdocs-vs-mytrucking':
+    'Transport management software for Australian trucking operators. See how CivDocs covers truck loads and haulage alongside plant hire, floats, payroll and invoicing.',
 };
 
 const pricingRows = [
@@ -128,6 +152,90 @@ const pricingRows = [
     builtFor: 'Australian civil and hire businesses',
     highlight: false,
   },
+  {
+    name: 'Docketbook',
+    trial: '7 day free trial on all plans',
+    pricing: 'Plan built around docket volume and add-ons',
+    builtFor: 'Civil, plant hire, transport and heavy industries',
+    highlight: false,
+  },
+  {
+    name: 'Kynection',
+    trial: 'Book a free demo, no free trial mentioned',
+    pricing: 'Modular, per-user model',
+    builtFor: 'Civil construction, plus transport and other industries',
+    highlight: false,
+  },
+  {
+    name: 'Neo Intelligence',
+    trial: 'Book a demo, no free trial mentioned',
+    pricing: 'Packages that scale with workforce size and needs',
+    builtFor: 'Subcontractors, including civil construction',
+    highlight: false,
+  },
+  {
+    name: 'Prestartr',
+    trial: 'Get a quote, no free trial mentioned',
+    pricing: 'Per user, per month, by user level, quoted on request',
+    builtFor: 'Civil and mining contractors',
+    highlight: false,
+  },
+  {
+    name: 'EQUIPR',
+    trial: 'Free consultation, no free trial mentioned',
+    pricing: 'Not published on the pages checked',
+    builtFor: 'Operated plant hire, crane hire and civil construction',
+    highlight: false,
+  },
+  {
+    name: 'CivilPro',
+    trial: 'No free trial mentioned',
+    pricing: 'Not published. Client and inspector seats are free',
+    builtFor: 'Civil contractors, councils and asset owners',
+    highlight: false,
+  },
+  {
+    name: 'Workbench',
+    trial: 'No free trial mentioned',
+    pricing: 'Lite or Standard plans. Workbench Go is a paid mobile add-on',
+    builtFor: 'Civil contractors in Australia and New Zealand',
+    highlight: false,
+  },
+  {
+    name: 'Plant Assessor',
+    trial: 'Free level with digital machinery prestarts',
+    pricing: 'Per machine, per month, by machine type',
+    builtFor: 'Businesses operating or supplying machinery',
+    highlight: false,
+  },
+  {
+    name: 'SafetyCulture',
+    trial: 'Free plan for small teams of up to 10',
+    pricing: 'Free plan, Premium per seat, Enterprise custom',
+    builtFor: 'Frontline teams across many industries',
+    highlight: false,
+  },
+  {
+    name: 'Baseplan',
+    trial: 'Book a demo, no free trial mentioned',
+    pricing: 'Not published on the page checked',
+    builtFor: 'Equipment rental, dealership and service operations',
+    highlight: false,
+  },
+  {
+    name: 'QuarryLink',
+    trial: 'QuarryLink Week after a discovery call and demo',
+    pricing: 'Docket-based subscription, unlimited users and quarry locations',
+    builtFor: 'Quarries',
+    highlight: false,
+  },
+  {
+    name: 'MyTrucking',
+    trial: 'Book a demo, no free trial mentioned',
+    pricing: 'Per vehicle used per month, no contracts and no setup costs',
+    builtFor: 'Australian transport operators',
+    highlight: false,
+  },
 ];
 
 export default function ComparePage() {
@@ -156,7 +264,7 @@ export default function ComparePage() {
               CivDocs vs the Competition: Civil and Plant Hire Software Compared
             </h1>
             <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl">
-              Seven detailed comparisons between CivDocs and other software used by Australian civil
+              Nineteen detailed comparisons between CivDocs and other software used by Australian civil
               contractors and plant hire businesses. Each page puts the features side by side, from
               plant hire logbooks and day dockets to payroll, invoicing and job costs, so you can see
               which one fits how your business gets paid.
