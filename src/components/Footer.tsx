@@ -25,6 +25,21 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/industries/quarries" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Quarries
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/civil-contractors/job-cost-tracking" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Job cost tracking
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/civil-contractors/timesheets" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Civil contractor timesheets
+                    </a>
+                  </li>
+                  <li>
                     <a href="/crank-ai" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Crank.ai
                     </a>
@@ -82,6 +97,41 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/features/jobs" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Jobs
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/clients" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Clients
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/site-diary" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Site diary
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/truck-tracking" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Truck tracking
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/site-docs" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Site docs
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/timesheets-and-leave" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Timesheets and leave
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/quarry" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Quarry
+                    </a>
+                  </li>
+                  <li>
                     <a href="/integrations" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Integrations
                     </a>
@@ -89,6 +139,16 @@ export default function Footer() {
                   <li>
                     <a href="/integrations/xero" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Xero integration
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations/myob" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      MYOB
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations/quickbooks" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      QuickBooks
                     </a>
                   </li>
                 </ul>

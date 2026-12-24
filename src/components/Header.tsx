@@ -94,6 +94,10 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Civil Contractors</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Cost tracking, pre-starts, and timesheets for civil projects</p>
                         </a>
+                        <a href="/industries/quarries" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Quarries</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Quarry dockets and monthly invoicing for quarry operators</p>
+                        </a>
                         <a href="/crank-ai" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Crank.ai</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">AI-powered assistant to streamline your workflow</p>
@@ -113,7 +117,7 @@ export default function Header() {
                     </button>
                     {/* Features Dropdown */}
                     <div className="absolute top-full left-0 mt-2 w-[40rem] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                      <div className="bg-white rounded-2xl shadow-xl border border-gray-200 p-4 grid grid-cols-2 gap-2">
+                      <div className="bg-white rounded-2xl shadow-xl border border-gray-200 p-4 grid grid-cols-2 gap-2 max-h-[80vh] overflow-y-auto">
                         <a href="/features/logbook" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Logbook</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Digital plant hire logbook for wet hire and hourly hire jobs</p>
@@ -149,6 +153,34 @@ export default function Header() {
                         <a href="/features/scheduling" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Scheduling</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Drag-and-drop scheduling for crews and plant</p>
+                        </a>
+                        <a href="/features/jobs" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Jobs</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Revenue, hours and what&apos;s ready to invoice on every plant hire job</p>
+                        </a>
+                        <a href="/features/clients" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Clients</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Clients above their jobs, with rates for each client</p>
+                        </a>
+                        <a href="/features/site-diary" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Site diary</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Digital site diary for everything that happens on site</p>
+                        </a>
+                        <a href="/features/truck-tracking" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Truck tracking</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Truck load tracking by number plate</p>
+                        </a>
+                        <a href="/features/site-docs" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Site docs</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Plans, permits and survey files for each job</p>
+                        </a>
+                        <a href="/features/timesheets-and-leave" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Timesheets and leave</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Crew timesheets, sign-off and leave requests</p>
+                        </a>
+                        <a href="/features/quarry" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Quarry</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Quarry dockets and monthly invoicing</p>
                         </a>
                         <a href="/integrations" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Integrations</h3>
@@ -369,6 +401,14 @@ export default function Header() {
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Cost tracking, pre-starts, and timesheets for civil projects</p>
                         </a>
                         <a
+                          href="/industries/quarries"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Quarries</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Quarry dockets and monthly invoicing for quarry operators</p>
+                        </a>
+                        <a
                           href="/crank-ai" 
                           onClick={closeMobileMenu}
                           className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
@@ -485,6 +525,62 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Scheduling</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Drag-and-drop scheduling for crews and plant</p>
+                        </a>
+                        <a
+                          href="/features/jobs"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Jobs</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Revenue, hours and what&apos;s ready to invoice on every plant hire job</p>
+                        </a>
+                        <a
+                          href="/features/clients"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Clients</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Clients above their jobs, with rates for each client</p>
+                        </a>
+                        <a
+                          href="/features/site-diary"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Site diary</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Digital site diary for everything that happens on site</p>
+                        </a>
+                        <a
+                          href="/features/truck-tracking"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Truck tracking</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Truck load tracking by number plate</p>
+                        </a>
+                        <a
+                          href="/features/site-docs"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Site docs</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Plans, permits and survey files for each job</p>
+                        </a>
+                        <a
+                          href="/features/timesheets-and-leave"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Timesheets and leave</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Crew timesheets, sign-off and leave requests</p>
+                        </a>
+                        <a
+                          href="/features/quarry"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Quarry</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Quarry dockets and monthly invoicing</p>
                         </a>
                         <a
                           href="/integrations"
