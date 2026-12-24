@@ -18,6 +18,20 @@ const WAVE1_PATHS = new Set([
   '/integrations/xero',
 ]);
 
+const WAVE2_PATHS = new Set([
+  '/civil-contractors/job-cost-tracking',
+  '/civil-contractors/timesheets',
+  '/features/site-diary',
+  '/features/truck-tracking',
+  '/features/site-docs',
+  '/features/site-docs/csv-to-kml-survey-files',
+  '/features/timesheets-and-leave',
+  '/industries/quarries',
+  '/industries/quarries/quarry-dockets',
+  '/industries/quarries/monthly-invoicing',
+  '/features/quarry',
+]);
+
 const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
   { path: '/', priority: 1.0, freq: 'weekly' },
   { path: '/civil-contractors', priority: 0.95 },
@@ -31,6 +45,17 @@ const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Site
   { path: '/features/dashboard' },
   { path: '/integrations' },
   { path: '/integrations/xero' },
+  { path: '/civil-contractors/job-cost-tracking' },
+  { path: '/civil-contractors/timesheets' },
+  { path: '/features/site-diary' },
+  { path: '/features/truck-tracking' },
+  { path: '/features/site-docs' },
+  { path: '/features/site-docs/csv-to-kml-survey-files' },
+  { path: '/features/timesheets-and-leave' },
+  { path: '/industries/quarries' },
+  { path: '/industries/quarries/quarry-dockets' },
+  { path: '/industries/quarries/monthly-invoicing' },
+  { path: '/features/quarry' },
   { path: '/pricing', priority: 0.9 },
   { path: '/start-trial', priority: 0.9 },
   { path: '/signup', priority: 0.9 },
@@ -60,7 +85,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map(({ path, priority = 0.8, freq = 'monthly' }) => {
     const url = `${SITE}${path === '/' ? '' : path}`;
-    if (WAVE1_PATHS.has(path)) {
+    if (WAVE1_PATHS.has(path) || WAVE2_PATHS.has(path)) {
       return {
         url,
         lastModified: new Date('2026-12-24'),

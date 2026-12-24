@@ -14,7 +14,7 @@ function absoluteUrl(path: string): string {
 export function buildContentPageJsonLd(data: ContentPageData): string {
   const pageUrl = absoluteUrl(data.route);
   const breadcrumbItems = data.breadcrumb
-    .filter((item) => item.href || item.name !== 'Features')
+    .filter((item) => item.href || (item.name !== 'Features' && item.name !== 'Industries'))
     .map((item, index, items) => {
       const isLast = index === items.length - 1;
       const itemUrl = item.href ? absoluteUrl(item.href) : isLast ? pageUrl : undefined;

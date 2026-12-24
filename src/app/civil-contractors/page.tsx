@@ -1401,6 +1401,12 @@ export default function CivilContractorsPage() {
               { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
               { href: '/integrations/xero', title: 'Xero', description: 'Invoices, payroll hours, clients and purchase orders in Xero.' },
               { href: '/features/logbook', title: 'Logbook', description: 'For civil businesses that also do hourly hire: the plant hire logbook and day dockets.' },
+              { href: '/civil-contractors/job-cost-tracking', title: 'Job cost tracking', description: 'Timesheets, prestarts, materials and truck loads costed to the right project scope.' },
+              { href: '/civil-contractors/timesheets', title: 'Timesheets', description: 'Crew hours logged against the project and scope, submitted weekly for sign-off.' },
+              { href: '/features/timesheets-and-leave', title: 'Timesheets and leave', description: 'Weekly timesheets, supervisor sign-off and leave requests in one place.' },
+              { href: '/features/site-diary', title: 'Site diary', description: 'Docket photos, tasks, notes, plant, labour hours and materials for each day on site.' },
+              { href: '/features/truck-tracking', title: 'Truck tracking', description: 'Loads counted by number plate and costed to the project scope.' },
+              { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, Dial Before You Dig, survey and machine control files for each job.' },
             ].map((item) => (
               <a
                 key={item.href}

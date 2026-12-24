@@ -793,6 +793,9 @@ export default function PlantHirePage() {
               { href: '/features/dashboard', title: 'Dashboard', description: 'Ready to invoice, machine utilisation and real profit per machine, month to date.' },
               { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
               { href: '/integrations/xero', title: 'Xero', description: 'Invoices with dockets attached, payroll hours, clients and purchase orders in Xero.' },
+              { href: '/features/truck-tracking', title: 'Truck tracking', description: 'Loads counted by number plate and charged to the job under materials and charges.' },
+              { href: '/features/site-diary', title: 'Site diary', description: 'Everything that happens on site for the day, logged and exportable.' },
+              { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, survey files and machine control files kept with the job.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a
