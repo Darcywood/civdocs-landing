@@ -146,6 +146,14 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Dashboard</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Ready to claim, ready to invoice, jobs and machines on one screen</p>
                         </a>
+                        <a href="/features/forms-and-safety" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Forms and safety</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">SWMS, safety and custom forms</p>
+                        </a>
+                        <a href="/features/scheduling" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Scheduling</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Drag-and-drop scheduling for crews and plant</p>
+                        </a>
                         <a href="/features/jobs" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Jobs</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Revenue, hours and what&apos;s ready to invoice on every plant hire job</p>
@@ -501,6 +509,22 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Dashboard</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Ready to claim, ready to invoice, jobs and machines on one screen</p>
+                        </a>
+                        <a
+                          href="/features/forms-and-safety"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Forms and safety</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">SWMS, safety and custom forms</p>
+                        </a>
+                        <a
+                          href="/features/scheduling"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Scheduling</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Drag-and-drop scheduling for crews and plant</p>
                         </a>
                         <a
                           href="/features/jobs"

@@ -800,6 +800,8 @@ export default function PlantHirePage() {
               { href: '/features/truck-tracking', title: 'Truck tracking', description: 'Loads counted by number plate and charged to the job under materials and charges.' },
               { href: '/features/site-diary', title: 'Site diary', description: 'Everything that happens on site for the day, logged and exportable.' },
               { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, survey files and machine control files kept with the job.' },
+              { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop scheduling for crews, machines, trucks and floats, with the schedule released to the crew by SMS.' },
+              { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, with SWMS sign-on by QR code.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a

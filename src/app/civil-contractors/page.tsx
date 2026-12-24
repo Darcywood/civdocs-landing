@@ -1407,6 +1407,8 @@ export default function CivilContractorsPage() {
               { href: '/features/site-diary', title: 'Site diary', description: 'Docket photos, tasks, notes, plant, labour hours and materials for each day on site.' },
               { href: '/features/truck-tracking', title: 'Truck tracking', description: 'Loads counted by number plate and costed to the project scope.' },
               { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, Dial Before You Dig, survey and machine control files for each job.' },
+              { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, recurring forms, and SWMS sign-on by QR code.' },
+              { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop dispatch board for crews, machines, trucks and subbies, by month, week or day.' },
             ].map((item) => (
               <a
                 key={item.href}
