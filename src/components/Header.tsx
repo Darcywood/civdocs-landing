@@ -146,6 +146,14 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Dashboard</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Ready to claim, ready to invoice, jobs and machines on one screen</p>
                         </a>
+                        <a href="/features/jobs" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Jobs</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Revenue, hours and what&apos;s ready to invoice on every plant hire job</p>
+                        </a>
+                        <a href="/features/clients" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Clients</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Clients above their jobs, with rates for each client</p>
+                        </a>
                         <a href="/features/site-diary" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Site diary</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Digital site diary for everything that happens on site</p>
@@ -493,6 +501,22 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Dashboard</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Ready to claim, ready to invoice, jobs and machines on one screen</p>
+                        </a>
+                        <a
+                          href="/features/jobs"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Jobs</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Revenue, hours and what&apos;s ready to invoice on every plant hire job</p>
+                        </a>
+                        <a
+                          href="/features/clients"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Clients</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Clients above their jobs, with rates for each client</p>
                         </a>
                         <a
                           href="/features/site-diary"

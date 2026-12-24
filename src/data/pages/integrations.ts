@@ -62,7 +62,7 @@ export const integrations: ContentPageData = {
     {
       id: "integration-pages",
       h2: "Integration pages",
-      body: "- [CivDocs and Xero](/integrations/xero): invoices with dockets attached, payroll, clients, purchase orders and invoice numbering.\n\nThis page also covers how MYOB and QuickBooks work with CivDocs, in the sections above.",
+      body: "- [CivDocs and Xero](/integrations/xero): invoices with dockets attached, payroll, clients, purchase orders and invoice numbering.\n- [CivDocs and MYOB](/integrations/myob): invoices and payroll hours into MYOB as drafts. MYOB doesn't support attaching day dockets to invoices.\n- [CivDocs and QuickBooks](/integrations/quickbooks): payroll, plus invoices with day dockets attached.",
     },
     {
       id: "what-customers-say",
