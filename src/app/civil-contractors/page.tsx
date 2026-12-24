@@ -1379,6 +1379,53 @@ export default function CivilContractorsPage() {
         </div>
       </section>
 
+      {/* Explore civil contractor features */}
+      <section id="features" className="py-24 bg-[#FFFEFB] scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1E1E1E] mb-6">
+              Explore civil contractor features in detail
+            </h2>
+            <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
+              The parts of CivDocs civil crews and office staff use every day, from prestarts and timesheets to invoicing and the owner&apos;s dashboard.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-4">
+            {[
+              { href: '/features/prestarts', title: 'Prestarts', description: 'A 3-step prestart on the phone. In civil contractor view, prestarts are done from Forms, as many as needed.' },
+              { href: '/features/dashboard', title: 'Dashboard', description: 'Ready to claim, ready to invoice, project budgets on target, running hot or over budget, and revenue forecasts.' },
+              { href: '/features/invoicing', title: 'Invoicing', description: 'Invoice hourly and day-rate work straight from a project, separate from progress claims.' },
+              { href: '/features/payroll', title: 'Payroll', description: 'Weekly timesheets signed off by a supervisor, then pushed into Xero, MYOB or QuickBooks payroll.' },
+              { href: '/features/plant-and-equipment', title: 'Plant and equipment', description: 'Machines, service reminders, faults and real profit per machine.' },
+              { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
+              { href: '/integrations/xero', title: 'Xero', description: 'Invoices, payroll hours, clients and purchase orders in Xero.' },
+              { href: '/features/logbook', title: 'Logbook', description: 'For civil businesses that also do hourly hire: the plant hire logbook and day dockets.' },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="group flex flex-col gap-3 rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 p-6 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 cursor-pointer h-full"
+              >
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#FF8C32] to-[#F5B041]">
+                  <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 className="text-base font-semibold text-[#1E1E1E] group-hover:text-[#FF8C32] transition-colors">{item.title}</h3>
+                  <p className="mt-1 text-sm text-gray-500 leading-snug">{item.description}</p>
+                </div>
+                <span className="mt-auto text-xs font-medium text-[#FF8C32] flex items-center gap-1">
+                  Learn more
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Final CTA */}
       <section className="bg-[#FFFEFB] py-20 sm:py-32">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
