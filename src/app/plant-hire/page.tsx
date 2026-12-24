@@ -797,6 +797,9 @@ export default function PlantHirePage() {
               { href: '/plant-hire/end-of-month-invoicing', title: 'End-of-month invoicing', description: 'Pick the month\'s dates, select all, and send the invoice to Xero, MYOB or QuickBooks as a draft.' },
               { href: '/features/jobs', title: 'Jobs', description: "Every plant hire job's revenue, hours worked and what's ready to invoice." },
               { href: '/features/clients', title: 'Clients', description: 'Clients above their jobs, with rates, payment terms and fuel levy for each client.' },
+              { href: '/features/truck-tracking', title: 'Truck tracking', description: 'Loads counted by number plate and charged to the job under materials and charges.' },
+              { href: '/features/site-diary', title: 'Site diary', description: 'Everything that happens on site for the day, logged and exportable.' },
+              { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, survey files and machine control files kept with the job.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a
