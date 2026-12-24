@@ -125,5 +125,17 @@ export const featuresInvoicing: ContentPageData = {
     h2: "Get end of month invoicing down to minutes",
     body: "Start a 14 day free trial and build your next invoice from signed day dockets. Or book a call and we'll show you how it works for your jobs.",
   },
+  relatedLinks: [
+    {
+      href: "/features/invoicing/no-double-billing",
+      title: "No double billing",
+      text: "Invoiced days and charges are marked as invoiced, and anything billed twice is flagged.",
+    },
+    {
+      href: "/features/invoicing/civil-projects",
+      title: "Invoicing hourly work from civil projects",
+      text: "Civil contractors can invoice hourly and day-rate work straight from a project.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

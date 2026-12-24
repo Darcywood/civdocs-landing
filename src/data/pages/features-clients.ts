@@ -88,5 +88,12 @@ export const featuresClients: ContentPageData = {
     h2: "Charge every client the right rate",
     body: "Start a 14 day free trial and set up your clients and their rates in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: "/features/clients/per-client-rates-and-fuel-levy",
+      title: "Per-client rates and fuel levy",
+      text: "Machine and labour rates, payment terms and a fuel levy for each client, as a percentage or against a budgeted fuel rate.",
+    },
+  ],
   dateModified: '2026-12-24',
 };
