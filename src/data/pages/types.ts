@@ -26,6 +26,11 @@ export interface RelatedLink {
   text?: string;
 }
 
+export interface ContentProof {
+  text: string;
+  attribution?: string;
+}
+
 export interface ContentPageData {
   slug: string;
   route: string;
@@ -34,6 +39,8 @@ export interface ContentPageData {
   breadcrumb: BreadcrumbItem[];
   h1: string;
   topAnswer: string;
+  audience: string;
+  proof: ContentProof;
   sections: ContentSection[];
   faqs: ContentFaq[];
   cta: ContentCta;

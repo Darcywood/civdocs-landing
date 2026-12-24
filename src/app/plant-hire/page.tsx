@@ -795,7 +795,7 @@ export default function PlantHirePage() {
               { href: '/integrations/xero', title: 'Xero', description: 'Invoices with dockets attached, payroll hours, clients and purchase orders in Xero.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
-                <Link
+                <a
                   href={item.href}
                   className="group flex flex-col gap-3 rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 p-6 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 cursor-pointer h-full"
                 >
@@ -812,7 +812,7 @@ export default function PlantHirePage() {
                     Learn more
                     <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
                   </span>
-                </Link>
+                </a>
               </FadeUp>
             ))}
           </div>

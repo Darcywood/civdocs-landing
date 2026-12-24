@@ -38,6 +38,7 @@ export function buildContentPageJsonLd(data: ContentPageData): string {
       url: pageUrl,
       name: data.title,
       description: data.description,
+      dateModified: data.dateModified,
       inLanguage: 'en-AU',
       isPartOf: {
         '@id': `${SITE}/#website`,

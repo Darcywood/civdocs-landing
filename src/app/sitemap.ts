@@ -6,19 +6,31 @@ const SITE =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://www.civdocs.com.au';
 
 /** Public marketing routes we want discoverable in search (no auth, tokens, redirects, or tool wizard steps). */
+const WAVE1_PATHS = new Set([
+  '/features/logbook',
+  '/features/logbook/day-dockets',
+  '/features/invoicing',
+  '/features/prestarts',
+  '/features/plant-and-equipment',
+  '/features/payroll',
+  '/features/dashboard',
+  '/integrations',
+  '/integrations/xero',
+]);
+
 const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
   { path: '/', priority: 1.0, freq: 'weekly' },
   { path: '/civil-contractors', priority: 0.95 },
   { path: '/plant-hire', priority: 0.95 },
-  { path: '/features/logbook', priority: 0.9 },
-  { path: '/features/logbook/day-dockets', priority: 0.8 },
-  { path: '/features/invoicing', priority: 0.9 },
-  { path: '/features/prestarts', priority: 0.9 },
-  { path: '/features/plant-and-equipment', priority: 0.9 },
-  { path: '/features/payroll', priority: 0.9 },
-  { path: '/features/dashboard', priority: 0.9 },
-  { path: '/integrations', priority: 0.85 },
-  { path: '/integrations/xero', priority: 0.85 },
+  { path: '/features/logbook' },
+  { path: '/features/logbook/day-dockets' },
+  { path: '/features/invoicing' },
+  { path: '/features/prestarts' },
+  { path: '/features/plant-and-equipment' },
+  { path: '/features/payroll' },
+  { path: '/features/dashboard' },
+  { path: '/integrations' },
+  { path: '/integrations/xero' },
   { path: '/pricing', priority: 0.9 },
   { path: '/start-trial', priority: 0.9 },
   { path: '/signup', priority: 0.9 },
@@ -46,12 +58,21 @@ const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Site
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
-  const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map(({ path, priority = 0.8, freq = 'monthly' }) => ({
-    url: `${SITE}${path === '/' ? '' : path}`,
-    lastModified: now,
-    changeFrequency: freq,
-    priority,
-  }));
+  const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map(({ path, priority = 0.8, freq = 'monthly' }) => {
+    const url = `${SITE}${path === '/' ? '' : path}`;
+    if (WAVE1_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2026-12-24'),
+      };
+    }
+    return {
+      url,
+      lastModified: now,
+      changeFrequency: freq,
+      priority,
+    };
+  });
 
   let blogEntries: MetadataRoute.Sitemap = [];
   try {

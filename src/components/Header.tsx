@@ -102,7 +102,12 @@ export default function Header() {
                     </div>
                   </div>
                   <div className="relative group">
-                    <button className="text-[#1E1E1E] hover:text-[#FF8C32] transition-all duration-300 font-medium text-base relative">
+                    <button
+                      type="button"
+                      className="text-[#1E1E1E] hover:text-[#FF8C32] transition-all duration-300 font-medium text-base relative"
+                      aria-haspopup="true"
+                      aria-label="Features menu"
+                    >
                       Features
                       <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#FF8C32] transition-all duration-300 group-hover:w-full"></span>
                     </button>
@@ -371,8 +376,12 @@ export default function Header() {
                 {/* Features Dropdown */}
                 <div>
                   <button 
+                    type="button"
                     onClick={toggleFeaturesDropdown}
                     className="w-full flex items-center justify-between py-5 text-left"
+                    aria-expanded={isFeaturesDropdownOpen}
+                    aria-controls="mobile-features-menu"
+                    aria-label="Features menu"
                   >
                     <span className="text-[16px] font-medium text-gray-600">Features</span>
                     <svg 
@@ -390,6 +399,7 @@ export default function Header() {
                   <AnimatePresence>
                     {isFeaturesDropdownOpen && (
                       <motion.div 
+                        id="mobile-features-menu"
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}

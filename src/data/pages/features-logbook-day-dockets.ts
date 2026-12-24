@@ -13,6 +13,11 @@ export const featuresLogbookDayDockets: ContentPageData = {
   ],
   h1: "Branded PDF day dockets, emailed to the right people on each job",
   topAnswer: "CivDocs day dockets are branded PDF dockets created from the plant hire logbook or as master day dockets. Each docket is emailed automatically to the people listed as day docket recipients on that job, so supervisors, engineers and office staff get a copy without anyone chasing paper.",
+  audience: "For Australian plant hire companies and civil contractors that send day dockets to clients and site staff.",
+  proof: {
+    text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
+    attribution: "Harry, HLM Earthworks",
+  },
   sections: [
     {
       id: "where-day-dockets-come-from",
@@ -32,7 +37,7 @@ export const featuresLogbookDayDockets: ContentPageData = {
     {
       id: "master-day-dockets-for-big-hourly-hire-sites",
       h2: "Master day dockets for big hourly hire sites",
-      body: "On big hourly hire sites, everything used to be jotted down with pen and paper, then someone tried to remember which machines worked, who worked, and what materials were delivered. Things always got missed.\n\nWith master day dockets, turned on per job by an admin, each operator just does their prestart and logs their hours. At the end of the day the admin creates one docket for the whole site, with every machine prestarted and every hour logged ready to add. The admin can adjust anything and add attachments, materials and charges and float fees. Truck tracking loads with a material selected have their cost applied to that day's master docket automatically. The admin signs it off or sends it to the supervisor for approval, and once signed off it's emailed automatically to the job's day docket recipients. The client gets one clean docket with everything that happened on site.",
+      body: "Master day dockets put every machine and hour from a big hourly hire site onto one docket for the client.\n\nOn big hourly hire sites, everything used to be jotted down with pen and paper, then someone tried to remember which machines worked, who worked, and what materials were delivered. Things always got missed.\n\nWith master day dockets, turned on per job by an admin, each operator just does their prestart and logs their hours. At the end of the day the admin creates one docket for the whole site, with every machine prestarted and every hour logged ready to add. The admin can adjust anything and add attachments, materials and charges and float fees. Truck tracking loads with a material selected have their cost applied to that day's master docket automatically. The admin signs it off or sends it to the supervisor for approval, and once signed off it's emailed automatically to the job's day docket recipients. The client gets one clean docket with everything that happened on site.",
     },
     {
       id: "voiding-and-redoing-a-docket",

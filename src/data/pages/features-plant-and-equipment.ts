@@ -12,11 +12,15 @@ export const featuresPlantAndEquipment: ContentPageData = {
   ],
   h1: "Plant and equipment management that shows what each machine makes you",
   topAnswer: "CivDocs plant and equipment management keeps your machines, trucks, attachments, combos and float fees in one place. Each machine has its rates, documents, prestart, fault and service history, and an earnings and upkeep view that shows what it has earned or lost you, owned or hired in.",
+  audience: "For Australian plant hire companies and civil contractors managing machines, attachments and float fees.",
+  proof: {
+    text: "Reece at Glade Civil says CivDocs means they can be certain they aren't missing float fees or attachments.",
+  },
   sections: [
     {
       id: "where-it-lives",
       h2: "Where it lives",
-      body: "Go to Plant in the sidebar. The tabs along the top are Machines, Trucks, Combos, Attachments, Light Vehicles, Site Equipment (DPUs, back plates and so on) and Float Fees. Machines is the main tab, because it's the one everyone worries about.\n\nThe problem it replaces: owners didn't really know if a machine was making money. It was a spreadsheet the accountant did once a year, gut feel, or no idea until the finance payments started hurting.",
+      body: "Plant and equipment lives under Plant in the sidebar, with Machines as the main tab.\n\nGo to Plant in the sidebar. The tabs along the top are Machines, Trucks, Combos, Attachments, Light Vehicles, Site Equipment (DPUs, back plates and so on) and Float Fees. Machines is the main tab, because it's the one everyone worries about.\n\nThe problem it replaces: owners didn't really know if a machine was making money. It was a spreadsheet the accountant did once a year, gut feel, or no idea until the finance payments started hurting.",
     },
     {
       id: "adding-machines",
@@ -46,7 +50,7 @@ export const featuresPlantAndEquipment: ContentPageData = {
     {
       id: "float-fees",
       h2: "Float fees",
-      body: "Floats are easy to lose track of. Operators forget to log them, 30 days later it's easy to forget, then the float company's invoice turns up and nobody knows where that float was from. Waiting time never got billed, and clients argued because there was no docket for the float.\n\nIn Plant > Float Fees you can create as many float shift charges as you need:\n\n- a flat rate, what you think it'll cost\n- a distance threshold, for example over 40 km, every extra kilometre charged at $10/km\n- waiting time, where the operator enters however many minutes or hours it was\n- a Google Maps distance lookup that works out the driving distance between the two job pins, so floats can be priced on the fly\n\nCivDocs flags when a machine moves between jobs. When the operator logs their hours, it pops up: this machine's moved from this job to this job, do you want to add a float? Floats can also be added from the main dashboard with Add float shift. The float shows on that day's docket, creates its own receipt, and the cost goes onto the job, ready to invoice. Float fees track what you charge the client, not the float company's cost.",
+      body: "CivDocs float fees put each float on that day's docket, ready to invoice.\n\nFloats are easy to lose track of. Operators forget to log them, 30 days later it's easy to forget, then the float company's invoice turns up and nobody knows where that float was from. Waiting time never got billed, and clients argued because there was no docket for the float.\n\nIn Plant > Float Fees you can create as many float shift charges as you need:\n\n- a flat rate, what you think it'll cost\n- a distance threshold, for example over 40 km, every extra kilometre charged at $10/km\n- waiting time, where the operator enters however many minutes or hours it was\n- a Google Maps distance lookup that works out the driving distance between the two job pins, so floats can be priced on the fly\n\nCivDocs flags when a machine moves between jobs. When the operator logs their hours, it pops up: this machine's moved from this job to this job, do you want to add a float? Floats can also be added from the main dashboard with Add float shift. The float shows on that day's docket, creates its own receipt, and the cost goes onto the job, ready to invoice. Float fees track what you charge the client, not the float company's cost.",
     },
     {
       id: "trucks-and-trailers",

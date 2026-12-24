@@ -12,11 +12,16 @@ export const featuresPrestarts: ContentPageData = {
   ],
   h1: "Digital prestart app for plant and machinery",
   topAnswer: "CivDocs prestarts are a digital prestart checklist that operators complete on their phone in 3 steps. Machine hours are checked against the last prestart, any fault alerts the mechanic straight away and stays on the dashboard until it's fixed, and admins can set up custom prestarts for each machine type.",
+  audience: "For Australian plant hire companies and civil contractors running plant and machinery.",
+  proof: {
+    text: "\"I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way.\"",
+    attribution: "Jacko, Elev8 Earthworks",
+  },
   sections: [
     {
       id: "faults-caught-before-the-machine-starts",
       h2: "Faults caught before the machine starts",
-      body: "A paper prestart book lives in the cab, and a fault written in it might not reach the mechanic until the machine breaks down or the book comes back to the office. Faults were often reported with no photo or detail, so the mechanic didn't know what he was walking into.\n\nWith CivDocs, the prestart is done on the phone, and a fault notifies the mechanic straight away. It shows on the main dashboard and on that machine's dashboard, so it gets fixed before it gets worse.",
+      body: "CivDocs prestarts catch faults on the phone and notify the mechanic straight away.\n\nA paper prestart book lives in the cab, and a fault written in it might not reach the mechanic until the machine breaks down or the book comes back to the office. Faults were often reported with no photo or detail, so the mechanic didn't know what he was walking into.\n\nWith CivDocs, the prestart is done on the phone, and a fault notifies the mechanic straight away. It shows on the main dashboard and on that machine's dashboard, so it gets fixed before it gets worse.",
     },
     {
       id: "the-3-step-prestart",
@@ -46,7 +51,7 @@ export const featuresPrestarts: ContentPageData = {
     {
       id: "changing-machines-or-jobs-during-the-day",
       h2: "Changing machines or jobs during the day",
-      body: "- **Plant hire view mode:** tap Add job, then do a new prestart. Or just log labour hours, or use the one prestart for the day. An operator can split their day across up to 10 jobs.\n- **Civil contractor view mode:** go into Forms and do as many prestarts as needed.",
+      body: "An operator can change machines or jobs during the day in plant hire or civil contractor view.\n\n- **Plant hire view mode:** tap Add job, then do a new prestart. Or just log labour hours, or use the one prestart for the day. An operator can split their day across up to 10 jobs.\n- **Civil contractor view mode:** go into Forms and do as many prestarts as needed.",
     },
     {
       id: "combos-a-prestart-for-every-item",

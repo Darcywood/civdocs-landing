@@ -1,7 +1,6 @@
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import type { Components } from 'react-markdown';
-import Link from 'next/link';
 
 const components: Components = {
   p: ({ children }) => (
@@ -18,13 +17,6 @@ const components: Components = {
   a: ({ href, children }) => {
     const url = href ?? '#';
     const className = 'text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a]';
-    if (url.startsWith('/')) {
-      return (
-        <Link href={url} className={className}>
-          {children}
-        </Link>
-      );
-    }
     return (
       <a href={url} className={className}>
         {children}

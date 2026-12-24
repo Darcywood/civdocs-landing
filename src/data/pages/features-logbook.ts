@@ -12,11 +12,16 @@ export const featuresLogbook: ContentPageData = {
   ],
   h1: "Digital plant hire logbook for wet hire and hourly hire jobs",
   topAnswer: "The CivDocs logbook is a digital plant hire logbook for wet hire and hourly hire work. Operators do their prestart, log hours, attachments, labour, travel and charges on their phone, get the supervisor to sign off, then create a branded PDF day docket that is emailed to the job's recipients.",
+  audience: "For Australian plant hire companies and civil contractors doing wet hire and hourly hire.",
+  proof: {
+    text: "\"Makes it easy to keep track of where I've been working, and makes sure I never forget to invoice hours or attachments.\"",
+    attribution: "Morgan, Fogarty Earthmoving",
+  },
   sections: [
     {
       id: "what-the-paper-docket-book-was-costing-you",
       h2: "What the paper docket book was costing you",
-      body: "Operators used paper docket books. At the end of the day someone tore out the carbon copy, and at the end of the month the office collected everyone's books and added up machine hours, attachments and float fees by hand, hoping nothing got missed. A lot of the time things did get missed. Admins couldn't see anyone's logbook because it was sitting in a paper book in the cab, so working out who worked where and when meant chasing photos of dockets.\n\nThe CivDocs logbook puts all of that on the operator's phone. Admins have access to every logbook at all times, so instead of chasing a photo of a docket book, they open the app and see what's been going on that week in two seconds. When an operator does a prestart and flags a fault, the owner is notified straight away, so it gets fixed before it turns into a major drama.",
+      body: "CivDocs puts every operator's logbook on the phone, so admins can see hours, attachments and charges without chasing a paper docket book.\n\nOperators used paper docket books. At the end of the day someone tore out the carbon copy, and at the end of the month the office collected everyone's books and added up machine hours, attachments and float fees by hand, hoping nothing got missed. A lot of the time things did get missed. Admins couldn't see anyone's logbook because it was sitting in a paper book in the cab, so working out who worked where and when meant chasing photos of dockets.\n\nThe CivDocs logbook puts all of that on the operator's phone. Admins have access to every logbook at all times, so instead of chasing a photo of a docket book, they open the app and see what's been going on that week in two seconds. When an operator does a prestart and flags a fault, the owner is notified straight away, so it gets fixed before it turns into a major drama.",
     },
     {
       id: "how-the-logbook-works-step-by-step",

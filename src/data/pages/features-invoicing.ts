@@ -12,11 +12,16 @@ export const featuresInvoicing: ContentPageData = {
   ],
   h1: "Construction invoicing built from your day dockets",
   topAnswer: "CivDocs invoicing turns signed day dockets, materials, charges and float fees into invoices for plant hire companies and civil contractors. Pick a date range, select everything on the job, and the invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks.",
+  audience: "For Australian plant hire companies and civil contractors invoicing from day dockets.",
+  proof: {
+    text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
+    attribution: "Harry, HLM Earthworks",
+  },
   sections: [
     {
       id: "what-end-of-month-used-to-look-like",
       h2: "What end of month used to look like",
-      body: "For most plant hire and civil businesses, the end of the month meant days adding up paper dockets, retyping every line into Xero, charges getting missed, and clients disputing invoices because the dockets weren't attached. Civil contractors often ran a separate system or spreadsheet just for hire work, jumping between apps, and hourly work on projects never got invoiced properly.\n\nCivDocs invoices from what the crew already logged. Everything signed off in the [logbook](/features/logbook) sits on the job, ready to go onto an invoice.",
+      body: "CivDocs builds invoices from signed day dockets, so the office picks a date range and selects the job instead of retyping paper dockets.\n\nFor most plant hire and civil businesses, the end of the month meant days adding up paper dockets, retyping every line into Xero, charges getting missed, and clients disputing invoices because the dockets weren't attached. Civil contractors often ran a separate system or spreadsheet just for hire work, jumping between apps, and hourly work on projects never got invoiced properly.\n\nCivDocs invoices from what the crew already logged. Everything signed off in the [logbook](/features/logbook) sits on the job, ready to go onto an invoice.",
     },
     {
       id: "where-invoicing-lives",

@@ -12,26 +12,31 @@ export const featuresPayroll: ContentPageData = {
   ],
   h1: "Payroll straight from the hours your crew logs on site",
   topAnswer: "CivDocs payroll takes the hours your crew logs on site, from the plant hire logbook or civil contractor timesheets, and pushes them into Xero, MYOB or QuickBooks payroll as a draft timesheet once a supervisor signs off. You map employees, set their pay rates and set up overtime the way your company pays it.",
+  audience: "For Australian plant hire companies and civil contractors sending site hours into payroll.",
+  proof: {
+    text: "\"CivDocs saves us around 30 hours of admin every week, I can spend that time on site instead of stuck behind a desk.\"",
+    attribution: "Ryan, Campbell Earthmoving",
+  },
   sections: [
     {
       id: "no-more-typing-timesheets-into-payroll",
       h2: "No more typing timesheets into payroll",
-      body: "Before, the office collected paper timesheets and docket books, worked out overtime and allowances by hand, then typed it all into payroll. CivDocs removes the retyping. Whatever hours get put into CivDocs can be pushed into Xero, MYOB or QuickBooks payroll, and all three are live.",
+      body: "CivDocs pushes the hours your crew logs on site into Xero, MYOB or QuickBooks payroll, so the office does not retype timesheets.\n\nBefore, the office collected paper timesheets and docket books, worked out overtime and allowances by hand, then typed it all into payroll. CivDocs removes the retyping. Whatever hours get put into CivDocs can be pushed into Xero, MYOB or QuickBooks payroll, and all three are live.",
     },
     {
       id: "where-the-hours-come-from",
       h2: "Where the hours come from",
-      body: "- **Plant hire view mode:** the [logbook](/features/logbook). Tap Log hours, with no prestart needed for people who aren't on a machine. Operators on machines log hours after their prestart. Once the supervisor signs off, the hours are sent to payroll, and there's a setting to send hours through even without a sign-off.\n- **Civil contractor view mode:** Timesheets (My Shifts in the sidebar). The crew picks the project, logs their hours and allowances, and puts the hours against the project scope they worked on. They submit the week to any supervisor or admin, who checks the PDF on their dashboard and signs it off or sends it back with notes. Signed-off hours flow into payroll and project costs.",
+      body: "Hours come from the plant hire logbook or civil contractor timesheets.\n\n- **Plant hire view mode:** the [logbook](/features/logbook). Tap Log hours, with no prestart needed for people who aren't on a machine. Operators on machines log hours after their prestart. Once the supervisor signs off, the hours are sent to payroll, and there's a setting to send hours through even without a sign-off.\n- **Civil contractor view mode:** Timesheets (My Shifts in the sidebar). The crew picks the project, logs their hours and allowances, and puts the hours against the project scope they worked on. They submit the week to any supervisor or admin, who checks the PDF on their dashboard and signs it off or sends it back with notes. Signed-off hours flow into payroll and project costs.",
     },
     {
       id: "connecting-payroll",
       h2: "Connecting payroll",
-      body: "- **Xero:** press Connect to Xero, then set up payroll.\n- **QuickBooks:** uses an API key from the QuickBooks payroll side (Employment Hero) to sync CivDocs payroll with QuickBooks payroll.\n- **MYOB:** payroll sync is live, the same as Xero and QuickBooks.\n\nSee [CivDocs integrations](/integrations) for everything that connects, and [CivDocs and Xero](/integrations/xero) for the Xero setup.",
+      body: "Payroll connects to Xero, QuickBooks and MYOB.\n\n- **Xero:** press Connect to Xero, then set up payroll.\n- **QuickBooks:** uses an API key from the QuickBooks payroll side (Employment Hero) to sync CivDocs payroll with QuickBooks payroll.\n- **MYOB:** payroll sync is live, the same as Xero and QuickBooks.\n\nSee [CivDocs integrations](/integrations) for everything that connects, and [CivDocs and Xero](/integrations/xero) for the Xero setup.",
     },
     {
       id: "setup-employees-pay-rates-and-overtime",
       h2: "Setup: employees, pay rates and overtime",
-      body: "**Employee mapping.** Once connected you see your full list of payroll employees. Map each CivDocs employee to their payroll employee, for example their Xero employee.\n\n**Pay rates.** Pick from the dropdown what each person gets paid, including overtime, and it's saved.\n\n**How your company pays overtime.** There are sliders for time and a half and double time. For example:\n\n- **Daily:** normal time to 8 hours, time and a half from 8 to 10 hours, double time after 10.\n- **Weekly:** anything over 38 hours is time and a half up to 40, then anything over 40 is double time.\n\nSet it up however your company works.",
+      body: "**Employee mapping.** Once connected you see your full list of payroll employees. Map each CivDocs employee to their payroll employee, for example their Xero employee.\n\n**Pay rates.** Pick from the dropdown what each person gets paid, including overtime, and it's saved.\n\n**How your company pays overtime.** There are sliders for time and a half and double time. For example:\n\n| Rule | How it can be set |\n|---|---|\n| Daily | Normal time to 8 hours, time and a half from 8 to 10 hours, double time after 10 |\n| Weekly | Anything over 38 hours is time and a half up to 40, then anything over 40 is double time |\n\nSet it up however your company works.",
     },
     {
       id: "rates-and-allowances",

@@ -11,6 +11,11 @@ export const integrations: ContentPageData = {
   ],
   h1: "CivDocs integrations with Xero, MYOB and QuickBooks",
   topAnswer: "CivDocs connects to Xero, MYOB and QuickBooks, so invoices built from day dockets land in your accounting software as drafts and signed-off hours from site land in payroll as draft timesheets. Clients can be brought across from your accounting software, and purchase orders push into Xero.",
+  audience: "For Australian plant hire companies and civil contractors connecting CivDocs to Xero, MYOB or QuickBooks.",
+  proof: {
+    text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
+    attribution: "Harry, HLM Earthworks",
+  },
   sections: [
     {
       id: "what-connects-to-civdocs",
@@ -40,12 +45,12 @@ export const integrations: ContentPageData = {
     {
       id: "employees-and-allowances",
       h2: "Employees and allowances",
-      body: "- **Employee onboarding:** new starters fill in an onboarding template with everything Xero needs, like their TFN and emergency contact. The admin approves it or sends it back with a note, and approval creates the employee in CivDocs and Xero. QuickBooks and MYOB are coming for employee onboarding.\n- **Allowances:** allowances also pull in from Xero.",
+      body: "Employee onboarding can create the employee in CivDocs and Xero, and allowances also pull in from Xero.\n\n- **Employee onboarding:** new starters fill in an onboarding template with everything Xero needs, like their TFN and emergency contact. The admin approves it or sends it back with a note, and approval creates the employee in CivDocs and Xero. QuickBooks and MYOB are coming for employee onboarding.\n- **Allowances:** allowances also pull in from Xero.",
     },
     {
       id: "sms-and-maps",
       h2: "SMS and maps",
-      body: "- **SMS:** supervisor sign-off can be sent by SMS or email, Scheduling sends the crew an SMS with the site, a map pin, the supervisor's number and the site contact, and quarry customers get their docket by email and SMS. You can see your SMS limit and top up in Settings > Organisations.\n- **Maps:** float fees use a Google Maps distance lookup to work out the driving distance between the two job pins, so floats can be priced on the fly.",
+      body: "CivDocs uses SMS for sign-off, scheduling and quarry dockets, and Google Maps for float distances.\n\n- **SMS:** supervisor sign-off can be sent by SMS or email, Scheduling sends the crew an SMS with the site, a map pin, the supervisor's number and the site contact, and quarry customers get their docket by email and SMS. You can see your SMS limit and top up in Settings > Organisations.\n- **Maps:** float fees use a Google Maps distance lookup to work out the driving distance between the two job pins, so floats can be priced on the fly.",
     },
     {
       id: "integration-pages",

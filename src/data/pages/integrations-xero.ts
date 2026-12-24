@@ -12,6 +12,11 @@ export const integrationsXero: ContentPageData = {
   ],
   h1: "CivDocs and Xero: invoices, payroll hours, clients and purchase orders",
   topAnswer: "CivDocs connects to Xero for invoicing and payroll. Invoices built from signed day dockets land in Xero as drafts with the dockets attached, and signed-off hours from the logbook or timesheets land in Xero payroll as draft timesheets. Clients, client onboarding and purchase orders also go through to Xero.",
+  audience: "For Australian plant hire companies and civil contractors connecting CivDocs to Xero.",
+  proof: {
+    text: "\"End of month invoicing takes 20 minutes, not half a day.\"",
+    attribution: "Harry, HLM Earthworks",
+  },
   sections: [
     {
       id: "invoices-into-xero",
