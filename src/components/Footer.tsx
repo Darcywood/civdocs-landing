@@ -72,6 +72,16 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/features/jobs" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Jobs
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/clients" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Clients
+                    </a>
+                  </li>
+                  <li>
                     <a href="/integrations" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Integrations
                     </a>
@@ -79,6 +89,16 @@ export default function Footer() {
                   <li>
                     <a href="/integrations/xero" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Xero integration
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations/myob" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      MYOB
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/integrations/quickbooks" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      QuickBooks
                     </a>
                   </li>
                 </ul>
