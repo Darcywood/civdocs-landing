@@ -108,5 +108,12 @@ export const featuresDashboard: ContentPageData = {
     h2: "See where your money, jobs and machines stand",
     body: "Start a 14 day free trial and see your own numbers on the dashboard. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: "/features/dashboard/ready-to-claim-and-invoice",
+      title: "Ready to claim and ready to invoice",
+      text: "Work done but not yet claimed, and jobs worked but not yet invoiced, with the age of the oldest unbilled work.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

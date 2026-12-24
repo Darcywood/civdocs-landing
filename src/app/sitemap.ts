@@ -18,6 +18,19 @@ const WAVE1_PATHS = new Set([
   '/integrations/xero',
 ]);
 
+const WAVE2_PATHS = new Set([
+  '/features/prestarts/fault-reporting',
+  '/features/prestarts/custom-prestarts-by-machine-type',
+  '/features/forms-and-safety',
+  '/features/forms-and-safety/swms',
+  '/features/plant-and-equipment/machine-profitability',
+  '/features/plant-and-equipment/service-reminders',
+  '/features/plant-and-equipment/attachments',
+  '/features/plant-and-equipment/float-fees',
+  '/features/dashboard/ready-to-claim-and-invoice',
+  '/features/scheduling',
+]);
+
 const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
   { path: '/', priority: 1.0, freq: 'weekly' },
   { path: '/civil-contractors', priority: 0.95 },
@@ -31,6 +44,16 @@ const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Site
   { path: '/features/dashboard' },
   { path: '/integrations' },
   { path: '/integrations/xero' },
+  { path: '/features/prestarts/fault-reporting' },
+  { path: '/features/prestarts/custom-prestarts-by-machine-type' },
+  { path: '/features/forms-and-safety' },
+  { path: '/features/forms-and-safety/swms' },
+  { path: '/features/plant-and-equipment/machine-profitability' },
+  { path: '/features/plant-and-equipment/service-reminders' },
+  { path: '/features/plant-and-equipment/attachments' },
+  { path: '/features/plant-and-equipment/float-fees' },
+  { path: '/features/dashboard/ready-to-claim-and-invoice' },
+  { path: '/features/scheduling' },
   { path: '/pricing', priority: 0.9 },
   { path: '/start-trial', priority: 0.9 },
   { path: '/signup', priority: 0.9 },
@@ -60,7 +83,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map(({ path, priority = 0.8, freq = 'monthly' }) => {
     const url = `${SITE}${path === '/' ? '' : path}`;
-    if (WAVE1_PATHS.has(path)) {
+    if (WAVE1_PATHS.has(path) || WAVE2_PATHS.has(path)) {
       return {
         url,
         lastModified: new Date('2026-12-24'),

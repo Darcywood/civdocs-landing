@@ -117,5 +117,27 @@ export const featuresPlantAndEquipment: ContentPageData = {
     h2: "Know exactly what every machine is making you",
     body: "Start a 14 day free trial and load your fleet into CivDocs. Or book a call and we'll walk you through machines, attachments, combos and float fees.",
   },
+  relatedLinks: [
+    {
+      href: "/features/plant-and-equipment/machine-profitability",
+      title: "Machine profitability",
+      text: "Earnings and upkeep shows what each machine earned or lost, owned or hired in.",
+    },
+    {
+      href: "/features/plant-and-equipment/service-reminders",
+      title: "Service reminders",
+      text: "Service reminder emails before a machine is due by hours, and by kilometres for light vehicles.",
+    },
+    {
+      href: "/features/plant-and-equipment/attachments",
+      title: "Attachments",
+      text: "GPS, UTS, hammers and other attachments charged at a flat daily or hourly rate.",
+    },
+    {
+      href: "/features/plant-and-equipment/float-fees",
+      title: "Float fees",
+      text: "Float shift charges with distance and waiting time, flagged when a machine moves between jobs.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

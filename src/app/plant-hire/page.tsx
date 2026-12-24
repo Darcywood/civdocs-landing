@@ -793,6 +793,8 @@ export default function PlantHirePage() {
               { href: '/features/dashboard', title: 'Dashboard', description: 'Ready to invoice, machine utilisation and real profit per machine, month to date.' },
               { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
               { href: '/integrations/xero', title: 'Xero', description: 'Invoices with dockets attached, payroll hours, clients and purchase orders in Xero.' },
+              { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop scheduling for crews, machines, trucks and floats, with the schedule released to the crew by SMS.' },
+              { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, with SWMS sign-on by QR code.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a

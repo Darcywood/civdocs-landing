@@ -45,7 +45,7 @@ export const featuresPrestarts: ContentPageData = {
     {
       id: "faults-and-getting-them-fixed",
       h2: "Faults and getting them fixed",
-      body: "There's one level of fault. When an operator marks an item as Fault:\n\n- the mechanic is notified straight away\n- the fault shows on the main dashboard and on that machine's dashboard\n- the mechanic or an admin marks the fault as fixed, which clears it from the dashboard and everywhere else it shows\n\nYou can take action straight from the dashboard, such as dealing with a fault, without leaving the page. In Plant and Equipment Settings there's a toggle that makes a fault need a photo of the fault and a note before it can be submitted, so the mechanic knows what he's walking into. There's also a toggle to require machine photos with every prestart.",
+      body: "There's one level of [fault](/features/prestarts/fault-reporting). When an operator marks an item as Fault:\n\n- the mechanic is notified straight away\n- the fault shows on the main dashboard and on that machine's dashboard\n- the mechanic or an admin marks the fault as fixed, which clears it from the dashboard and everywhere else it shows\n\nYou can take action straight from the dashboard, such as dealing with a fault, without leaving the page. In Plant and Equipment Settings there's a toggle that makes a fault need a photo of the fault and a note before it can be submitted, so the mechanic knows what he's walking into. There's also a toggle to require machine photos with every prestart.",
     },
     {
       id: "custom-prestarts-for-each-machine-type",
@@ -123,5 +123,17 @@ export const featuresPrestarts: ContentPageData = {
     h2: "Catch faults before the machine starts",
     body: "Start a 14 day free trial and have your operators doing prestarts on their phones tomorrow morning. Or book a call and we'll show you how it works.",
   },
+  relatedLinks: [
+    {
+      href: "/features/prestarts/fault-reporting",
+      title: "Fault reporting",
+      text: "Faults marked on a prestart notify the mechanic straight away and stay on the dashboard until fixed.",
+    },
+    {
+      href: "/features/prestarts/custom-prestarts-by-machine-type",
+      title: "Custom prestarts by machine type",
+      text: "Custom prestart templates for each machine type, such as excavators, rollers, loaders and dozers.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

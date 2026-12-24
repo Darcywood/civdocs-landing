@@ -1401,6 +1401,8 @@ export default function CivilContractorsPage() {
               { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
               { href: '/integrations/xero', title: 'Xero', description: 'Invoices, payroll hours, clients and purchase orders in Xero.' },
               { href: '/features/logbook', title: 'Logbook', description: 'For civil businesses that also do hourly hire: the plant hire logbook and day dockets.' },
+              { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, recurring forms, and SWMS sign-on by QR code.' },
+              { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop dispatch board for crews, machines, trucks and subbies, by month, week or day.' },
             ].map((item) => (
               <a
                 key={item.href}
