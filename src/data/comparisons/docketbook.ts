@@ -11,6 +11,48 @@ const docketbook: ComparisonData = {
   h1: "CivDocs vs Docketbook: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nDocketbook is Australian digital docket and purchase-to-pay software for construction, transport and heavy industries. Its site covers orders, dockets signed on glass or remotely, job allocation, timesheets, invoicing from dockets with three-way matching, dry hire management, and dockets for plant hire, labour hire, survey and bulk materials. It has a native integration with Xero and MYOB, plans are built around docket volume, and all plans include a 7 day free trial.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors and plant hire businesses that want dockets to carry floats, attachments, materials and loads, then feed payroll, job costs and invoicing. Docketbook suits teams that mainly need digital dockets, orders and three-way matched invoicing across construction, transport and heavy industries.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Docketbook is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Docketbook in December 2026 by reviewing Docketbook's public website, pricing page and plant hire page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Docketbook for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies that want dockets to carry floats, attachments, materials and loads, and to feed payroll, job costs and what each machine is making.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "CivDocs prompts the operator to add a float when a machine moves between jobs, so floats stop getting missed.",
+        "Prestarts, timesheets, payroll, scheduling, job costs and purchase orders in the same system as the dockets.",
+        "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Civil and commercial construction, transport and heavy industries that need a proof-of-work docket system across plant hire, labour hire, survey, bulk materials, dry hire and head contractors receiving dockets.",
+      pricing: "Docketbook's pricing page says you build your plan by selecting your docket volume and add-ons, with enterprise options available, and that all plans include a 7 day free trial. Xero and MYOB integrations are listed as an upgrade on the standard plan.",
+      strengths: [
+        "Digital dockets signed on glass, or remotely by text on the customer's own phone with no login.",
+        "Orders, job allocation, timesheets, and invoicing from dockets with three-way matching.",
+        "Dry hire management, and dockets for plant hire, labour hire, survey and bulk materials.",
+      ],
+      limits: [
+        "All plans include a 7 day free trial. CivDocs has a 14 day free trial with no credit card required.",
+        "Master day dockets, float fees, plant combos, truck loads and prestarts are not listed on their site.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Docketbook facts come from Docketbook's own public pages, checked 24 December 2026. \"Not listed on their site\" means Docketbook's site didn't mention it, not that Docketbook can't do it.",
   tableRows: [
@@ -182,9 +224,9 @@ const docketbook: ComparisonData = {
       "Docketbook's pricing page says you build your plan by selecting your docket volume and add-ons, with enterprise options available, and that all plans include a 7 day free trial. Xero and MYOB integrations are listed as an upgrade on the standard plan.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Docketbook is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to carry floats, attachments, materials and loads, and to feed payroll, job costs and what each machine is making, it's the better fit.\n\nDocketbook describes itself as a proof-of-work system for civil and commercial construction, transport and heavy industries, used across the supply chain by plant hire, labour hire, survey, bulk materials suppliers, dry hire providers and head contractors receiving dockets.",
+      "Docketbook describes itself as a proof-of-work system for civil and commercial construction, transport and heavy industries, used across the supply chain by plant hire, labour hire, survey, bulk materials suppliers, dry hire providers and head contractors receiving dockets. If your main job is getting dockets signed, matched to orders and invoiced, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to carry floats, attachments, materials and loads, and to feed payroll, job costs and what each machine is making, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -200,6 +242,11 @@ const docketbook: ComparisonData = {
       "Real profit per machine, owned or hired in, from Earnings and upkeep.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Docketbook to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines, clients and crew, then start with one live job and keep Docketbook running until that job's dockets, floats and invoices are coming through CivDocs. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from Docketbook.",
   },
   faq: [
     {

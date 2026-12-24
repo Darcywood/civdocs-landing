@@ -11,6 +11,49 @@ const neoIntelligence: ComparisonData = {
   h1: "CivDocs vs Neo Intelligence: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nNeo Intelligence is Australian subcontractor operations software. Its site covers project scheduling, crew management, equipment management, digital timesheets, EBA and award interpretation, payroll integration, site diaries and site forms, used from an Admin Console in the office and a Field App on site. It lists civil construction among the subcontractors it serves, and pricing is in packages based on workforce size and needs, worked out through a demo.",
+  quickAnswer:
+    "CivDocs suits Australian civil and plant hire businesses that bill for machines, dockets, loads and materials as well as labour. Neo Intelligence suits subcontractors that mainly need crew scheduling, timesheets, EBA payroll and site diaries.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Neo Intelligence is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Neo Intelligence in December 2026 by reviewing Neo Intelligence's public home and all-features pages, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Neo Intelligence for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies that bill for machines, dockets, loads and materials as well as labour.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Scheduling, timesheets, site diaries and payroll, plus the logbooks and dockets plant gets billed from.",
+        "Per-client machine and labour rates, so the right rate is charged on every job.",
+        "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Subcontractors managing crews across multiple sites, including concrete placement, concrete pumping, formwork, steel fixing, civil construction and labour hire.",
+      pricing: "Neo does not publish prices. Its FAQ says pricing is structured around packages that scale with your business, depending on workforce size and operational needs, and that a demo is the best way to find the right package.",
+      strengths: [
+        "Project scheduling, crew management, equipment management and digital timesheets.",
+        "EBA and award interpretation, payroll integration, site diaries and site forms.",
+        "Used from an Admin Console in the office and a Field App on site.",
+      ],
+      limits: [
+        "No free trial is mentioned on the pages checked. You book a demo.",
+        "Plant hire logbooks, day dockets, master day dockets, attachments, floats, combos, per-client rates, truck loads, quarries and invoicing are not listed on their site.",
+        "Neo's site does not name its payroll or accounting integrations.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Neo Intelligence facts come from Neo Intelligence's own public pages, checked 24 December 2026. \"Not listed on their site\" means Neo Intelligence's site didn't mention it, not that Neo Intelligence can't do it.",
   tableRows: [
@@ -167,9 +210,9 @@ const neoIntelligence: ComparisonData = {
       "Neo doesn't publish prices. Its FAQ says pricing is structured around packages that scale with your business, depending on workforce size and operational needs, and that a demo is the best way to find the right package.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Neo Intelligence is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you bill for machines, dockets, loads and materials as well as labour, it's the better fit.\n\nNeo describes itself as subcontractor operations software for labour-intensive, field-based trades such as concrete placement, concrete pumping, formwork, steel fixing, civil construction and labour hire, focused on crew scheduling, labour accuracy, compliance and daily records.",
+      "Neo describes itself as subcontractor operations software for labour-intensive, field-based trades such as concrete placement, concrete pumping, formwork, steel fixing, civil construction and labour hire, focused on crew scheduling, labour accuracy, compliance and daily records. If crew scheduling and EBA payroll are the main job you need the software to do, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you bill for machines, dockets, loads and materials as well as labour, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -185,6 +228,11 @@ const neoIntelligence: ComparisonData = {
       "Real profit per machine, owned or hired in, from Earnings and upkeep.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Neo Intelligence to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job and keep Neo running until that job's timesheets, dockets and payroll hours are coming through CivDocs. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from Neo Intelligence.",
   },
   faq: [
     {

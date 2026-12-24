@@ -11,6 +11,50 @@ const workbench: ComparisonData = {
   h1: "CivDocs vs Workbench: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nWorkbench is project management and job costing software for contractors in Australia and New Zealand, with a page for civil contractors. Its site covers job budgets from the estimate, costs by work centre, forecasting and WIP, progress claims with variations and retention, plant charges at internal rates, purchase orders, and timesheets and pay items sent to payroll. Approved job data posts to Xero, MYOB, MYOB Acumatica and other finance systems, and crews record hours and plant use in the paid Workbench Go mobile app.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors and plant hire businesses that want the crew's hours, dockets and charges to land on the job and turn into invoices and payroll without retyping. Workbench suits civil contractors that mainly need office job costing, budgets, forecasting and progress claims.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Workbench is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Workbench in December 2026 by reviewing Workbench's public home and civil contractor pages, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Workbench for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors that want the crew's hours, dockets and charges to land on the job and turn into invoices and payroll without retyping.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Site diaries, timesheets and prestarts landing on the right project scope, with progress claims, retention and variations tracked.",
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Branded day dockets emailed to each job's own recipient list.",
+        "Real profit per machine, owned or hired in, from Earnings and upkeep.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Civil contractors of every size, from small to medium council and developer jobs to larger civil contractors, following the estimate, crew and plant costs, forecast and progress claims on one job.",
+      pricing: "Workbench does not publish prices on the pages checked. It offers Lite for smaller teams and Standard for larger ones, and Workbench Go is a paid mobile add-on.",
+      strengths: [
+        "Job budgets from the estimate, costs by work centre, forecasting and WIP.",
+        "Progress claims with variations and retention, plant charges at internal rates, and purchase orders.",
+        "Approved job data posts to Xero, MYOB, MYOB Acumatica and other finance systems.",
+      ],
+      limits: [
+        "No free trial is mentioned on the pages checked.",
+        "Crews record hours and plant use in the paid Workbench Go mobile app.",
+        "Master day dockets, attachments, floats, combos, per-client rates, quarries and truck loads are not listed on their site.",
+        "Workbench says crews can enter hours, plant usage and site forms in Workbench Go even offline. The CivDocs logbook needs reception.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Workbench facts come from Workbench's own public pages, checked 24 December 2026. \"Not listed on their site\" means Workbench's site didn't mention it, not that Workbench can't do it.",
   tableRows: [
@@ -157,9 +201,9 @@ const workbench: ComparisonData = {
       "Workbench doesn't publish prices on the pages checked. It offers Lite for smaller teams and Standard for larger ones, and Workbench Go is a paid mobile add-on.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Workbench is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want the crew's hours, dockets and charges to land on the job and turn into invoices and payroll without retyping, it's the better fit.\n\nWorkbench describes itself as project management software for civil contractors, following the estimate, crew and plant costs, forecast and progress claims on one job, for small to medium contractors and larger civil contractors.",
+      "Workbench describes itself as project management software for civil contractors, following the estimate, crew and plant costs, forecast and progress claims on one job, for small to medium contractors and larger civil contractors. If office job costing, budgets and forecasting are the main job you need the software to do, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want the crew's hours, dockets and charges to land on the job and turn into invoices and payroll without retyping, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -175,6 +219,11 @@ const workbench: ComparisonData = {
       "Purchase orders against a project cost, a machine or the business, pushed into Xero.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Workbench to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job and keep Workbench running until that job's hours, dockets, claims and invoices are coming through CivDocs. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from Workbench.",
   },
   faq: [
     {

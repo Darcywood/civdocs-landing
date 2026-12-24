@@ -11,6 +11,49 @@ const kynection: ComparisonData = {
   h1: "CivDocs vs Kynection: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nKynection is Australian business software, and its mobile platform KIM is used across civil construction, transport and other industries. Its civil construction page covers project planning, drag-and-drop scheduling, digital timesheets, SWMS and incident reporting, inductions and licences, plant maintenance, quotes, custom eForms and invoicing linked to project stages. It integrates with Xero, MYOB, Acumatica and Sage, and asks you to book a demo.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors, plant hire companies and quarries that bill from machine hours, dockets, floats, loads and progress claims. Kynection suits civil construction businesses managing projects, teams, compliance and subcontractors across several sites, and it is also sold to transport and other industries.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Kynection is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Kynection in December 2026 by reviewing Kynection's civil construction page and construction software pricing guide, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Kynection for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies whose money comes from machine hours, dockets, floats, loads and progress claims.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Branded day dockets emailed to each job's own recipient list, signed on the phone or by SMS or email.",
+        "Payroll with overtime, public holidays, RDOs, inclement weather, night shift and allowances worked out from the yard.",
+        "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Civil construction businesses managing projects, teams, compliance and subcontractors across multiple sites. KIM is also sold to transport and other industries.",
+      pricing: "Kynection does not publish a price list for civil construction on the pages checked. Its construction software pricing guide describes Kynection as a modular platform priced per user. It asks you to book a free demo.",
+      strengths: [
+        "Project planning, drag-and-drop scheduling, digital timesheets, SWMS and incident reporting.",
+        "Inductions, licences, plant maintenance, quotes, custom eForms and invoicing linked to project stages.",
+        "Integrates with Xero, MYOB, Acumatica and Sage.",
+      ],
+      limits: [
+        "No free trial is mentioned on the pages checked. You book a free demo.",
+        "Plant hire logbooks, master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
+        "Kynection says its mobile platform lets workers complete timesheets, log job updates and submit forms without signal. The CivDocs logbook needs reception.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Kynection facts come from Kynection's own public pages, checked 24 December 2026. \"Not listed on their site\" means Kynection's site didn't mention it, not that Kynection can't do it.",
   tableRows: [
@@ -162,9 +205,9 @@ const kynection: ComparisonData = {
       "Kynection doesn't publish a price list for civil construction on the pages checked. Its construction software pricing guide describes Kynection as a modular platform priced per user. It asks you to book a free demo.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Kynection is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your money comes from machine hours, dockets, floats, loads and progress claims, it's the better fit.\n\nKynection's civil construction page is aimed at civil construction businesses managing projects, teams, compliance and subcontractors across multiple sites, and KIM is also sold to transport and other industries.",
+      "Kynection's civil construction page is aimed at civil construction businesses managing projects, teams, compliance and subcontractors across multiple sites, and KIM is also sold to transport and other industries. If inductions, licences and competency matrices are the main job you need the software to do, that is where its civil construction page puts a lot of its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your money comes from machine hours, dockets, floats, loads and progress claims, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -180,6 +223,11 @@ const kynection: ComparisonData = {
       "Real profit per machine, owned or hired in, from Earnings and upkeep.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Kynection to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job and keep Kynection running until that job's timesheets, dockets and invoices are coming through CivDocs. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from Kynection.",
   },
   faq: [
     {

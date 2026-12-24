@@ -11,6 +11,48 @@ const plantAssessor: ComparisonData = {
   h1: "CivDocs vs Plant Assessor: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nIdeagen Plant Assessor is Australian machinery safety and compliance software. Its site covers machine-specific risk assessments, risk management reports, corrective actions, document management, safe operating procedures, free machinery prestarts in its Asset Guard app, service scheduling and maintenance on paid levels, and subcontractor machine compliance across sites. Pricing is per machine and machine type, and the free level includes digital prestarts.",
+  quickAnswer:
+    "CivDocs suits Australian civil, plant hire and quarry businesses that want prestarts, logbooks, timesheets, payroll, invoicing and job costs in one system. Ideagen Plant Assessor suits businesses operating or supplying machinery that mainly need machine-specific risk assessments, compliance and prestarts.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Plant Assessor is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Plant Assessor in December 2026 by reviewing Plant Assessor's public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Plant Assessor for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies that want one system for prestarts, logbooks, timesheets, payroll, invoicing and job costs.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Prestarts, logbooks, timesheets, payroll and invoicing in one system.",
+        "Faults from prestarts alert the mechanic and stay on the dashboard until they are fixed.",
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "A free plant risk assessment builder at civdocs.com.au/free-tools/risk-assessment.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Businesses operating or supplying machinery, including construction companies, councils, utilities and machinery dealers and hirers.",
+      pricing: "Ideagen Plant Assessor publishes per machine, per month pricing by machine type. Its pricing page lists a free level with digital prestarts, paid levels from $3 to $12 and $5 to $20 per machine per month depending on machine type, and one-off dealer assessments.",
+      strengths: [
+        "Machine-specific risk assessments for over 120,000 makes and models, and risk management reports.",
+        "Free machinery prestarts in its Asset Guard app.",
+        "Service scheduling and maintenance on paid levels, and subcontractor machine compliance across sites.",
+      ],
+      limits: [
+        "Plant hire logbooks, day dockets, attachments, floats, combos, scheduling, timesheets, payroll, invoicing and civil projects are not listed on their site.",
+        "CivDocs prestarts are custom for each machine type. Plant Assessor focuses on a large pre-built make-and-model database.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Plant Assessor facts come from Plant Assessor's own public pages, checked 24 December 2026. \"Not listed on their site\" means Plant Assessor's site didn't mention it, not that Plant Assessor can't do it.",
   tableRows: [
@@ -152,9 +194,9 @@ const plantAssessor: ComparisonData = {
       "Ideagen Plant Assessor publishes per machine, per month pricing by machine type. Its pricing page lists a free level with digital prestarts, paid levels from $3 to $12 and $5 to $20 per machine per month depending on machine type, and one-off dealer assessments.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Plant Assessor is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, logbooks, timesheets, payroll, invoicing and job costs, it's the better fit.\n\nIdeagen Plant Assessor describes itself as machinery safety and compliance software helping businesses operating or supplying machinery meet compliance, and lists construction companies, councils, utilities and machinery dealers and hirers among its users.",
+      "Ideagen Plant Assessor describes itself as machinery safety and compliance software helping businesses operating or supplying machinery meet compliance, and lists construction companies, councils, utilities and machinery dealers and hirers among its users. If you mainly need machine-specific risk assessments from a large make-and-model database, or free digital prestarts on their free level, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, logbooks, timesheets, payroll, invoicing and job costs, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -170,6 +212,11 @@ const plantAssessor: ComparisonData = {
       "Ute prestarts with odometer readings, and site equipment checked in and out on the phone.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Plant Assessor to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your machines and crew, set custom prestarts for each machine type, then start with one live job. If you still need Plant Assessor's make-and-model risk assessments, keep that running alongside CivDocs. You can also book a call and we will go through it with you. CivDocs does not claim an automatic import from Plant Assessor.",
   },
   faq: [
     {

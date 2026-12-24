@@ -11,6 +11,49 @@ const civilpro: ComparisonData = {
   h1: "CivDocs vs CivilPro: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nCivilPro is Australian quality assurance software for civil construction, built around the Lot. Its site covers the Lot register, digital ITPs and checklists, Hold Point and Witness Point approvals, Lot Conformance Reports, progress claims auto-populated from conformed Lots, daycosts and site diaries, and forecasting. QA records feed into Aconex or Teambinder, and it's hosted in Australia.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors, plant hire companies and quarries that want site hours, dockets, plant and materials to turn into payroll, invoices and job costs. CivilPro suits contractors, councils and asset owners that mainly need Lot registers, ITPs and conformance reports.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where CivilPro is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and CivilPro in December 2026 by reviewing CivilPro's public website, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of CivilPro for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors that want site hours, dockets, plant and materials to turn into payroll, invoices and job costs without retyping.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Site diaries, timesheets and prestarts landing on the right project scope, with progress claims, retention and variations tracked.",
+        "Site Docs for plans, TGSs, TMPs, Dial Before You Dig, permits and survey files, plus survey CSV to KML.",
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Civil contractors, councils and asset owners running Lot-based QA across Australia and New Zealand. CivilPro says its payment and cost tools are the strongest fit for contractors running claims without an ERP or finance system, and for TMR-style measured works.",
+      pricing: "CivilPro does not publish prices on the page checked, and says client and inspector seats are free.",
+      strengths: [
+        "Lot register, digital ITPs and checklists, Hold Point and Witness Point approvals, and Lot Conformance Reports.",
+        "Progress claims auto-populated from conformed Lots, plus daycosts, site diaries and forecasting.",
+        "QA records feed into Aconex or Teambinder, and it is hosted in Australia.",
+      ],
+      limits: [
+        "No free trial is mentioned on the page checked.",
+        "Plant hire logbooks, day dockets, attachments, floats, combos, prestarts, scheduling, timesheets, payroll and invoicing are not listed on their site.",
+        "CivDocs does not claim Lot registers, ITPs or Lot Conformance Reports.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. CivilPro facts come from CivilPro's own public pages, checked 24 December 2026. \"Not listed on their site\" means CivilPro's site didn't mention it, not that CivilPro can't do it.",
   tableRows: [
@@ -157,9 +200,9 @@ const civilpro: ComparisonData = {
       "CivilPro doesn't publish prices on the page checked, and says client and inspector seats are free.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When CivilPro is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want site hours, dockets, plant and materials to turn into payroll, invoices and job costs without retyping, it's the better fit.\n\nCivilPro describes itself as quality assurance software for civil construction, used by contractors, councils and asset owners across Australia and New Zealand. It says its payment and cost tools are the strongest fit for contractors running claims without an ERP or finance system, and for TMR-style measured works.",
+      "CivilPro describes itself as quality assurance software for civil construction, used by contractors, councils and asset owners across Australia and New Zealand. If you are mainly after Lot registers, ITPs and conformance reports, CivilPro is built for that. It says its payment and cost tools are the strongest fit for contractors running claims without an ERP or finance system, and for TMR-style measured works.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want site hours, dockets, plant and materials to turn into payroll, invoices and job costs without retyping, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -175,6 +218,11 @@ const civilpro: ComparisonData = {
       "Purchase orders against a project cost, a machine or the business, pushed into Xero.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from CivilPro to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. If you still need Lot registers, ITPs and conformance reports, keep CivilPro for that QA work. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from CivilPro.",
   },
   faq: [
     {

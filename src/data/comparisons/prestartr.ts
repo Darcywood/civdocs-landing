@@ -11,6 +11,49 @@ const prestartr: ComparisonData = {
   h1: "CivDocs vs Prestartr: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nPrestartr is software for civil and mining contractors. Its site covers collecting timesheets and dockets on the mobile app, a digital site diary with cost coding, fleet servicing and QR code prestarts, work orders from defects, SWMS and JHAs, wet and dry hire agreements and invoices, and certifications with expiry alerts. It integrates with ERP, accounting and telematics systems, and pricing is per user by user level, quoted on request.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors and plant hire businesses that want every attachment, float, load and material charged and invoiced without retyping. Prestartr suits civil and mining contractors that want field capture, fleet, work orders and wet and dry hire in one system.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where Prestartr is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and Prestartr in December 2026 by reviewing Prestartr's public website and pricing page, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of Prestartr for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies that want every attachment, float, load and material charged and invoiced without retyping.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Per-client machine and labour rates, so the right rate is charged on every job.",
+        "Real profit per machine, owned or hired in, from Earnings and upkeep.",
+        "Quarry dockets and one-click monthly invoicing per client.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Civil and mining contractors managing people, plant, fleet, compliance, costs and payroll on complex operations and large-scale projects.",
+      pricing: "Prestartr's pricing page lists per user, per month pricing across Lite, Pro and Pro+ user levels, but does not show the amounts. It says pricing is tailored to your needs and asks you to get a quote.",
+      strengths: [
+        "Timesheets and dockets collected on the mobile app, including when offline.",
+        "Digital site diary with cost coding, fleet servicing and QR code prestarts.",
+        "Work orders from defects, SWMS and JHAs, wet and dry hire agreements and invoices, and certifications with expiry alerts.",
+      ],
+      limits: [
+        "No free trial is mentioned on the pages checked. You get a quote.",
+        "Master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
+        "Prestartr says timesheets and dockets can be collected on its mobile app even when offline. The CivDocs logbook needs reception.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Prestartr facts come from Prestartr's own public pages, checked 24 December 2026. \"Not listed on their site\" means Prestartr's site didn't mention it, not that Prestartr can't do it.",
   tableRows: [
@@ -162,9 +205,9 @@ const prestartr: ComparisonData = {
       "Prestartr's pricing page lists per user, per month pricing across Lite, Pro and Pro+ user levels, but doesn't show the amounts. It says pricing is tailored to your needs and asks you to get a quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When Prestartr is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it's the better fit.\n\nPrestartr says it is built for civil and mining contractors that need flexible software to manage complex operations and large-scale projects, covering people, plant, fleet, compliance, costs and payroll.",
+      "Prestartr says it is built for civil and mining contractors that need flexible software to manage complex operations and large-scale projects, covering people, plant, fleet, compliance, costs and payroll. If offline timesheet and docket capture is a must for your crews, Prestartr says its mobile app can collect those even when offline.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -180,6 +223,11 @@ const prestartr: ComparisonData = {
       "Quarry dockets and one-click monthly invoicing per client.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from Prestartr to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job and keep Prestartr running until that job's timesheets, dockets and invoices are coming through CivDocs. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks. CivDocs does not claim an automatic import from Prestartr.",
   },
   faq: [
     {

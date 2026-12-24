@@ -11,6 +11,48 @@ const safetyculture: ComparisonData = {
   h1: "CivDocs vs SafetyCulture: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nSafetyCulture, now called Mitti (by SafetyCulture), is a workplace operations app for frontline teams. Its site covers inspections, issue reporting, task management, training, asset maintenance, contractor management, document management, sign on and analytics, across industries from hospitality and construction to manufacturing and retail. It has a free plan for small teams and paid per-seat plans.",
+  quickAnswer:
+    "CivDocs suits Australian civil contractors, plant hire companies and quarries that want prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs in one system. SafetyCulture, now called Mitti, suits frontline teams across many industries that mainly need inspections, training and compliance.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where SafetyCulture is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and SafetyCulture in December 2026 by reviewing SafetyCulture's public home and pricing pages, which now show the name Mitti (by SafetyCulture), and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of SafetyCulture for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian civil contractors and plant hire companies that want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Prestarts, SWMS and custom forms in the same system as logbooks, timesheets, payroll and invoicing.",
+        "Faults from prestarts alert the mechanic and stay on the dashboard until they are fixed.",
+        "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
+        "Prestart machine hours checked against the last prestart, so hours do not get mistyped.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Frontline teams across hospitality, construction, manufacturing and retail, using inspections, training, assets and compliance.",
+      pricing: "The Mitti (by SafetyCulture) pricing page lists a Free plan for small teams of up to 10, a Premium plan charged per seat, custom Enterprise pricing, and location-based pricing for multi-site operations.",
+      strengths: [
+        "Inspections, issue reporting, task management, training and asset maintenance.",
+        "Contractor management, document management, sign on and analytics.",
+        "A free plan for small teams, and paid per-seat plans.",
+      ],
+      limits: [
+        "Plant hire logbooks, day dockets, attachments, floats, combos, scheduling, timesheets, payroll, invoicing and civil projects are not listed on their site.",
+        "It is a general inspections and compliance app used across many industries, not built specifically for civil contractors and plant hire.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. SafetyCulture facts come from SafetyCulture's own public pages, checked 24 December 2026. \"Not listed on their site\" means SafetyCulture's site didn't mention it, not that SafetyCulture can't do it.",
   tableRows: [
@@ -152,9 +194,9 @@ const safetyculture: ComparisonData = {
       "The Mitti (by SafetyCulture) pricing page lists a Free plan for small teams of up to 10, a Premium plan charged per seat, custom Enterprise pricing, and location-based pricing for multi-site operations.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When SafetyCulture is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it's the better fit.\n\nSafetyCulture, now Mitti, describes itself as the operations system for every site, shift and standard, used by frontline teams across hospitality, construction, manufacturing and retail for inspections, training, assets and compliance.",
+      "SafetyCulture, now Mitti, describes itself as the operations system for every site, shift and standard, used by frontline teams across hospitality, construction, manufacturing and retail for inspections, training, assets and compliance. If you mainly need a general inspections and training app across mixed sites, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -170,6 +212,11 @@ const safetyculture: ComparisonData = {
       "Prestart machine hours checked against the last prestart, so hours don't get mistyped.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from SafetyCulture to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your machines and crew, set custom prestarts, then start with one live job and keep SafetyCulture running until prestarts and site forms are coming through CivDocs. You can also book a call and we will go through it with you. CivDocs does not claim an automatic import from SafetyCulture.",
   },
   faq: [
     {

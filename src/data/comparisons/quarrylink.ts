@@ -11,6 +11,49 @@ const quarrylink: ComparisonData = {
   h1: "CivDocs vs QuarryLink: The Deeper Fit for Australian Quarries, Plant Hire and Civil Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nQuarryLink is Australian quarry management software. Its site covers quotes with customer-specific pricing, jobs, a dispatch board for your own fleet and subcontracted hauliers, weighbridge readings, digital dockets and proof of delivery, a driver app with pre-start checks, and invoicing from completed dockets. It connects to Xero, MYOB Business and MYOB Greentree, is priced per docket, and offers a free QuarryLink Week trial after a discovery call and demo.",
+  quickAnswer:
+    "CivDocs suits Australian businesses that run a quarry alongside trucks, plant hire or civil work and want it all in one system. QuarryLink suits quarries that mainly need quotes, dispatch, weighbridge dockets and invoicing.",
+  proof:
+    "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
+  disclosure:
+    "We make CivDocs. We have noted where QuarryLink is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
+  checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
+  lastChecked: "December 2026",
+  howWeCompared: {
+    heading: 'How we compared them',
+    body:
+      "We compared CivDocs and QuarryLink in December 2026 by reviewing QuarryLink's public website, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of QuarryLink for this page, and we have not published hands-on benchmarks.",
+  },
+  optionProfiles: {
+    heading: 'Each option',
+    civdocs: {
+      bestFor: "Australian quarry, truck, plant hire and civil businesses that want quarry dockets alongside plant hire, payroll and invoicing.",
+      pricing: "Priced for each business, based on its size, crew, fleet and the modules it needs.",
+      strengths: [
+        "Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS.",
+        "One-click monthly invoicing per client, with their own material prices and fuel levy.",
+        "Truck Tracking that counts every load by number plate.",
+        "Plant hire logbooks, day dockets, floats, timesheets and payroll in the same system.",
+      ],
+      limits: [
+        "The CivDocs logbook needs reception, so it does not work offline.",
+      ],
+    },
+    competitor: {
+      bestFor: "Quarries, from weighbridge-first operations to scheduled deliveries and multi-site material transfers.",
+      pricing: "QuarryLink publishes docket-based pricing, with plans from $1.54 per docket ex GST based on 3,000 dockets per month paid annually upfront, unlimited users and quarry locations, and enterprise pricing for higher volumes.",
+      strengths: [
+        "Quotes with customer-specific pricing, jobs, and a dispatch board for your own fleet and subcontracted hauliers.",
+        "Weighbridge readings, digital dockets and proof of delivery.",
+        "A driver app with pre-start checks, and invoicing from completed dockets.",
+      ],
+      limits: [
+        "The free QuarryLink Week trial is set up after a discovery call and demo. CivDocs has a 14 day free trial you can start yourself.",
+        "Plant hire logbooks, attachments, floats, combos, timesheets, payroll and civil projects are not listed on their site.",
+        "CivDocs quarry dockets record exact tonnes. The CivDocs docs do not mention a weighbridge hardware connection. QuarryLink Edge connects compatible weighbridge hardware.",
+      ],
+    },
+  },
   tableNote:
     "CivDocs facts come from the CivDocs Briefing and feature docs in Notion. QuarryLink facts come from QuarryLink's own public pages, checked 24 December 2026. \"Not listed on their site\" means QuarryLink's site didn't mention it, not that QuarryLink can't do it.",
   tableRows: [
@@ -152,9 +195,9 @@ const quarrylink: ComparisonData = {
       "QuarryLink publishes docket-based pricing, with plans from $1.54 per docket ex GST based on 3,000 dockets per month paid annually upfront, unlimited users and quarry locations, and enterprise pricing for higher volumes.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
   whenCompetitorWins: {
-    heading: 'Who each one is built for',
+    heading: "When QuarryLink is the better pick",
     body:
-      "CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your business runs a quarry alongside trucks, plant hire or civil work, it's the better fit.\n\nQuarryLink describes itself as purpose-built for quarries, tailored to each quarry's workflows, business rules and integrations, and says it is built by a team in North Sydney.",
+      "QuarryLink describes itself as purpose-built for quarries, tailored to each quarry's workflows, business rules and integrations, and says it is built by a team in North Sydney. If you need a direct weighbridge hardware connection, check that, because QuarryLink Edge connects compatible weighbridge hardware.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your business runs a quarry alongside trucks, plant hire or civil work, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -170,6 +213,11 @@ const quarrylink: ComparisonData = {
       "Payroll, timesheets and prestarts for the operators and drivers in the same system.",
       "A 14 day free trial with no credit card, set up in a day.",
     ],
+  },
+  howToSwitch: {
+    heading: "How to switch from QuarryLink to CivDocs",
+    body:
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your quarry clients, trucks and material prices, then start with one live quarry docket run and keep QuarryLink running until monthly invoicing is coming through CivDocs. If you need a direct weighbridge hardware connection, check that before you switch, because the CivDocs docs do not mention one. You can also book a call and we will go through it with you. CivDocs does not claim an automatic import from QuarryLink.",
   },
   faq: [
     {
