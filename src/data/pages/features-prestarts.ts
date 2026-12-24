@@ -34,6 +34,13 @@ export const featuresPrestarts: ContentPageData = {
       id: "the-3-step-prestart",
       h2: "The 3-step prestart",
       body: "Operators work through a 3-step checklist. It has to be done in one go: there's no saving halfway and coming back.\n\n**Step 1: Details.** The operator name and company name are auto-filled. The operator selects the machine (the whole fleet is listed) and the job they're working on, and enters the machine hours. Hours are checked against the last prestart for that machine. If they go backwards or jump way up, a pop-up asks if they're sure they want to overwrite it. Then they tap Next.\n\n**Step 2: Checklist.** There are about 19 standard checklist items. Each item is marked OK, N/A or Fault, and a photo or note can be added to any item.\n\n**Step 3: Sign off.** The name is auto-filled. The signature is auto-filled after they've signed the first time.",
+      screenshot: {
+        src: "/images/pages/features-prestarts-detail.webp",
+        alt: "Completed CivDocs prestart checklist showing inspection items marked OK, with Download and Share buttons",
+        caption: "A completed prestart checklist with each item marked OK.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "faults-and-getting-them-fixed",

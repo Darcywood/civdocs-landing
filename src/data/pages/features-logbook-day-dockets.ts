@@ -30,6 +30,13 @@ export const featuresLogbookDayDockets: ContentPageData = {
       id: "where-day-dockets-come-from",
       h2: "Where day dockets come from",
       body: "There's no separate Day Dockets button in CivDocs. Dockets are created from the plant hire [logbook](/features/logbook), or as master day dockets for sites with lots of machines. The docket shows everything put on that plant hire logbook day.\n\nIn the logbook, the operator does their prestart, logs hours and work completed, adds attachments, labour and travel, the client's own docket, and materials and charges, then gets the supervisor to sign off on the phone or by SMS or email. After sign-off they tap Create day docket. They get a preview first, and once they're happy it creates a PDF with the company's logo and:\n\n- the machine used and the hours it was used for\n- labour and travel\n- attachments\n- materials and charges\n- the client's own docket, if the operator added it, for cross-referencing\n\nThe idea is simple: branded dockets in the right inbox before the boys are home.",
+      screenshot: {
+        src: "/images/pages/features-logbook-day-dockets-detail.webp",
+        alt: "Signed master day docket MD-0002 showing machine and labour lines, a UTS attachment, a texted link supervisor signature, and a View PDF button",
+        caption: "A signed day docket breakdown, with supervisor sign-off by texted link and a View PDF button.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "who-gets-the-docket",

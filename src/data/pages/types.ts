@@ -3,11 +3,20 @@ export interface BreadcrumbItem {
   href?: string;
 }
 
+export interface PageScreenshot {
+  src: string;
+  alt: string;
+  caption?: string;
+  width: number;
+  height: number;
+}
+
 export interface ContentSection {
   id: string;
   h2: string;
   /** Markdown body: paragraphs, bullet lists, numbered steps, tables and quotes. */
   body: string;
+  screenshot?: PageScreenshot;
 }
 
 export interface ContentFaq {
@@ -31,13 +40,7 @@ export interface ContentProof {
   attribution?: string;
 }
 
-export interface ContentScreenshot {
-  src: string;
-  alt: string;
-  caption?: string;
-  width: number;
-  height: number;
-}
+export type ContentScreenshot = PageScreenshot;
 
 export interface ContentPageData {
   slug: string;

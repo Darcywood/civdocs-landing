@@ -34,6 +34,13 @@ export const featuresLogbook: ContentPageData = {
       id: "how-the-logbook-works-step-by-step",
       h2: "How the logbook works, step by step",
       body: "Each day in the logbook follows the same order, from the prestart through to the day docket.\n\n**1. Prestart.** There are two buttons: Add prestart and Log labour hours. If the operator is in a machine and you're charging wet hire rates, they tap Add prestart and do their prestart on the machine. People who aren't on a machine can tap Log labour hours instead.\n\n**2. Log hours.** After the prestart the operator taps Log hours, picks the times for the day and puts their breaks in. Custom rates can be set up, such as overtime, triple time, night shifts and inclement weather, so the day is charged correctly. What they write under Work completed is what appears on the day docket.\n\n**3. Attachments.** If they used an attachment, they add it next. Attachments are chargeable items like GPS, a UTS (robotic total station) or hammers, and each one can be charged at a flat rate for the day or an hourly rate. For example, an operator can log 4 hours on the hammer and it rolls onto the day docket at the attachment's rate. Float shifts are also added from the attachments section.\n\n**4. Labour and travel hours.** Operators can add labour hours and travel hours. Travel can be charged at either a labour rate or a machine rate.\n\n**5. Client's docket.** They can add the client's own docket. It shows on your day docket as well, which is handy for cross-referencing when a client queries the hours.\n\n**6. Materials and charges.** Custom materials and charges, as descriptive as you want. The operator puts them down and you charge them on to the client. Examples: a load of topsoil at $200, or for a kerb crew, 30 metres of kerb at $100 a metre ($3,000). Materials and charges are turned on per job, and the operator can attach documents to them.\n\n**7. Supervisor sign-off.** Once the prestart, hours, attachments and materials and charges are in, a purple Supervisor sign-off button pops up. The operator can hand the phone to the supervisor to sign off on everything, or send it to the supervisor by SMS or email if he's off site.\n\n**8. Create the day docket.** After sign-off the operator taps Create day docket and gets a preview first. Once they're happy, it creates a PDF with the company's logo and all the information: the machine used and the hours it was used for, labour and travel, attachments, and materials and charges. The day docket is emailed automatically to whoever is listed as a day docket recipient in the job setup. See [branded day dockets](/features/logbook/day-dockets) for how recipients, branding and voided dockets work.",
+      screenshot: {
+        src: "/images/pages/features-logbook-detail.webp",
+        alt: "CivDocs daily logbook with one day expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed docket link, and attachment and chargeable controls",
+        caption: "An expanded logbook day with hours, prestart, signed docket, attachments and chargeables.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "more-than-one-job-in-a-day",
@@ -54,6 +61,13 @@ export const featuresLogbook: ContentPageData = {
       id: "big-sites-master-day-dockets",
       h2: "Big sites: master day dockets",
       body: "For hourly hire jobs billing out something like 10 different machines on one site, master day dockets are an extension of the normal day docket. Master dockets are turned on per job by an admin. Each operator just does their prestart and logs their hours, with no supervisor signature each. At the end of the day the admin creates one master day docket with every machine that's been prestarted and every hour logged sitting there ready to add. The admin can adjust anything and add attachments, materials and charges, float fees and more. Once signed off, it's emailed to the job's day docket recipients, and a whole month of master dockets can be selected and invoiced in one go.",
+      screenshot: {
+        src: "/images/pages/features-logbook-day-dockets-detail.webp",
+        alt: "Signed master day docket MD-0002 showing machine and labour lines, a UTS attachment, a texted link supervisor signature, and a View PDF button",
+        caption: "A signed master day docket with machine, labour and attachment lines, ready to view as a PDF.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "logbook-overview-for-admins",

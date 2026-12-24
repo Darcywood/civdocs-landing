@@ -24,17 +24,19 @@ const components: Components = {
     );
   },
   blockquote: ({ children }) => (
-    <blockquote className="border-l-4 border-[#FF8C32]/40 pl-4 text-gray-700 my-4">{children}</blockquote>
+    <blockquote className="rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 px-5 py-4 text-gray-700 my-5 shadow-sm">
+      {children}
+    </blockquote>
   ),
   table: ({ children }) => (
-    <div className="overflow-x-auto mb-4">
-      <table className="min-w-full text-left text-sm sm:text-base text-gray-700 border border-gray-200 rounded-xl overflow-hidden">
+    <div className="overflow-x-auto mb-5 rounded-2xl border border-orange-100 bg-white shadow-sm">
+      <table className="min-w-full text-left text-sm sm:text-base text-gray-700">
         {children}
       </table>
     </div>
   ),
-  thead: ({ children }) => <thead className="bg-orange-50/60 text-[#1E1E1E]">{children}</thead>,
-  th: ({ children }) => <th className="px-4 py-3 font-semibold border-b border-gray-200">{children}</th>,
+  thead: ({ children }) => <thead className="bg-orange-50/70 text-[#1E1E1E]">{children}</thead>,
+  th: ({ children }) => <th className="px-4 py-3 font-semibold border-b border-orange-100">{children}</th>,
   td: ({ children }) => <td className="px-4 py-3 border-b border-gray-100 align-top">{children}</td>,
 };
 

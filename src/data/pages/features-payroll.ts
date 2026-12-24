@@ -39,6 +39,13 @@ export const featuresPayroll: ContentPageData = {
       id: "connecting-payroll",
       h2: "Connecting payroll",
       body: "Payroll connects to Xero, QuickBooks and MYOB.\n\n- **Xero:** press Connect to Xero, then set up payroll.\n- **QuickBooks:** uses an API key from the QuickBooks payroll side (Employment Hero) to sync CivDocs payroll with QuickBooks payroll.\n- **MYOB:** payroll sync is live, the same as Xero and QuickBooks.\n\nSee [CivDocs integrations](/integrations) for everything that connects, and [CivDocs and Xero](/integrations/xero) for the Xero setup.",
+      screenshot: {
+        src: "/images/pages/integrations.webp",
+        alt: "CivDocs Integrations screen with Xero connected and Auto-sync time entries turned on",
+        caption: "Integrations with auto-sync time entries turned on for payroll hours.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "setup-employees-pay-rates-and-overtime",

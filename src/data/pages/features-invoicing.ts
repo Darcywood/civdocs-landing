@@ -39,6 +39,13 @@ export const featuresInvoicing: ContentPageData = {
       id: "building-the-invoice",
       h2: "Building the invoice",
       body: "The invoice builder is a standard invoice builder.\n\n- With Xero, MYOB or QuickBooks connected, pick the contact from your accounting software's contact list.\n- Add line item pulls up everything on the job that can be invoiced: logbook days, materials and charges, float fees, the lot.\n- Filter by month, week or day. A date picker lets you choose a range, for example the 1st to the 30th for end-of-month invoicing, then click Select all.\n- Each line shows the docket number in the description, so every line can be matched back to its [day docket](/features/logbook/day-dockets).\n- Tax is shown at the bottom. Leave that to your accounting software.\n\n**Options**\n\n- **Combine line items:** pushes the lines through as a bulk amount of hours instead of line by line.\n- **PO:** the client's PO number is stored on the CivDocs job. With this on, it goes into the PO field on the Xero invoice.",
+      screenshot: {
+        src: "/images/pages/features-invoicing-builder.webp",
+        alt: "CivDocs invoice builder showing master docket lines, rates and a weekly total",
+        caption: "The invoice builder pulling master docket lines and rates into a weekly total.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "end-of-month-invoicing-for-a-job-step-by-step",
@@ -54,6 +61,13 @@ export const featuresInvoicing: ContentPageData = {
       id: "syncing-to-your-accounting-software",
       h2: "Syncing to your accounting software",
       body: "Click Create invoice and it syncs to Xero, MYOB or QuickBooks as a draft, so you can make changes there before it goes to the client. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each. MYOB doesn't support attaching the dockets.\n\nYou can also set your own invoice numbering for Xero, QuickBooks and MYOB, with your own prefix and starting number, under Settings > Organisations > Invoice numbering. See [CivDocs integrations](/integrations) and [CivDocs and Xero](/integrations/xero) for more on what syncs.",
+      screenshot: {
+        src: "/images/pages/features-invoicing-builder.webp",
+        alt: "CivDocs invoice builder showing master docket lines, rates and a weekly total before the invoice is synced",
+        caption: "Invoice lines built from signed dockets, ready to sync as a draft.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "master-day-dockets-and-invoicing",

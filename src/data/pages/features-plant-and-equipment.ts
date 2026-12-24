@@ -38,6 +38,13 @@ export const featuresPlantAndEquipment: ContentPageData = {
       id: "each-machine-s-page",
       h2: "Each machine's page",
       body: "Each machine's page shows its prestart history, faults, service reminders and hours, plus service history and maintenance history, all in one place. When an engineer or client needs the machine's documents, they can be sent to anyone with a public link from the Machines tab in Forms. See [prestarts](/features/prestarts) for how faults and prestart history are captured.",
+      screenshot: {
+        src: "/images/pages/features-plant-and-equipment-detail.webp",
+        alt: "CivDocs machine profile showing the machine photo, current hours, a service overdue alert, cross hire details, fuel levy method and rates",
+        caption: "A machine profile with hours, service tracking, cross hire details, fuel levy and rates.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "earnings-and-upkeep-real-profit-per-machine",

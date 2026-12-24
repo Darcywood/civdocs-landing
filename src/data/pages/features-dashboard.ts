@@ -49,6 +49,13 @@ export const featuresDashboard: ContentPageData = {
       id: "jobs-budget-tracking",
       h2: "Jobs: budget tracking",
       body: "Every project is shown as on target, running hot (spend ahead of progress) or over budget. Each one has two bars, budget spent against work complete, so you can rein in spending before it gets out of hand. The dashboard also shows totals across all jobs for over budget, running hot and not yet claimed.\n\nFor more on tracking costs on civil projects, see [civil contractors](/civil-contractors) and [civil contractor job cost tracking](/blog/civil-contractor-job-cost-tracking).",
+      screenshot: {
+        src: "/images/pages/features-dashboard-lower.webp",
+        alt: "CivDocs dashboard budget overspend panel with per job bars, plus fleet and crew utilisation, services due and open faults",
+        caption: "Budget overspend by job, with fleet and crew utilisation, services due and open faults.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "fleet-and-crew",

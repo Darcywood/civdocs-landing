@@ -29,11 +29,25 @@ export const integrationsXero: ContentPageData = {
       id: "invoices-into-xero",
       h2: "Invoices into Xero",
       body: "Invoices are built in CivDocs from what the crew logged: logbook days, materials and charges, float fees, the lot. With Xero connected, pick the contact from your Xero contact list, click Add line item, filter by month, week or day, pick the date range and click Select all. Each line shows the docket number in the description.\n\nClick Create invoice and it syncs to Xero as a draft, so you can make changes there. The day dockets are attached to the invoice, combined into PDFs of about 10 dockets each, which helps when a client questions the hours.\n\n- **Combine line items:** pushes the lines through as a bulk amount of hours instead of line by line.\n- **PO:** the client's PO number is stored on the CivDocs job. With this on, it goes into the PO field on the Xero invoice.\n- **No double billing:** once a logbook day or charge is invoiced, it's marked as invoiced, and CivDocs flags it if something would be billed twice.\n- **Invoice numbering:** change the invoice numbering used for Xero to your own prefix and starting number under Settings > Organisations > Invoice numbering.\n\nCivil contractors can invoice hourly and day-rate work straight from a project the same way. See [construction invoicing from dockets](/features/invoicing).",
+      screenshot: {
+        src: "/images/pages/features-invoicing-builder.webp",
+        alt: "CivDocs invoice builder showing master docket lines, rates and a weekly total before the invoice syncs to Xero",
+        caption: "Invoice lines built from signed dockets, ready to land in Xero as a draft.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "payroll-hours-into-xero",
       h2: "Payroll hours into Xero",
       body: "To connect, press Connect to Xero, then set up payroll.\n\n- **Employee mapping:** once connected you see your full list of payroll employees. Map each CivDocs employee to their Xero employee.\n- **Pay rates:** pick from the dropdown what each person gets paid in Xero, including overtime, and it's saved.\n- **Overtime:** sliders for time and a half and double time, daily or weekly. For example, daily normal time to 8 hours, time and a half from 8 to 10 and double time after 10, or weekly time and a half over 38 hours and double time over 40.\n\nHours come from the plant hire logbook or civil contractor timesheets. Once the supervisor or admin signs off, they push into Xero and land as a draft timesheet for the office to check. CivDocs writes once. If the admin changes it in Xero after that, Xero's version stays.\n\nIf anything goes wrong with the automatic sync, an admin can open the employee's logbook in the logbook overview, scroll to the bottom and click the sync button, which pushes all the hours through. See [payroll sync from site hours](/features/payroll).",
+      screenshot: {
+        src: "/images/pages/features-payroll.webp",
+        alt: "CivDocs weekly timesheet showing hours by project and a Sync to Xero button",
+        caption: "A weekly timesheet with a Sync to Xero button for payroll hours.",
+        width: 1440,
+        height: 804,
+      },
     },
     {
       id: "clients-and-xero",
