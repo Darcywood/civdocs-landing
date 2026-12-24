@@ -768,6 +768,57 @@ export default function PlantHirePage() {
         </div>
       </section>
 
+      {/* Explore plant hire features */}
+      <section id="features" className="py-24 bg-[#FFFEFB] scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <FadeUp>
+            <div className="text-center mb-16">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1E1E1E] mb-6">
+                Explore plant hire features in detail
+              </h2>
+              <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                Every part of the plant hire workflow, from the operator&apos;s logbook to the invoice in your accounting software.
+              </p>
+            </div>
+          </FadeUp>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-4">
+            {[
+              { href: '/features/logbook', title: 'Logbook', description: 'Operators log prestarts, hours, attachments and charges on their phone, then get supervisor sign-off.' },
+              { href: '/features/logbook/day-dockets', title: 'Day dockets', description: "Branded PDF day dockets emailed automatically to each job's own recipient list." },
+              { href: '/features/invoicing', title: 'Invoicing', description: 'Build invoices from signed dockets, pick a date range and select all.' },
+              { href: '/features/prestarts', title: 'Prestarts', description: 'A 3-step prestart on the phone, with faults sent straight to the mechanic.' },
+              { href: '/features/plant-and-equipment', title: 'Plant and equipment', description: 'Machines, attachments, combos and float fees, with earnings and upkeep for each machine.' },
+              { href: '/features/payroll', title: 'Payroll', description: 'Signed-off hours pushed into Xero, MYOB or QuickBooks payroll as a draft timesheet.' },
+              { href: '/features/dashboard', title: 'Dashboard', description: 'Ready to invoice, machine utilisation and real profit per machine, month to date.' },
+              { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
+              { href: '/integrations/xero', title: 'Xero', description: 'Invoices with dockets attached, payroll hours, clients and purchase orders in Xero.' },
+            ].map((item, i) => (
+              <FadeUp key={item.href} delay={i * 0.05}>
+                <Link
+                  href={item.href}
+                  className="group flex flex-col gap-3 rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 p-6 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 cursor-pointer h-full"
+                >
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#FF8C32] to-[#F5B041]">
+                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-base font-semibold text-[#1E1E1E] group-hover:text-[#FF8C32] transition-colors">{item.title}</h3>
+                    <p className="mt-1 text-sm text-gray-500 leading-snug">{item.description}</p>
+                  </div>
+                  <span className="mt-auto text-xs font-medium text-[#FF8C32] flex items-center gap-1">
+                    Learn more
+                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                  </span>
+                </Link>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 8. Final CTA Section */}
       <section className="bg-[#FFFEFB] py-20 sm:py-32">
 

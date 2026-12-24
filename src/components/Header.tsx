@@ -11,6 +11,7 @@ const appLoginUrl = `${appOrigin.replace(/\/$/, '')}/login`;
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isProductDropdownOpen, setIsProductDropdownOpen] = useState(false);
+  const [isFeaturesDropdownOpen, setIsFeaturesDropdownOpen] = useState(false);
   const [isFreeToolsDropdownOpen, setIsFreeToolsDropdownOpen] = useState(false);
   const [isResourcesDropdownOpen, setIsResourcesDropdownOpen] = useState(false);
   const [isSupportDropdownOpen, setIsSupportDropdownOpen] = useState(false);
@@ -26,6 +27,7 @@ export default function Header() {
   const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
     setIsProductDropdownOpen(false);
+    setIsFeaturesDropdownOpen(false);
     setIsFreeToolsDropdownOpen(false);
     setIsResourcesDropdownOpen(false);
     setIsSupportDropdownOpen(false);
@@ -39,6 +41,10 @@ export default function Header() {
 
   const toggleProductDropdown = () => {
     setIsProductDropdownOpen(!isProductDropdownOpen);
+  };
+
+  const toggleFeaturesDropdown = () => {
+    setIsFeaturesDropdownOpen(!isFeaturesDropdownOpen);
   };
 
   const toggleFreeToolsDropdown = () => {
@@ -91,6 +97,49 @@ export default function Header() {
                         <a href="/crank-ai" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Crank.ai</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">AI-powered assistant to streamline your workflow</p>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="relative group">
+                    <button className="text-[#1E1E1E] hover:text-[#FF8C32] transition-all duration-300 font-medium text-base relative">
+                      Features
+                      <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#FF8C32] transition-all duration-300 group-hover:w-full"></span>
+                    </button>
+                    {/* Features Dropdown */}
+                    <div className="absolute top-full left-0 mt-2 w-[40rem] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                      <div className="bg-white rounded-2xl shadow-xl border border-gray-200 p-4 grid grid-cols-2 gap-2">
+                        <a href="/features/logbook" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Logbook</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Digital plant hire logbook for wet hire and hourly hire jobs</p>
+                        </a>
+                        <a href="/features/logbook/day-dockets" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Day dockets</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Branded PDF day dockets emailed to each job&apos;s recipients</p>
+                        </a>
+                        <a href="/features/invoicing" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Invoicing</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Invoices built from signed day dockets</p>
+                        </a>
+                        <a href="/features/prestarts" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Prestarts</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Digital prestart app for plant and machinery</p>
+                        </a>
+                        <a href="/features/plant-and-equipment" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Plant and equipment</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Machines, attachments, combos, float fees and servicing</p>
+                        </a>
+                        <a href="/features/payroll" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Payroll</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Site hours pushed into Xero, MYOB or QuickBooks payroll</p>
+                        </a>
+                        <a href="/features/dashboard" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Dashboard</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Ready to claim, ready to invoice, jobs and machines on one screen</p>
+                        </a>
+                        <a href="/integrations" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Integrations</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">CivDocs with Xero, MYOB and QuickBooks</p>
                         </a>
                       </div>
                     </div>
@@ -313,6 +362,103 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Crank.ai</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">AI-powered assistant to streamline your workflow</p>
+                        </a>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+
+                {/* Features Dropdown */}
+                <div>
+                  <button 
+                    onClick={toggleFeaturesDropdown}
+                    className="w-full flex items-center justify-between py-5 text-left"
+                  >
+                    <span className="text-[16px] font-medium text-gray-600">Features</span>
+                    <svg 
+                      className={`w-6 h-6 text-gray-400 transform transition-transform duration-200 ${
+                        isFeaturesDropdownOpen ? 'rotate-180' : ''
+                      }`} 
+                      fill="none" 
+                      stroke="currentColor" 
+                      viewBox="0 0 24 24"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </button>
+                  
+                  <AnimatePresence>
+                    {isFeaturesDropdownOpen && (
+                      <motion.div 
+                        initial={{ opacity: 0, height: 0 }}
+                        animate={{ opacity: 1, height: 'auto' }}
+                        exit={{ opacity: 0, height: 0 }}
+                        transition={{ duration: 0.2 }}
+                        className="pb-4 pt-2 space-y-3 overflow-hidden"
+                      >
+                        <a
+                          href="/features/logbook"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Logbook</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Digital plant hire logbook for wet hire and hourly hire jobs</p>
+                        </a>
+                        <a
+                          href="/features/logbook/day-dockets"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Day dockets</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Branded PDF day dockets emailed to each job&apos;s recipients</p>
+                        </a>
+                        <a
+                          href="/features/invoicing"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Invoicing</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Invoices built from signed day dockets</p>
+                        </a>
+                        <a
+                          href="/features/prestarts"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Prestarts</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Digital prestart app for plant and machinery</p>
+                        </a>
+                        <a
+                          href="/features/plant-and-equipment"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Plant and equipment</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Machines, attachments, combos, float fees and servicing</p>
+                        </a>
+                        <a
+                          href="/features/payroll"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Payroll</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Site hours pushed into Xero, MYOB or QuickBooks payroll</p>
+                        </a>
+                        <a
+                          href="/features/dashboard"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Dashboard</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Ready to claim, ready to invoice, jobs and machines on one screen</p>
+                        </a>
+                        <a
+                          href="/integrations"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Integrations</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">CivDocs with Xero, MYOB and QuickBooks</p>
                         </a>
                       </motion.div>
                     )}
