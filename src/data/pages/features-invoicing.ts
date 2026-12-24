@@ -33,7 +33,7 @@ export const featuresInvoicing: ContentPageData = {
     {
       id: "where-invoicing-lives",
       h2: "Where invoicing lives",
-      body: "On the plant hire side, go to Jobs in the side menu. Click Create invoice from the jobs list, or open a job and click Create invoice. The [owner dashboard](/features/dashboard) also shows everything that's ready to invoice, and you can invoice from there.\n\nThe jobs overview shows each job's revenue, hours worked and what's ready to be invoiced, with Open job and Create invoice buttons on each job.",
+      body: "On the plant hire side, go to [Jobs](/features/jobs) in the side menu. Click Create invoice from the jobs list, or open a job and click Create invoice. The [owner dashboard](/features/dashboard) also shows everything that's ready to invoice, and you can invoice from there.\n\nThe jobs overview shows each job's revenue, hours worked and what's ready to be invoiced, with Open job and Create invoice buttons on each job. Invoices start from the job, see [plant hire jobs](/features/jobs).",
     },
     {
       id: "building-the-invoice",
@@ -50,7 +50,7 @@ export const featuresInvoicing: ContentPageData = {
     {
       id: "end-of-month-invoicing-for-a-job-step-by-step",
       h2: "End-of-month invoicing for a job, step by step",
-      body: "1. Go to Jobs and click Create invoice on the job (or open the job and click Create invoice).\n2. Pick the client contact from your accounting software.\n3. Click Add line item.\n4. Filter by month and pick the date range, for example the 1st to the 30th.\n5. Click Select all.\n6. Turn on Combine line items or PO if you need them.\n7. Click Create invoice. It lands in Xero, MYOB or QuickBooks as a draft, with dockets attached for Xero and QuickBooks.\n8. Check it and send it from your accounting software.\n\nThe Jobs doc puts it simply: the old way took hours and hours, compared with about 30 seconds in CivDocs.",
+      body: "1. Go to Jobs and click Create invoice on the job (or open the job and click Create invoice).\n2. Pick the client contact from your accounting software.\n3. Click Add line item.\n4. Filter by month and pick the date range, for example the 1st to the 30th.\n5. Click Select all.\n6. Turn on Combine line items or PO if you need them.\n7. Click Create invoice. It lands in Xero, MYOB or QuickBooks as a draft, with dockets attached for Xero and QuickBooks.\n8. Check it and send it from your accounting software.\n\nThe Jobs doc puts it simply: the old way took hours and hours, compared with about 30 seconds in CivDocs.\n\nFor the monthly routine for plant hire, see [end-of-month invoicing for plant hire](/plant-hire/end-of-month-invoicing).",
     },
     {
       id: "no-double-billing",
@@ -60,7 +60,7 @@ export const featuresInvoicing: ContentPageData = {
     {
       id: "syncing-to-your-accounting-software",
       h2: "Syncing to your accounting software",
-      body: "Click Create invoice and it syncs to Xero, MYOB or QuickBooks as a draft, so you can make changes there before it goes to the client. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each. MYOB doesn't support attaching the dockets.\n\nYou can also set your own invoice numbering for Xero, QuickBooks and MYOB, with your own prefix and starting number, under Settings > Organisations > Invoice numbering. See [CivDocs integrations](/integrations) and [CivDocs and Xero](/integrations/xero) for more on what syncs.",
+      body: "Click Create invoice and it syncs to Xero, MYOB or QuickBooks as a draft, so you can make changes there before it goes to the client. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each. MYOB doesn't support attaching the dockets. More on [day dockets attached to the invoice](/features/invoicing/dockets-attached).\n\nYou can also set your own invoice numbering for Xero, QuickBooks and MYOB, with your own prefix and starting number, under Settings > Organisations > Invoice numbering. See [CivDocs integrations](/integrations) and [CivDocs and Xero](/integrations/xero) for more on what syncs.",
       screenshot: {
         src: "/images/pages/features-invoicing-builder.webp",
         alt: "CivDocs invoice builder showing master docket lines, rates and a weekly total before the invoice is synced",
