@@ -69,13 +69,24 @@ function SubHeading({ children }: { children: React.ReactNode }) {
   );
 }
 
-function TrialCta({ label = 'Start Free Trial' }: { label?: string }) {
+function TrialCta({ label = 'Start your 14 day free trial' }: { label?: string }) {
   return (
     <Link
       href="/signup"
       className="inline-flex items-center justify-center px-6 py-3 bg-[#FF8C32] text-white font-semibold rounded-xl hover:bg-[#e67d2a] transition-colors text-sm sm:text-base"
     >
       {label}
+    </Link>
+  );
+}
+
+function BookCallCta() {
+  return (
+    <Link
+      href="/book"
+      className="inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-[#1E1E1E] font-semibold rounded-xl hover:border-[#FF8C32] hover:text-[#FF8C32] transition-colors text-sm sm:text-base"
+    >
+      Book a call
     </Link>
   );
 }
@@ -88,14 +99,34 @@ function BodyText({ children }: { children: string }) {
   );
 }
 
+function Paragraphs({ text, className }: { text: string; className?: string }) {
+  const paragraphs = text.split(/\n\n+/).filter(Boolean);
+  return (
+    <div className={className}>
+      {paragraphs.map((paragraph, i) => (
+        <p
+          key={i}
+          className={`text-gray-700 leading-relaxed text-sm sm:text-base ${i < paragraphs.length - 1 ? 'mb-4' : ''}`}
+        >
+          {paragraph}
+        </p>
+      ))}
+    </div>
+  );
+}
+
 export default function ComparisonPage({ data }: ComparisonPageProps) {
   const otherComparisons = comparisons.filter((c) => c.slug !== data.slug);
+  const deepDiveSections = [
+    ...data.differentiationThesis.sections,
+    ...data.featureDeepDive.sections,
+  ];
 
   return (
     <div className="min-h-screen bg-[#FFFEFB]">
       <Header />
       <main className="pt-20">
-        {/* ── Hero / H1 + Summary ── */}
+        {/* Hero / H1 + Summary */}
         <section className="bg-white border-b border-gray-100 py-12 sm:py-16 lg:py-20">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <nav className="flex items-center gap-2 text-xs text-gray-400 mb-6" aria-label="Breadcrumb">
@@ -110,15 +141,19 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               {data.h1}
             </h1>
 
-            <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl">
-              {data.summary}
-            </p>
+            <Paragraphs
+              text={data.summary}
+              className="mb-8 max-w-3xl [&_p]:text-base sm:[&_p]:text-lg"
+            />
 
-            <TrialCta />
+            <div className="flex flex-col sm:flex-row gap-3">
+              <TrialCta />
+              <BookCallCta />
+            </div>
           </div>
         </section>
 
-        {/* ── Comparison Table ── */}
+        {/* Comparison Table */}
         <section className="py-12 sm:py-16" aria-labelledby="comparison-table-heading">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -126,21 +161,23 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
                 CivDocs vs {data.competitor}: feature comparison
               </span>
             </SectionHeading>
-            <p className="text-gray-600 text-sm sm:text-base mb-8">
-              A side-by-side view of the features that matter most to civil contractors and plant hire businesses.
-            </p>
+            {data.tableNote ? (
+              <p className="text-gray-600 text-sm sm:text-base mb-8">{data.tableNote}</p>
+            ) : null}
             <ComparisonTable rows={data.tableRows} competitorName={data.competitor} />
           </div>
         </section>
 
-        {/* ── Differentiation Thesis ── */}
+        {/* Differentiation Thesis */}
         <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="diff-thesis-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <SectionHeading>
               <span id="diff-thesis-heading">{data.differentiationThesis.heading}</span>
             </SectionHeading>
-            <BodyText>{data.differentiationThesis.intro}</BodyText>
-            {data.differentiationThesis.sections.map((s, i) => (
+            {data.differentiationThesis.intro ? (
+              <BodyText>{data.differentiationThesis.intro}</BodyText>
+            ) : null}
+            {deepDiveSections.map((s, i) => (
               <div key={i}>
                 <SubHeading>{s.h3}</SubHeading>
                 <BodyText>{s.body}</BodyText>
@@ -149,82 +186,78 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* ── Feature Deep Dive ── */}
-        <section className="py-12 sm:py-16" aria-labelledby="feature-deepdive-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="feature-deepdive-heading">{data.featureDeepDive.heading}</span>
-            </SectionHeading>
-            {data.featureDeepDive.sections.map((s, i) => (
-              <div key={i}>
-                <SubHeading>{s.h3}</SubHeading>
-                <BodyText>{s.body}</BodyText>
+        {/* Pricing */}
+        {data.pricing ? (
+          <section className="py-12 sm:py-16" aria-labelledby="pricing-heading">
+            <div className="max-w-4xl mx-auto px-6 lg:px-8">
+              <SectionHeading>
+                <span id="pricing-heading">{data.pricing.heading}</span>
+              </SectionHeading>
+              <Paragraphs text={data.pricing.body} />
+
+              <div className="mt-8">
+                <TrialCta label="Start Free Trial, No Credit Card" />
               </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ── Pricing ── */}
-        <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="pricing-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="pricing-heading">{data.pricing.heading}</span>
-            </SectionHeading>
-            <BodyText>{data.pricing.body}</BodyText>
-
-            <div className="mt-8">
-              <TrialCta label="Start Free Trial — No Credit Card" />
             </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
 
-        {/* ── When Competitor Wins ── */}
-        <section className="py-12 sm:py-16" aria-labelledby="when-competitor-heading">
+        {/* Who each one is built for */}
+        <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="when-competitor-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <SectionHeading>
               <span id="when-competitor-heading">{data.whenCompetitorWins.heading}</span>
             </SectionHeading>
-            <p className="text-gray-600 text-sm mb-6">
-              We believe in honest self-qualification. If the scenarios below describe your business,
-              {' '}{data.competitor} may be the better fit — and we would rather you find the right tool
-              than choose the wrong one.
-            </p>
-            <ul className="space-y-3">
-              {data.whenCompetitorWins.bullets.map((bullet, i) => (
-                <li key={i} className="flex items-start gap-3 text-gray-700 text-sm sm:text-base">
-                  <span className="text-gray-400 mt-0.5 flex-shrink-0">•</span>
-                  <span className="leading-relaxed">{bullet}</span>
-                </li>
-              ))}
-            </ul>
+            {data.whenCompetitorWins.body ? (
+              <Paragraphs text={data.whenCompetitorWins.body} className="mb-6" />
+            ) : null}
+            {data.whenCompetitorWins.bullets.length > 0 ? (
+              <ul className="space-y-3 mb-6">
+                {data.whenCompetitorWins.bullets.map((bullet, i) => (
+                  <li key={i} className="flex items-start gap-3 text-gray-700 text-sm sm:text-base">
+                    <span className="text-gray-400 mt-0.5 flex-shrink-0">•</span>
+                    <span className="leading-relaxed">{bullet}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            {data.whenCompetitorWins.quote ? (
+              <blockquote className="border-l-4 border-[#FF8C32] pl-4 text-gray-700 italic text-sm sm:text-base">
+                {data.whenCompetitorWins.quote}
+              </blockquote>
+            ) : null}
           </div>
         </section>
 
-        {/* ── Why CivDocs Wins ── */}
-        <section className="bg-[#1E1E1E] py-12 sm:py-16" aria-labelledby="why-civdocs-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2
-              id="why-civdocs-heading"
-              className="text-2xl sm:text-3xl font-semibold text-white leading-tight tracking-tight mb-4"
-            >
-              {data.whyCivdocsWins.heading}
-            </h2>
-            <p className="text-gray-300 leading-relaxed text-sm sm:text-base mb-6">
-              {data.whyCivdocsWins.body}
-            </p>
-            <ul className="space-y-3 mb-8">
-              {data.whyCivdocsWins.bullets.map((bullet, i) => (
-                <li key={i} className="flex items-start gap-3 text-gray-200 text-sm sm:text-base">
-                  <span className="text-[#FF8C32] mt-0.5 flex-shrink-0 font-bold">✓</span>
-                  <span className="leading-relaxed">{bullet}</span>
-                </li>
-              ))}
-            </ul>
-            <TrialCta />
-          </div>
-        </section>
+        {/* Why CivDocs Wins */}
+        {data.whyCivdocsWins ? (
+          <section className="bg-[#1E1E1E] py-12 sm:py-16" aria-labelledby="why-civdocs-heading">
+            <div className="max-w-4xl mx-auto px-6 lg:px-8">
+              <h2
+                id="why-civdocs-heading"
+                className="text-2xl sm:text-3xl font-semibold text-white leading-tight tracking-tight mb-4"
+              >
+                {data.whyCivdocsWins.heading}
+              </h2>
+              {data.whyCivdocsWins.body ? (
+                <p className="text-gray-300 leading-relaxed text-sm sm:text-base mb-6">
+                  {data.whyCivdocsWins.body}
+                </p>
+              ) : null}
+              <ul className="space-y-3 mb-8">
+                {data.whyCivdocsWins.bullets.map((bullet, i) => (
+                  <li key={i} className="flex items-start gap-3 text-gray-200 text-sm sm:text-base">
+                    <span className="text-[#FF8C32] mt-0.5 flex-shrink-0 font-bold">✓</span>
+                    <span className="leading-relaxed">{bullet}</span>
+                  </li>
+                ))}
+              </ul>
+              <TrialCta />
+            </div>
+          </section>
+        ) : null}
 
-        {/* ── FAQ ── */}
+        {/* FAQ */}
         <section className="py-12 sm:py-16" aria-labelledby="faq-heading">
           <div className="max-w-3xl mx-auto px-6 lg:px-8">
             <SectionHeading>
@@ -240,7 +273,7 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        {/* ── Internal links to other comparisons ── */}
+        {/* Internal links to other comparisons */}
         <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <h2 className="text-xl font-semibold text-gray-900 mb-2">
@@ -260,21 +293,21 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
                   href={`/compare/${c.slug}`}
                   className="block bg-white border border-gray-200 rounded-xl px-4 py-3 hover:border-[#FF8C32] hover:shadow-sm transition-all text-sm font-medium text-gray-700 hover:text-[#FF8C32]"
                 >
-                  CivDocs vs {c.competitor} →
+                  CivDocs vs {c.competitor}
                 </Link>
               ))}
             </div>
           </div>
         </section>
 
-        {/* ── Final CTA ── */}
+        {/* Final CTA */}
         <section className="bg-white border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1E1E] mb-4">
               Ready to try CivDocs?
             </h2>
             <p className="text-gray-600 mb-8 text-sm sm:text-base">
-              Start a free trial today — no credit card, no sales call, no lock-in. Built for
+              Start a 14 day free trial today, no credit card required. Built for
               Australian civil contractors and plant hire businesses.
             </p>
             <TrialCta label="Start Free Trial" />

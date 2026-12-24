@@ -1,240 +1,255 @@
-// MAINTENANCE: Review quarterly. Last updated: 2026-06-27.
-// Source dossier: public/competitorresearch/civdocs-vs-record-time.md
-// NOTE: Record TIME's website does not prominently display pricing and is difficult to navigate.
-// Verify their pricing directly before publishing any specific figures.
-// Record TIME does not appear to have plant-hire-specific workflows.
+// Comparison copy refreshed 2026-12-24 from the CivDocs vs Record TIME brief.
 import type { ComparisonData } from './types';
 
 const recordTime: ComparisonData = {
   slug: 'civdocs-vs-record-time',
   competitor: 'Record TIME',
   competitorShort: 'Record TIME',
-  titleTag: 'CivDocs vs Record TIME (2026): Honest Comparison for Civil Contractors',
+  titleTag: 'CivDocs vs Record TIME (2026): Civil and Plant Hire Software Compared',
   metaDescription:
-    'CivDocs vs Record TIME: an honest 2026 comparison for Australian civil contractors. Record TIME is a flexible digital docketing tool; CivDocs is the full operational platform for civil and plant hire. See which fits your business.',
-  h1: 'CivDocs vs Record TIME: Digital Docketing Tool or Full Civil Operations Platform?',
+    'CivDocs vs Record TIME for Australian civil contractors and plant hire. Compare dockets, logbooks, floats, attachments, plant, payroll, invoicing, job costs and trials.',
+  h1: 'CivDocs vs Record TIME: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
-    'Record TIME is an Australian digital docketing and paperless forms system — an excellent, affordable way to replace paper dockets with digital capture across any industry. CivDocs is a civil-native all-in-one operations platform built specifically for civil contractors and plant hire businesses: EBA payroll, plant hire logbooks, machine-hour costing, Crank AI estimating, job costing, invoicing, scheduling, and deep accounting integration, alongside digital dockets, timesheets, and pre-starts. If your primary problem is paper dockets and you want a fast, flexible tool to go paperless, Record TIME is a strong choice. If you need a platform that runs your whole civil business — not just digitises your paperwork — CivDocs is purpose-built for that.',
+    'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nRecord TIME is Australian job management software built around digital forms and dockets. Its site lists digital forms and dockets, plant and asset management, custom invoicing, job scheduling and job site management, and it sells to construction and civil as well as cleaning, delivery and field teams. Pricing is modular, with each module charged per month plus extra seats.',
+  tableNote:
+    'CivDocs facts come from the CivDocs Briefing and feature docs in Notion. Record TIME facts come from Record TIME\'s own public pages, checked 24 December 2026. "Not listed on their site" means Record TIME\'s site didn\'t mention it, not that Record TIME can\'t do it.',
   tableRows: [
     {
-      dimension: 'Built for Australian civil',
-      civdocs: { value: '✓', note: 'Civil-native; built by a civil operator' },
-      competitor: { value: 'Partial', note: 'Australian-based; markets to construction and earthmoving, but also healthcare, transport, cranes — cross-industry, not civil-native' },
+      dimension: 'Built for',
+      civdocs: { value: 'Australian civil contractors and plant hire companies: earthmoving, excavation, grader hire, concreting, piling, trucks, floats and quarries. Two view modes, plant hire and civil contractor' },
+      competitor: { value: 'Construction and civil, plus cleaning, delivery and courier, and field teams' },
     },
     {
-      dimension: 'Free trial',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: '14-day go-paperless guarantee; self-serve' },
+      dimension: 'Try before you buy',
+      civdocs: { value: '14 day free trial, no credit card required. Set up in a day' },
+      competitor: { value: 'Not listed on their pricing page' },
     },
     {
-      dimension: 'Transparent pricing',
-      civdocs: { value: '✓', note: '✓ Transparent flat pricing' },
-      competitor: { value: 'Not found' },
-
+      dimension: 'Pricing',
+      civdocs: { value: 'Priced for each business based on its size, crew, fleet and the modules it needs' },
+      competitor: { value: 'Modular monthly pricing: Docketing $25, Scheduling $25, Plant Management $25, Invoicing $10, Job Site Manager $100 per month, plus per extra seat or per extra site fees' },
     },
     {
-      dimension: 'Digital dockets / custom forms engine',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Flagship strength — no-code replication of any paper form; fully customisable' },
+      dimension: 'Owner\'s dashboard',
+      civdocs: { value: 'Ready to claim, ready to invoice with the age of the oldest unbilled work, 1, 3 or 6 month revenue forecast, budget tracking showing projects on target, running hot or over budget, machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings' },
+      competitor: { value: 'Real-time updates and staff time tracking' },
     },
     {
-      dimension: 'Timesheets',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓', note: 'Daily construction timesheet as a docket type; job timers' },
+      dimension: 'Plant hire logbook',
+      civdocs: { value: 'Prestart, hours, work completed, attachments, labour and travel, the client\'s own docket, and materials and charges. Up to 10 jobs in one day. Supervisor signs on the phone, or by SMS or email if he\'s off site' },
+      competitor: { value: 'Digital dockets' },
     },
     {
-      dimension: 'Pre-starts / SWMS / JSA',
-      civdocs: { value: '✓', note: 'Supervisor sign-off; digital signatures; SMS alert to designated mechanic' },
-      competitor: { value: '✓', note: 'Templating engine for compliance docs; pre-start checklists' },
+      dimension: 'Day dockets',
+      civdocs: { value: 'Branded PDF day dockets emailed automatically to each job\'s own recipient list. Voided dockets are re-sent with an explanation of which one replaces them' },
+      competitor: { value: 'Digital forms and dockets, replicate any existing paperwork, remote approvals' },
     },
     {
-      dimension: 'Digital signatures / supervisor sign-off',
-      civdocs: { value: '✓', note: 'Supervisor sign-off and signatures on timesheets and pre-starts' },
-      competitor: { value: '✓', note: 'Digital signatures and proof of work/delivery' },
+      dimension: 'Master day docket',
+      civdocs: { value: 'For hourly hire sites with lots of machines. Operators just log hours, and the admin builds one docket for the whole site with every machine and hour already there, plus truck loads, floats, attachments and materials. Invoice a whole month of master dockets in one go' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Scheduling (crew + plant)',
-      civdocs: { value: '✓', note: 'Mature, mobile-first scheduling; crews love it' },
-      competitor: { value: '✓', note: 'Job scheduling; assign employees and plant; on-the-fly changes' },
+      dimension: 'Attachments',
+      civdocs: { value: 'GPS, UTS, hammers and more, charged at a flat daily or hourly rate. Operators add them in the logbook and they roll onto the docket, the job and the invoice. Dry hire available' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Plant hire logbooks',
-      civdocs: { value: '✓', note: 'First-class feature' },
-      competitor: { value: '✗', note: 'No plant-hire-specific logbook workflows' },
+      dimension: 'Float fees',
+      civdocs: { value: 'Float charges with a flat rate, a per-km rate past a distance threshold and waiting time. Distance is worked out from the job pins. When a machine moves between jobs, CivDocs asks the operator if they want to add a float' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Job costing',
-      civdocs: { value: '✓', note: 'Full civil job costing; cost-code-level tracking' },
-      competitor: { value: 'Limited', note: 'Docket-level tracking; not full cost-code civil job costing' },
+      dimension: 'Plant combos',
+      civdocs: { value: 'Plant that goes out together, like a truck and tag trailer with an excavator and posi track, charged at one combo rate, with a prestart for every item in the combo' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Machine-hour costing',
-      civdocs: { value: '✓' },
-      competitor: { value: '✗' },
+      dimension: 'Per-client rates',
+      civdocs: { value: 'Different machine and labour rates per client, plus payment terms and fuel levies as a percentage or against a budgeted fuel rate' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'EBA payroll (site/crib/meal allowances)',
-      civdocs: { value: '✓', note: 'Site allowance, crib allowance, meal allowance auto-calculated' },
-      competitor: { value: '✗' },
+      dimension: 'Materials and charges',
+      civdocs: { value: 'Anything you charge, priced per tonne, per item or per load. Operators add it in the logbook and it lands on the docket and the job for invoicing' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'AI-powered estimating',
-      civdocs: { value: '✓', note: 'Crank AI — live' },
-      competitor: { value: '✗' },
+      dimension: 'Truck loads',
+      civdocs: { value: 'Truck Tracking counts every load by number plate, time stamped, with an optional docket photo. Loads are worked out from truck capacity and charged to the job, or costed to the project scope and taken off the quantity still to come in' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Material delivery tracking',
-      civdocs: { value: '✓' },
-      competitor: { value: 'Partial', note: 'Delivery dockets and proof of delivery; not full material delivery tracking' },
+      dimension: 'Quarries',
+      civdocs: { value: 'Quarry dockets with rego, client, exact tonnes and signatures, sent to the customer by email and SMS. Per-client material prices and fuel levies, and one-click monthly invoicing per client' },
+      competitor: { value: 'Not listed on their site' },
+    },
+    {
+      dimension: 'Prestarts',
+      civdocs: { value: '3-step prestart on the phone with about 19 checklist items, photos and notes, and machine hours checked against the last prestart. A fault alerts the mechanic and stays on the dashboard until it\'s fixed. Custom prestarts for each machine type' },
+      competitor: { value: 'Pre-start checklists in the Docketing module' },
+    },
+    {
+      dimension: 'Machine profit and servicing',
+      civdocs: { value: 'Earnings and upkeep for any time frame: what each machine earned, minus servicing, repayments or hire-in cost and fuel, owned or hired in. Service reminder emails before a machine is due by hours or km' },
+      competitor: { value: 'Plant Management: rego and insurance notifications, servicing reminders, maintenance history, day rates and costs' },
+    },
+    {
+      dimension: 'Scheduling',
+      civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with the site, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
+      competitor: { value: 'Employee and plant scheduling, job alerts to phone' },
+    },
+    {
+      dimension: 'Timesheets and leave',
+      civdocs: { value: 'Civil crews log hours against the project and project scope, split a day across scopes, and submit the week for sign-off or rejection with notes. Leave requests with medical certificates, approved leave blocks scheduling' },
+      competitor: { value: 'Digital timesheets, clock in and clock out' },
     },
     {
       dimension: 'Invoicing',
-      civdocs: { value: '✓', note: 'Civil-shaped; tied to job structure' },
-      competitor: { value: '✓', note: 'Turn dockets into invoices; basic invoicing from docket data' },
+      civdocs: { value: 'Pick a date range, Select all, and every logbook day, material, charge and float on the job comes in. Lands as a draft in Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks. Anything already invoiced is marked so it isn\'t billed twice. Civil contractors can invoice hourly work straight from a project' },
+      competitor: { value: 'Custom invoicing, consolidate dockets to invoice, Xero integration' },
     },
     {
-      dimension: 'Xero integration',
-      civdocs: { value: '✓' },
-      competitor: { value: '✓' },
+      dimension: 'Civil projects and progress claims',
+      civdocs: { value: 'Site diary for docket photos, notes, photos, plant, labour and materials, with hours from prestarts and timesheets landing on the right project scope. Ready to claim tracks progress claims, retention and variations. Projects shown on target, running hot or over budget' },
+      competitor: { value: 'Not listed on their site' },
     },
     {
-      dimension: 'Civil-specific design',
-      civdocs: { value: '✓', note: 'Built specifically for civil contractors and plant hire' },
-      competitor: { value: '✗', note: 'General-purpose across industries; not civil-native' },
+      dimension: 'Job sites',
+      civdocs: { value: 'Site diary, Truck Tracking and Site Equipment under Site Works' },
+      competitor: { value: 'Job Site Manager: geofenced job sites, attendance tracking, inductions on arrival' },
     },
     {
-      dimension: 'Dev team location & responsiveness',
-      civdocs: { value: '✓', note: 'In-house Melbourne team; feature requests shipped within 24 hours' },
-      competitor: { value: 'Australia (ACT)', note: 'Australian company; standard release cycle' },
+      dimension: 'Accounting',
+      civdocs: { value: 'Xero, MYOB and QuickBooks for invoicing and payroll' },
+      competitor: { value: 'Xero integration, custom integrations for payroll, accounting and ERP' },
+    },
+    {
+      dimension: 'Customer results',
+      civdocs: { value: 'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day' },
+      competitor: { value: 'Not listed on their site' },
     },
   ],
   differentiationThesis: {
-    heading: 'CivDocs vs Record TIME: paperwork tool vs full civil operations platform',
+    heading: 'Where CivDocs goes further',
     intro:
-      'Record TIME solves a specific, well-defined problem: replacing paper dockets with digital capture. It does it well, at an accessible price point, across many industries. CivDocs solves a broader problem: running a civil construction or plant hire business — from first pre-start of the day to end-of-month invoice — in one civil-native platform.',
-    sections: [
-      {
-        h3: 'Scope: what each platform is built to do',
-        body:
-          'Record TIME is a digital docketing and paperless forms engine. It is excellent at replicating any paper document — earthmoving dockets, delivery dockets, timesheets, pre-start checklists, SWMS — in a no-code digital format. What it does not do is run your civil business\'s financial operations: full job costing against cost codes, EBA payroll with site/crib/meal allowances, plant hire logbook management, machine-hour costing, Crank AI estimating, or deep accounting integration. CivDocs does all of these. A contractor on Record TIME may still need separate tools for job costing and financial management; CivDocs consolidates everything into one civil-native system.',
-      },
-      {
-        h3: 'Civil-native vs general-purpose',
-        body:
-          'Record TIME markets to construction, earthmoving, cranes, transport, and healthcare — flexibility is its strength. But general-purpose flexibility means it is not architected around the specific workflows of a civil contractor or plant hire operator: plant logbooks, machine-hour costing, civil job cost codes, EBA allowance calculations. CivDocs is built specifically for civil and plant hire, which means the workflows, terminology, and costing structures match how you actually run your business.',
-      },
-      {
-        h3: 'One system vs forms layer plus separate tools',
-        body:
-          'Record TIME is a strong forms and docket layer — but it is typically one component in a stack that still requires separate job-costing, invoicing, or accounting tools. CivDocs is the complete operational system: dockets, timesheets with digital signatures, pre-starts with mechanic SMS alerts, plant logbooks, EBA payroll, Crank AI estimating, job costing, invoicing, and Xero/MYOB integration in one place. Fewer systems means less data re-entry, fewer gaps, and clearer visibility.',
-      },
-    ],
+      'Record TIME turns paper dockets and forms into digital ones. CivDocs does that too, then carries every hour, attachment, float, load and material through to the invoice, payroll and what each machine is making.',
+    sections: [],
   },
   featureDeepDive: {
-    heading: 'Feature by feature: CivDocs vs Record TIME',
+    heading: '',
     sections: [
       {
-        h3: 'Digital dockets and custom forms',
+        h3: 'Plant hire charges that stop getting missed',
         body:
-          'Record TIME\'s no-code forms engine is a genuine strength — replicate any paper docket with custom fields, rules, and validations. It is fast to set up and flexible. CivDocs includes digital dockets as a core feature built around civil workflows (earthmoving dockets, delivery dockets, plant dockets). Record TIME has an edge in forms flexibility; CivDocs has an edge in civil-specific workflow integration and the downstream data that flows into job costing and payroll.',
+          'Operators do their prestart, log hours, then add attachments, labour and travel, the client\'s own docket, and materials and charges like a load of topsoil or 30 metres of kerb. Attachments such as GPS, UTS and hammers are charged at a flat daily or hourly rate, and combos let you charge a truck, tag trailer and machines that go out together at one combo rate.\n\nFloats are the big one for a lot of hire companies. CivDocs works out the driving distance between jobs from the job pins, charges a flat rate plus a per-km rate past a threshold and waiting time, and when a machine moves between jobs it asks the operator if they want to add a float. The float goes on the day\'s docket with its own receipt and lands on the job ready to invoice.',
       },
       {
-        h3: 'Pre-starts, signatures, and the mechanic SMS alert',
+        h3: 'Dockets and supervisor sign-off',
         body:
-          'Both platforms handle pre-starts with digital signatures. CivDocs adds a specific workflow that Record TIME does not have: when a pre-start is submitted, an SMS alert is automatically sent to the designated mechanic in your company. This closes the maintenance loop between field crews and your workshop without any phone calls or manual follow-up.',
+          'The supervisor signs on the phone, or the operator sends the sign-off by SMS or email if he\'s off site. The day docket is a branded PDF emailed automatically to that job\'s own recipient list, so each job\'s dockets only go to the right people. On big hourly hire sites, the master day docket puts every machine and hour on site into one docket for the client, and you can invoice a whole month of master dockets in one go.',
       },
       {
-        h3: 'Job costing',
+        h3: 'End of month invoicing',
         body:
-          'This is the most significant functional gap. Record TIME captures docket-level data that can feed basic invoicing. It does not provide full cost-code civil job costing: tracking labour, plant hours, and materials against a civil job budget, producing a job-level P&L, and syncing to Xero or MYOB. CivDocs does all of this as a core feature.',
+          'Open the job, pick the date range, click Select all, and every logbook day, material, charge and float comes in with its docket number. The invoice lands as a draft in Xero, MYOB or QuickBooks, with the day dockets attached for Xero and QuickBooks. Anything already invoiced is marked, and CivDocs flags it if something would be billed twice. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
       },
       {
-        h3: 'Plant hire logbooks and machine-hour costing',
+        h3: 'Rates set per client',
         body:
-          'Record TIME does not have plant hire logbook workflows or machine-hour costing. CivDocs includes both as first-class features, built for plant hire operators and civil businesses with significant fleet. If plant hire is a core part of your business, this is the single most important feature gap to evaluate.',
+          'Set different machine and labour rates for each client. If your grader is normally $160 an hour, Client A can be $150 and Client B $180, and CivDocs charges the right rate on any job linked to that client. You can also set payment terms and fuel levies per client, either as a percentage or against a budgeted fuel rate.',
       },
       {
-        h3: 'EBA payroll and allowances',
+        h3: 'Knowing what each machine makes you',
         body:
-          'CivDocs auto-calculates site allowance, crib allowance, and meal allowance as part of EBA-compliant payroll — the specific civil-award entitlements that matter for Australian civil crews. Record TIME is a docketing tool and does not include EBA payroll processing.',
+          'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
       },
       {
-        h3: 'Crank AI estimating',
+        h3: 'Civil projects, truck loads and quarries',
         body:
-          'CivDocs includes Crank AI — AI-powered estimating for civil work, live and built into the platform. Record TIME does not have an estimating tool.',
+          'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
       },
       {
-        h3: 'Invoicing and accounting',
+        h3: 'Payroll, overtime and allowances',
         body:
-          'Both platforms can generate invoices. Record TIME\'s invoicing is docket-driven — turn a completed docket into an invoice. CivDocs\' invoicing is tied to the full job structure: cost codes, plant hours, materials, and labour pulled through from the job to the invoice, with Xero/MYOB sync. CivDocs integrates with both Xero and MYOB. Record TIME integrates with Xero; MYOB integration is unconfirmed.',
+          'Once the supervisor signs off, hours from the logbook or civil timesheets push into Xero, MYOB or QuickBooks payroll as a draft timesheet. You set overtime the way your company pays it, daily or weekly, and public holidays, RDOs, inclement weather, night shift and custom rates are all covered. Allowances like long-distance travel are worked out from the yard by distance, and you can charge allowances back to chosen clients at your own rate.',
+      },
+      {
+        h3: 'The owner\'s morning check',
+        body:
+          'The dashboard pulls together what the crew logs on site and shows what\'s ready to claim, what\'s ready to invoice and how old the oldest unbilled work is, a 1, 3 or 6 month revenue forecast, and which projects are on target, running hot or over budget. It also shows machine and employee utilisation, real profit per machine, services due and open faults, and the next 14 days of jobs and float bookings. You can approve leave, create an invoice or deal with a fault without leaving the page.',
       },
     ],
   },
   pricing: {
-    heading: 'CivDocs vs Record TIME: pricing comparison',
+    heading: 'Pricing and getting started',
     body:
-      'Record TIME\'s pricing is not prominently published on their website. A free 14-day trial is available and the platform is positioned as an affordable, SMB-friendly tool. Verify their current pricing directly with Record TIME.\n\nCivDocs publishes transparent flat tiers: transparent, flat pricing with no lock-in. A free trial is available today. The right comparison is not just price — it is what each platform covers at that price. A contractor using Record TIME for dockets but still needing separate job-costing, EBA payroll, and accounting tools will have total software costs and admin overhead that may exceed CivDocs\' all-in-one price.',
+      'Record TIME publishes modular pricing. Its pricing page lists Docketing at $25 a month, Scheduling at $25, Plant Management at $25 and Invoicing at $10, each plus a fee per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. It notes further module fees may apply and prices are indicative of minimum cost.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
   whenCompetitorWins: {
-    heading: 'When Record TIME is the better choice',
-    bullets: [
-      'Your primary pain point is paper dockets — chasing signatures, proof of delivery, and approval workflows — and you want a fast, affordable, no-code solution to go digital quickly.',
-      'You work across multiple industries (not just civil) and need a flexible forms engine that is not opinionated about your specific workflow.',
-      'You are a small operator who needs basic docketing and timesheets without full job costing, plant hire management, or EBA payroll features.',
-      'You want a very simple digital forms tool that your team can adopt in days without any configuration of civil job structures.',
-    ],
+    heading: 'Who each one is built for',
+    body:
+      'CivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to turn into invoices, payroll and job costs without retyping, it\'s the better fit.\n\nRecord TIME\'s site says it\'s used from construction and civil to cleaning and trade, and lists cleaning, delivery and courier, and field teams alongside construction. If you mainly want a digital docket and forms app, that\'s what it\'s built around.',
+    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
+    bullets: [],
   },
   whyCivdocsWins: {
-    heading: 'Why civil contractors and plant hire businesses choose CivDocs over Record TIME',
-    body:
-      'Contractors who graduate from Record TIME typically do so when they realise they still need job costing, plant hire management, EBA payroll, or proper accounting integration — and are tired of running multiple tools. CivDocs consolidates that into one civil-native platform.',
+    heading: 'Why civil and plant hire businesses choose CivDocs',
+    body: '',
     bullets: [
-      'Full civil job costing against cost codes — not just docket-level data capture.',
-      'Plant hire logbooks and machine-hour costing as first-class, built-in features.',
-      'EBA payroll with site/crib/meal allowances automatically calculated.',
-      'Crank AI estimating — live and built in.',
-      'Xero and MYOB integration at the job-costing level, not just docket-to-invoice.',
-      'Pre-start SMS alerts to your designated mechanic — automatic, no follow-up phone calls.',
-      'Civil-native design: built specifically for civil contractors and plant hire operators.',
-      'In-house Melbourne dev team — feature requests shipped within 24 hours.',
-      '75+ Australian civil and plant hire companies already running CivDocs.',
+      'Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.',
+      'Per-client machine and labour rates, so the right rate is charged on every job.',
+      'Invoices push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
+      'Signed-off hours push into Xero, MYOB or QuickBooks payroll as a draft timesheet.',
+      'Real profit per machine, owned or hired in, from Earnings and upkeep.',
+      'Progress claims, truck loads and a quarry module for civil and quarry businesses.',
+      'A 14 day free trial with no credit card, set up in a day.',
     ],
   },
   faq: [
     {
-      question: 'Is Record TIME good for civil contractors?',
+      question: 'What is the main difference between CivDocs and Record TIME?',
       answer:
-        'Record TIME is a solid digital docketing tool that many civil and earthmoving operators use to replace paper dockets. It is flexible, affordable, and fast to adopt. Where it falls short for civil contractors is job costing, plant hire logbooks, machine-hour costing, and EBA payroll — it is a forms/docket layer, not a full civil operations platform.',
+        'Record TIME is built around digital forms and dockets, with scheduling, plant management and invoicing as modules. CivDocs is built for civil contractors and plant hire companies and carries every charge through to the invoice: logbooks, master day dockets, attachments, floats, combos, per-client rates, truck loads and quarry dockets, with invoices and payroll hours pushed into Xero, MYOB or QuickBooks.',
     },
     {
-      question: 'Does Record TIME have plant hire logbooks?',
+      question: 'Is CivDocs a good Record TIME alternative?',
       answer:
-        'No. Record TIME does not have plant hire logbook workflows. It is a general-purpose docketing tool, not a plant-hire-specific operations platform. CivDocs includes plant hire logbooks as a first-class feature.',
+        'Yes, if you run a civil contracting, earthmoving, plant hire or quarry business in Australia. CivDocs covers digital day dockets, prestarts, timesheets and scheduling, and adds plant hire charges, invoicing, payroll, progress claims and job costs in the same system.',
     },
     {
-      question: 'Does Record TIME do job costing?',
+      question: 'How much does Record TIME cost?',
       answer:
-        'Record TIME captures docket-level data that can be used for basic invoicing. It does not provide full cost-code civil job costing — tracking labour, plant hours, and materials against a job budget and syncing to accounting software. CivDocs provides full civil job costing as a core feature.',
+        'Record TIME\'s pricing page lists modular monthly pricing: Docketing $25, Scheduling $25, Plant Management $25 and Invoicing $10 a month, plus fees per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. CivDocs is priced for each business based on its size, crew, fleet and the modules it needs.',
     },
     {
       question: 'Does Record TIME integrate with Xero and MYOB?',
       answer:
-        'Record TIME integrates with Xero. MYOB integration is unconfirmed — verify directly with Record TIME. CivDocs integrates with both Xero and MYOB as core features.',
+        'Record TIME\'s pricing page lists Xero integration in its Invoicing module, and custom integrations for payroll, accounting and ERP. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours into Xero, MYOB or QuickBooks payroll.',
     },
     {
-      question: 'Can I try both CivDocs and Record TIME before buying?',
+      question: 'Does CivDocs handle plant hire charges like attachments and floats?',
       answer:
-        'Yes, both offer free trials. Record TIME offers a 14-day go-paperless trial. CivDocs offers a free trial you can start today from the pricing page, with monthly or annual billing (no lock-in) and no lock-in.',
+        'Yes. Attachments like GPS, UTS and hammers are charged at a flat daily or hourly rate, float fees can include a per-km rate and waiting time, and CivDocs prompts the operator to add a float when a machine moves between jobs. Combos let you charge plant that goes out together at one rate.',
     },
     {
-      question: 'What is Record TIME used for?',
+      question: 'Does CivDocs do progress claims and job costing?',
       answer:
-        'Record TIME is primarily a digital docketing and paperless forms tool — replacing paper dockets, delivery records, timesheets, pre-start checklists, and safety forms with digital capture and proof of work/delivery. It is used across construction, earthmoving, transport, cranes, and other industries.',
+        'Yes. The dashboard shows what\'s ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.',
+    },
+    {
+      question: 'Can I try CivDocs before paying?',
+      answer:
+        'Yes. CivDocs has a 14 day free trial with no credit card required, and it\'s set up in a day.',
+    },
+    {
+      question: 'Does CivDocs work offline?',
+      answer:
+        'The CivDocs logbook needs reception, so it doesn\'t work offline. Record TIME says dockets stored in its app work offline and sync when the connection returns. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-06-27',
+  dateModified: '2026-12-24',
 };
 
 export default recordTime;
-

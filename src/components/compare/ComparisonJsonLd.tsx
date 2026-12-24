@@ -1,5 +1,12 @@
 import type { ComparisonData } from '@/data/comparisons/types';
-import { CIVDOCS_SAME_AS, FOUNDER_ID } from '@/lib/founder';
+
+const CIVDOCS_SAME_AS = [
+  'https://www.linkedin.com/company/civdocs',
+  'https://www.instagram.com/civdocs',
+  'https://www.facebook.com/p/Civ-Docs-61585458002959/',
+  'https://apps.apple.com/au/app/civ-docs/id6756803850',
+  'https://play.google.com/store/apps/details?id=com.civdocs.app',
+];
 
 interface JsonLdProps {
   data: ComparisonData;
@@ -15,9 +22,8 @@ export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
       url: 'https://www.civdocs.com.au',
       logo: 'https://www.civdocs.com.au/icon.svg',
       description:
-        'Australian all-in-one SaaS platform for civil contractors and plant hire companies — timesheets, pre-starts, plant hire logbooks, invoicing, job costing, scheduling, and Xero/MYOB integrations.',
+        'Australian software for civil contractors and plant hire companies: plant hire logbooks, day dockets, prestarts, timesheets, payroll, invoicing, job costing, scheduling, and Xero, MYOB and QuickBooks integrations.',
       sameAs: CIVDOCS_SAME_AS,
-      founder: { '@id': FOUNDER_ID },
       knowsAbout: [
         'civil construction management software',
         'plant hire logbooks',
@@ -86,7 +92,7 @@ export function buildComparisonJsonLd({ data, pageUrl }: JsonLdProps): string {
       mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
     },
     {
-      // FAQPage schema — no longer produces Google SERP chips (retired May 2026),
+      // FAQPage schema. Google retired SERP chips in May 2026,
       // but AI engines (ChatGPT/Perplexity/Gemini) still parse Q&A structure for citation.
       '@type': 'FAQPage',
       '@id': `${pageUrl}#faq`,

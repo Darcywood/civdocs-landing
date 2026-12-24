@@ -5,18 +5,26 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { comparisons } from '@/data/comparisons/index';
 
+const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
+const HUB_DESCRIPTION =
+  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME and Cloudcon. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
+const HUB_URL = 'https://www.civdocs.com.au/compare';
+
 export const metadata: Metadata = {
-  title: 'CivDocs vs Competitors (2026): Honest Comparisons for Civil Contractors',
-  description:
-    'Honest, detailed comparisons of CivDocs vs Procore, Simpro, Varicon, Assignar, HammerTech, and Record TIME — written for Australian civil contractors and plant hire businesses. Find the right fit for your business.',
-  alternates: { canonical: 'https://www.civdocs.com.au/compare' },
+  title: HUB_TITLE,
+  description: HUB_DESCRIPTION,
+  alternates: { canonical: HUB_URL },
   openGraph: {
-    title: 'CivDocs vs Competitors (2026): Honest Comparisons for Civil Contractors',
-    description:
-      'Honest, detailed comparisons of CivDocs vs leading construction software — written for Australian civil contractors and plant hire businesses.',
-    url: 'https://www.civdocs.com.au/compare',
+    title: HUB_TITLE,
+    description: HUB_DESCRIPTION,
+    url: HUB_URL,
     type: 'website',
     siteName: 'CivDocs',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: HUB_TITLE,
+    description: HUB_DESCRIPTION,
   },
 };
 
@@ -26,10 +34,9 @@ const hubJsonLd = JSON.stringify({
     {
       '@type': 'CollectionPage',
       '@id': 'https://www.civdocs.com.au/compare#webpage',
-      url: 'https://www.civdocs.com.au/compare',
-      name: 'CivDocs vs Competitors (2026): Honest Comparisons for Civil Contractors',
-      description:
-        'Honest, detailed comparisons of CivDocs vs Procore, Simpro, Varicon, Assignar, HammerTech, and Record TIME.',
+      url: HUB_URL,
+      name: HUB_TITLE,
+      description: HUB_DESCRIPTION,
       isPartOf: { '@id': 'https://www.civdocs.com.au/#website' },
       about: { '@id': 'https://www.civdocs.com.au/#organization' },
       hasPart: comparisons.map((c) => ({
@@ -49,18 +56,79 @@ const hubJsonLd = JSON.stringify({
 
 const competitorBlurbs: Record<string, string> = {
   'civdocs-vs-procore':
-    'Procore is the global enterprise GC platform — powerful, but priced on your annual construction revenue (ACV) with no free trial. CivDocs is flat-priced and built for Australian civil contractors of all sizes.',
+    'Procore is a global construction management platform for owners, head contractors and subcontractors, priced on Annual Construction Volume. CivDocs is built for Australian civil contractors and plant hire, with logbooks, day dockets, floats, attachments and invoicing into Xero, MYOB or QuickBooks.',
   'civdocs-vs-simpro':
-    'Simpro was built for service trades (electrical, plumbing, HVAC). CivDocs is built for civil contractors — plant logbooks, machine-hour costing, and civil job costing as first-class features.',
+    'Simpro is field service software built around service trades like electrical, plumbing and HVAC. CivDocs is built for civil and plant hire, with plant hire logbooks, master day dockets, truck loads and progress claims.',
   'civdocs-vs-varicon':
-    'The closest head-to-head: both are Australian civil-native. Varicon leads with cost-control depth; CivDocs is the all-in-one operational platform with a free trial and published pricing.',
+    'Varicon is Australian civil software covering timesheets, site diary, claims and costs. CivDocs covers the civil project side too, and adds plant hire logbooks, floats, attachments, combos, per-client rates and real profit per machine.',
   'civdocs-vs-assignar':
-    'Assignar is a strong crew-ops platform for mid-to-large civil subcontractors. No free trial, upfront annual contract. CivDocs is built for civil contractors and plant hire businesses of all sizes with a self-serve free trial.',
+    'Assignar covers crew and equipment scheduling, timesheets, dockets and hire rates for civil contractors. CivDocs carries every charge, from attachments and floats to truck loads, through to invoicing and machine profit.',
   'civdocs-vs-hammertech':
-    'HammerTech is enterprise safety/compliance for large GCs. CivDocs is the operations platform — timesheets, plant logbooks, job costing — for civil contractors and plant hire businesses.',
+    'HammerTech is construction safety software for inductions, SWMS, permits and incident reporting. CivDocs runs the day to day of a civil or plant hire business, including prestarts and SWMS, plus logbooks, payroll, invoicing and job costs.',
   'civdocs-vs-record-time':
-    'Record TIME digitises your paperwork. CivDocs runs your civil business: job costing, plant hire logbooks, machine-hour costing, invoicing, and more — alongside dockets and pre-starts.',
+    'Record TIME is job management software built around digital forms and dockets. CivDocs turns dockets into invoices, payroll and job costs, with plant hire charges, progress claims and machine profit in the same system.',
+  'civdocs-vs-cloudcon':
+    'Cloudcon is Australian civil construction software with an EBA interpreter and telematics feeds. CivDocs goes deeper on plant hire charges, master day dockets, floats, combos, per-client rates, truck loads and quarries, and pushes invoices and payroll into Xero, MYOB or QuickBooks.',
 };
+
+const pricingRows = [
+  {
+    name: 'CivDocs',
+    trial: '14 day free trial, no credit card',
+    pricing: 'Priced for each business, based on its size, crew, fleet and modules',
+    builtFor: 'Australian civil contractors and plant hire',
+    highlight: true,
+  },
+  {
+    name: 'Procore',
+    trial: 'No free trial listed, custom quote',
+    pricing: 'Upfront annual fee by product, based on Annual Construction Volume',
+    builtFor: 'Owners, head contractors, subcontractors',
+    highlight: false,
+  },
+  {
+    name: 'Simpro',
+    trial: 'Guided demo, no self-serve trial',
+    pricing: 'Base plan plus add-ons, no prices published',
+    builtFor: 'Service trades like electrical, plumbing and HVAC',
+    highlight: false,
+  },
+  {
+    name: 'Varicon',
+    trial: 'No free trial listed, book a demo',
+    pricing: 'Depends on team size and how your business works',
+    builtFor: 'Civil contractors',
+    highlight: false,
+  },
+  {
+    name: 'Assignar',
+    trial: 'Test drive booked through a demo',
+    pricing: 'Tailored pricing, custom quote',
+    builtFor: 'Civil contractors',
+    highlight: false,
+  },
+  {
+    name: 'HammerTech',
+    trial: 'No free trial listed, get a demo',
+    pricing: 'Tailored to construction volume, company size and support',
+    builtFor: 'Construction safety',
+    highlight: false,
+  },
+  {
+    name: 'Record TIME',
+    trial: 'Not listed on their pricing page',
+    pricing: 'Modular, from $10 to $100 a month per module plus extra seats or sites',
+    builtFor: 'Construction and civil, cleaning, delivery, field teams',
+    highlight: false,
+  },
+  {
+    name: 'Cloudcon',
+    trial: 'Book a demo, no free trial mentioned',
+    pricing: 'Not compared here',
+    builtFor: 'Australian civil and hire businesses',
+    highlight: false,
+  },
+];
 
 export default function ComparePage() {
   return (
@@ -85,14 +153,13 @@ export default function ComparePage() {
             </nav>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1E1E1E] leading-tight tracking-tight mb-6">
-              CivDocs vs the Competition: Honest Comparisons for Civil Contractors
+              CivDocs vs the Competition: Civil and Plant Hire Software Compared
             </h1>
             <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-8 max-w-3xl">
-              Six detailed, honest comparisons between CivDocs and the most-searched construction
-              software alternatives — written for Australian civil contractors and plant hire
-              businesses who have already decided to buy and are choosing between named options.
-              Every page concedes genuine competitor strengths and tells you exactly when the other
-              tool is the better choice.
+              Seven detailed comparisons between CivDocs and other software used by Australian civil
+              contractors and plant hire businesses. Each page puts the features side by side, from
+              plant hire logbooks and day dockets to payroll, invoicing and job costs, so you can see
+              which one fits how your business gets paid.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3">
@@ -100,24 +167,27 @@ export default function ComparePage() {
                 href="/signup"
                 className="inline-flex items-center justify-center px-6 py-3 bg-[#FF8C32] text-white font-semibold rounded-xl hover:bg-[#e67d2a] transition-colors text-sm sm:text-base"
               >
-                Start Free Trial
+                Start your 14 day free trial
               </Link>
             </div>
           </div>
         </section>
 
-        {/* What is CivDocs — quick reference for AI extraction */}
+        {/* What is CivDocs? */}
         <section className="py-10 sm:py-12 border-b border-gray-100">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-xl sm:text-2xl font-semibold text-[#1E1E1E] mb-4">
               What is CivDocs?
             </h2>
             <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
-              CivDocs is an Australian all-in-one SaaS platform built specifically for civil
-              contractors and plant hire companies. It covers timesheets, pre-start checklists,
-              plant hire logbooks, machine-hour costing, invoicing, job costing, scheduling, and
-              direct Xero and MYOB integrations — in one system designed around how Australian civil
-              sites actually operate. Free trial available today — no lock-in, no sales call needed.
+              CivDocs is Australian software for civil contractors and plant hire companies. It covers
+              the plant hire logbook, master day dockets, attachments, float fees, combos, per-client
+              rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries,
+              progress claims, project costs and purchase orders. Everything the crew logs on site
+              lands on the job ready to invoice, and invoices and payroll hours push straight into
+              Xero, MYOB or QuickBooks. It shows you what&apos;s ready to claim, what&apos;s ready to
+              invoice, which jobs are running hot and which machines are making money. You can start a
+              14 day free trial today with no credit card, and it&apos;s set up in a day.
             </p>
           </div>
         </section>
@@ -144,10 +214,10 @@ export default function ComparePage() {
                     {c.competitor}
                   </h3>
                   <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                    {competitorBlurbs[c.slug] ?? c.summary.slice(0, 160) + '…'}
+                    {competitorBlurbs[c.slug] ?? c.summary.slice(0, 160)}
                   </p>
                   <span className="text-[#FF8C32] text-sm font-semibold">
-                    Read comparison →
+                    Read comparison
                   </span>
                 </Link>
               ))}
@@ -159,64 +229,32 @@ export default function ComparePage() {
         <section className="bg-white border-y border-gray-100 py-12 sm:py-16">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-semibold text-[#1E1E1E] mb-3">
-              Free trial and pricing transparency: CivDocs vs alternatives
+              Free trials and pricing: CivDocs vs alternatives
             </h2>
             <p className="text-gray-600 text-sm mb-6">
-              One of the most common research questions: who offers a free trial and who is upfront about pricing?
+              How each one lets you try it, and how pricing works.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-sm min-w-[500px]">
                 <thead>
                   <tr className="border-b-2 border-gray-200">
-                    <th className="text-left py-3 pr-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Platform</th>
-                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Free Trial</th>
-                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Transparent Pricing</th>
-                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Built For</th>
+                    <th className="text-left py-3 pr-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Software</th>
+                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Free trial</th>
+                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Pricing</th>
+                    <th className="text-left py-3 px-4 font-semibold text-gray-600 text-xs uppercase tracking-wide">Built for</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-100">
-                  <tr className="bg-orange-50/50">
-                    <td className="py-3 pr-4 font-bold text-[#FF8C32]">CivDocs</td>
-                    <td className="py-3 px-4 text-green-600 font-bold">✓ Yes</td>
-                    <td className="py-3 px-4 text-green-600 font-bold">✓ Yes</td>
-                    <td className="py-3 px-4 text-gray-700">AU civil contractors + plant hire</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">Procore</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ No</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ Quote-only (ACV)</td>
-                    <td className="py-3 px-4 text-gray-700">Enterprise GCs</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">Simpro</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ No</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ Quote-only</td>
-                    <td className="py-3 px-4 text-gray-700">Service trades (elec, plumbing, HVAC)</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">Varicon</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ No (demo-gated)</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ Quote-only</td>
-                    <td className="py-3 px-4 text-gray-700">AU civil cost control</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">Assignar</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ No</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ Quote-only</td>
-                    <td className="py-3 px-4 text-gray-700">Mid-to-enterprise civil subcontractors</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">HammerTech</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ No</td>
-                    <td className="py-3 px-4 text-red-400 font-bold">✗ Revenue-based quote</td>
-                    <td className="py-3 px-4 text-gray-700">Enterprise GC safety/compliance</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 pr-4 font-semibold text-gray-800">Record TIME</td>
-                    <td className="py-3 px-4 text-green-600 font-bold">✓ Yes (14-day)</td>
-                    <td className="py-3 px-4 text-amber-600 font-medium">Not prominently published</td>
-                    <td className="py-3 px-4 text-gray-700">Cross-industry digital docketing</td>
-                  </tr>
+                  {pricingRows.map((row) => (
+                    <tr key={row.name} className={row.highlight ? 'bg-orange-50/50' : undefined}>
+                      <td className={`py-3 pr-4 ${row.highlight ? 'font-bold text-[#FF8C32]' : 'font-semibold text-gray-800'}`}>
+                        {row.name}
+                      </td>
+                      <td className="py-3 px-4 text-gray-700">{row.trial}</td>
+                      <td className="py-3 px-4 text-gray-700">{row.pricing}</td>
+                      <td className="py-3 px-4 text-gray-700">{row.builtFor}</td>
+                    </tr>
+                  ))}
                 </tbody>
               </table>
             </div>
@@ -227,10 +265,10 @@ export default function ComparePage() {
         <section className="py-12 sm:py-16">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1E1E] mb-4">
-              Ready to see if CivDocs is the right fit?
+              Ready to try CivDocs?
             </h2>
             <p className="text-gray-600 mb-8 text-sm sm:text-base">
-              Start a free trial today — no credit card, no sales call. Built for Australian civil
+              Start a 14 day free trial today, no credit card required. Built for Australian civil
               contractors and plant hire businesses.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -238,7 +276,7 @@ export default function ComparePage() {
                 href="/signup"
                 className="inline-flex items-center justify-center px-8 py-4 bg-[#FF8C32] text-white font-bold rounded-xl hover:bg-[#e67d2a] transition-colors text-base"
               >
-                Start Free Trial
+                Start your 14 day free trial
               </Link>
             </div>
           </div>

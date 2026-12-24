@@ -70,7 +70,7 @@ export default function ComparisonTable({ rows, competitorName }: ComparisonTabl
               scope="col"
               className="text-left py-3 pr-4 font-semibold text-gray-600 text-xs uppercase tracking-wide w-[40%]"
             >
-              Feature / Dimension
+              Feature
             </th>
             <th
               scope="col"
