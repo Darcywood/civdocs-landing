@@ -120,7 +120,7 @@ export default function FreeToolsPage() {
             Start your free trial to access all these tools and more within CivDocs.
           </p>
           <a 
-            href="https://app.civdocs.com/auth/signup" 
+            href="/signup" 
             className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-[#FF8C32] to-[#F5B041] text-white font-semibold text-lg rounded-full hover:shadow-2xl hover:scale-105 transition-all duration-300"
           >
             Start Free Trial →
