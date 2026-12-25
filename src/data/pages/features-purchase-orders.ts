@@ -33,7 +33,7 @@ export const featuresPurchaseOrders: ContentPageData = {
     {
       id: "raising-a-po-from-a-supplier-quote",
       h2: "Raising a PO from a supplier quote",
-      body: "1. Create a new PO.\n2. Choose what it's for: a project cost, a machine, or a general business purchase.\n3. Upload the supplier's PDF quote. The line items fill in automatically. Check them.\n4. If it's over the approval limit, it goes to the approver first.\n5. Send the PO. It pushes into Xero.\n\nCivDocs fills in the line items from the uploaded PDF quote automatically.",
+      body: "1. Create a new PO.\n2. Choose what it's for: a project cost, a machine, or a general business purchase.\n3. Upload the supplier's PDF quote. The line items fill in automatically. Check them.\n4. If it's over the approval limit, it goes to the approver first.\n5. Send the PO. It pushes into Xero.\n\nCivDocs fills in the line items from the uploaded PDF quote automatically. More on [turning a supplier PDF quote into PO line items](/features/purchase-orders/quote-to-po). Saved suppliers live under Accounts > Companies, see [suppliers and companies directory](/features/suppliers).",
       screenshot: batch3cScreenshots.integrationsXero,
     },
     {
@@ -87,5 +87,17 @@ export const featuresPurchaseOrders: ContentPageData = {
     h2: "Know where every dollar's going before the invoice lands",
     body: "Start a 14 day free trial and raise a PO from a supplier quote in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: "/features/purchase-orders/quote-to-po",
+      title: "Turn a supplier PDF quote into PO line items",
+      text: "Upload a supplier's PDF quote and CivDocs transcribes it into purchase order line items.",
+    },
+    {
+      href: "/features/suppliers",
+      title: "Suppliers and companies directory",
+      text: "Store supplier ABNs, materials and supplies under Accounts > Companies.",
+    },
+  ],
   dateModified: '2026-12-24',
 };
