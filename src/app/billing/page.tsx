@@ -490,7 +490,7 @@ export default function BillingPage() {
               
               {/* Login Button */}
               <a 
-                href="#login" 
+                href="https://app.civdocs.com.au/login" 
                 className="text-[#1E1E1E] hover:text-[#FF8C32] transition-colors duration-300 font-medium text-base px-4 py-2 rounded-full"
               >
                 Login
@@ -498,7 +498,7 @@ export default function BillingPage() {
               
               {/* CTA Button */}
               <a 
-                href="https://app.civdocs.com/auth/signup" 
+                href="/signup" 
                 className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-[#FF8C32] to-[#F5B041] text-white font-semibold text-base rounded-full hover:shadow-xl hover:scale-[1.02] transition-all duration-200 ease-out"
               >
                 Start Free Trial →
@@ -735,15 +735,16 @@ export default function BillingPage() {
 
                 {/* Action Buttons */}
                 <div className="pt-8 space-y-4">
-                  <button 
+                  <a
+                    href="https://app.civdocs.com.au/login"
                     onClick={closeMobileMenu}
-                    className="w-full rounded-full border border-gray-200 py-4 text-lg font-semibold text-gray-800 hover:bg-gray-50 transition-colors duration-200"
+                    className="block w-full rounded-full border border-gray-200 py-4 text-lg font-semibold text-gray-800 hover:bg-gray-50 transition-colors duration-200 text-center"
                   >
                     Login
-                  </button>
+                  </a>
                   
                   <a
-                    href="https://app.civdocs.com/auth/signup"
+                    href="/signup"
                     onClick={closeMobileMenu}
                     className="block w-full rounded-full py-4 text-lg font-semibold text-white bg-gradient-to-r from-[#FF8C32] to-[#F5B041] hover:shadow-lg transition-all duration-300 text-center"
                   >
