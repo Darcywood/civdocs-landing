@@ -1,5 +1,6 @@
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import CookiePreferencesButton from '@/components/legal/CookiePreferencesButton';
 import Link from 'next/link';
 
 export default function PrivacyPage() {
@@ -255,9 +256,9 @@ export default function PrivacyPage() {
                   <div className="bg-gray-50 rounded-xl p-6 my-4">
                     <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Meta and Google advertising</h4>
                     <p>
-                      Meta Pixel and Google Ads tags on civdocs.com.au receive website usage and
-                      conversion information for analytics, attribution, and advertising, as described
-                      in section 8.
+                      If you choose Accept all in the cookie banner, Meta Pixel and Google Ads tags on
+                      civdocs.com.au receive website usage and conversion information for analytics,
+                      attribution, and advertising, as described in section 8.
                     </p>
                   </div>
                   <div className="bg-gray-50 rounded-xl p-6 my-4">
@@ -286,7 +287,7 @@ export default function PrivacyPage() {
                   </p>
                   <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.1 What we use</h3>
                   <ul className="list-disc pl-6 space-y-2">
-                    <li>essential cookies and local storage for security, session handling, and remembering that you dismissed the cookie notice</li>
+                    <li>essential cookies and local storage for security, session handling, and remembering your cookie banner choice</li>
                     <li>signup attribution storage, including campaign parameters and first-touch details, so we can understand which visit led to a trial</li>
                     <li>Meta Pixel, which may set cookies such as _fbp and _fbc and collect page views and conversion events</li>
                     <li>Google Ads gtag.js, which may set cookies such as _gcl_aw and collect ad click and conversion events</li>
@@ -296,9 +297,20 @@ export default function PrivacyPage() {
                     campaigns lead to trials or bookings, and show or measure CivDocs ads. They are
                     not limited to strictly necessary cookies.
                   </p>
+                  <p>
+                    When you first visit civdocs.com.au, the cookie banner lets you choose Accept all
+                    or Accept necessary. Accept all allows Meta Pixel and Google Ads. Accept necessary
+                    keeps those advertising tags unloaded. Closing the banner with the close button
+                    has the same effect as Accept necessary.
+                  </p>
                   <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.2 How to opt out or limit tracking</h3>
                   <ul className="list-disc pl-6 space-y-2">
-                    <li>use your browser settings to block or delete cookies</li>
+                    <li>
+                      reopen the cookie banner at any time with{' '}
+                      <CookiePreferencesButton className="text-[#FF8C32] hover:underline" />
+                      {' '}on this page
+                    </li>
+                    <li>use your browser settings to block or delete cookies, which also clears the saved banner choice so you can choose again</li>
                     <li>
                       adjust Google Ads Settings at{' '}
                       <a

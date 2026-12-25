@@ -1,4 +1,5 @@
 import OptimizedImage from '@/components/OptimizedImage';
+import CookiePreferencesButton from '@/components/legal/CookiePreferencesButton';
 
 export default function Footer() {
   return (
@@ -237,6 +238,9 @@ export default function Footer() {
                     <a href="/privacy" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Privacy Policy
                     </a>
+                  </li>
+                  <li>
+                    <CookiePreferencesButton className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm" />
                   </li>
                 </ul>
               </div>

@@ -1,3 +1,5 @@
+import { hasAdvertisingConsent } from '@/lib/cookieConsent';
+
 const LEAD_FIRED_KEY = 'capability_lead_fired';
 const RISK_ASSESSMENT_FIRED_KEY = 'risk_assessment_generated_fired';
 const CAPABILITY_LEAD_KEY = 'capability_lead_fired';
@@ -17,6 +19,7 @@ function fireMetaEvent(
   params?: Record<string, unknown>
 ): boolean {
   if (typeof window === 'undefined') return false;
+  if (!hasAdvertisingConsent()) return false;
   if (typeof window.fbq !== 'function') return false;
   try {
     if (params && Object.keys(params).length > 0) {
@@ -160,6 +163,7 @@ export function trackRiskAssessmentGenerated(params: {
   }
 
   const fire = (): boolean => {
+    if (!hasAdvertisingConsent()) return false;
     if (typeof window.fbq !== 'function') return false;
     try {
       window.fbq('trackCustom', 'RiskAssessmentGenerated', {
@@ -208,6 +212,7 @@ export function trackLeadFormSubmitted(eventId?: string): void {
   }
 
   const fire = (): boolean => {
+    if (!hasAdvertisingConsent()) return false;
     if (typeof window.fbq !== 'function') return false;
     try {
       const params = {

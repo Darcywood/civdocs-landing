@@ -6,6 +6,7 @@ import Image from 'next/image';
 import OptimizedImage from '@/components/OptimizedImage';
 import FancySpinner from '@/components/fancyspinner/FancySpinner';
 import { isAustralianPhone } from '@/lib/australianPhone';
+import { hasAdvertisingConsent } from '@/lib/cookieConsent';
 import { getStoredAttributionForSignup } from '@/lib/marketingAttribution';
 import { trackTrialExperiment, trackWebsiteSignup } from '@/lib/trialExperimentClient';
 import CollectionNotice from '@/components/legal/CollectionNotice';
@@ -97,8 +98,8 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
 
       if (data.ok || data.success) {
         /* Google Ads: successful signup from "Create Organisation" (form submit), before redirect */
-        if (typeof window !== 'undefined') {
-          const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+        if (typeof window !== 'undefined' && hasAdvertisingConsent()) {
+          const gtag = window.gtag;
           if (typeof gtag === 'function') {
             try {
               gtag('event', 'conversion', {
@@ -110,19 +111,19 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
               /* ignore */
             }
           }
-        }
 
-        if (typeof window !== 'undefined' && (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq) {
-          try {
-            (window as unknown as { fbq: (...args: unknown[]) => void }).fbq('track', 'StartTrial', {
-              value: 0,
-              currency: 'AUD',
-              subscription_id: data.requestId || '',
-              predicted_ltv: 20,
-            });
-            await new Promise((r) => setTimeout(r, 500));
-          } catch {
-            /* ignore */
+          if (typeof window.fbq === 'function') {
+            try {
+              window.fbq('track', 'StartTrial', {
+                value: 0,
+                currency: 'AUD',
+                subscription_id: data.requestId || '',
+                predicted_ltv: 20,
+              });
+              await new Promise((r) => setTimeout(r, 500));
+            } catch {
+              /* ignore */
+            }
           }
         }
 

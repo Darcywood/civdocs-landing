@@ -10,6 +10,8 @@
  *  5. HTTP referrer host (facebook.com, instagram.com, fb.com, etc.)
  */
 
+import { COOKIE_CONSENT_STORAGE_KEY } from "@/lib/cookieConsent";
+
 export const SIGNUP_ATTRIBUTION_STORAGE_KEY = "civdocs_signup_attribution_v1";
 export const SIGNUP_ATTRIBUTION_COOKIE_NAME = SIGNUP_ATTRIBUTION_STORAGE_KEY;
 
@@ -141,6 +143,11 @@ function readCookieValueClient(name: string): string {
 /** Pull Meta Pixel + Google gtag tracking cookies into the attribution record (client only). */
 export function mergePixelCookiesIntoRecord(rec: Record<string, string>): Record<string, string> {
   if (typeof document === "undefined") return rec;
+  try {
+    if (window.localStorage.getItem(COOKIE_CONSENT_STORAGE_KEY) !== "all") return rec;
+  } catch {
+    return rec;
+  }
   const next = { ...rec };
   const fbc = readCookieValueClient(META_PIXEL_CLICK_COOKIE);
   if (fbc && !next._fbc) next._fbc = truncate(fbc, 500);
