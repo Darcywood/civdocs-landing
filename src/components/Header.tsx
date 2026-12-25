@@ -198,6 +198,14 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Purchase orders</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Purchase orders for projects, machines and the business</p>
                         </a>
+                        <a href="/features/suppliers" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Suppliers</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Supplier ABNs, materials and supplies for jobs and POs</p>
+                        </a>
+                        <a href="/features/pipeline-leads" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Pipeline &amp; Leads</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Incoming enquiries, tender due dates and follow-ups</p>
+                        </a>
                         <a href="/integrations" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Integrations</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">CivDocs with Xero, MYOB and QuickBooks</p>
@@ -629,6 +637,22 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Purchase orders</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Purchase orders for projects, machines and the business</p>
+                        </a>
+                        <a
+                          href="/features/suppliers"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Suppliers</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Supplier ABNs, materials and supplies for jobs and POs</p>
+                        </a>
+                        <a
+                          href="/features/pipeline-leads"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Pipeline &amp; Leads</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Incoming enquiries, tender due dates and follow-ups</p>
                         </a>
                         <a
                           href="/integrations"

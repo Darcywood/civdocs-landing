@@ -43,7 +43,7 @@ export const featuresScheduling: ContentPageData = {
     {
       id: "clash-warnings-for-leave-and-double-bookings",
       h2: "Clash warnings for leave and double-bookings",
-      body: "Scheduling warns you if someone is on approved leave. It also warns you if someone's already scheduled on another job that day, and lets you split them between the two jobs.\n\nApproved leave is set in CivDocs: crew request time off, the admin approves or declines it, and approved leave blocks them from being scheduled.",
+      body: "Scheduling warns you if someone is on approved leave. It also warns you if someone's already scheduled on another job that day, and lets you split them between the two jobs.\n\nApproved leave is set in CivDocs: crew request time off, the admin approves or declines it, and approved leave blocks them from being scheduled. More on [leave and double-booking clash warnings](/features/scheduling/clash-warnings).",
     },
     {
       id: "releasing-the-schedule-by-sms",
@@ -103,5 +103,17 @@ export const featuresScheduling: ContentPageData = {
     h2: "Put the whiteboard away",
     body: "Start a 14 day free trial and schedule your crews and plant in CivDocs. Or book a call and we'll walk you through the dispatch board.",
   },
+  relatedLinks: [
+    {
+      href: "/features/scheduling/sms-dispatch",
+      title: "SMS dispatch",
+      text: "When you release the schedule, each employee gets an SMS with the start time, map pin and site contacts.",
+    },
+    {
+      href: "/features/scheduling/clash-warnings",
+      title: "Leave and double-booking clash warnings",
+      text: "Warnings when someone is on approved leave or already scheduled on another job that day.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

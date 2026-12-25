@@ -57,7 +57,7 @@ export const integrationsXero: ContentPageData = {
     {
       id: "purchase-orders-into-xero",
       h2: "Purchase orders into Xero",
-      body: "Raise POs in CivDocs against a project cost, a machine or the business. Upload the supplier's PDF quote and CivDocs transcribes it into line items. POs over a set dollar amount need approval before they go out, and when the supplier's invoice comes in, CivDocs matches it against the PO. POs push into Xero.",
+      body: "Raise POs in CivDocs against a project cost, a machine or the business. Upload the supplier's PDF quote and CivDocs transcribes it into line items. POs over a set dollar amount need approval before they go out, and when the supplier's invoice comes in, CivDocs matches it against the PO. POs push into Xero. More on [purchase orders pushed into Xero](/integrations/xero/purchase-orders).",
     },
     {
       id: "employees-and-allowances",
@@ -110,5 +110,22 @@ export const integrationsXero: ContentPageData = {
     h2: "Connect CivDocs to Xero",
     body: "Start a 14 day free trial and send your first invoice and payroll hours to Xero. Or book a call and we'll walk you through the setup.",
   },
+  relatedLinks: [
+    {
+      href: "/integrations/xero/invoicing",
+      title: "Xero invoicing",
+      text: "Invoices built from signed day dockets land in Xero as drafts with the dockets attached.",
+    },
+    {
+      href: "/integrations/xero/payroll",
+      title: "Xero payroll",
+      text: "Signed-off site hours land in Xero payroll as a draft timesheet.",
+    },
+    {
+      href: "/integrations/xero/purchase-orders",
+      title: "Purchase orders pushed into Xero",
+      text: "Approved CivDocs purchase orders push straight into Xero.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

@@ -60,7 +60,7 @@ export const featuresFormsAndSafety: ContentPageData = {
     {
       id: "recurring-forms-that-block-until-theyre-done",
       h2: "Recurring forms that block until they're done",
-      body: "A recurring form that's due blocks the person until it's done. It can be set to block logging the start of their timesheet, the end of it, or logging hours at all, on the Logbook and on Timesheets.\n\nFor example, operators must do a weekly ute prestart before they can log their hours. Blocking is the only option for a due recurring form, not a reminder. Light vehicle prestarts can be set up this way, so the weekly ute prestart has to be done before the timesheet can be logged.",
+      body: "A recurring form that's due blocks the person until it's done. It can be set to block logging the start of their timesheet, the end of it, or logging hours at all, on the Logbook and on Timesheets.\n\nFor example, operators must do a weekly ute prestart before they can log their hours. Blocking is the only option for a due recurring form, not a reminder. Light vehicle prestarts can be set up this way, so the weekly ute prestart has to be done before the timesheet can be logged. More on [recurring forms that block the timesheet until done](/features/forms-and-safety/recurring-forms).",
     },
     {
       id: "risk-assessments",
@@ -109,6 +109,11 @@ export const featuresFormsAndSafety: ContentPageData = {
       href: "/features/forms-and-safety/machine-documents",
       title: "Machine documents",
       text: "Send a machine's risk assessment and documents to anyone with a public link.",
+    },
+    {
+      href: "/features/forms-and-safety/recurring-forms",
+      title: "Recurring forms that block the timesheet until done",
+      text: "Weekly, monthly or yearly forms that block the Logbook or Timesheets until submitted.",
     },
   ],
   dateModified: '2026-12-24',

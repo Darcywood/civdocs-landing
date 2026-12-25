@@ -40,7 +40,7 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
     {
       id: 'requesting-leave',
       h2: 'Requesting leave',
-      body: '- Request time off from a calendar pop-up in My Leave.\n- Pick the type of leave: annual, sick or whatever it is.\n- For sick leave, a medical certificate can be attached.\n- Once applied for, the admin is notified automatically.',
+      body: '- Request time off from a calendar pop-up in My Leave.\n- Pick the type of leave: annual, sick or whatever it is.\n- For sick leave, a medical certificate can be attached.\n- Once applied for, the admin is notified automatically.\n\nMore on [leave requests and approvals](/features/timesheets-and-leave/leave-requests).',
       screenshot: wave2Screenshots.leave,
     },
     {
@@ -93,5 +93,12 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
     h2: 'Get crew hours and leave sorted in one place',
     body: "Start a 14 day free trial and run next week's timesheets and leave requests in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/features/timesheets-and-leave/leave-requests',
+      title: 'Leave requests and approvals',
+      text: 'Crew request annual, sick or other leave from a calendar, and approved leave shows on the timesheet.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

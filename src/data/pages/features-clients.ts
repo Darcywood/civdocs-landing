@@ -50,7 +50,7 @@ export const featuresClients: ContentPageData = {
     {
       id: "trade-agreements-and-client-onboarding",
       h2: "Trade agreements and client onboarding",
-      body: "**Trade agreement pack.** Set one up for the client to sign off on. It's sent by SMS or email with the PDFs ready to sign. The signed copy comes back to the CivDocs account and to every admin's email.\n\n**Client onboarding.** For a new job starting off, set up a custom template that CivDocs sends to the client. They fill in their details. The form doesn't collect bank details. When they submit, the client is created in CivDocs and also in Xero, QuickBooks or MYOB.",
+      body: "**Trade agreement pack.** Set one up for the client to sign off on. It's sent by SMS or email with the PDFs ready to sign. The signed copy comes back to the CivDocs account and to every admin's email.\n\n**Client onboarding.** For a new job starting off, set up a custom template that CivDocs sends to the client. They fill in their details. The form doesn't collect bank details. When they submit, the client is created in CivDocs and also in Xero, QuickBooks or MYOB. More on [client onboarding forms and trade agreement packs](/features/clients/client-onboarding).",
     },
     {
       id: "inside-a-client",
@@ -93,6 +93,11 @@ export const featuresClients: ContentPageData = {
       href: "/features/clients/per-client-rates-and-fuel-levy",
       title: "Per-client rates and fuel levy",
       text: "Machine and labour rates, payment terms and a fuel levy for each client, as a percentage or against a budgeted fuel rate.",
+    },
+    {
+      href: "/features/clients/client-onboarding",
+      title: "Client onboarding forms and trade agreement packs",
+      text: "Send custom client onboarding forms and trade agreement PDFs by SMS or email.",
     },
   ],
   dateModified: '2026-12-24',

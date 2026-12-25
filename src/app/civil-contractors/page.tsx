@@ -1416,6 +1416,8 @@ export default function CivilContractorsPage() {
               { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, approved over a set amount and pushed into Xero.' },
               { href: '/features/truck-tracking/loads-to-project-quantities', title: 'Loads to project quantities', description: 'Truck loads on a project scope, taken off the quantity still to come in automatically.' },
               { href: '/features/employees-and-onboarding', title: 'Employees and onboarding', description: 'Every employee in one place, with tickets and licences, expiry reminders and onboarding approved into CivDocs and Xero.' },
+              { href: '/features/pipeline-leads', title: 'Pipeline and leads', description: 'Pipeline and leads CRM: track incoming enquiries, tender due dates and follow-ups.' },
+              { href: '/features/suppliers', title: 'Suppliers', description: 'Suppliers: store supplier ABNs, materials and supplies for jobs and POs.' },
             ].map((item) => (
               <a
                 key={item.href}
