@@ -35,6 +35,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/industries/trucks-and-haulage" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Trucks & Haulage
+                    </a>
+                  </li>
+                  <li>
                     <a href="/civil-contractors/job-cost-tracking" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Job cost tracking
                     </a>

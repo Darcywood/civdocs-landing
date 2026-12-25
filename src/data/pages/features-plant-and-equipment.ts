@@ -69,7 +69,7 @@ export const featuresPlantAndEquipment: ContentPageData = {
     {
       id: "trucks-and-trailers",
       h2: "Trucks and trailers",
-      body: "Plant > Trucks works pretty much the same as Machines (details, rates, documents, service and maintenance history, earnings and upkeep), just for trucks. Your own trucks have a capacity set in cubic metres, used by Truck Tracking to work out each load automatically. Trailers can be added too, for example a dog trailer. Quarry trucks, customers' trucks coming into the quarry to pick up, are saved by rego so they're quick to pick on a quarry docket, and kept separate from your own trucks.",
+      body: "Plant > Trucks works pretty much the same as Machines (details, rates, documents, service and maintenance history, earnings and upkeep), just for trucks. Your own trucks have a capacity set in cubic metres, used by Truck Tracking to work out each load automatically. Trailers can be added too, for example a dog trailer. Quarry trucks, customers' trucks coming into the quarry to pick up, are saved by rego so they're quick to pick on a quarry docket, and kept separate from your own trucks. See [trucks, trailers and customer quarry trucks](/features/plant-and-equipment/trucks-and-trailers).\n\nLight vehicles covers ute prestarts, odometer readings and kilometre service reminders. See [light vehicles](/features/plant-and-equipment/light-vehicles).",
     },
     {
       id: "plant-and-equipment-settings",
@@ -142,6 +142,16 @@ export const featuresPlantAndEquipment: ContentPageData = {
       href: "/features/plant-and-equipment/combos",
       title: "Combos",
       text: "Plant that goes out together, like a truck and tag trailer with machines, charged at one combo rate.",
+    },
+    {
+      href: "/features/plant-and-equipment/light-vehicles",
+      title: "Light vehicles",
+      text: "Light vehicles: ute prestarts, odometer readings and kilometre service reminders.",
+    },
+    {
+      href: "/features/plant-and-equipment/trucks-and-trailers",
+      title: "Trucks and trailers",
+      text: "Trucks, trailers and customer quarry trucks.",
     },
   ],
   dateModified: '2026-12-24',

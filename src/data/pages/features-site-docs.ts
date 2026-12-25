@@ -51,7 +51,7 @@ export const featuresSiteDocs: ContentPageData = {
     {
       id: 'machine-control-files',
       h2: 'Machine control files',
-      body: 'Put machine control files into Site Docs from the laptop. In the machine, open CivDocs in the browser on the machine control tablet, pull the earthworks files off, and load them into the machine. It works on any machine control tablet that can open a web browser, and saves going through Trimble Siteworks or similar to get files into the machine.',
+      body: 'Put machine control files into Site Docs from the laptop. In the machine, open CivDocs in the browser on the machine control tablet, pull the earthworks files off, and load them into the machine. It works on any machine control tablet that can open a web browser, and saves going through Trimble Siteworks or similar to get files into the machine. See [machine control file upload straight to the in-cab tablet](/features/site-docs/machine-control-files).',
     },
     {
       id: 'site-docs-for-civil-and-plant-hire-jobs',
@@ -92,6 +92,11 @@ export const featuresSiteDocs: ContentPageData = {
       href: '/features/site-docs/plan-viewer-and-versions',
       title: 'Plan viewer and versions',
       text: 'Plans zoomed in on site, with old versions kept as V2, V3 and so on.',
+    },
+    {
+      href: '/features/site-docs/machine-control-files',
+      title: 'Machine control files',
+      text: 'Machine control file upload straight to the in-cab tablet.',
     },
   ],
   dateModified: '2026-12-24',

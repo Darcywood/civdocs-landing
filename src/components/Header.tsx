@@ -102,6 +102,10 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Earthmoving</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Truck loads, machine hours and the site diary for earthmoving crews</p>
                         </a>
+                        <a href="/industries/trucks-and-haulage" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Trucks & Haulage</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Load tracking by number plate, truck earnings and float shift charges</p>
+                        </a>
                         <a href="/crank-ai" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Crank.ai</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">AI-powered assistant to streamline your workflow</p>
@@ -431,6 +435,14 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Earthmoving</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Truck loads, machine hours and the site diary for earthmoving crews</p>
+                        </a>
+                        <a
+                          href="/industries/trucks-and-haulage"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Trucks & Haulage</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Load tracking by number plate, truck earnings and float shift charges</p>
                         </a>
                         <a
                           href="/crank-ai" 

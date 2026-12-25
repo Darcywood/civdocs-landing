@@ -46,10 +46,23 @@ function BookCallCta() {
   );
 }
 
+function renderInlineLinks(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return part;
+    return (
+      <a key={i} href={match[2]} className="text-[#FF8C32] hover:underline">
+        {match[1]}
+      </a>
+    );
+  });
+}
+
 function BodyText({ children }: { children: string }) {
   return (
     <p className="text-gray-700 leading-relaxed text-sm sm:text-base whitespace-pre-line">
-      {children}
+      {renderInlineLinks(children)}
     </p>
   );
 }
@@ -63,7 +76,7 @@ function Paragraphs({ text, className }: { text: string; className?: string }) {
           key={i}
           className={`text-gray-700 leading-relaxed text-sm sm:text-base ${i < paragraphs.length - 1 ? 'mb-4' : ''}`}
         >
-          {paragraph}
+          {renderInlineLinks(paragraph)}
         </p>
       ))}
     </div>
