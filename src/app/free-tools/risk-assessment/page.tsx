@@ -4,19 +4,20 @@ import RiskAssessmentPageContent from './_components/RiskAssessmentPageContent';
 const PAGE_URL = 'https://www.civdocs.com.au/free-tools/risk-assessment';
 
 export const metadata: Metadata = {
-  title: 'Free Machine Risk Assessment Generator — CivDocs',
+  title: 'Free Machine Risk Assessment Generator | CivDocs',
   description:
-    'Free machine risk assessment generator for Australian civil contractors. Create a compliant plant risk assessment in minutes — covers excavators, graders, rollers and more.',
+    'Free machine risk assessment generator for Australian civil contractors. Create a compliant plant risk assessment in minutes. Covers excavators, graders, rollers and more.',
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: 'Free Machine Risk Assessment Generator — CivDocs',
+    title: 'Free Machine Risk Assessment Generator | CivDocs',
     description:
-      'Free machine risk assessment generator for Australian civil contractors. Create a compliant plant risk assessment in minutes — covers excavators, graders, rollers and more.',
+      'Free machine risk assessment generator for Australian civil contractors. Create a compliant plant risk assessment in minutes. Covers excavators, graders, rollers and more.',
     url: PAGE_URL,
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
     images: [
       {
         url: '/og/risk-assessment-v4.png',
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free Machine Risk Assessment Generator — CivDocs',
+    title: 'Free Machine Risk Assessment Generator | CivDocs',
     description:
       'Free machine risk assessment generator for Australian civil contractors. Create a compliant plant risk assessment in minutes.',
     images: ['/og/risk-assessment-v4.png'],
@@ -99,7 +100,7 @@ const faqSchema = {
       name: 'What is a machine risk assessment?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A machine risk assessment is a structured document that identifies hazards associated with operating a specific piece of plant, evaluates the level of risk, and sets out control measures to reduce that risk to an acceptable level. For civil contractors, this typically covers items like excavators, graders, rollers, posi tracks and trucks. Principal contractors and safety auditors commonly request a plant risk assessment before a machine mobilises to site. CivDocs generates a full machine risk assessment template in minutes — hazard identification, risk matrix, control measures, and standards references included.',
+        text: 'A machine risk assessment is a structured document that identifies hazards associated with operating a specific piece of plant, evaluates the level of risk, and sets out control measures to reduce that risk to an acceptable level. For civil contractors, this typically covers items like excavators, graders, rollers, posi tracks and trucks. Principal contractors and safety auditors commonly request a plant risk assessment before a machine mobilises to site. CivDocs generates a full machine risk assessment template in minutes: hazard identification, risk matrix, control measures, and standards references included.',
       },
     },
     {
@@ -107,7 +108,7 @@ const faqSchema = {
       name: 'Do I need a risk assessment for every machine on site?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'In practice, yes — each machine on a civil or earthmoving site should have its own plant risk assessment. Hazards, operating context, and control measures differ between machine types and even between individual units. A principal contractor or safety auditor will typically ask to see a separate assessment per machine, not a generic document copied from another job. CivDocs lets you generate a compliant, machine-specific risk assessment for each unit in your fleet, free of charge.',
+        text: 'In practice, yes. Each machine on a civil or earthmoving site should have its own plant risk assessment. Hazards, operating context, and control measures differ between machine types and even between individual units. A principal contractor or safety auditor will typically ask to see a separate assessment per machine, not a generic document copied from another job. CivDocs lets you generate a compliant, machine-specific risk assessment for each unit in your fleet, free of charge.',
       },
     },
     {
@@ -115,7 +116,7 @@ const faqSchema = {
       name: 'How is this different from a SWMS?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A SWMS (Safe Work Method Statement) describes how a specific high-risk construction task will be carried out safely — it is task-focused. A machine risk assessment is plant-focused: it documents the hazards inherent to operating that machine, regardless of which task it is performing on any given day. On most civil sites you need both. CivDocs generates the machine risk assessment; your SWMS covers the task-specific safe work method for each job.',
+        text: 'A SWMS (Safe Work Method Statement) describes how a specific high-risk construction task will be carried out safely. It is task-focused. A machine risk assessment is plant-focused: it documents the hazards inherent to operating that machine, regardless of which task it is performing on any given day. On most civil sites you need both. CivDocs generates the machine risk assessment; your SWMS covers the task-specific safe work method for each job.',
       },
     },
     {
@@ -123,7 +124,7 @@ const faqSchema = {
       name: 'How much does a professional risk assessment normally cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'WHS consultants typically charge $250 to $400 per machine for a professional plant risk assessment in Australia. For a contractor running five or more machines, that adds up quickly — and assessments need to be updated when machines change or controls are revised. CivDocs offers a free machine risk assessment generator that produces a structured, audit-ready PDF in under five minutes, with no consultant fees.',
+        text: 'WHS consultants typically charge $250 to $400 per machine for a professional plant risk assessment in Australia. For a contractor running five or more machines, that adds up quickly, and assessments need to be updated when machines change or controls are revised. CivDocs offers a free machine risk assessment generator that produces a structured, audit-ready PDF in under five minutes, with no consultant fees.',
       },
     },
   ],
@@ -140,7 +141,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 1,
       name: 'Enter Machine Details',
-      text: 'Enter your machine identification details — type, make, model, and operating context.',
+      text: 'Enter your machine identification details: type, make, model, and operating context.',
     },
     {
       '@type': 'HowToStep',

@@ -4,15 +4,16 @@ import Script from 'next/script';
 export const metadata: Metadata = {
   title: 'Start Your Free Trial | CivDocs',
   description:
-    'Know your job costs before the job finishes. CivDocs captures daily site data — hours, plant, progress. 14 days free, no credit card required.',
+    'Know your job costs before the job finishes. CivDocs captures daily site data: hours, plant, progress. 14 days free, no credit card required.',
   alternates: { canonical: 'https://www.civdocs.com.au/start-trial' },
   openGraph: {
     title: 'Start Your Free Trial | CivDocs',
     description:
-      'CivDocs captures daily site data — hours, plant, progress. 14 days free, no credit card required.',
+      'CivDocs captures daily site data: hours, plant, progress. 14 days free, no credit card required.',
     url: 'https://www.civdocs.com.au/start-trial',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
@@ -30,7 +31,7 @@ const faqSchema = JSON.stringify({
       name: 'Is there a free trial?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. 14 days, no credit card required. Add your projects, machines and crew — then start with one live job. No complex onboarding. Just mirror how you already run work.',
+        text: 'Yes. 14 days, no credit card required. Add your projects, machines and crew, then start with one live job. No complex onboarding. Just mirror how you already run work.',
       },
     },
     {
@@ -38,7 +39,7 @@ const faqSchema = JSON.stringify({
       name: 'Will my operators actually use it?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'CivDocs is built for site use — big buttons, minimal steps, no clutter. If someone can use basic apps on their phone, they can use this. Most crews pick it up in minutes because it mirrors how they already think about their day.',
+        text: 'CivDocs is built for site use, big buttons, minimal steps, no clutter. If someone can use basic apps on their phone, they can use this. Most crews pick it up in minutes because it mirrors how they already think about their day.',
       },
     },
     {
@@ -54,7 +55,7 @@ const faqSchema = JSON.stringify({
       name: 'Can we cancel anytime?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. No lock-in contracts. Cancel during the trial and you will not be charged. Not happy? We will refund you — no questions asked.',
+        text: 'Yes. No lock-in contracts. Cancel during the trial and you will not be charged. Not happy? We will refund you, no questions asked.',
       },
     },
     {

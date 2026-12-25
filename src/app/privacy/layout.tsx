@@ -1,19 +1,29 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Privacy Policy | CivDocs';
+const DESCRIPTION =
+  'CivDocs Privacy Policy: how we collect, store, use and protect your data in line with Australian privacy law.';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | CivDocs',
-  description:
-    'CivDocs Privacy Policy: how we collect, store, use, and protect your data in line with Australian privacy law.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/privacy' },
   openGraph: {
-    title: 'Privacy Policy | CivDocs',
-    description: 'CivDocs Privacy Policy: data collection, use, and protection.',
+    title: TITLE,
+    description: 'CivDocs Privacy Policy: data collection, use and protection.',
     url: 'https://www.civdocs.com.au/privacy',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd path="/privacy" name={TITLE} description={DESCRIPTION} />
+      {children}
+    </>
+  );
 }

@@ -1,3 +1,4 @@
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
 import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
 import { FREE_TOOL_DATA_NOTES } from '@/lib/legalNotices';
 import { Marquee } from '@/components/ui/marquee';
@@ -43,6 +44,16 @@ const BOTTOM_ROW_CARDS = [
 export default function CapabilityStatementLandingPage() {
   return (
     <div className="min-h-screen bg-white font-sans antialiased">
+      <MarketingJsonLd
+        path="/capability-statement"
+        name="Free Capability Statement Generator | CivDocs"
+        description="Free capability statement generator for Australian civil contractors and plant hire. Create a tender-ready PDF in minutes."
+        breadcrumbs={[
+          { name: 'CivDocs', path: '/' },
+          { name: 'Free tools', path: '/free-tools' },
+          { name: 'Capability statement', path: '/capability-statement' },
+        ]}
+      />
       <main>
         {/* Hero */}
         <section className="px-4 py-16 sm:py-24">
