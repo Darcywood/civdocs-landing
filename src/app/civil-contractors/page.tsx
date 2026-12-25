@@ -1409,6 +1409,9 @@ export default function CivilContractorsPage() {
               { href: '/features/site-docs', title: 'Site docs', description: 'Plans, permits, Dial Before You Dig, survey and machine control files for each job.' },
               { href: '/features/forms-and-safety', title: 'Forms and safety', description: 'SWMS, OHS, ISO and custom forms, recurring forms, and SWMS sign-on by QR code.' },
               { href: '/features/scheduling', title: 'Scheduling', description: 'Drag-and-drop dispatch board for crews, machines, trucks and subbies, by month, week or day.' },
+              { href: '/civil-contractors/project-budgets', title: 'Project budgets', description: 'Every project shown as on target, running hot or over budget, with budget spent against work complete.' },
+              { href: '/civil-contractors/hourly-work-invoicing', title: 'Hourly work invoicing', description: 'Hourly and day-rate work invoiced straight from a project, separate from progress claims.' },
+              { href: '/industries/earthmoving', title: 'Earthmoving and excavation', description: 'Loads by number plate, machine hours from prestarts, and the site diary for earthworks crews.' },
             ].map((item) => (
               <a
                 key={item.href}

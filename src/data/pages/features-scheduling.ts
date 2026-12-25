@@ -60,7 +60,7 @@ export const featuresScheduling: ContentPageData = {
     {
       id: "crew-view-tasks-and-dry-hire",
       h2: "Crew view, tasks and dry hire",
-      body: "- **Crew view.** Crew see their week in the app as well as by SMS.\n- **Tasks.** Hover over an employee in Scheduling to create a task for them. It shows on their weekly view and in View my tasks.\n- **Dry hire.** Scheduling a machine or attachment on a job adds it to the job's revenue automatically, so dry hire charges are already there at invoicing time. See [invoicing](/features/invoicing) and [attachment charges](/features/plant-and-equipment/attachments).\n- **Timesheets.** On civil timesheets, the project is pre-selected if the worker is scheduled to it.",
+      body: "- **Crew view.** Crew see their week in the app as well as by SMS.\n- **Tasks.** Hover over an employee in Scheduling to create a task for them. It shows on their weekly view and in View my tasks.\n- **Dry hire.** Scheduling a machine or attachment on a job adds it to the job's revenue automatically, so dry hire charges are already there at invoicing time. See [invoicing](/features/invoicing) and [attachment charges](/features/plant-and-equipment/attachments). More on [dry hire for plant hire](/plant-hire/dry-hire).\n- **Timesheets.** On civil timesheets, the project is pre-selected if the worker is scheduled to it.",
     },
     {
       id: "how-to-schedule-a-crew-on-a-job",
