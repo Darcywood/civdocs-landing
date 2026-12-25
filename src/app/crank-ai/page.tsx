@@ -6,6 +6,7 @@ import Link from 'next/link';
 import OptimizedImage from '@/components/OptimizedImage';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
 
 export default function CrankAIPage() {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
@@ -79,8 +80,9 @@ export default function CrankAIPage() {
                 Your data already exists in CivDocs.
               </p>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Crank.ai turns it into clear answers — so you know where money is being made, and where it's quietly leaking.
+                Crank.ai turns it into clear answers — so you know where money is being made, and where it&apos;s quietly leaking.
               </p>
+              <LegalDisclaimer kind="ai" className="mb-8 text-left" />
               
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8 lg:mb-0">
@@ -136,7 +138,7 @@ export default function CrankAIPage() {
               </h2>
 
             <p className="text-lg text-gray-700 mb-12">
-              Most owners don't lose money because they lack experience or effort.
+              Most owners don&apos;t lose money because they lack experience or effort.
               </p>
             <p className="text-lg text-gray-700 mb-12">
               They lose money because the answers they need arrive too late — after the job is finished, the invoice is sent, and the margin is already gone.
@@ -169,13 +171,13 @@ export default function CrankAIPage() {
             {/* Sub-section 2 */}
             <div className="mb-12">
               <h3 className="text-2xl font-semibold text-[#1E1E1E] mb-4">
-                The information is there — it's just disconnected
+                The information is there — it&apos;s just disconnected
               </h3>
               <p className="text-lg text-gray-700 mb-3">
                 The data exists in timesheets, logbooks, costs, and invoices.
               </p>
               <p className="text-lg text-gray-700 mb-3">
-                But it lives in different places, updates at different times, and doesn't tell a single story.
+                But it lives in different places, updates at different times, and doesn&apos;t tell a single story.
               </p>
               <p className="text-lg text-gray-700">
                 So getting a clear answer means jumping between screens, exporting data, or waiting for someone else to pull numbers together.
@@ -187,15 +189,15 @@ export default function CrankAIPage() {
               <ul className="space-y-3 mb-4">
                 <li className="flex items-start gap-3">
                   <span className="text-[#FF8C32] mt-1">•</span>
-                  <span className="text-lg text-gray-700">You shouldn't need spreadsheets.</span>
+                  <span className="text-lg text-gray-700">You shouldn&apos;t need spreadsheets.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-[#FF8C32] mt-1">•</span>
-                  <span className="text-lg text-gray-700">You shouldn't need reports.</span>
+                  <span className="text-lg text-gray-700">You shouldn&apos;t need reports.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-[#FF8C32] mt-1">•</span>
-                  <span className="text-lg text-gray-700">You shouldn't need an analyst.</span>
+                  <span className="text-lg text-gray-700">You shouldn&apos;t need an analyst.</span>
                 </li>
               </ul>
               <p className="text-lg text-gray-700">
@@ -348,7 +350,7 @@ export default function CrankAIPage() {
               Problems get caught before the job is finished.
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Crank.ai surfaces issues while there's still time to do something about them.
+              Crank.ai surfaces issues while there&apos;s still time to do something about them.
               </p>
           </div>
               
@@ -364,7 +366,7 @@ export default function CrankAIPage() {
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-              <span className="text-gray-700 text-lg">Plant hours exceeding quote don't go unnoticed</span>
+              <span className="text-gray-700 text-lg">Plant hours exceeding quote don&apos;t go unnoticed</span>
             </div>
             <div className="flex items-start gap-3">
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -381,7 +383,7 @@ export default function CrankAIPage() {
             </div>
 
           <p className="text-lg text-gray-700 font-semibold max-w-3xl">
-            You don't find out after the invoice. You find out while the job is still running.
+            You don&apos;t find out after the invoice. You find out while the job is still running.
           </p>
         </div>
       </section>
@@ -492,13 +494,13 @@ export default function CrankAIPage() {
             Know your numbers — before it costs<br />you.
           </h2>
           <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-            Crank.ai shows you what's actually happening across jobs, labour, and plant — while there's still time to act.
+            Crank.ai shows you what&apos;s actually happening across jobs, labour, and plant — while there&apos;s still time to act.
           </p>
           <p className="text-lg text-gray-700 mb-2">
             Without it, problems surface after the job is finished.
           </p>
           <p className="text-lg text-gray-700 mb-8">
-            With it, you see them as they're forming.
+            With it, you see them as they&apos;re forming.
           </p>
           <p className="text-xl text-gray-900 font-semibold mb-8">
             That difference is margin.

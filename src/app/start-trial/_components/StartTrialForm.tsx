@@ -8,6 +8,7 @@ import FancySpinner from '@/components/fancyspinner/FancySpinner';
 import { isAustralianPhone } from '@/lib/australianPhone';
 import { getStoredAttributionForSignup } from '@/lib/marketingAttribution';
 import { trackTrialExperiment, trackWebsiteSignup } from '@/lib/trialExperimentClient';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 export default function StartTrialForm({ surface = 'experiment' }: { surface?: 'experiment' | 'website' }) {
   const [formData, setFormData] = useState({
@@ -387,6 +388,7 @@ export default function StartTrialForm({ surface = 'experiment' }: { surface?: '
               )}
             </div>
 
+            <CollectionNotice className="pt-1" />
             <button
               id="create-organisation-submit"
               type="submit"

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import TrademarkNotice from '@/components/legal/TrademarkNotice';
 import ComparisonTable from '@/components/compare/ComparisonTable';
 import type { ComparisonData, OptionProfile } from '@/data/comparisons/types';
 import { comparisons } from '@/data/comparisons/index';
@@ -195,9 +196,11 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               {disclosure}
             </p>
 
-            <p className="text-sm text-gray-500 mb-8">
+            <p className="text-sm text-gray-500 mb-2">
               {`${checkedBy} · Last checked ${lastChecked}`}
             </p>
+            <p className="text-sm font-medium text-gray-600 mb-3">Last verified: December 2026</p>
+            <TrademarkNotice className="mb-8 max-w-3xl" />
 
             <div className="flex flex-col sm:flex-row gap-3">
               <TrialCta />

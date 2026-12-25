@@ -2,6 +2,7 @@
 
 import { useState, useRef } from 'react';
 import type { RiskAssessmentLead } from '@/lib/risk-assessment/types';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 const MAX_IMAGES = 2;
 const MAX_SIZE_KB = 2048; // 2MB per image
@@ -137,7 +138,7 @@ export default function Step4Lead({ onSubmit, onBack, initial, isSubmitting, onM
 
       <div>
         <h2 className="text-xl font-semibold text-gray-900 mb-1">Your Details</h2>
-        <p className="text-sm text-gray-500">We'll email your Risk Management Report PDF as soon as it's generated.</p>
+        <p className="text-sm text-gray-500">We&apos;ll email your Risk Management Report PDF as soon as it&apos;s generated.</p>
       </div>
 
       <div className="bg-gray-50 rounded-xl p-6 space-y-4">
@@ -198,7 +199,7 @@ export default function Step4Lead({ onSubmit, onBack, initial, isSubmitting, onM
 
       {/* What you get */}
       <div className="rounded-xl border border-orange-100 bg-orange-50 p-5">
-        <p className="text-sm font-semibold text-[#CC5500] mb-3">What you'll receive:</p>
+        <p className="text-sm font-semibold text-[#CC5500] mb-3">What you&apos;ll receive:</p>
         <ul className="space-y-2">
           {[
             'Professional Risk Management Report PDF',
@@ -214,6 +215,8 @@ export default function Step4Lead({ onSubmit, onBack, initial, isSubmitting, onM
           ))}
         </ul>
       </div>
+
+      <CollectionNotice />
 
       <div className="flex flex-col gap-6">
         <button
@@ -233,7 +236,7 @@ export default function Step4Lead({ onSubmit, onBack, initial, isSubmitting, onM
             onChange={(e) => set('marketingConsent', e.target.checked)}
           />
           <span className="text-sm text-gray-600 whitespace-nowrap">
-            I'd like to receive tips and updates from CivDocs. You can unsubscribe at any time.
+            I&apos;d like to receive tips and updates from CivDocs. You can unsubscribe at any time.
           </span>
         </label>
         <button

@@ -2,6 +2,8 @@
 
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import { FREE_TOOL_DATA_NOTES } from '@/lib/legalNotices';
 import Link from 'next/link';
 
 const toolListSchema = {
@@ -43,9 +45,14 @@ export default function FreeToolsPage() {
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-8">
               Free Tools for Civil Contractors
             </h1>
-            <p className="text-lg sm:text-xl text-gray-600 leading-relaxed mb-12 font-medium">
+            <p className="text-lg sm:text-xl text-gray-600 leading-relaxed mb-8 font-medium">
               Practical utilities built by CivDocs for site engineers, surveyors, and plant hire operators.
             </p>
+            <LegalDisclaimer
+              kind="freeTool"
+              dataNote={FREE_TOOL_DATA_NOTES.hub}
+              className="mx-auto max-w-3xl text-left"
+            />
           </div>
         </div>
       </section>

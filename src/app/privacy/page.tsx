@@ -1,438 +1,548 @@
-'use client';
-
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import Link from 'next/link';
 
 export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-white font-sans antialiased">
       <Header />
       <div className="pt-20">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-white to-[#FFF5ED] pt-4 pb-16 sm:pt-12 sm:pb-20">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
-              Privacy Policy
-            </h1>
-            <p className="text-lg text-gray-600 leading-relaxed mb-4">
-              Effective Date: 19 December 2024
-            </p>
-            <p className="text-base text-gray-500">
-              Last Updated: 19 December 2024
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Privacy Policy Content */}
-      <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8">
-          <div className="prose prose-lg max-w-none">
-            {/* Section 1 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">1. INTRODUCTION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  CivDocs Pty Ltd (ABN 16 691 993 049) (&quot;CivDocs,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and disclose personal information when you use the CivDocs platform (the &quot;Service&quot;).
-                </p>
-              </div>
-            </div>
-
-            {/* Section 2 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">2. SCOPE & JURISDICTION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  This Privacy Policy is governed by the <strong>Privacy Act 1988 (Cth)</strong> and the <strong>Australian Privacy Principles (APPs)</strong>.
-                </p>
-                <p>
-                  CivDocs is designed for Australian businesses, users located outside Australia may access the Service. By using CivDocs, you consent to the handling of your personal information in accordance with this Privacy Policy and Australian law.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 3 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">3. PERSONAL INFORMATION WE COLLECT</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  We collect personal information that is reasonably necessary to operate the CivDocs platform.
-                </p>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.1 Account & Identity Information</h3>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Full name</li>
-                  <li>Email address</li>
-                  <li>Password (hashed; never stored in plain text)</li>
-                  <li>Phone number (optional)</li>
-                  <li>Profile photo/avatar (optional)</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.2 Employment & Work-Related Information</h3>
-                <p>Depending on your role within an organisation, this may include:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Organisation membership and role (admin, supervisor, employee)</li>
-                  <li>Hourly pay rates (where entered by an organisation)</li>
-                  <li>Timesheet data (dates, hours worked, breaks, comments)</li>
-                  <li>Leave requests and approval metadata</li>
-                  <li>Project, cost code, and scope assignments</li>
-                  <li>Productivity and work output metrics</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.3 Licences & Qualifications</h3>
-                <p>Where uploaded by users or organisations:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Licence or ticket names</li>
-                  <li>Licence/card numbers</li>
-                  <li>Expiry dates</li>
-                  <li>Uploaded documents or images of licences</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.4 Plant, Safety & Operational Records</h3>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Pre-start inspection records</li>
-                  <li>Fault reports and notes</li>
-                  <li>Machine overtime entries</li>
-                  <li>Attachments such as photos, PDFs, and documents</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.5 AI Conversation Data</h3>
-                <p>When using Crank.ai:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>User questions and prompts</li>
-                  <li>AI-generated responses</li>
-                  <li>Conversation history (stored per user and organisation)</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.6 Invoice Payment Instructions</h3>
-                <p>For organizations using the invoice creation feature, we may store:</p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Bank BSB (Bank State Branch) number</li>
-                  <li>Bank account number</li>
-                  <li>Bank account name</li>
-                </ul>
-                <p>
-                  This information is stored securely and used solely to display payment instructions on invoices generated by your organization. These details are not used for payment processing by CivDocs. Only organization administrators can add or modify this information.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 4 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">4. SENSITIVE INFORMATION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  CivDocs is not designed to collect sensitive information such as:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>medical or health information</li>
-                  <li>injury or incident reports</li>
-                  <li>biometric data</li>
-                </ul>
-                <p>
-                  However, due to free-text fields and file uploads, users may choose to upload such information.
-                </p>
-                <p>
-                  By uploading sensitive information, you:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>acknowledge that CivDocs does not require or request this data</li>
-                  <li>consent to CivDocs storing and processing it as part of the Service</li>
-                  <li>accept responsibility for ensuring you have lawful authority to upload it</li>
-                </ul>
-                <p>
-                  CivDocs does not review, validate, or classify uploaded content for sensitive information.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 5 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">5. HOW WE USE PERSONAL INFORMATION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  We use personal information to:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>provide, operate, and maintain the CivDocs platform</li>
-                  <li>authenticate users and manage accounts</li>
-                  <li>enable organisational workflows (timesheets, pre-starts, approvals)</li>
-                  <li>generate reports, documents, and analytics</li>
-                  <li>provide AI-powered insights (Crank.ai)</li>
-                  <li>process subscription billing</li>
-                  <li>send service-related communications</li>
-                  <li>improve and develop our products and services</li>
-                  <li>comply with legal obligations</li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Section 6 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">6. AI & AUTOMATED PROCESSING</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">6.1 AI Data Use</h3>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Crank.ai only accesses data within your organisation</li>
-                  <li>AI is read-only and does not modify your data</li>
-                  <li>AI outputs are generated based solely on your organisation&apos;s data</li>
-                  <li>AI outputs are stored to maintain conversation context</li>
-                </ul>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">6.2 AI Training</h3>
-                <p>
-                  CivDocs does not use your data to train AI models.
-                </p>
-                <p>
-                  AI processing is performed using OpenAI&apos;s API. When you use Crank.ai, the following data is sent to OpenAI:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Your questions and prompts</li>
-                  <li>Relevant organization data (project names, scope descriptions, cost data, timesheet summaries, machine information) necessary to answer your query</li>
-                  <li>Conversation history for context</li>
-                </ul>
-                <p>
-                  OpenAI processes this data according to their API privacy policy. According to OpenAI&apos;s current policy, data sent via their API is not used to train their models unless explicitly opted in. However, OpenAI&apos;s policies are subject to change, and CivDocs cannot control third-party provider practices.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 7 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">7. DISCLOSURE OF PERSONAL INFORMATION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  We do not sell, rent, or trade personal information.
-                </p>
-                <p>
-                  We may disclose personal information to the following third-party service providers for the purpose of operating CivDocs:
-                </p>
-
-                <div className="bg-gray-50 rounded-xl p-6 my-4">
-                  <h3 className="text-lg font-semibold text-[#1E1E1E] mb-2">Supabase</h3>
-                  <p><strong>Purpose:</strong> Database, authentication, file storage</p>
-                  <p><strong>Data disclosed:</strong> All personal information collected by CivDocs is stored in Supabase&apos;s database and file storage systems.</p>
-                </div>
-
-                <div className="bg-gray-50 rounded-xl p-6 my-4">
-                  <h3 className="text-lg font-semibold text-[#1E1E1E] mb-2">Stripe</h3>
-                  <p><strong>Purpose:</strong> Subscription billing and payments</p>
-                  <p><strong>Data disclosed:</strong> Organization name and email, billing name, billing email, billing address (street, city, state, postal code, country), payment card information (processed securely by Stripe, not stored by CivDocs), and subscription plan and billing interval metadata.</p>
-                </div>
-
-                <div className="bg-gray-50 rounded-xl p-6 my-4">
-                  <h3 className="text-lg font-semibold text-[#1E1E1E] mb-2">OpenAI</h3>
-                  <p><strong>Purpose:</strong> AI analysis and response generation</p>
-                  <p><strong>Data disclosed:</strong> User questions and prompts, relevant organization data (project names, scope descriptions, cost data, timesheet summaries, machine information) necessary to answer queries, and conversation history for context. See Section 6.2 for more details.</p>
-                </div>
-
-                <div className="bg-gray-50 rounded-xl p-6 my-4">
-                  <h3 className="text-lg font-semibold text-[#1E1E1E] mb-2">Resend</h3>
-                  <p><strong>Purpose:</strong> Email delivery</p>
-                  <p><strong>Data disclosed:</strong> Recipient email addresses, organization names, inviter names, invite roles, and password reset tokens (for password reset emails only).</p>
-                </div>
-
-                <div className="bg-gray-50 rounded-xl p-6 my-4">
-                  <h3 className="text-lg font-semibold text-[#1E1E1E] mb-2">Vercel</h3>
-                  <p><strong>Purpose:</strong> Hosting and infrastructure</p>
-                  <p><strong>Data disclosed:</strong> Vercel hosts the CivDocs application and may log IP addresses and request metadata for operational and security purposes.</p>
-                </div>
-
-                <p>
-                  These providers may process data outside Australia. We take reasonable steps to ensure they handle personal information in accordance with applicable privacy laws.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 8 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">8. COOKIES & LOCAL STORAGE</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.1 Cookies</h3>
-                <p>
-                  CivDocs uses cookies strictly necessary for:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>authentication (Supabase auth tokens)</li>
-                  <li>session management</li>
-                </ul>
-                <p>
-                  We do not use advertising cookies or third-party tracking cookies.
-                </p>
-
-                <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.2 Local Storage</h3>
-                <p>
-                  Local storage may be used for:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Application caching (timesheet data, project information, organization data)</li>
-                  <li>Temporary form state</li>
-                  <li>User preferences (view mode settings)</li>
-                  <li>AI conversation thread identifiers</li>
-                  <li>Performance optimisation</li>
-                </ul>
-                <p>
-                  Local storage is not used for tracking or advertising.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 9 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">9. ACTIVITY LOGGING</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  CivDocs logs limited application activity for operational and security purposes, including:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>user actions within the platform</li>
-                  <li>timestamps</li>
-                  <li>system events and errors</li>
-                </ul>
-                <p>
-                  We do not:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>track IP addresses for user behavior analysis or advertising purposes</li>
-                  <li>collect device or browser fingerprints</li>
-                  <li>monitor user behavior for advertising purposes</li>
-                </ul>
-                <p className="text-sm text-gray-600 italic">
-                  (Note: Third-party infrastructure providers may log IP addresses for security and operational purposes.)
-                </p>
-              </div>
-            </div>
-
-            {/* Section 10 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">10. DATA SECURITY</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  We take reasonable technical and organisational measures to protect personal information, including:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>access controls and role-based permissions</li>
-                  <li>encryption in transit</li>
-                  <li>secure third-party infrastructure</li>
-                </ul>
-                <p>
-                  However, no system is completely secure. CivDocs does not guarantee absolute security and is not liable for unauthorised access beyond what is required by law.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 11 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">11. DATA RETENTION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Personal information is retained while an account or subscription remains active</li>
-                  <li>Upon account termination, data may be retained for a limited period to allow you to request access to your personal information</li>
-                  <li>After this period, data may be permanently deleted</li>
-                  <li>CivDocs does not guarantee long-term archival storage</li>
-                  <li>Some anonymised data (such as system logs with user identifiers removed, or AI conversations with user_id set to null) may be retained for operational or legal purposes</li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Section 12 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">12. ACCESS & CORRECTION</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  You may:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>access your personal information through your account</li>
-                  <li>update certain profile information (such as name or phone number)</li>
-                  <li>delete individual timesheet entries you have created</li>
-                </ul>
-                <p>
-                  Some information (such as roles, rates, or employment data) may only be managed by an organisation administrator.
-                </p>
-                <p>
-                  <strong>Account Deletion:</strong>
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>Employees cannot delete their own account or employment data; this must be done by an organisation administrator</li>
-                  <li>You may request access to your personal information by contacting us at <a href="mailto:support@civdocs.com.au" className="text-[#FF8C32] hover:underline">support@civdocs.com.au</a>. We will respond within a reasonable timeframe as required by applicable law</li>
-                </ul>
-                <p>
-                  At this time, CivDocs does not provide self-service account deletion. Requests may be made via support.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 13 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">13. AGGREGATED & ANONYMISED DATA</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  CivDocs may use aggregated and anonymised data (with all personal and organisational identifiers removed) for:
-                </p>
-                <ul className="list-disc pl-6 space-y-2">
-                  <li>product improvement</li>
-                  <li>analytics</li>
-                  <li>benchmarking</li>
-                  <li>research and development</li>
-                </ul>
-                <p>
-                  Such data cannot be used to identify individuals or organisations.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 14 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">14. DATA BREACHES</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  In the event of a data breach involving personal information, CivDocs will comply with its obligations under the Notifiable Data Breaches scheme and notify affected individuals where required by law.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 15 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">15. CHANGES TO THIS POLICY</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  We may update this Privacy Policy from time to time. Material changes will be notified via the Service or email.
-                </p>
-                <p>
-                  Continued use of CivDocs after changes take effect constitutes acceptance of the updated Policy.
-                </p>
-              </div>
-            </div>
-
-            {/* Section 16 */}
-            <div className="mb-12">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">16. CONTACT US</h2>
-              <div className="text-gray-700 leading-relaxed space-y-4">
-                <p>
-                  For privacy-related questions or requests, contact:
-                </p>
-                <p className="text-lg">
-                  📧 <a href="mailto:support@civdocs.com.au" className="text-[#FF8C32] hover:underline font-medium">support@civdocs.com.au</a>
-                </p>
-                <p className="font-medium">
-                  CivDocs Pty Ltd<br />
-                  ABN 16 691 993 049
-                </p>
-              </div>
+        <section className="relative overflow-hidden bg-gradient-to-b from-white to-[#FFF5ED] pt-4 pb-16 sm:pt-12 sm:pb-20">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <div className="text-center">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
+                Privacy Policy
+              </h1>
+              <p className="text-lg text-gray-600 leading-relaxed mb-2">Effective December 2026</p>
+              <p className="text-base text-gray-500">Last updated: December 2026</p>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+
+        <section className="py-16 sm:py-20 bg-white">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <div className="prose prose-lg max-w-none">
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">1. Introduction</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    CivDocs Pty Ltd (ABN 16 691 993 049) (&quot;CivDocs&quot;, &quot;we&quot;,
+                    &quot;us&quot;, or &quot;our&quot;) is committed to protecting personal
+                    information. This Privacy Policy explains how we collect, hold, use, and disclose
+                    personal information when you visit civdocs.com.au, use CivDocs software, contact
+                    us, or use our free tools.
+                  </p>
+                  <p>
+                    This policy is aligned with the Privacy Act 1988 (Cth) and the Australian Privacy
+                    Principles (APPs). It is the canonical Privacy Policy for CivDocs.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">2. Who we are and how to contact us</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    CivDocs provides construction management software for Australian civil
+                    contractors, plant hire businesses, and related teams. Our privacy contact is:
+                  </p>
+                  <p>
+                    CivDocs Pty Ltd
+                    <br />
+                    ABN 16 691 993 049
+                    <br />
+                    Email:{' '}
+                    <a href="mailto:support@civdocs.com.au" className="text-[#FF8C32] hover:underline">
+                      support@civdocs.com.au
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">3. Personal information we collect</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>We collect personal information that is reasonably necessary for our functions.</p>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.1 Account and contact information</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>name, email address, phone number, and password (stored in hashed form)</li>
+                    <li>company name, role, and organisation membership</li>
+                    <li>billing contact and invoice details</li>
+                    <li>messages you send through trial, callback, booking, support, or partner forms</li>
+                  </ul>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.2 Work, payroll, and employment information</h3>
+                  <p>Depending on how an organisation uses CivDocs, this may include:</p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>timesheets, leave, allowances, overtime, and pay-related rates entered by the organisation</li>
+                    <li>licences, tickets, and qualification documents</li>
+                    <li>employee onboarding details, which can include tax file numbers (TFNs), emergency contacts, and bank details where an organisation chooses to collect them for payroll onboarding</li>
+                    <li>bank BSB, account number, and account name used to display payment instructions on invoices</li>
+                  </ul>
+                  <p>
+                    TFNs are collected only where an organisation uses onboarding or payroll features
+                    that ask for them. We handle TFN information in line with the Privacy (Tax File
+                    Number) Rule 2015, and we do not use TFNs for marketing.
+                  </p>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.3 Site, plant, and operational records</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>pre-start inspections, fault reports, SWMS, risk assessments, and site diaries</li>
+                    <li>machine records, logbooks, dockets, photos of sites, plant, and dockets</li>
+                    <li>signatures captured on dockets, forms, or trade documents</li>
+                    <li>job locations and related operational notes</li>
+                  </ul>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.4 Information about people who are not CivDocs users</h3>
+                  <p>
+                    Organisations may enter or collect information about people who do not have a
+                    CivDocs login. This can include site supervisors who sign dockets, client
+                    contacts, emergency contacts, and other people listed on jobs, forms, or
+                    onboarding records. The organisation is responsible for collecting that
+                    information lawfully and giving any required notice. We process it to provide the
+                    Service to that organisation.
+                  </p>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.5 Website, device, and attribution information</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>IP address, browser type, pages visited, and referring URLs</li>
+                    <li>campaign parameters such as UTM tags, gclid, and fbclid</li>
+                    <li>cookies and similar technologies described in section 8</li>
+                  </ul>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">3.6 Free tools and AI inputs</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>CSV files and conversion settings submitted to the free CSV to KML converter</li>
+                    <li>machine details, answers, photos, and lead details submitted to the free risk assessment tool</li>
+                    <li>business answers, logos, and photos submitted to the capability statement generator</li>
+                    <li>prompts, files, and organisation data used with Crank.ai or other AI features</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">4. How we collect personal information</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>We collect personal information:</p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>directly from you, when you create an account, fill in a form, book a call, or use a free tool</li>
+                    <li>from your organisation, when an admin invites you or enters worker or client records</li>
+                    <li>from people using the Service on site, such as a supervisor signing a docket</li>
+                    <li>automatically through cookies, pixels, and server logs when you use our website</li>
+                    <li>from integration partners you or your organisation connect, such as Xero, MYOB, or QuickBooks</li>
+                  </ul>
+                  <p>
+                    If you provide personal information about someone else, you must have authority to
+                    do so.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">5. Why we use personal information</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>We use personal information to:</p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>provide, operate, secure, and support CivDocs</li>
+                    <li>create trials and accounts, process billing, and provide customer support</li>
+                    <li>enable timesheets, dockets, pre-starts, invoicing, payroll export, and related workflows</li>
+                    <li>generate documents, reports, and AI-assisted outputs that you ask for</li>
+                    <li>respond to enquiries, callbacks, and bookings</li>
+                    <li>send service messages and, where permitted, product updates by email or SMS</li>
+                    <li>measure website performance, attribute signups, and advertise CivDocs</li>
+                    <li>improve the Service and prevent misuse</li>
+                    <li>comply with law and respond to lawful requests</li>
+                  </ul>
+                  <p>
+                    You can opt out of marketing emails or SMS at any time by using the unsubscribe
+                    link, replying STOP to an SMS, or emailing support@civdocs.com.au. We may still
+                    send service messages about your account, trial, booking, or security.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">6. AI and automated processing</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    CivDocs uses AI and automated processing for more than the Crank.ai assistant.
+                    Depending on the feature, this can include:
+                  </p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>Crank.ai answers based on organisation data you are authorised to see</li>
+                    <li>AI-assisted invoice and docket matching</li>
+                    <li>AI-assisted SWMS and risk assessment drafting</li>
+                    <li>automated document processing, including capability statement drafting and machine specification lookup on free tools</li>
+                  </ul>
+                  <p>
+                    To provide these features, we may send prompts, relevant records, uploaded files,
+                    and conversation context to AI providers, currently including OpenAI. Those
+                    providers process the data to return an output to CivDocs. We do not use your
+                    organisation&apos;s operational data to train general AI models.
+                  </p>
+                  <p>
+                    AI outputs can be wrong or incomplete. Users should review and verify AI outputs
+                    before relying on them for safety, quoting, payroll, invoicing, tenders, or any
+                    other decision. AI features do not make solely automated decisions that have legal
+                    or similarly significant effects without a person remaining responsible for the
+                    outcome.
+                  </p>
+                  <p>
+                    APP 1.7 to 1.9 require us to be transparent about computer programs that use
+                    personal information to make decisions. Where a CivDocs feature uses personal
+                    information in an automated way, the kinds of personal information involved are
+                    the records described in section 3 that are relevant to that feature, such as job,
+                    docket, timesheet, plant, and prompt data. The kinds of decisions or outputs are
+                    suggested matches, draft documents, summaries, and answers for a User to review.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">7. Disclosure and service providers</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>We do not sell personal information. We may disclose it to:</p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>your organisation and Users authorised by that organisation</li>
+                    <li>service providers who help us run CivDocs</li>
+                    <li>integration partners you choose to connect</li>
+                    <li>professional advisers, insurers, or authorities where required or permitted by law</li>
+                    <li>a buyer or successor if our business is restructured, subject to this policy</li>
+                  </ul>
+
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-8 mb-3">7.1 Service providers and integrations</h3>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Cloud hosting and database</h4>
+                    <p>
+                      Supabase provides database, authentication, and file storage. Vercel hosts the
+                      website and related application infrastructure. These providers may log IP
+                      addresses and request metadata for security and operations.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Stripe</h4>
+                    <p>Subscription billing and card payments. CivDocs does not store full card numbers.</p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Resend</h4>
+                    <p>Transactional and product email delivery, including trial, support, and document emails.</p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Twilio</h4>
+                    <p>
+                      SMS delivery for service messages such as sign-off links, booking
+                      confirmations, and similar operational texts, where an organisation or user
+                      provides a mobile number.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Xero, MYOB, and QuickBooks</h4>
+                    <p>
+                      If an organisation connects accounting or payroll software, CivDocs may send or
+                      receive clients, invoices, employees, timesheets, and related records needed for
+                      that integration.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Google Maps</h4>
+                    <p>
+                      Distance or location lookups, such as float fee driving distance between job
+                      pins, may use Google Maps. Google may receive location or address data needed
+                      for that lookup.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">Meta and Google advertising</h4>
+                    <p>
+                      Meta Pixel and Google Ads tags on civdocs.com.au receive website usage and
+                      conversion information for analytics, attribution, and advertising, as described
+                      in section 8.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">AI providers</h4>
+                    <p>
+                      OpenAI and any replacement AI provider we use to generate or process AI outputs,
+                      as described in section 6.
+                    </p>
+                  </div>
+                  <div className="bg-gray-50 rounded-xl p-6 my-4">
+                    <h4 className="text-lg font-semibold text-[#1E1E1E] mb-2">OpenStreetMap</h4>
+                    <p>
+                      The free CSV to KML map preview loads map tiles from OpenStreetMap. That request
+                      may include your IP address and the map area being viewed.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">8. Cookies, analytics, and advertising</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    civdocs.com.au uses cookies and similar technologies for essential site functions
+                    and for analytics, attribution, and advertising.
+                  </p>
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.1 What we use</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>essential cookies and local storage for security, session handling, and remembering that you dismissed the cookie notice</li>
+                    <li>signup attribution storage, including campaign parameters and first-touch details, so we can understand which visit led to a trial</li>
+                    <li>Meta Pixel, which may set cookies such as _fbp and _fbc and collect page views and conversion events</li>
+                    <li>Google Ads gtag.js, which may set cookies such as _gcl_aw and collect ad click and conversion events</li>
+                  </ul>
+                  <p>
+                    These advertising and analytics tools help us measure visits, understand which
+                    campaigns lead to trials or bookings, and show or measure CivDocs ads. They are
+                    not limited to strictly necessary cookies.
+                  </p>
+                  <h3 className="text-xl font-semibold text-[#1E1E1E] mt-6 mb-3">8.2 How to opt out or limit tracking</h3>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>use your browser settings to block or delete cookies</li>
+                    <li>
+                      adjust Google Ads Settings at{' '}
+                      <a
+                        href="https://adssettings.google.com"
+                        className="text-[#FF8C32] hover:underline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        adssettings.google.com
+                      </a>
+                    </li>
+                    <li>
+                      adjust Meta Ad Preferences at{' '}
+                      <a
+                        href="https://www.facebook.com/adpreferences"
+                        className="text-[#FF8C32] hover:underline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        facebook.com/adpreferences
+                      </a>
+                    </li>
+                  </ul>
+                  <p>
+                    Blocking cookies may affect attribution and some site features. Essential
+                    operation of a logged-in product session may still require necessary cookies.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">9. Free tools data handling</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>Our public free tools handle inputs as follows.</p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>
+                      <strong>CSV to KML converter:</strong> the CSV is sent to CivDocs servers for
+                      conversion. The KML and point list are returned to your browser. We do not save
+                      the CSV or KML in our database. Hosting logs may still record technical request
+                      metadata. The map preview loads tiles from OpenStreetMap.
+                    </li>
+                    <li>
+                      <strong>Machine risk assessment generator:</strong> machine details, answers,
+                      optional photos, and contact details are sent to our servers, stored so we can
+                      generate and email the PDF, and retained as a lead and report record. Machine
+                      specification lookup may send make and model details to an AI provider.
+                    </li>
+                    <li>
+                      <strong>Capability statement generator:</strong> answers, logos, and photos are
+                      uploaded to our servers and stored so we can generate and email the PDF. An AI
+                      provider may process your answers to draft the statement.
+                    </li>
+                  </ul>
+                  <p>
+                    Free tool outputs are general utilities only. They are not surveying, engineering,
+                    WHS, legal, or financial advice. See the notices on each tool page and our{' '}
+                    <Link href="/terms" className="text-[#FF8C32] hover:underline">
+                      Terms of Service
+                    </Link>
+                    .
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">10. Overseas disclosure and processing</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    Some service providers store or process personal information outside Australia.
+                    This can include cloud hosting, email, SMS, payments, maps, advertising, and AI
+                    processing. Depending on the provider, locations may include Australia, the United
+                    States, and other countries where those providers or their subprocessors operate.
+                  </p>
+                  <p>
+                    AI processing, including OpenAI, may occur outside Australia, commonly in the
+                    United States. Advertising providers Meta and Google may also process website
+                    data outside Australia.
+                  </p>
+                  <p>
+                    Where APP 8 applies, we take reasonable steps to ensure overseas recipients handle
+                    personal information consistently with the APPs, such as by using reputable
+                    providers and contractual protections. By using CivDocs, you acknowledge that
+                    overseas processing may occur as described in this policy.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">11. Direct marketing</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    We may send marketing emails or SMS about CivDocs if you have asked for them, if
+                    you are an existing customer and the law allows it, or if you otherwise consented.
+                    Every marketing message will identify CivDocs and include a simple way to opt out.
+                    We handle electronic marketing in line with the Spam Act 2003 (Cth).
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">12. Security</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    We take reasonable technical and organisational steps to protect personal
+                    information, including access controls, encryption in transit, and reputable
+                    hosting providers. No internet transmission or storage system is completely
+                    secure.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">13. Retention</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>Account and organisation records are kept while the account or subscription is active, and for a reasonable period afterwards so we can close the account, resolve disputes, and meet legal obligations.</li>
+                    <li>If you request account deletion, we aim to process it within 7 days of a verified request, as described on our account deletion page, subject to backups and legal holds.</li>
+                    <li>Trial, callback, booking, and support enquiries are kept for as long as needed to respond and manage the sales or support relationship, then deleted or de-identified when no longer required.</li>
+                    <li>Free risk assessment and capability statement submissions, including generated PDFs, are kept while needed to deliver the tool, support follow-up, and meet legal or operational needs. Download links are time limited.</li>
+                    <li>CSV to KML conversion inputs are processed to return the file and are not stored in our database.</li>
+                    <li>Billing records are kept for as long as required by tax and corporations law, generally up to 7 years.</li>
+                    <li>Website logs and attribution records are kept for a limited operational period, then deleted or de-identified.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">14. Access and correction</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    You may ask to access or correct personal information we hold about you. Email{' '}
+                    <a href="mailto:support@civdocs.com.au" className="text-[#FF8C32] hover:underline">
+                      support@civdocs.com.au
+                    </a>
+                    . We will respond within a reasonable period, usually 30 days.
+                  </p>
+                  <p>
+                    Some worker or client records are controlled by the organisation that entered
+                    them. If your information sits in a customer organisation&apos;s CivDocs account,
+                    we may refer you to that organisation or act on its instructions, while still
+                    assisting where we are required to do so.
+                  </p>
+                  <p>
+                    If we refuse access or correction, we will tell you why, where the law allows, and
+                    how to complain.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">15. Complaints</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    If you have a privacy concern, contact us first at support@civdocs.com.au. Please
+                    include your name, contact details, and a description of the issue. We will
+                    acknowledge the complaint and aim to respond within 30 days.
+                  </p>
+                  <p>
+                    If you are not satisfied with our response, you can complain to the Office of the
+                    Australian Information Commissioner (OAIC):
+                  </p>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li>
+                      Website:{' '}
+                      <a
+                        href="https://www.oaic.gov.au"
+                        className="text-[#FF8C32] hover:underline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        www.oaic.gov.au
+                      </a>
+                    </li>
+                    <li>Phone: 1300 363 992</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">16. Notifiable data breaches</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    If we suspect a data breach involving personal information, we will contain it,
+                    assess whether it is likely to result in serious harm, and take remedial action.
+                    Where the Notifiable Data Breaches scheme applies, we will notify affected
+                    individuals and the OAIC as required, and we will keep records of eligible
+                    breaches.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">17. Sensitive information</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    CivDocs is not designed as a medical records system. Users may still upload
+                    information that is sensitive, such as injury notes or licence images, through
+                    free-text fields and files. Organisations must only upload sensitive information
+                    where they have a lawful basis to do so. We handle it as part of providing the
+                    Service.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">18. Changes to this policy</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>
+                    We may update this Privacy Policy from time to time. The current version will be
+                    published on this page with a revised effective date. If a change is material, we
+                    will take reasonable steps to notify account holders, such as by email or an
+                    in-product notice.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mb-12">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#1E1E1E] mb-4">19. Contact us</h2>
+                <div className="text-gray-700 leading-relaxed space-y-4">
+                  <p>For privacy questions, access requests, or complaints, contact:</p>
+                  <p className="text-lg">
+                    <a href="mailto:support@civdocs.com.au" className="text-[#FF8C32] hover:underline font-medium">
+                      support@civdocs.com.au
+                    </a>
+                  </p>
+                  <p className="font-medium">
+                    CivDocs Pty Ltd
+                    <br />
+                    ABN 16 691 993 049
+                  </p>
+                  <p>
+                    You can also request account deletion using the steps on our{' '}
+                    <Link href="/account-deletion" className="text-[#FF8C32] hover:underline">
+                      account deletion
+                    </Link>{' '}
+                    page.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-
-      {/* Footer */}
       <Footer />
     </div>
   );
 }
-
-
-
-

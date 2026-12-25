@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 export default function AffiliatePartnersPage() {
   const [formData, setFormData] = useState({
@@ -448,6 +449,7 @@ export default function AffiliatePartnersPage() {
                   </div>
                 )}
 
+                <CollectionNotice />
                 <div className="flex justify-end pt-2">
                   <button
                     type="submit"

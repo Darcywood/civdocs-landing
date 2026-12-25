@@ -2,6 +2,8 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import { FREE_TOOL_DATA_NOTES } from '@/lib/legalNotices';
 import CsvToKmlHero from './CsvToKmlHero';
 import RiskAssessmentScrollScrub from '@/app/free-tools/risk-assessment/_components/RiskAssessmentScrollScrub';
 import CsvToKmlConverter from './CsvToKmlConverter';
@@ -23,6 +25,15 @@ export default function CsvToKmlPageContent() {
       <Header />
       <div className="pt-20">
         <CsvToKmlHero />
+        <div className="px-4 pb-6" style={{ background: '#F7F3EC' }}>
+          <div className="mx-auto w-full max-w-[1200px]">
+            <LegalDisclaimer
+              kind="freeTool"
+              dataNote={FREE_TOOL_DATA_NOTES.csvToKml}
+              className="max-w-2xl"
+            />
+          </div>
+        </div>
 
         {/* Scroll-scrub grader animation */}
         <section className="w-full px-4">

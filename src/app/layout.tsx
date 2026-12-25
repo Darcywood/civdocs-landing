@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
+import CookieNotice from "@/components/legal/CookieNotice";
 import SignupAttributionCapture from "@/components/marketing/SignupAttributionCapture";
 import "./globals.css";
 
@@ -99,6 +100,7 @@ export default function RootLayout({
         />
         <SignupAttributionCapture />
         {children}
+        <CookieNotice />
       </body>
     </html>
   );

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { getStoredAttributionForSignup } from '@/lib/marketingAttribution';
 import { trackLeadFormSubmitted } from '@/lib/metaPixel';
 import BookVideoPlayer from '@/app/book/_components/BookVideoPlayer';
+import CollectionNotice from '@/components/legal/CollectionNotice';
 
 const inputClass =
   'w-full rounded-xl border border-gray-300 px-4 py-3.5 text-base text-gray-900 outline-none transition-all placeholder:text-gray-400 focus:border-transparent focus:ring-2 focus:ring-[#FF8C32] disabled:opacity-60';
@@ -194,6 +195,8 @@ export default function CallbackForm() {
               </div>
 
               {error && <p className="text-sm font-medium text-red-600">{error}</p>}
+
+              <CollectionNotice />
 
               <button
                 type="submit"
