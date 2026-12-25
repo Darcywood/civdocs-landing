@@ -61,7 +61,7 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
     {
       id: "machine-profitability-across-your-fleet",
       h2: "Machine profitability across your fleet",
-      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) keeps its prestart history, faults, service reminders and hours in one place. Trucks work pretty much the same as machines, including earnings and upkeep. If a machine is sold, archive it: archived machines keep all their history, including earnings, and can be restored.\n\nUsed by [plant hire companies](/plant-hire) and [civil contractors](/civil-contractors) who want to know which machines pay for themselves and which ones are costing money.",
+      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) keeps its prestart history, faults, service reminders and hours in one place. Trucks work pretty much the same as machines, including earnings and upkeep. If a machine is sold, archive it: archived machines keep all their history, including earnings, and can be restored.\n\nUsed by [plant hire companies](/plant-hire) and [civil contractors](/civil-contractors) who want to know which machines pay for themselves and which ones are costing money. For plant hire fleets, see [plant hire machine profitability](/plant-hire/machine-profit).",
     },
   ],
   faqs: [

@@ -56,7 +56,7 @@ export const featuresTruckTracking: ContentPageData = {
     {
       id: 'why-it-matters',
       h2: 'Why it matters',
-      body: "- Saves time and money, with no missed loads and no wrong numbers.\n- You know exactly how productive each truck is, so you can use your trucks better.\n- Drivers know they're being tracked, so they lift. It turns into a bit of a competition between the truck drivers.\n\nTruck tracking works alongside the [site diary](/features/site-diary) for [civil contractors](/civil-contractors) and [plant hire companies](/plant-hire), and you can see how CivDocs compares with trucking software on the [CivDocs vs MyTrucking page](/compare/civdocs-vs-mytrucking).",
+      body: "- Saves time and money, with no missed loads and no wrong numbers.\n- You know exactly how productive each truck is, so you can use your trucks better.\n- Drivers know they're being tracked, so they lift. It turns into a bit of a competition between the truck drivers.\n\nTruck tracking works alongside the [site diary](/features/site-diary) for [civil contractors](/civil-contractors) and [plant hire companies](/plant-hire), and you can see how CivDocs compares with trucking software on the [CivDocs vs MyTrucking page](/compare/civdocs-vs-mytrucking). For earthmoving crews, see [truck load tracking for earthmoving](/industries/earthmoving/truck-loads).",
     },
   ],
   faqs: [
