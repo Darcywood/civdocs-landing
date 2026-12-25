@@ -85,5 +85,12 @@ export const featuresFormsAndSafetySwms: ContentPageData = {
     h2: "Get your SWMS written, signed and easy to find",
     body: "Start a 14 day free trial and set up your SWMS in CivDocs, with QR code sign-on for the crew. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: "/features/forms-and-safety/qr-code-swms-sign-on",
+      title: "QR code SWMS sign-on",
+      text: "The crew scan a QR code, get the SWMS through a public link and sign, and the supervisor downloads the sign-off record for the day.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

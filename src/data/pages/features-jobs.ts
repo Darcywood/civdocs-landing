@@ -93,5 +93,12 @@ export const featuresJobs: ContentPageData = {
     h2: "See every job's revenue and what's ready to invoice",
     body: "Start a 14 day free trial and set up your plant hire jobs in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: "/features/jobs/materials-and-charges",
+      title: "Materials and charges",
+      text: "Materials and charges added in the logbook go onto the day docket and the job for invoicing.",
+    },
+  ],
   dateModified: '2026-12-24',
 };
