@@ -1415,6 +1415,7 @@ export default function CivilContractorsPage() {
               { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
               { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, approved over a set amount and pushed into Xero.' },
               { href: '/features/truck-tracking/loads-to-project-quantities', title: 'Loads to project quantities', description: 'Truck loads on a project scope, taken off the quantity still to come in automatically.' },
+              { href: '/features/employees-and-onboarding', title: 'Employees and onboarding', description: 'Every employee in one place, with tickets and licences, expiry reminders and onboarding approved into CivDocs and Xero.' },
             ].map((item) => (
               <a
                 key={item.href}

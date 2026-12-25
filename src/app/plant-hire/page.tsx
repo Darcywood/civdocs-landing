@@ -808,6 +808,7 @@ export default function PlantHirePage() {
               { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
               { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, with supplier quotes turned into line items.' },
               { href: '/features/plant-and-equipment/combos', title: 'Plant combos', description: 'A truck, trailer and machines sent out together, charged at one combo rate.' },
+              { href: '/features/employees-and-onboarding', title: 'Employees and onboarding', description: 'Every employee in one place, with tickets and licences, expiry reminders and onboarding approved into CivDocs and Xero.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a

@@ -60,7 +60,7 @@ export const featuresDashboard: ContentPageData = {
     {
       id: "fleet-and-crew",
       h2: "Fleet and crew",
-      body: "The dashboard shows fleet and crew figures, including machine utilisation, profit, leave and services due.\n\n- **Machine utilisation and profit:** utilisation per machine and across the fleet, compared with last month.\n- **Machine utilisation targets:** set a customisable target for how many hours you want each machine to work. CivDocs works out how many hours the machine actually worked against that target.\n- **Real profit per machine:** set each machine up as owned (enter repayments) or hired in (enter the hire rate). CivDocs then tracks the revenue it earns against its costs, including repayments or hire, fuel and levies, and shows the actual profit or loss for every machine and the whole fleet each month. See [plant and equipment](/features/plant-and-equipment).\n- **Machine hours to allocate:** hours logged against a machine that haven't been assigned to a job yet.\n- **Employee utilisation:** billable hours as a share of paid hours, and each worker's hours split by machine and labour.\n- **Leave requests:** pending leave to approve.\n- **Services due and open faults:** machines overdue for a service by hours or kilometres, plus faults raised on [prestarts](/features/prestarts).\n- **Upcoming:** scheduled jobs and float bookings for the next 14 days, with overdue items flagged.",
+      body: "The dashboard shows fleet and crew figures, including machine utilisation, profit, leave and services due.\n\n- **Machine utilisation and profit:** utilisation per machine and across the fleet, compared with last month.\n- **Machine utilisation targets:** set a customisable target for how many hours you want each machine to work. CivDocs works out how many hours the machine actually worked against that target. More on [machine utilisation for plant hire](/features/dashboard/machine-utilisation).\n- **Real profit per machine:** set each machine up as owned (enter repayments) or hired in (enter the hire rate). CivDocs then tracks the revenue it earns against its costs, including repayments or hire, fuel and levies, and shows the actual profit or loss for every machine and the whole fleet each month. See [plant and equipment](/features/plant-and-equipment).\n- **Machine hours to allocate:** hours logged against a machine that haven't been assigned to a job yet.\n- **Employee utilisation:** billable hours as a share of paid hours, and each worker's hours split by machine and labour.\n- **Leave requests:** pending leave to approve.\n- **Services due and open faults:** machines overdue for a service by hours or kilometres, plus faults raised on [prestarts](/features/prestarts).\n- **Upcoming:** scheduled jobs and float bookings for the next 14 days, with overdue items flagged.",
     },
     {
       id: "acting-from-the-dashboard",
@@ -113,6 +113,11 @@ export const featuresDashboard: ContentPageData = {
       href: "/features/dashboard/ready-to-claim-and-invoice",
       title: "Ready to claim and ready to invoice",
       text: "Work done but not yet claimed, and jobs worked but not yet invoiced, with the age of the oldest unbilled work.",
+    },
+    {
+      href: "/features/dashboard/machine-utilisation",
+      title: "Machine utilisation",
+      text: "Plant hire machine utilisation per machine and across the fleet, compared with last month, against the target hours you set.",
     },
   ],
   dateModified: '2026-12-24',

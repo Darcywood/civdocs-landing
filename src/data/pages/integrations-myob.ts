@@ -45,7 +45,7 @@ export const integrationsMyob: ContentPageData = {
     {
       id: "payroll-hours-into-myob",
       h2: "Payroll hours into MYOB",
-      body: "Whatever hours get put into CivDocs can be pushed into MYOB payroll, and MYOB payroll is live. Hours come from the plant hire logbook or civil contractor timesheets. Once the supervisor or admin signs off, they push into payroll and land as a draft timesheet for the office to check.\n\nIf anything goes wrong with the automatic sync, an admin can open the employee's logbook in the logbook overview, scroll to the bottom and click the sync button, which pushes all the hours through. This works for Xero, QuickBooks and MYOB. See [payroll sync from site hours](/features/payroll).",
+      body: "Whatever hours get put into CivDocs can be pushed into MYOB payroll, and MYOB payroll is live. Hours come from the plant hire logbook or civil contractor timesheets. Once the supervisor or admin signs off, they push into payroll and land as a draft timesheet for the office to check.\n\nIf anything goes wrong with the automatic sync, an admin can open the employee's logbook in the logbook overview, scroll to the bottom and click the sync button, which pushes all the hours through. This works for Xero, QuickBooks and MYOB. See [payroll sync from site hours](/features/payroll).\n\nMore on [site hours into MYOB payroll](/integrations/myob/payroll).",
     },
     {
       id: "clients-and-myob",
