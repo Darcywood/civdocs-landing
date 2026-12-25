@@ -99,5 +99,17 @@ export const featuresFormsAndSafety: ContentPageData = {
     h2: "Get every form done, signed and findable",
     body: "Start a 14 day free trial and move your SWMS, safety forms and prestarts into CivDocs. Or book a call and we'll show you around Forms.",
   },
+  relatedLinks: [
+    {
+      href: "/features/forms-and-safety/custom-form-builder",
+      title: "Custom form builder",
+      text: "Build your own forms with signature blocks and PDF uploads, and assign them to your crew.",
+    },
+    {
+      href: "/features/forms-and-safety/machine-documents",
+      title: "Machine documents",
+      text: "Send a machine's risk assessment and documents to anyone with a public link.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

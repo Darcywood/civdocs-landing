@@ -134,6 +134,11 @@ export const featuresPrestarts: ContentPageData = {
       title: "Custom prestarts by machine type",
       text: "Custom prestart templates for each machine type, such as excavators, rollers, loaders and dozers.",
     },
+    {
+      href: "/features/prestarts/machine-hours-check",
+      title: "Machine hours check",
+      text: "Machine hours on the prestart are checked against the last prestart for that machine.",
+    },
   ],
   dateModified: '2026-12-24',
 };
