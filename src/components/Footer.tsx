@@ -137,6 +137,16 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/features/site-equipment" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Site equipment
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/purchase-orders" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Purchase orders
+                    </a>
+                  </li>
+                  <li>
                     <a href="/integrations" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Integrations
                     </a>

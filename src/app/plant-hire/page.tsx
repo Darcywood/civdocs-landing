@@ -805,6 +805,9 @@ export default function PlantHirePage() {
               { href: '/plant-hire/dry-hire', title: 'Dry hire', description: "Machines and attachments scheduled onto a job, with the dry hire charges added to the job's revenue automatically." },
               { href: '/plant-hire/client-rates', title: 'Client rates', description: 'Different machine and labour charge-out rates, payment terms and fuel levy for each client.' },
               { href: '/plant-hire/machine-profit', title: 'Machine profit', description: 'What each machine earned and cost, owned or hired in, with real profit per machine each month.' },
+              { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
+              { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, with supplier quotes turned into line items.' },
+              { href: '/features/plant-and-equipment/combos', title: 'Plant combos', description: 'A truck, trailer and machines sent out together, charged at one combo rate.' },
             ].map((item, i) => (
               <FadeUp key={item.href} delay={i * 0.05}>
                 <a

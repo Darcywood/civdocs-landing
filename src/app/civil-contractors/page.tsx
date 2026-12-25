@@ -1412,6 +1412,9 @@ export default function CivilContractorsPage() {
               { href: '/civil-contractors/project-budgets', title: 'Project budgets', description: 'Every project shown as on target, running hot or over budget, with budget spent against work complete.' },
               { href: '/civil-contractors/hourly-work-invoicing', title: 'Hourly work invoicing', description: 'Hourly and day-rate work invoiced straight from a project, separate from progress claims.' },
               { href: '/industries/earthmoving', title: 'Earthmoving and excavation', description: 'Loads by number plate, machine hours from prestarts, and the site diary for earthworks crews.' },
+              { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
+              { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, approved over a set amount and pushed into Xero.' },
+              { href: '/features/truck-tracking/loads-to-project-quantities', title: 'Loads to project quantities', description: 'Truck loads on a project scope, taken off the quantity still to come in automatically.' },
             ].map((item) => (
               <a
                 key={item.href}
