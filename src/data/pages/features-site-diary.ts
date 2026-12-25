@@ -30,7 +30,7 @@ export const featuresSiteDiary: ContentPageData = {
     {
       id: 'what-goes-in-the-site-diary',
       h2: 'What goes in the site diary',
-      body: "| Item | How it works |\n|---|---|\n| Dockets | A truck comes in, you take a photo of the docket and upload it. Select the project scope and add the dockets to it. |\n| Checklist tasks | Admins and supervisors create tasks in Scheduling. They pop up in that employee's logbook to check off, and photos can be added to them. |\n| Notes and photos | What happened on site, to look back on later. Notes and photos can be tied to a project scope, to the job, or just to the site diary itself. |\n| Plant and machines | Each machine has a day rate or an hourly rate. When it's added, you choose whether to use the hourly or the day rate. |\n| Labour hours | Timesheet hours, which get added to the project's cost. |\n| Materials | Materials used on site that day. |\n| Forms | Admins and supervisors can see which forms were completed on site that day. Forms aren't started from inside the site diary. |",
+      body: "| Item | How it works |\n|---|---|\n| Dockets | A truck comes in, you take a photo of the docket and upload it. Select the project scope and add the dockets to it. See [docket photos](/features/site-diary/docket-photos). |\n| Checklist tasks | Admins and supervisors create tasks in Scheduling. They pop up in that employee's logbook to check off, and photos can be added to them. |\n| Notes and photos | What happened on site, to look back on later. Notes and photos can be tied to a project scope, to the job, or just to the site diary itself. |\n| Plant and machines | Each machine has a day rate or an hourly rate. When it's added, you choose whether to use the hourly or the day rate. |\n| Labour hours | Timesheet hours, which get added to the project's cost. |\n| Materials | Materials used on site that day. |\n| Forms | Admins and supervisors can see which forms were completed on site that day. Forms aren't started from inside the site diary. |",
       screenshot: wave2Screenshots.siteDiary,
     },
     {
@@ -92,5 +92,12 @@ export const featuresSiteDiary: ContentPageData = {
     h2: 'Keep every site day in one place',
     body: "Start a 14 day free trial and log a few days on site in the CivDocs site diary. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/features/site-diary/docket-photos',
+      title: 'Docket photos',
+      text: 'Truck docket photos uploaded in the site diary and added to the project scope.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

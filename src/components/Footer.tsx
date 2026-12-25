@@ -30,6 +30,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/industries/earthmoving" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Earthmoving
+                    </a>
+                  </li>
+                  <li>
                     <a href="/civil-contractors/job-cost-tracking" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Job cost tracking
                     </a>
@@ -134,6 +139,16 @@ export default function Footer() {
                   <li>
                     <a href="/features/quarry" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Quarry
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/site-equipment" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Site equipment
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/features/purchase-orders" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Purchase orders
                     </a>
                   </li>
                   <li>

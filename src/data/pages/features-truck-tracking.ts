@@ -40,7 +40,7 @@ export const featuresTruckTracking: ContentPageData = {
     {
       id: 'where-the-loads-and-money-land',
       h2: 'Where the loads and money land',
-      body: "| Where the trucks are working | What happens to each load |\n|---|---|\n| Plant hire jobs, for example cut and fill charged per metre | Every load is calculated automatically from the truck's capacity and the job's rate, and put onto the job as a charge under materials and charges. It's pulled into the master day docket and is ready to invoice at the end of the month. See [invoicing](/features/invoicing). |\n| Civil projects | Each load lands on the project scope as a cost, especially when the docket is attached. It comes off the quantity still to come in automatically. For example, 1,000 tonne of rock ordered, a 30 tonne load comes in, and 970 tonne is left, with no supervisor doing it by hand. See [job cost tracking](/civil-contractors/job-cost-tracking). |\n\nFor example, on a cut and fill job charged at a per metre rate, every load a Moxie does is calculated and charged to the job automatically, with nobody adding it up.",
+      body: "| Where the trucks are working | What happens to each load |\n|---|---|\n| Plant hire jobs, for example cut and fill charged per metre | Every load is calculated automatically from the truck's capacity and the job's rate, and put onto the job as a charge under materials and charges. It's pulled into the master day docket and is ready to invoice at the end of the month. See [invoicing](/features/invoicing). |\n| Civil projects | Each load lands on the project scope as a cost, especially when the docket is attached. It comes off the quantity still to come in automatically. For example, 1,000 tonne of rock ordered, a 30 tonne load comes in, and 970 tonne is left, with no supervisor doing it by hand. See [job cost tracking](/civil-contractors/job-cost-tracking). See also [loads to project quantities](/features/truck-tracking/loads-to-project-quantities). |\n\nFor example, on a cut and fill job charged at a per metre rate, every load a Moxie does is calculated and charged to the job automatically, with nobody adding it up.",
     },
     {
       id: 'end-of-day-export',
@@ -51,12 +51,12 @@ export const featuresTruckTracking: ContentPageData = {
     {
       id: 'checking-quarry-invoices-against-site-dockets',
       h2: 'Checking quarry invoices against site dockets',
-      body: "Because every docket is photographed on site, at the end of the month you put the quarry's invoice into Bills. The AI matches the quarry invoice against the dockets that came in on site, so you're not getting overcharged.\n\nQuarries running CivDocs log loads in and out and make up quarry dockets in the truck tracking section of the site diary. See [quarry software for quarry operators](/industries/quarries).",
+      body: "Because every docket is photographed on site, at the end of the month you put the quarry's invoice into Bills. The AI matches the quarry invoice against the dockets that came in on site, so you're not getting overcharged.\n\nQuarries running CivDocs log loads in and out and make up quarry dockets in the truck tracking section of the site diary. See [quarry software for quarry operators](/industries/quarries).\n\nFor how the match works, see [quarry invoice matching](/features/truck-tracking/quarry-invoice-matching).",
     },
     {
       id: 'why-it-matters',
       h2: 'Why it matters',
-      body: "- Saves time and money, with no missed loads and no wrong numbers.\n- You know exactly how productive each truck is, so you can use your trucks better.\n- Drivers know they're being tracked, so they lift. It turns into a bit of a competition between the truck drivers.\n\nTruck tracking works alongside the [site diary](/features/site-diary) for [civil contractors](/civil-contractors) and [plant hire companies](/plant-hire), and you can see how CivDocs compares with trucking software on the [CivDocs vs MyTrucking page](/compare/civdocs-vs-mytrucking).",
+      body: "- Saves time and money, with no missed loads and no wrong numbers.\n- You know exactly how productive each truck is, so you can use your trucks better.\n- Drivers know they're being tracked, so they lift. It turns into a bit of a competition between the truck drivers.\n\nTruck tracking works alongside the [site diary](/features/site-diary) for [civil contractors](/civil-contractors) and [plant hire companies](/plant-hire), and you can see how CivDocs compares with trucking software on the [CivDocs vs MyTrucking page](/compare/civdocs-vs-mytrucking). For earthmoving crews, see [truck load tracking for earthmoving](/industries/earthmoving/truck-loads).",
     },
   ],
   faqs: [
@@ -93,5 +93,17 @@ export const featuresTruckTracking: ContentPageData = {
     h2: 'Stop counting loads in a book',
     body: "Start a 14 day free trial and count a day's loads by number plate in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/features/truck-tracking/loads-to-project-quantities',
+      title: 'Loads to project quantities',
+      text: 'On civil projects, each load comes off the quantity still to come in automatically.',
+    },
+    {
+      href: '/features/truck-tracking/quarry-invoice-matching',
+      title: 'Quarry invoice matching',
+      text: 'Quarry invoices in Bills matched by AI against the dockets photographed on site.',
+    },
+  ],
   dateModified: '2026-12-24',
 };
