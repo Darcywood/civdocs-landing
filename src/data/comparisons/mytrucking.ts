@@ -140,7 +140,7 @@ const mytrucking: ComparisonData = {
   differentiationThesis: {
     heading: 'Where CivDocs goes further',
     intro:
-      "MyTrucking is built for transport operators managing jobs and invoicing. CivDocs covers truck loads and haulage too, and ties them to plant hire, floats, payroll, civil projects and quarries.",
+      "MyTrucking is built for transport operators managing jobs and invoicing. CivDocs covers truck loads and haulage too, and ties them to plant hire, floats, payroll, civil projects and quarries. For tipper, truck and dog, and float fleets that also run plant, see [Trucks and Haulage](/industries/trucks-and-haulage).",
     sections: [],
   },
   featureDeepDive: {
