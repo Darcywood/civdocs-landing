@@ -70,7 +70,7 @@ Photos on prestarts show the machine's condition on the day. The machine's risk 
 
 ## HLM Earthworks
 
-[HLM Earthworks](/case-studies/hlm-earthworks) runs excavators, dozers, graders, loaders, skid steers, rollers, articulated dump trucks and tippers across Queensland and into northern NSW. In the last 90 days the team logged 220 prestarts. On a fleet spread that far, a photo on a fault can save the mechanic a long drive just to look at the problem.
+[HLM Earthworks](/case-studies/hlm-earthworks) runs excavators, dozers, graders, loaders, skid steers, rollers, articulated dump trucks and tippers across Queensland and into northern NSW. On a fleet spread that far, a photo on a fault can save the mechanic a long drive just to look at the problem.
 
 ## Frequently asked questions
 

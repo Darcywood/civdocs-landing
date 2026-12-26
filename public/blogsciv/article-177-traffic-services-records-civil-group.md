@@ -10,13 +10,13 @@ Excavation and traffic services are different work. An excavation crew logs mach
 
 The records from Bono's Excavations and Tableland Traffic Services show this difference.
 
-| Company | Users | Machines | Dockets | Prestarts | Timesheets |
-|---|---|---|---|---|---|
-| Bono's Excavations | 43 | 30 | 2,526 | 2,296 | 2,141 |
-| Tableland Traffic Services | 41 | 14 | 94 | 151 | 1,156 |
-| Combined | 84 | 44 | 2,620 | 2,447 | 3,297 |
+| Company | Users | Machines |
+|---|---|---|
+| Bono's Excavations | Roughly 45 | 30 |
+| Tableland Traffic Services | Roughly 40 | 14 |
+| Combined | Roughly 85 | 44 |
 
-Tableland Traffic Services logged 1,156 timesheets, compared with 94 dockets and 151 prestarts. Bono's logged thousands of each.
+Tableland Traffic Services spends more of its time on labour, which shows up in timesheets. Bono's logs more machine dockets and prestarts.
 
 ## About the businesses
 
@@ -38,7 +38,7 @@ Site documents can be saved on the job, such as TMPs, TGSs (traffic guidance sch
 
 ## The result
 
-When CivDocs came along, everyone across both companies, office and field, picked it up quickly and loves using it. Together they have logged over 8,300 dockets, prestarts and timesheets.
+When CivDocs came along, everyone across both companies, office and field, picked it up quickly and loves using it. Together they log dockets, prestarts and timesheets in CivDocs.
 
 Cirsty from Bono's Excavations says: "Out of everything we've tried, CivDocs is the best system out there."
 
@@ -71,7 +71,7 @@ Bono's fleet includes excavators from 8 to 35 tonne, Cat 299D tracked loaders, r
 
 ## Adoption matters most
 
-With 84 users across the two companies, a system only helps if people use it. The earlier systems Bono's tried weren't user friendly, and neither the office nor the people on the ground wanted to use them. CivDocs was picked up quickly by everyone across both companies, office and field.
+With roughly 85 users across the two companies, a system only helps if people use it. The earlier systems Bono's tried weren't user friendly, and neither the office nor the people on the ground wanted to use them. CivDocs was picked up quickly by everyone across both companies, office and field.
 
 ## Frequently asked questions
 
@@ -79,9 +79,9 @@ With 84 users across the two companies, a system only helps if people use it. Th
 
 Yes. Tableland Traffic Services is part of Bono's, and CivDocs is used by both companies.
 
-### How many timesheets did Tableland Traffic Services log?
+### What records does Tableland Traffic Services log in CivDocs?
 
-Tableland Traffic Services logged 1,156 timesheets, along with 94 dockets and 151 prestarts.
+Tableland Traffic Services logs timesheets, dockets and prestarts in CivDocs.
 
 ### Can traffic documents be saved on a job?
 

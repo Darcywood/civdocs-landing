@@ -37,7 +37,7 @@ export const hlmEarthworks: CaseStudyData = {
     },
     {
       label: 'CivDocs usage',
-      value: '6 users, 13 machines. Last 90 days: 260 dockets, 222 logbooks, 220 prestarts, 199 timesheets',
+      value: 'Roughly 5 users and 13 machines since March 2026',
     },
     { label: 'Using CivDocs since', value: 'March 2026' },
     { label: 'Replaced', value: 'Paper logbooks' },
@@ -74,7 +74,7 @@ export const hlmEarthworks: CaseStudyData = {
     {
       id: 'how-hlm-earthworks-uses-civdocs',
       h2: 'How HLM Earthworks uses CivDocs',
-      body: '**Prestarts and logbooks.** Operators do their [prestart](/features/prestarts) on the phone, then log their hours and work completed in the [logbook](/features/logbook). Machine hours are checked against the last prestart, and a fault marked on the checklist alerts the mechanic. In the last 90 days the team logged 220 prestarts and 222 logbooks.\n\n**Project cost tracking.** HLM uses CivDocs for [job cost tracking](/civil-contractors/job-cost-tracking) on its projects. A prestart locks the machine\'s rate to the job, so the day\'s hours are costed to the right job or project, and on civil projects the crew can put their hours against the project scope they worked on. [Project budgets](/civil-contractors/project-budgets) show each project as on target, running hot or over budget while the job is still running.\n\n**End-of-month invoicing and Xero sync.** For [end-of-month invoicing](/plant-hire/end-of-month-invoicing), Harry picks the date range, selects everything logged on the job and creates the invoice. It lands in Xero as a draft with the day dockets attached ([Xero invoicing](/integrations/xero/invoicing)), and invoiced items are marked so nothing gets billed twice.',
+      body: '**Prestarts and logbooks.** Operators do their [prestart](/features/prestarts) on the phone, then log their hours and work completed in the [logbook](/features/logbook). Machine hours are checked against the last prestart, and a fault marked on the checklist alerts the mechanic.\n\n**Project cost tracking.** HLM uses CivDocs for [job cost tracking](/civil-contractors/job-cost-tracking) on its projects. A prestart locks the machine\'s rate to the job, so the day\'s hours are costed to the right job or project, and on civil projects the crew can put their hours against the project scope they worked on. [Project budgets](/civil-contractors/project-budgets) show each project as on target, running hot or over budget while the job is still running.\n\n**End-of-month invoicing and Xero sync.** For [end-of-month invoicing](/plant-hire/end-of-month-invoicing), Harry picks the date range, selects everything logged on the job and creates the invoice. It lands in Xero as a draft with the day dockets attached ([Xero invoicing](/integrations/xero/invoicing)), and invoiced items are marked so nothing gets billed twice.',
       images: [
         {
           src: '/images/case-studies/hlm-earthworks/hlm-photo-5-hx145-excavator-on-float.jpg',
@@ -129,7 +129,7 @@ export const hlmEarthworks: CaseStudyData = {
     {
       question: 'How long has HLM Earthworks used CivDocs?',
       answer:
-        'HLM Earthworks has used CivDocs since March 2026. In the last 90 days the team logged 260 dockets, 222 logbooks, 220 prestarts and 199 timesheets.',
+        'HLM Earthworks has used CivDocs since March 2026. The team has roughly 5 users and 13 machines.',
     },
   ],
   relatedCaseStudies: [
@@ -212,7 +212,7 @@ export const hlmEarthworks: CaseStudyData = {
             name: 'How long has HLM Earthworks used CivDocs?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'HLM Earthworks has used CivDocs since March 2026. In the last 90 days the team logged 260 dockets, 222 logbooks, 220 prestarts and 199 timesheets.',
+              text: 'HLM Earthworks has used CivDocs since March 2026. The team has roughly 5 users and 13 machines.',
             },
           },
         ],

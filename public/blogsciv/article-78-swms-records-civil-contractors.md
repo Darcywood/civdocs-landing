@@ -77,7 +77,7 @@ Plant hire companies working on clients' sites may need to follow the client's S
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) does road works, subdivisions and earthmoving on the Atherton Tablelands, and Tableland Traffic Services is part of the business. Across both companies there are 84 users. Keeping SWMS and sign-on records in one place helps when crews from both companies work on the same jobs.
+[Bono's Excavations](/case-studies/bonos-excavations) does road works, subdivisions and earthmoving on the Atherton Tablelands, and Tableland Traffic Services is part of the business. Across both companies there are roughly 85 users. Keeping SWMS and sign-on records in one place helps when crews from both companies work on the same jobs.
 
 ## Frequently asked questions
 

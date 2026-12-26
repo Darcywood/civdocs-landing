@@ -5,10 +5,10 @@ export const bonosExcavations: CaseStudyData = {
   route: '/case-studies/bonos-excavations',
   title: "Bono's Excavations Case Study: One System Both Crews Use | CivDocs",
   description:
-    "How Bono's Excavations and Tableland Traffic Services on the Atherton Tablelands moved to CivDocs, with 84 users and 44 machines across both companies.",
+    "How Bono's Excavations and Tableland Traffic Services on the Atherton Tablelands moved to CivDocs, with roughly 85 users and 44 machines across both companies.",
   h1: "Bono's Excavations case study: a system the office and the crew on the ground both use",
   heroSummary:
-    "Bono's Excavations is a family-owned excavation and earthmoving business on the Atherton Tablelands in Far North Queensland, and Tableland Traffic Services is part of Bono's. Before CivDocs they tried other systems, but those weren't user friendly and neither the office staff nor the people on the ground wanted to use them. With CivDocs, everyone across both companies picked it up quickly. Together they have 84 users, 44 machines, and over 8,300 logged dockets, prestarts, and timesheets.",
+    "Bono's Excavations is a family-owned excavation and earthmoving business on the Atherton Tablelands in Far North Queensland, and Tableland Traffic Services is part of Bono's. Before CivDocs they tried other systems, but those weren't user friendly and neither the office staff nor the people on the ground wanted to use them. With CivDocs, everyone across both companies picked it up quickly. Together they have roughly 85 users and 44 machines.",
   breadcrumbName: "Bono's Excavations",
   ogImage: '/images/case-studies/bonos-excavations/bonos-photo-1-cat-grader-gps-front-mountain.jpg',
   heroImage: {
@@ -31,7 +31,7 @@ export const bonosExcavations: CaseStudyData = {
     {
       label: 'CivDocs usage',
       value:
-        "84 users, 44 machines, and over 8,300 logged dockets, prestarts, and timesheets across Bono's Excavations and Tableland Traffic Services",
+        "Roughly 85 users and 44 machines across Bono's Excavations and Tableland Traffic Services",
     },
     { label: 'Replaced', value: 'Other systems they had tried.' },
     { label: 'Key features used', value: 'Dockets, prestarts and timesheets, logged by crews across both companies' },
@@ -77,7 +77,7 @@ export const bonosExcavations: CaseStudyData = {
     {
       id: 'how-bonos-and-tableland-traffic-services-use-civdocs',
       h2: "How Bono's and Tableland Traffic Services use CivDocs",
-      body: "Both companies run their day-to-day records through CivDocs. Across the two companies, crews have logged dockets, [prestarts](/features/prestarts) and [timesheets](/features/timesheets-and-leave) in CivDocs:\n\n| | Users | Machines | Dockets | Prestarts | Timesheets |\n|---|---|---|---|---|---|\n| Bono's Excavations | 43 | 30 | 2,526 | 2,296 | 2,141 |\n| Tableland Traffic Services | 41 | 14 | 94 | 151 | 1,156 |\n| Combined | 84 | 44 | 2,620 | 2,447 | 3,297 |\n\nThat's over 8,300 logged dockets, prestarts, and timesheets across Bono's Excavations and Tableland Traffic Services.\n\nPrestarts in CivDocs are a 3-step checklist on the phone, with custom prestarts for each machine type, such as graders, excavators, rollers, loaders and dozers. A fault marked on the checklist alerts the mechanic. Timesheets and logbook hours that are signed off can go through to [payroll](/features/payroll).",
+      body: "Both companies run their day-to-day records through CivDocs. Across the two companies, crews log dockets, [prestarts](/features/prestarts) and [timesheets](/features/timesheets-and-leave) in CivDocs:\n\n| | Users | Machines |\n|---|---|---|\n| Bono's Excavations | Roughly 45 | 30 |\n| Tableland Traffic Services | Roughly 40 | 14 |\n| Combined | Roughly 85 | 44 |\n\nPrestarts in CivDocs are a 3-step checklist on the phone, with custom prestarts for each machine type, such as graders, excavators, rollers, loaders and dozers. A fault marked on the checklist alerts the mechanic. Timesheets and logbook hours that are signed off can go through to [payroll](/features/payroll).",
       images: [
         {
           src: '/images/case-studies/bonos-excavations/bonos-photo-4-grader-shoulder-tablelands-mountain.jpg',
@@ -91,7 +91,7 @@ export const bonosExcavations: CaseStudyData = {
     {
       id: 'the-result',
       h2: 'The result',
-      body: 'When CivDocs came along, everyone across both companies, office and field, picked it up quickly and loves using it. Both companies have a lot of users, 84 in total, and together they have logged over 8,300 dockets, prestarts, and timesheets.',
+      body: 'When CivDocs came along, everyone across both companies, office and field, picked it up quickly and loves using it. Both companies have a lot of users, roughly 85 in total.',
     },
   ],
   quotes: [
@@ -114,7 +114,7 @@ export const bonosExcavations: CaseStudyData = {
     {
       question: "How many people use CivDocs at Bono's Excavations and Tableland Traffic Services?",
       answer:
-        "There are 84 users and 44 machines across Bono's Excavations and Tableland Traffic Services, and together they have logged over 8,300 dockets, prestarts, and timesheets in CivDocs.",
+        "There are roughly 85 users and 44 machines across Bono's Excavations and Tableland Traffic Services.",
     },
     {
       question: 'Was CivDocs easy for the crews to pick up?',
@@ -146,7 +146,7 @@ export const bonosExcavations: CaseStudyData = {
         '@id': 'https://www.civdocs.com.au/case-studies/bonos-excavations#article',
         headline: "Bono's Excavations case study: a system the office and the crew on the ground both use",
         description:
-          "How Bono's Excavations and Tableland Traffic Services on the Atherton Tablelands moved to CivDocs, with 84 users and 44 machines across both companies.",
+          "How Bono's Excavations and Tableland Traffic Services on the Atherton Tablelands moved to CivDocs, with roughly 85 users and 44 machines across both companies.",
         image:
           'https://www.civdocs.com.au/images/case-studies/bonos-excavations/bonos-photo-1-cat-grader-gps-front-mountain.jpg',
         inLanguage: 'en-AU',
@@ -194,7 +194,7 @@ export const bonosExcavations: CaseStudyData = {
             name: "How many people use CivDocs at Bono's Excavations and Tableland Traffic Services?",
             acceptedAnswer: {
               '@type': 'Answer',
-              text: "There are 84 users and 44 machines across Bono's Excavations and Tableland Traffic Services, and together they have logged over 8,300 dockets, prestarts, and timesheets in CivDocs.",
+              text: "There are roughly 85 users and 44 machines across Bono's Excavations and Tableland Traffic Services.",
             },
           },
           {

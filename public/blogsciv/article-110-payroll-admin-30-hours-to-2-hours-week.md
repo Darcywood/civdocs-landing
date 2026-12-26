@@ -6,9 +6,9 @@ Ryan from Campbell Earthmoving puts it this way: "CivDocs saves us around 30 hou
 
 ## Where Campbell Earthmoving started
 
-Campbell Earthmoving is a plant hire and earthmoving business run by Ryan, with 3 users and 6 machines in CivDocs. Before CivDocs, they used Excel spreadsheets and paper dockets. They kept missing heaps of items on invoices, and they struggled with payroll. Admin took around 30 hours every week.
+Campbell Earthmoving is a plant hire and earthmoving business run by Ryan, with roughly 5 users and 6 machines in CivDocs. Before CivDocs, they used Excel spreadsheets and paper dockets. They kept missing heaps of items on invoices, and they struggled with payroll. Admin took around 30 hours every week.
 
-That's a lot of time for a business with 3 users. It's the kind of admin that lands on the owner or one person in the office, usually after hours.
+That's a lot of time for a business with roughly 5 users. It's the kind of admin that lands on the owner or one person in the office, usually after hours.
 
 ## What changed on the invoicing side
 

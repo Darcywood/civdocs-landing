@@ -48,7 +48,7 @@ The CivDocs logbook doesn't work offline, because it needs reception. On remote 
 
 ## Customer example
 
-Jovex Group is a plant hire business with 9 users and 8 machines, mostly small excavators from 1.7T to 10T. Nikola says CivDocs makes it much easier to do his invoicing and keep track of where everyone is.
+Jovex Group is a plant hire business with roughly 10 users and 8 machines, mostly small excavators from 1.7T to 10T. Nikola says CivDocs makes it much easier to do his invoicing and keep track of where everyone is.
 
 ## Faults and servicing on remote machines
 

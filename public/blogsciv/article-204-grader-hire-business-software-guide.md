@@ -27,7 +27,7 @@ When a machine moves between jobs, CivDocs asks the operator if they want to add
 
 [Elev8 Earthworks](/case-studies/elev8-earthworks) does final trim grader hire with a grader and a posi track, and has 8 machines set up in CivDocs. Before CivDocs, Jackson used paper docket books, and the headache was typing everything into Xero by hand and missing statements.
 
-Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets. Jackson says: "My bookkeeper loves it."
+Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs. Jackson says: "My bookkeeper loves it."
 
 ## Glade Civil
 

@@ -67,7 +67,7 @@ Once approved, the employee is created in CivDocs and in Xero, so the office doe
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have 84 users across both companies. Before CivDocs they tried other systems that weren't user friendly, and neither the office nor the people on the ground wanted to use them. With CivDocs, everyone across both companies picked it up quickly.
+[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have roughly 85 users across both companies. Before CivDocs they tried other systems that weren't user friendly, and neither the office nor the people on the ground wanted to use them. With CivDocs, everyone across both companies picked it up quickly.
 
 ## Frequently asked questions
 

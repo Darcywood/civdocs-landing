@@ -72,7 +72,7 @@ A machine's risk assessment covers its hazards and controls, and can be kept wit
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have 44 machines across both companies, and crews have logged 2,447 prestarts in CivDocs. With that many machines, a single list of open faults on the dashboard is easier to keep on top of than faults spread across paper books.
+[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have 44 machines across both companies, and crews log prestarts in CivDocs. With that many machines, a single list of open faults on the dashboard is easier to keep on top of than faults spread across paper books.
 
 ## Frequently asked questions
 

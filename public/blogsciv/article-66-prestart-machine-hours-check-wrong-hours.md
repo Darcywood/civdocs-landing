@@ -54,9 +54,9 @@ The prestart also locks that machine's hourly rate to the job. When the operator
 
 ## Customers who log prestarts daily
 
-[HLM Earthworks](/case-studies/hlm-earthworks) ran on paper logbooks before CivDocs. In the last 90 days the team logged 220 prestarts, with machine hours entered on each one.
+[HLM Earthworks](/case-studies/hlm-earthworks) ran on paper logbooks before CivDocs. Machine hours are entered on each prestart.
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper morning prestarts in January 2026 and has logged 848 prestarts since.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper morning prestarts in January 2026.
 
 ## A quick check for admins
 

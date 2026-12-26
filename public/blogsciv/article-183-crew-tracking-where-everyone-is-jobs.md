@@ -10,7 +10,7 @@ With crews spread across jobs, the office often relies on phone calls to find ou
 
 ## Jovex Group
 
-[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola, with 9 users and 8 machines, mostly small excavators from 1.7T to 10T. Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
+[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola, with roughly 10 users and 8 machines, mostly small excavators from 1.7T to 10T. Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
 
 Because prestarts, logbooks, loads and materials are all logged in CivDocs, he can see what's happening on each job without chasing paperwork.
 
@@ -72,7 +72,7 @@ Scheduling shows where people are meant to be. The board shows every job, projec
 
 ## Keeping track across two companies
 
-Bono's Excavations and Tableland Traffic Services have 84 users and 44 machines between them, and together they have logged over 8,300 dockets, prestarts and timesheets. With that many people, having records logged in one system helps the office see what's happening across both companies.
+Bono's Excavations and Tableland Traffic Services have roughly 85 users and 44 machines between them. With that many people, having records logged in one system helps the office see what's happening across both companies.
 
 ## Weekly overview
 

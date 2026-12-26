@@ -73,7 +73,7 @@ Once the machine is sold, you can send the buyer the documents they need with Ex
 
 ## JAL Civil Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps the service and maintenance history on each machine in CivDocs, alongside digital prestarts and day dockets. Since January 2026 the team has logged 848 prestarts across 4 machines.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps the service and maintenance history on each machine in CivDocs, alongside digital prestarts and day dockets. The team has 4 machines in CivDocs.
 
 ## Frequently asked questions
 

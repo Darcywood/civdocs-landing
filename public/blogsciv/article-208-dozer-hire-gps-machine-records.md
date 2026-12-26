@@ -74,7 +74,7 @@ Invoices are built from everything logged on the job for a date range, and land 
 
 ## Customer example
 
-Bono's Excavations runs a Cat D8T dozer with GPS, alongside graders with GPS, excavators and rollers. Across Bono's Excavations and Tableland Traffic Services, crews have logged over 8,300 dockets, prestarts and timesheets.
+Bono's Excavations runs a Cat D8T dozer with GPS, alongside graders with GPS, excavators and rollers. Across Bono's Excavations and Tableland Traffic Services, crews log dockets, prestarts and timesheets.
 
 ## Frequently asked questions
 

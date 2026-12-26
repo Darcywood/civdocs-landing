@@ -23,8 +23,8 @@ export const jovexGroup: CaseStudyData = {
     { label: 'Company', value: 'Jovex Group' },
     { label: 'Contact', value: 'Nikola (Nik Jovanovic)' },
     { label: 'Segment', value: 'Plant hire' },
-    { label: 'Fleet and crew', value: '9 users, 8 machines, mostly small excavators from 1.7T to 10T' },
-    { label: 'CivDocs usage (last 90 days)', value: '165 dockets, 205 logbooks, 214 prestarts, 194 timesheets' },
+    { label: 'Fleet and crew', value: 'Roughly 10 users, 8 machines, mostly small excavators from 1.7T to 10T' },
+    { label: 'CivDocs usage', value: 'Roughly 10 users and 8 machines' },
     { label: 'Replaced', value: 'Nothing. No formal system before CivDocs' },
     { label: 'Key features used', value: 'Truck load tracking, prestarts, logbooks, invoicing, materials and charges' },
     {
@@ -36,7 +36,7 @@ export const jovexGroup: CaseStudyData = {
     {
       id: 'the-business',
       h2: 'The business',
-      body: 'Jovex Group is a plant hire business run by Nikola. The team has 9 users and 8 machines in CivDocs, mostly small excavators from 1.7T to 10T.',
+      body: 'Jovex Group is a plant hire business run by Nikola. The team has roughly 10 users and 8 machines in CivDocs, mostly small excavators from 1.7T to 10T.',
     },
     {
       id: 'before-civdocs',
@@ -46,7 +46,7 @@ export const jovexGroup: CaseStudyData = {
     {
       id: 'how-jovex-group-uses-civdocs',
       h2: 'How Jovex Group uses CivDocs',
-      body: "**Truck load tracking.** In [truck tracking](/features/truck-tracking), the truck captain or drivers add trucks by number plate and the materials they're carting, then tap Add load for every load. Each load records tonnes or cubic metres and is time stamped, and the docket can be attached as a photo. On plant hire jobs, each load is calculated from the truck's capacity and put onto the job as a charge under materials and charges, ready to invoice at the end of the month. At the end of the day, a PDF or CSV summary per truck can be exported. See [truck loads for earthmoving](/industries/earthmoving/truck-loads).\n\n**Materials and charges.** [Materials and charges](/features/jobs/materials-and-charges) covers anything that's a material or a charge, priced per tonne, per item, per load or however the business charges. Once it's turned on for a job, the operator gets an Add materials and charges button in the logbook. What they add goes onto that day's docket for the supervisor to sign and onto the job for invoicing, so loads of material stop getting missed.\n\n**Prestarts and logbooks.** Operators do their [prestart](/features/prestarts) and log their hours in the [logbook](/features/logbook), then the supervisor signs off and the [day docket](/features/logbook/day-dockets) is created. In the last 90 days the team logged 214 prestarts and 205 logbooks.\n\n**Invoicing.** Everything logged on a job, including logbook days, materials and charges, and loads charged through truck tracking, can be pulled into [invoicing](/features/invoicing) by date range.",
+      body: "**Truck load tracking.** In [truck tracking](/features/truck-tracking), the truck captain or drivers add trucks by number plate and the materials they're carting, then tap Add load for every load. Each load records tonnes or cubic metres and is time stamped, and the docket can be attached as a photo. On plant hire jobs, each load is calculated from the truck's capacity and put onto the job as a charge under materials and charges, ready to invoice at the end of the month. At the end of the day, a PDF or CSV summary per truck can be exported. See [truck loads for earthmoving](/industries/earthmoving/truck-loads).\n\n**Materials and charges.** [Materials and charges](/features/jobs/materials-and-charges) covers anything that's a material or a charge, priced per tonne, per item, per load or however the business charges. Once it's turned on for a job, the operator gets an Add materials and charges button in the logbook. What they add goes onto that day's docket for the supervisor to sign and onto the job for invoicing, so loads of material stop getting missed.\n\n**Prestarts and logbooks.** Operators do their [prestart](/features/prestarts) and log their hours in the [logbook](/features/logbook), then the supervisor signs off and the [day docket](/features/logbook/day-dockets) is created.\n\n**Invoicing.** Everything logged on a job, including logbook days, materials and charges, and loads charged through truck tracking, can be pulled into [invoicing](/features/invoicing) by date range.",
       images: [
         caseStudyScreenshots.truckTracking,
         caseStudyScreenshots.invoicing,

@@ -67,7 +67,7 @@ For end-of-month invoicing, Harry picks the date range, selects everything logge
 
 ## HLM's fleet
 
-HLM runs excavators, dozers, graders, loaders, skid steers, rollers, articulated dump trucks, tippers and truck-and-dog combinations, with GPS on dozers, graders and excavators. In the last 90 days the team logged 260 dockets, 222 logbooks, 220 prestarts and 199 timesheets.
+HLM runs excavators, dozers, graders, loaders, skid steers, rollers, articulated dump trucks, tippers and truck-and-dog combinations, with GPS on dozers, graders and excavators. The team logs dockets, logbooks, prestarts and timesheets in CivDocs.
 
 ## Frequently asked questions
 

@@ -16,7 +16,7 @@ Float movements between sites are another common miss. When the record depends o
 
 The team has worked on North East Link, West Gate Tunnel, Metro Tunnel, the M80 Ring Road upgrades, the Pakenham Road Upgrade and Major Road Projects Victoria packages, plus more than 30 Level Crossing Removal packages and rail corridor upgrades.
 
-Since March 2026, Glade has logged 635 prestarts, 635 timesheets and 631 dockets in CivDocs, with 19 users and 15 machines.
+Since March 2026, Glade has used CivDocs across roughly 20 users and 15 machines.
 
 ## How the records work
 

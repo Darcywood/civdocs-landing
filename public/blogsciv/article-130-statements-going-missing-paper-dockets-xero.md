@@ -18,7 +18,7 @@ Stopping it means keeping the record in one place from the day it's made.
 
 Elev8 Earthworks does final trim grader hire. Jackson runs a grader and a posi track, and there are 8 machines set up in CivDocs. Before CivDocs, Jackson used paper docket books. The big headache was trying to type everything up into Xero by hand, and statements were getting missed.
 
-Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets in CivDocs. The dockets are captured on site instead of in a paper book, and they flow through to invoicing and Xero without being typed up by hand.
+Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs. The dockets are captured on site instead of in a paper book, and they flow through to invoicing and Xero without being typed up by hand.
 
 Jackson left a verified 5-star review of CivDocs on G2, titled "Easy to Use and a Huge Time-Saver for Invoicing". He also says: "My bookkeeper loves it."
 

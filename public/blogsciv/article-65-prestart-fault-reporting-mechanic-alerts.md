@@ -71,7 +71,7 @@ If a fault turns up close to a service, it can make sense to deal with both in t
 
 ## JAL Civil Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) used paper morning prestarts before CivDocs. Since January 2026 the team has logged 848 prestarts on the phone. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) used paper morning prestarts before CivDocs. Since January 2026 the team has used digital prestarts on the phone. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
 
 ## Frequently asked questions
 
