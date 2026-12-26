@@ -17,8 +17,13 @@ const components: Components = {
   a: ({ href, children }) => {
     const url = href ?? '#';
     const className = 'text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a]';
+    const isExternal = url.startsWith('http');
     return (
-      <a href={url} className={className}>
+      <a
+        href={url}
+        className={className}
+        {...(isExternal ? { target: '_blank', rel: 'noopener' } : {})}
+      >
         {children}
       </a>
     );

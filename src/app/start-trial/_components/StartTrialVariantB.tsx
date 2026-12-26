@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Image from 'next/image';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 import StartTrialQuizForm from './StartTrialQuizForm';
 import TrialExperimentBeacon from './TrialExperimentBeacon';
 import { trackTrialExperiment } from '@/lib/trialExperimentClient';
@@ -290,6 +291,7 @@ function SlideCard({
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold text-[#111827]">{name}</p>
           <p className="truncate text-xs text-[#78716C]">{company}</p>
+          <CaseStudyCardLink company={company} className="mt-1 inline-block text-xs font-medium text-[#FF8C32] hover:text-[#e67d2a]" />
         </div>
       </div>
     </article>
@@ -347,6 +349,7 @@ export default function StartTrialVariantB() {
                 <span>
                   <span className="block text-sm font-semibold">{item.name}</span>
                   <span className="block text-xs text-[#78716C]">{item.company}</span>
+                  <CaseStudyCardLink company={item.company} className="mt-1 inline-block text-xs font-medium text-[#FF8C32] hover:text-[#e67d2a]" />
                 </span>
               </figcaption>
             </figure>

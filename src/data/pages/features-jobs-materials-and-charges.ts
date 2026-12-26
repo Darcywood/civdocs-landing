@@ -95,5 +95,12 @@ export const featuresJobsMaterialsAndCharges: ContentPageData = {
     h2: "Stop losing materials written on the back of dockets",
     body: "Start a 14 day free trial and set up your materials and charges so they land on the docket and the job. Or book a call and we'll show you how it works.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/jovex-group',
+      title: 'Customer story',
+      text: 'How Jovex Group tracks truck loads and invoices from them.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

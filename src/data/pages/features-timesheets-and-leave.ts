@@ -99,6 +99,11 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
       title: 'Leave requests and approvals',
       text: 'Crew request annual, sick or other leave from a calendar, and approved leave shows on the timesheet.',
     },
+    {
+      href: '/case-studies/bonos-excavations',
+      title: 'Customer story',
+      text: "How Bono's Excavations and Tableland Traffic Services use one system both crews picked up.",
+    },
   ],
   dateModified: '2026-12-24',
 };

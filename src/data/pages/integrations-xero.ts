@@ -126,6 +126,11 @@ export const integrationsXero: ContentPageData = {
       title: "Purchase orders pushed into Xero",
       text: "Approved CivDocs purchase orders push straight into Xero.",
     },
+    {
+      href: '/case-studies/elev8-earthworks',
+      title: 'Customer story',
+      text: 'How Elev8 Earthworks moved off paper docket books into Xero.',
+    },
   ],
   dateModified: '2026-12-24',
 };

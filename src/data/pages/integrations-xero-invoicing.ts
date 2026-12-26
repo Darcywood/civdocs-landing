@@ -89,5 +89,12 @@ export const integrationsXeroInvoicing: ContentPageData = {
     h2: "Send your next invoice to Xero with the dockets attached",
     body: "Start a 14 day free trial and build a Xero invoice from signed day dockets. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/hlm-earthworks',
+      title: 'Customer story',
+      text: 'How HLM Earthworks does end-of-month invoicing in 20 minutes.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

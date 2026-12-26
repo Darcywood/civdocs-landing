@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 
 type Testimonial = {
   quote: string;
@@ -92,6 +93,7 @@ function TestimonialItem({
         <div>
           <p className="text-lg font-bold leading-tight text-gray-900 lg:text-lg">{testimonial.name}</p>
           <p className="mt-1 text-base leading-tight text-gray-500 lg:mt-0.5 lg:text-base">{testimonial.company}</p>
+          <CaseStudyCardLink company={testimonial.company} />
         </div>
       </div>
     </div>

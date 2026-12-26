@@ -104,6 +104,16 @@ const CONTENT_PAGE_PATHS = new Set([
   '/features/suppliers',
   '/features/pipeline-leads',
   '/integrations/xero/purchase-orders',
+  '/case-studies',
+  '/case-studies/glade-civil',
+  '/case-studies/hlm-earthworks',
+  '/case-studies/jovex-group',
+  '/case-studies/elev8-earthworks',
+  '/case-studies/bonos-excavations',
+  '/case-studies/campbell-earthmoving',
+  '/case-studies/rmf-concreting-earthworks',
+  '/case-studies/fogarty-earthmoving',
+  '/case-studies/jal-civil-earthworks',
 ]);
 
 const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
@@ -207,6 +217,16 @@ const STATIC_PATHS: { path: string; priority?: number; freq?: MetadataRoute.Site
   { path: '/features/suppliers' },
   { path: '/features/pipeline-leads' },
   { path: '/integrations/xero/purchase-orders' },
+  { path: '/case-studies' },
+  { path: '/case-studies/glade-civil' },
+  { path: '/case-studies/hlm-earthworks' },
+  { path: '/case-studies/jovex-group' },
+  { path: '/case-studies/elev8-earthworks' },
+  { path: '/case-studies/bonos-excavations' },
+  { path: '/case-studies/campbell-earthmoving' },
+  { path: '/case-studies/rmf-concreting-earthworks' },
+  { path: '/case-studies/fogarty-earthmoving' },
+  { path: '/case-studies/jal-civil-earthworks' },
   { path: '/pricing', priority: 0.9 },
   { path: '/start-trial', priority: 0.9 },
   { path: '/signup', priority: 0.9 },
@@ -239,7 +259,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,
-        lastModified: new Date('2026-12-24'),
+        lastModified: path.startsWith('/case-studies') ? new Date('2026-12-26') : new Date('2026-12-24'),
       };
     }
     return {

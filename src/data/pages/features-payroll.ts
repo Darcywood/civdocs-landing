@@ -113,5 +113,12 @@ export const featuresPayroll: ContentPageData = {
     h2: "Hours from site straight into payroll",
     body: "Start a 14 day free trial and connect your payroll. Or book a call and we'll show you how sign-off, overtime and allowances work for your crew.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/campbell-earthmoving',
+      title: 'Customer story',
+      text: 'How Campbell Earthmoving cut admin from around 30 hours a week to 2.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 
 type TestimonialCard = {
   headline: string;
@@ -121,6 +122,7 @@ function CardAttribution({
       <div className="min-w-0">
         <p className="text-base font-bold leading-tight text-[#111827] sm:text-lg">{name}</p>
         <p className="mt-0.5 text-sm font-medium text-[#F97316] sm:text-base">{company}</p>
+        <CaseStudyCardLink company={company} />
       </div>
     </div>
   );
@@ -156,6 +158,7 @@ function WideTestimonialCard({ card, spanWide = false }: { card: TestimonialCard
           <div className="mt-3 w-full text-right sm:mt-4">
             <p className="text-sm font-bold leading-tight text-[#111827] sm:text-base lg:text-lg">{card.name}</p>
             <p className="mt-0.5 text-xs font-medium text-[#F97316] sm:text-sm lg:text-base">{card.company}</p>
+            <CaseStudyCardLink company={card.company} />
           </div>
         </div>
       </div>

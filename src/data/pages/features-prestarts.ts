@@ -139,6 +139,11 @@ export const featuresPrestarts: ContentPageData = {
       title: "Machine hours check",
       text: "Machine hours on the prestart are checked against the last prestart for that machine.",
     },
+    {
+      href: '/case-studies/bonos-excavations',
+      title: 'Customer story',
+      text: "How Bono's Excavations and Tableland Traffic Services use one system both crews picked up.",
+    },
   ],
   dateModified: '2026-12-24',
 };

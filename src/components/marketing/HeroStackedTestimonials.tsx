@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 
 type StackedTestimonial = {
   quote: string;
@@ -94,6 +95,7 @@ export default function HeroStackedTestimonials({
                 {item.company && (
                   <p className="mt-1 text-base leading-tight text-gray-500">{item.company}</p>
                 )}
+                <CaseStudyCardLink company={item.company} />
               </div>
             </div>
 
@@ -106,6 +108,7 @@ export default function HeroStackedTestimonials({
               {item.company && (
                 <p className="mt-0.5 text-sm leading-tight text-gray-500 xl:text-base">{item.company}</p>
               )}
+              <CaseStudyCardLink company={item.company} />
             </div>
           </article>
         ))}
