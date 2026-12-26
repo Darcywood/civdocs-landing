@@ -6,6 +6,7 @@ import Image from 'next/image';
 import OptimizedImage from '@/components/OptimizedImage';
 import FancySpinner from '@/components/fancyspinner/FancySpinner';
 import { isAustralianPhone } from '@/lib/australianPhone';
+import { hasAdvertisingConsent } from '@/lib/cookieConsent';
 import { getStoredAttributionForSignup } from '@/lib/marketingAttribution';
 import { trackTrialExperiment } from '@/lib/trialExperimentClient';
 import CollectionNotice from '@/components/legal/CollectionNotice';
@@ -131,8 +132,8 @@ export default function StartTrialQuizForm() {
       }
 
       if (data.ok || data.success) {
-        if (typeof window !== 'undefined') {
-          const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+        if (typeof window !== 'undefined' && hasAdvertisingConsent()) {
+          const gtag = window.gtag;
           if (typeof gtag === 'function') {
             try {
               gtag('event', 'conversion', {
@@ -144,10 +145,9 @@ export default function StartTrialQuizForm() {
               /* ignore */
             }
           }
-          const fbq = (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq;
-          if (typeof fbq === 'function') {
+          if (typeof window.fbq === 'function') {
             try {
-              fbq('track', 'StartTrial', {
+              window.fbq('track', 'StartTrial', {
                 value: 0,
                 currency: 'AUD',
                 subscription_id: data.requestId || '',
