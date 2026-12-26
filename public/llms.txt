@@ -174,7 +174,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 
 ## Customer case studies
 
-- [CivDocs case studies](https://www.civdocs.com.au/case-studies): Hub for nine real CivDocs customer stories across plant hire, grader hire, earthworks and civil contracting.
+- [CivDocs case studies](https://www.civdocs.com.au/case-studies): Hub for nineteen real CivDocs customer stories across plant hire, grader hire, earthworks and civil contracting.
 - [Glade Civil case study](https://www.civdocs.com.au/case-studies/glade-civil): Moved off DocketBook to track machine profitability, servicing and maintenance, with float fees flagged to the operator when a machine moves site.
 - [HLM Earthworks case study](https://www.civdocs.com.au/case-studies/hlm-earthworks): Moved off paper logbooks to prestarts, logbooks and project cost tracking, with end-of-month invoicing synced to Xero.
 - [Jovex Group case study](https://www.civdocs.com.au/case-studies/jovex-group): Started on CivDocs with no system before it, and uses truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
@@ -184,6 +184,16 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [RMF Concreting & Earthworks case study](https://www.civdocs.com.au/case-studies/rmf-concreting-earthworks): Tracks job costs between the earthworks and concrete sides of a project, with simple prestarts for the crew and the free capability statement and risk assessment tools.
 - [Fogarty Earthmoving case study](https://www.civdocs.com.au/case-studies/fogarty-earthmoving): Moved off a paper docket book and stopped missing attachments and float fees. Uses progress claims, truck tracking dockets and scope tracking on internal jobs.
 - [JAL Civil Earthworks case study](https://www.civdocs.com.au/case-studies/jal-civil-earthworks): Moved off paper dockets and paper prestarts to digital prestarts, day dockets and a service and maintenance history for each machine.
+- [ML Excavations & ML Civil Group case study](https://www.civdocs.com.au/case-studies/ml-excavations): Moved off paper dockets. The logbook overview makes fleet tracking easy, everything syncs through to Xero, and internal jobs run on the civil contractor side.
+- [Mango Earthmoving case study](https://www.civdocs.com.au/case-studies/mango-earthmoving): Moved off Varicon to a system the boys can use on site, with internal jobs invoiced straight off the project, plus truck loads, float shifts and payroll hours.
+- [Freeman Group Mining & Civil case study](https://www.civdocs.com.au/case-studies/freeman-group-mining-civil): Moved off paper dockets that were taking ages to write up, to fast digital day dockets, prestarts, logbooks and timesheets, with supervisors signing off by SMS.
+- [Dirt Tech NT case study](https://www.civdocs.com.au/case-studies/dirt-tech-nt): Moved off unorganised paper dockets to digital day dockets that keep dozer machine hours and operator labour hours separate for wet hire billing.
+- [Lawlex case study](https://www.civdocs.com.au/case-studies/lawlex): Moved off paper docket books. Employment Hero is linked with the logbook for payroll, and machines are linked to QuickBooks products and services for invoicing.
+- [Castle Equipment case study](https://www.civdocs.com.au/case-studies/castle-equipment): Moved off paper dockets and scattered sources to the quarry section, logbook and logbook overview, with all operator and machine hours in one place with clear proof.
+- [Bellcon Projects case study](https://www.civdocs.com.au/case-studies/bellcon-projects): Moved off crew hours sent by text message to timesheets, prestarts and job scheduling, with a proper record of where people were and when.
+- [HRV Earthmoving case study](https://www.civdocs.com.au/case-studies/hrv-earthmoving): Stopped paying an employee to drive around collecting paper dockets. Jobs are set up in 20 seconds, with per-client rates, QuickBooks and the logbook overview, saving around 30 hours a week.
+- [Barcon Earthworks case study](https://www.civdocs.com.au/case-studies/barcon-earthworks): Moved off paper docket books, with accurate hour tracking, faster invoicing and payroll syncing straight through.
+- [BG Piling Co Pty Ltd case study](https://www.civdocs.com.au/case-studies/bg-piling-co): A new piling company set up right from day one, with prestarts, timesheets, cost tracking and progress claims in one platform.
 
 ## Company
 

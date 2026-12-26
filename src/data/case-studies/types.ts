@@ -80,8 +80,8 @@ export interface CaseStudyHubCard {
   since?: string;
   facts?: string;
   summary: string;
-  quote: string;
-  attribution: string;
+  quote?: string;
+  attribution?: string;
   badge?: string;
 }
 

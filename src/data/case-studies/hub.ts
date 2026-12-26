@@ -34,6 +34,26 @@ export const CASE_STUDIES_HUB_JSON_LD = {
           },
           { '@type': 'ListItem', position: 8, name: 'Fogarty Earthmoving', url: 'https://www.civdocs.com.au/case-studies/fogarty-earthmoving' },
           { '@type': 'ListItem', position: 9, name: 'JAL Civil Earthworks', url: 'https://www.civdocs.com.au/case-studies/jal-civil-earthworks' },
+          {
+            '@type': 'ListItem',
+            position: 10,
+            name: 'ML Excavations & ML Civil Group',
+            url: 'https://www.civdocs.com.au/case-studies/ml-excavations',
+          },
+          { '@type': 'ListItem', position: 11, name: 'Mango Earthmoving', url: 'https://www.civdocs.com.au/case-studies/mango-earthmoving' },
+          {
+            '@type': 'ListItem',
+            position: 12,
+            name: 'Freeman Group Mining & Civil',
+            url: 'https://www.civdocs.com.au/case-studies/freeman-group-mining-civil',
+          },
+          { '@type': 'ListItem', position: 13, name: 'Dirt Tech NT', url: 'https://www.civdocs.com.au/case-studies/dirt-tech-nt' },
+          { '@type': 'ListItem', position: 14, name: 'Lawlex', url: 'https://www.civdocs.com.au/case-studies/lawlex' },
+          { '@type': 'ListItem', position: 15, name: 'Castle Equipment', url: 'https://www.civdocs.com.au/case-studies/castle-equipment' },
+          { '@type': 'ListItem', position: 16, name: 'Bellcon Projects', url: 'https://www.civdocs.com.au/case-studies/bellcon-projects' },
+          { '@type': 'ListItem', position: 17, name: 'HRV Earthmoving', url: 'https://www.civdocs.com.au/case-studies/hrv-earthmoving' },
+          { '@type': 'ListItem', position: 18, name: 'Barcon Earthworks', url: 'https://www.civdocs.com.au/case-studies/barcon-earthworks' },
+          { '@type': 'ListItem', position: 19, name: 'BG Piling Co Pty Ltd', url: 'https://www.civdocs.com.au/case-studies/bg-piling-co' },
         ],
       },
     },
@@ -185,6 +205,105 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
           "Makes it easy to keep track of where I've been working, and makes sure I never forget to invoice hours or attachments.",
         attribution: 'Morgan, Fogarty Earthmoving',
       },
+      {
+        href: '/case-studies/hrv-earthmoving',
+        company: 'HRV Earthmoving',
+        image: {
+          src: '/images/case-studies/hrv-earthmoving/hrv-earthmoving-photo-1-cat-d6r-dozer-hrv-branded.jpg',
+          alt: 'HRV-branded CAT D6R XL dozer side-on beside a green paddock',
+          width: 1600,
+          height: 774,
+        },
+        label: 'Plant hire: final trim graders and dozers, Boisdale VIC',
+        facts: 'Roughly 15 users, 17 machines',
+        summary:
+          'Stopped paying an employee to drive around collecting paper dockets. Jobs are set up in 20 seconds, with per-client rates, QuickBooks and the logbook overview, saving around 30 hours a week.',
+      },
+      {
+        href: '/case-studies/freeman-group-mining-civil',
+        company: 'Freeman Group Mining & Civil',
+        image: {
+          src: '/images/case-studies/freeman-group-mining-civil/fgmc-photo-1-branded-cat-excavator-fg12.jpg',
+          alt: 'Rear of a yellow CAT excavator marked FG12 with the Freeman Group Mining and Civil logo on the counterweight',
+          width: 1333,
+          height: 2000,
+        },
+        label: 'Earthmoving, civil construction and wet plant hire, SEQ and Northern NSW',
+        facts: 'Roughly 10 users, 8 machines',
+        summary:
+          'Moved off paper dockets that were taking ages to write up, to fast digital day dockets, prestarts, logbooks and timesheets, with supervisors signing off by SMS.',
+      },
+      {
+        href: '/case-studies/ml-excavations',
+        company: 'ML Excavations & ML Civil Group',
+        image: {
+          src: '/images/case-studies/ml-excavations/ml-photo-1-branded-truck-fleet-lineup.jpg',
+          alt: 'Line-up of white ML Excavations trucks on a dirt site, with ML Excavations branding on the tipper at the right',
+          width: 1854,
+          height: 1080,
+        },
+        label: 'Excavation and civil work, Lysterfield VIC',
+        since: 'May 2026',
+        facts: 'Roughly 40 users across ML Excavations and ML Civil Group',
+        summary:
+          'Moved off paper dockets. The logbook overview makes fleet tracking easy, everything syncs through to Xero, and internal jobs run on the civil contractor side.',
+      },
+      {
+        href: '/case-studies/dirt-tech-nt',
+        company: 'Dirt Tech NT',
+        image: {
+          src: '/images/case-studies/dirt-tech-nt/dirt-tech-nt-photo-2-cat-d6-gps-nt-ridge.jpg',
+          alt: 'Dirt Tech NT branded CAT D6 dozer with a GPS mast on a rocky Northern Territory ridge',
+          width: 1260,
+          height: 1716,
+        },
+        label: 'Plant hire: dozer and earthmoving fleet, Northern Territory',
+        facts: 'Roughly 15 users, 12 machines',
+        summary:
+          'Moved off unorganised paper dockets to digital day dockets that keep dozer machine hours and operator labour hours separate for wet hire billing.',
+      },
+      {
+        href: '/case-studies/lawlex',
+        company: 'Lawlex',
+        image: {
+          src: '/images/case-studies/lawlex/lawlex-photo-3-rail-corridor-grader-trimble-gps.jpg',
+          alt: 'View from the cab of a Trimble Earthworks GPS display, with a grader working a rail corridor ahead',
+          width: 1268,
+          height: 1625,
+        },
+        label: 'Plant hire: civil and rail corridor works',
+        facts: 'Roughly 5 users, 17 machines',
+        summary:
+          'Moved off paper docket books. Employment Hero is linked with the logbook for payroll, and machines are linked to QuickBooks products and services for invoicing.',
+      },
+      {
+        href: '/case-studies/castle-equipment',
+        company: 'Castle Equipment',
+        image: {
+          src: '/images/case-studies/castle-equipment/castle-equipment-photo-1.jpg',
+          alt: 'Yellow CAT wheel loader CWL06 parked outside the Castle Equipment shed',
+          width: 2432,
+          height: 1249,
+        },
+        label: 'Plant hire and quarry operations, WA',
+        facts: 'Roughly 25 users, 24 machines',
+        summary:
+          'Moved off paper dockets and scattered sources to the quarry section, logbook and logbook overview, with all operator and machine hours in one place with clear proof.',
+      },
+      {
+        href: '/case-studies/barcon-earthworks',
+        company: 'Barcon Earthworks',
+        image: {
+          src: '/images/case-studies/barcon-earthworks/barcon-earthworks-photo-3-kobelco-sk135sr-excavator-gps.jpg',
+          alt: 'Kobelco SK135SR excavator with purple buckets and GPS',
+          width: 1320,
+          height: 975,
+        },
+        label: 'Plant hire',
+        facts: 'Roughly 5 users, 3 machines',
+        summary:
+          'Moved off paper docket books, with accurate hour tracking, faster invoicing and payroll syncing straight through.',
+      },
     ],
   },
   {
@@ -228,11 +347,10 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         href: '/case-studies/rmf-concreting-earthworks',
         company: 'RMF Concreting & Earthworks',
         image: {
-          src: '/capability-statement/rmf.png',
-          alt: 'RMF Concreting & Earthworks logo',
-          width: 300,
-          height: 300,
-          kind: 'logo',
+          src: '/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-1-curved-concrete-slab-pour.jpg',
+          alt: 'Freshly poured curved concrete slab with formwork and bar chairs on a residential site',
+          width: 1320,
+          height: 1009,
         },
         label: 'Concreting and earthworks',
         summary:
@@ -258,6 +376,52 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         quote:
           'Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly.',
         attribution: 'John Lynch, JAL Civil Earthworks',
+      },
+      {
+        href: '/case-studies/mango-earthmoving',
+        company: 'Mango Earthmoving',
+        image: {
+          src: '/images/pages/features-dashboard.webp',
+          alt: 'CivDocs dashboard showing jobs, costs and machines',
+          kind: 'screenshot',
+          width: 1440,
+          height: 804,
+        },
+        label: 'Civil contractor, Brisbane QLD',
+        since: 'April 2026',
+        facts: 'Roughly 10 users, 13 machines, 10 projects',
+        summary:
+          'Moved off Varicon to a system the boys can use on site, with internal jobs invoiced straight off the project, plus truck loads, float shifts and payroll hours.',
+      },
+      {
+        href: '/case-studies/bellcon-projects',
+        company: 'Bellcon Projects',
+        image: {
+          src: '/images/pages/wave2-timesheets.webp',
+          alt: 'CivDocs timesheets screen',
+          kind: 'screenshot',
+          width: 1440,
+          height: 804,
+        },
+        label: 'Civil contractor, Brisbane QLD',
+        since: 'April 2026',
+        facts: 'Roughly 5 users, 3 machines, 3 projects',
+        summary:
+          'Moved off crew hours sent by text message to timesheets, prestarts and job scheduling, with a proper record of where people were and when.',
+      },
+      {
+        href: '/case-studies/bg-piling-co',
+        company: 'BG Piling Co Pty Ltd',
+        image: {
+          src: '/images/case-studies/bg-piling-co/bg-piling-photo-1-cab-pov-auger-drilling-site.jpg',
+          alt: 'View from the cab of an excavator with an auger drilling on a piling site',
+          width: 1320,
+          height: 1727,
+        },
+        label: 'Civil contractor: piling',
+        facts: 'Roughly 5 users, 7 machines, 2 projects',
+        summary:
+          'A new piling company set up right from day one, with prestarts, timesheets, cost tracking and progress claims in one platform.',
       },
     ],
   },
