@@ -11,7 +11,14 @@ export const rmfConcretingEarthworks: CaseStudyData = {
   heroSummary:
     "RMF Concreting & Earthworks runs both concreting and earthworks. Riley had no formal system before CivDocs. He uses CivDocs to track costs between the earthworks and concrete sides of a project, so he can see exactly where they're making money, and the crew logs prestarts in a few taps.",
   breadcrumbName: 'RMF Concreting & Earthworks',
-  ogImage: '/capability-statement/rmf.png',
+  ogImage: '/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-1-curved-concrete-slab-pour.jpg',
+  heroImage: {
+    src: "/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-1-curved-concrete-slab-pour.jpg",
+    alt: "Freshly poured curved concrete slab with formwork and bar chairs on a residential site",
+    width: 1320,
+    height: 1009,
+    kind: "photo",
+  },
   logo: {
     src: '/capability-statement/rmf.png',
     alt: 'RMF Concreting & Earthworks logo',
@@ -52,7 +59,32 @@ export const rmfConcretingEarthworks: CaseStudyData = {
       id: 'how-rmf-concreting-earthworks-uses-civdocs',
       h2: 'How RMF Concreting & Earthworks uses CivDocs',
       body: "**Job cost tracking.** Riley uses [job cost tracking](/civil-contractors/job-cost-tracking) to see costs across the earthworks and concrete sides of a project. In CivDocs, a prestart locks the machine's rate to the job, so the day's hours are costed to the right job or project. On civil projects, the crew picks the project scope they worked on, so their hours go against that scope, and a day can be split across scopes. [Project budgets](/civil-contractors/project-budgets) show each project as on target, running hot or over budget.\n\n**Simple prestarts for the crew.** Crews do their [prestarts](/features/prestarts) on the phone: pick the machine and job, enter hours, work through the checklist and sign off. Riley says the blokes picked it up without needing a training day.\n\n**Free tools for tenders and site paperwork.** Riley has also used the free [capability statement](/capability-statement) tool and the free [risk assessment](/free-tools/risk-assessment) tool on civdocs.com.au.",
-      images: [caseStudyScreenshots.jobs, caseStudyScreenshots.dashboard, caseStudyScreenshots.prestarts],
+      images: [
+        {
+          src: "/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-1-curved-concrete-slab-pour.jpg",
+          alt: "Freshly poured curved concrete slab with formwork and bar chairs on a residential site",
+          width: 1320,
+          height: 1009,
+          kind: "photo",
+        },
+        {
+          src: "/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-2-shed-apron-concrete-slab.jpg",
+          alt: "Finished concrete apron slab in front of a three-bay shed",
+          width: 1292,
+          height: 980,
+          kind: "photo",
+        },
+        {
+          src: "/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-3-architectural-concrete-stairs.jpg",
+          alt: "Architectural concrete stairs with a rendered concrete balustrade wall",
+          width: 1320,
+          height: 1372,
+          kind: "photo",
+        },
+        caseStudyScreenshots.jobs,
+        caseStudyScreenshots.dashboard,
+        caseStudyScreenshots.prestarts,
+      ],
     },
     {
       id: 'the-result',
@@ -124,7 +156,7 @@ export const rmfConcretingEarthworks: CaseStudyData = {
           'RMF Concreting & Earthworks case study: seeing where the money is made between earthworks and concrete',
         description:
           'How Riley at RMF Concreting & Earthworks tracks job costs between the earthworks and concrete sides of a project in CivDocs, with simple prestarts for the crew.',
-        image: 'https://www.civdocs.com.au/capability-statement/rmf.png',
+        image: 'https://www.civdocs.com.au/images/case-studies/rmf-concreting-earthworks/rmf-photo-extra-1-curved-concrete-slab-pour.jpg',
         inLanguage: 'en-AU',
         datePublished: '2026-12-26',
         dateModified: '2026-12-26',

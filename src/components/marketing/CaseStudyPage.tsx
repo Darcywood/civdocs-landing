@@ -195,40 +195,42 @@ export default function CaseStudyPage({ data }: { data: CaseStudyData }) {
           </section>
         ))}
 
-        <section className="py-14 sm:py-16 bg-white">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <div className="max-w-3xl">
-              <h2 className="text-3xl sm:text-4xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
-                Verified customer quotes
-              </h2>
-              <div className="space-y-4">
-                {data.quotes.map((quote) => (
-                  <blockquote
-                    key={quote.text}
-                    className="rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 px-5 py-4 text-gray-700 shadow-sm"
-                  >
-                    <p className="leading-relaxed">&ldquo;{quote.text}&rdquo;</p>
-                    <footer className="mt-2 text-sm text-gray-500">{quote.attribution}</footer>
-                  </blockquote>
-                ))}
-              </div>
-              {data.g2Review ? (
-                <div className="mt-8 rounded-2xl border border-orange-100 bg-[#FFFEFB] p-6">
-                  <h2 className="text-2xl font-semibold text-[#1E1E1E] mb-3">G2 review</h2>
-                  <p className="text-gray-700 leading-relaxed mb-4">{data.g2Review.intro}</p>
-                  <a
-                    href={data.g2Review.href}
-                    target="_blank"
-                    rel="noopener"
-                    className="text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a]"
-                  >
-                    {data.g2Review.linkText}
-                  </a>
+        {data.quotes.length > 0 ? (
+          <section className="py-14 sm:py-16 bg-white">
+            <div className="max-w-7xl mx-auto px-6 lg:px-8">
+              <div className="max-w-3xl">
+                <h2 className="text-3xl sm:text-4xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
+                  Verified customer quotes
+                </h2>
+                <div className="space-y-4">
+                  {data.quotes.map((quote) => (
+                    <blockquote
+                      key={quote.text}
+                      className="rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 px-5 py-4 text-gray-700 shadow-sm"
+                    >
+                      <p className="leading-relaxed">&ldquo;{quote.text}&rdquo;</p>
+                      <footer className="mt-2 text-sm text-gray-500">{quote.attribution}</footer>
+                    </blockquote>
+                  ))}
                 </div>
-              ) : null}
+                {data.g2Review ? (
+                  <div className="mt-8 rounded-2xl border border-orange-100 bg-[#FFFEFB] p-6">
+                    <h2 className="text-2xl font-semibold text-[#1E1E1E] mb-3">G2 review</h2>
+                    <p className="text-gray-700 leading-relaxed mb-4">{data.g2Review.intro}</p>
+                    <a
+                      href={data.g2Review.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a]"
+                    >
+                      {data.g2Review.linkText}
+                    </a>
+                  </div>
+                ) : null}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
 
         <section className="py-16 sm:py-20 bg-[#FFFEFB]" aria-labelledby="faq-heading">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">

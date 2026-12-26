@@ -35,7 +35,7 @@ export default function CaseStudiesHub() {
               </h1>
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-6">
                 CivDocs is Australian software for civil contractors and plant hire companies. These case studies show how
-                nine real customers use it on site and in the office, from grader crews logging UTS attachments to office
+                nineteen real customers use it on site and in the office, from grader crews logging UTS attachments to office
                 staff finishing end-of-month invoicing in 20 minutes. Each story covers what they used before, how they use
                 CivDocs now and what changed.
               </p>
@@ -117,10 +117,14 @@ export default function CaseStudiesHub() {
                         </p>
                       ) : null}
                       <p className="mt-3 text-gray-700 leading-relaxed">{card.summary}</p>
-                      <blockquote className="mt-4 text-sm text-gray-600">
-                        <p>&ldquo;{card.quote}&rdquo;</p>
-                        <footer className="mt-1 text-gray-500">{card.attribution}</footer>
-                      </blockquote>
+                      {card.quote ? (
+                        <blockquote className="mt-4 text-sm text-gray-600">
+                          <p>&ldquo;{card.quote}&rdquo;</p>
+                          {card.attribution ? (
+                            <footer className="mt-1 text-gray-500">{card.attribution}</footer>
+                          ) : null}
+                        </blockquote>
+                      ) : null}
                       <a
                         href={card.href}
                         className="mt-4 inline-block text-sm font-medium text-[#FF8C32] hover:text-[#e67d2a]"
