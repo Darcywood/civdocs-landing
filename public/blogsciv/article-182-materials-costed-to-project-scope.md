@@ -83,7 +83,7 @@ On plant hire jobs, materials and charges go onto that day's docket for the supe
 
 ### Where do materials and charges go on civil projects?
 
-On civil projects, materials and charges go against the project cost and scope.
+They are costed against the project and the project scope they were used on.
 
 ### How do docket photos get added to a scope?
 

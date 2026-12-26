@@ -79,7 +79,7 @@ Every logged float shows on that day's docket and creates its own receipt. That 
 
 ### How does CivDocs catch missed floats?
 
-CivDocs flags when a machine moves between jobs, and asks the operator if they want to add a float when they log their hours.
+When a machine moves between jobs, CivDocs flags it and asks the operator, as they log their hours, whether they want to add a float.
 
 ### How is float distance worked out?
 

@@ -77,6 +77,6 @@ Yes. Civil contractors can invoice hourly and day-rate work straight from a proj
 
 ### Does truck tracking work in both views?
 
-Yes. Truck tracking works on both civil projects and plant hire jobs.
+Yes. Truck tracking can be used on civil projects as well as plant hire jobs.
 
 See the [view switching guide](/guides/view-switching), [civil contractors](/civil-contractors) and [plant hire](/plant-hire).

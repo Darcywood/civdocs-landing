@@ -63,7 +63,7 @@ Site documents can be saved on the job, such as TMPs, TGSs, JSAs and site plans.
 
 ### What are jobs in CivDocs?
 
-Jobs are the plant hire side: hourly hire work. Inside Jobs you create jobs, and invoice the client from everything logged on them.
+Jobs cover hourly hire work on the plant hire side. You create a job in Jobs, then invoice the client from everything that has been logged on it.
 
 ### Can hourly work be invoiced from a project?
 
