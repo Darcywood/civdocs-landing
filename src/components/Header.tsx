@@ -225,6 +225,10 @@ export default function Header() {
                     {/* Free Tools Dropdown */}
                     <div className="absolute top-full left-0 mt-2 w-80 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                       <div className="bg-white rounded-2xl shadow-xl border border-gray-200 p-4 space-y-2">
+                        <a href="/free-tools" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">All free tools</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Risk assessments, capability statements and CSV to KML</p>
+                        </a>
                         <a href="/signup" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Start a free trial</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">14 days, no credit card required</p>
@@ -259,6 +263,18 @@ export default function Header() {
                         <a href="/guides" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Guides</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Step-by-step guides to help you get started</p>
+                        </a>
+                        <a href="/compare" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Compare</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">CivDocs compared with other civil and plant hire software</p>
+                        </a>
+                        <a href="/blog" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Blog</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Guides on timesheets, prestarts, logbooks and job costs</p>
+                        </a>
+                        <a href="/pricing" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Pricing</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Custom pricing based on team and fleet size</p>
                         </a>
                         <a href="/video-tutorials" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Video Tutorials</h3>
@@ -712,6 +728,14 @@ export default function Header() {
                         className="pb-4 pt-2 space-y-3 overflow-hidden"
                       >
                         <a
+                          href="/free-tools"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">All free tools</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Risk assessments, capability statements and CSV to KML</p>
+                        </a>
+                        <a
                           href="/signup"
                           onClick={closeMobileMenu}
                           className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
@@ -795,6 +819,30 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Guides</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Step-by-step guides to help you get started</p>
+                        </a>
+                        <a
+                          href="/compare"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Compare</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">CivDocs compared with other civil and plant hire software</p>
+                        </a>
+                        <a
+                          href="/blog"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Blog</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Guides on timesheets, prestarts, logbooks and job costs</p>
+                        </a>
+                        <a
+                          href="/pricing"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Pricing</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Custom pricing based on team and fleet size</p>
                         </a>
                         <a
                           href="/video-tutorials" 

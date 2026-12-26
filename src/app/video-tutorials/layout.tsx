@@ -1,24 +1,34 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Video Tutorials | CivDocs';
+const DESCRIPTION =
+  'Step-by-step video tutorials for CivDocs. Learn how to manage prestarts, timesheets, plant logbooks, job costing, scheduling and invoicing.';
 
 export const metadata: Metadata = {
-  title: 'Video Tutorials | CivDocs',
-  description:
-    'Step-by-step video tutorials for CivDocs — learn how to manage pre-starts, timesheets, plant logbooks, job costing, scheduling, and invoicing.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/video-tutorials' },
   openGraph: {
-    title: 'Video Tutorials | CivDocs',
-    description: 'Step-by-step video tutorials for CivDocs — pre-starts, timesheets, plant logbooks, and more.',
+    title: TITLE,
+    description: 'Step-by-step video tutorials for CivDocs: prestarts, timesheets, plant logbooks and more.',
     url: 'https://www.civdocs.com.au/video-tutorials',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Video Tutorials | CivDocs',
+    title: TITLE,
     description: 'Step-by-step video tutorials for CivDocs.',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd path="/video-tutorials" name={TITLE} description={DESCRIPTION} />
+      {children}
+    </>
+  );
 }

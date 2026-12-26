@@ -1,15 +1,18 @@
 import type { Metadata } from 'next';
 
 const SITE = 'https://www.civdocs.com.au';
+const TITLE = 'Blog | CivDocs: Civil construction and plant hire';
+const DESCRIPTION =
+  'Guides on timesheets, prestarts, logbooks, job cost tracking and construction software for civil contractors in Australia. Practical advice for earthworks and plant hire.';
 
 export const metadata: Metadata = {
-  title: 'Blog | CivDocs — Civil construction & plant hire',
-  description:
-    'Guides on timesheets, pre-starts, logbooks, job cost tracking, and construction software for civil contractors in Australia. Practical advice for earthworks and plant hire.',
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: `${SITE}/blog` },
   openGraph: {
-    title: 'CivDocs Blog — Civil contractors & plant hire',
+    title: 'CivDocs Blog: Civil contractors and plant hire',
     description:
-      'Guides for Australian civil contractors: timesheets, pre-starts, logbooks, cost tracking, and software comparisons.',
+      'Guides for Australian civil contractors: timesheets, prestarts, logbooks, cost tracking and software comparisons.',
     url: `${SITE}/blog`,
     siteName: 'CivDocs',
     type: 'website',

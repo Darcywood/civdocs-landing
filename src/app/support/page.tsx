@@ -73,7 +73,7 @@ function SupportPageContent() {
     // General
     {
       question: 'What is CivDocs and who is it for?',
-      answer: 'CivDocs is a construction management platform for civil contractors and plant hire companies. It helps track timesheets, pre-start inspections, project costs, machine maintenance, and daily operations—all in one place.',
+      answer: 'CivDocs is a construction management platform for civil contractors and plant hire companies. It helps track timesheets, pre-start inspections, project costs, machine maintenance, and daily operations, all in one place.',
       category: 'General',
     },
     {
@@ -358,6 +358,13 @@ function SupportPageContent() {
         {!isEnterprise && (
         <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-[#FFF5ED] to-white">
           <div className="max-w-2xl mx-auto px-6 lg:px-8">
+            <div className="mb-6 text-center text-sm text-gray-600">
+              <a href="/book" className="text-[#FF8C32] hover:underline">Book a call</a>
+              <span className="mx-2 text-gray-300" aria-hidden>·</span>
+              <a href="/get-a-callback" className="text-[#FF8C32] hover:underline">Get a call back</a>
+              <span className="mx-2 text-gray-300" aria-hidden>·</span>
+              <a href="/pricing" className="text-[#FF8C32] hover:underline">Pricing</a>
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Phone Card */}
               <a 

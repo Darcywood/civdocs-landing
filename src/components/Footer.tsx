@@ -55,6 +55,11 @@ export default function Footer() {
                       Crank.ai
                     </a>
                   </li>
+                  <li>
+                    <a href="/pricing" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Pricing
+                    </a>
+                  </li>
                 </ul>
               </div>
 
@@ -210,6 +215,16 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/free-tools" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Free tools
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/blog" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Blog
+                    </a>
+                  </li>
+                  <li>
                     <a href="/video-tutorials" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Video Tutorials
                     </a>
@@ -257,6 +272,26 @@ export default function Footer() {
                   <li>
                     <a href="/support" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Support & Feedback
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/book" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Book a call
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/get-a-callback" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Get a call back
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/signup" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Start a free trial
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/start-trial" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Start trial
                     </a>
                   </li>
                   <li>
