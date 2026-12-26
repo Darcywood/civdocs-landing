@@ -35,7 +35,7 @@ export default function CaseStudiesHub() {
               </h1>
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-6">
                 CivDocs is Australian software for civil contractors and plant hire companies. These case studies show how
-                nineteen real customers use it on site and in the office, from grader crews logging UTS attachments to office
+                29 real customers use it on site and in the office, from grader crews logging UTS attachments to office
                 staff finishing end-of-month invoicing in 20 minutes. Each story covers what they used before, how they use
                 CivDocs now and what changed.
               </p>
