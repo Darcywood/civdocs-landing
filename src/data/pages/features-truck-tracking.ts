@@ -104,6 +104,11 @@ export const featuresTruckTracking: ContentPageData = {
       title: 'Quarry invoice matching',
       text: 'Quarry invoices in Bills matched by AI against the dockets photographed on site.',
     },
+    {
+      href: '/case-studies/jovex-group',
+      title: 'Customer story',
+      text: 'How Jovex Group tracks truck loads and invoices from them.',
+    },
   ],
   dateModified: '2026-12-24',
 };

@@ -105,5 +105,17 @@ export const featuresLogbookDayDockets: ContentPageData = {
     h2: "Get every docket to the right inbox",
     body: "Start a 14 day free trial and send your first branded day docket from the logbook. Or book a call and we'll show you how it works.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/elev8-earthworks',
+      title: 'Customer story',
+      text: 'How Elev8 Earthworks moved off paper docket books into Xero.',
+    },
+    {
+      href: '/case-studies/jal-civil-earthworks',
+      title: 'Customer story',
+      text: 'How JAL Civil Earthworks moved prestarts and day dockets off paper.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

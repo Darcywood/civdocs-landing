@@ -90,5 +90,12 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     h2: "Stop machines and utes running past their service",
     body: "Start a 14 day free trial and set up service reminders for your machines and light vehicles. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/jal-civil-earthworks',
+      title: 'Customer story',
+      text: 'How JAL Civil Earthworks moved prestarts and day dockets off paper.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

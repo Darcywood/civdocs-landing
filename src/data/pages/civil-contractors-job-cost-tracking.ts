@@ -117,6 +117,11 @@ export const civilContractorsJobCostTracking: ContentPageData = {
       title: 'Truck tracking',
       text: 'Loads costed to the project scope and taken off the quantity.',
     },
+    {
+      href: '/case-studies/rmf-concreting-earthworks',
+      title: 'Customer story',
+      text: 'How RMF Concreting & Earthworks tracks job costs between earthworks and concrete.',
+    },
   ],
   dateModified: '2026-12-24',
 };

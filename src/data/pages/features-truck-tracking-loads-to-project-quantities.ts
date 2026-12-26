@@ -78,5 +78,12 @@ export const featuresTruckTrackingLoadsToProjectQuantities: ContentPageData = {
     h2: "Know how much material is still to come in",
     body: "Start a 14 day free trial and count a day's loads against a project scope. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/fogarty-earthmoving',
+      title: 'Customer story',
+      text: 'How Fogarty Earthmoving stopped missing attachments and float fees.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

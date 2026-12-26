@@ -90,5 +90,12 @@ export const featuresInvoicingCivilProjects: ContentPageData = {
     h2: "Invoice hourly work without leaving your projects",
     body: "Start a 14 day free trial and invoice hourly and day-rate work straight from your civil projects. Or book a call and we'll show you how it works.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/fogarty-earthmoving',
+      title: 'Customer story',
+      text: 'How Fogarty Earthmoving stopped missing attachments and float fees.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 
 interface TestimonialCardProps {
   name: string;
@@ -74,6 +75,7 @@ export function TestimonialCard({
       >
         {quote}
       </p>
+      <CaseStudyCardLink company={company} className="text-sm font-medium text-[#FF8C32] hover:text-[#e67d2a]" />
     </div>
   );
 }

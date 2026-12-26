@@ -94,5 +94,12 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
     h2: "Find out which machines are paying for themselves",
     body: "Start a 14 day free trial and see earnings and upkeep for your own machines. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/glade-civil',
+      title: 'Customer story',
+      text: 'How Glade Civil tracks machine profitability, servicing and float fees.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

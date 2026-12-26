@@ -90,5 +90,12 @@ export const featuresPlantAndEquipmentFloatFees: ContentPageData = {
     h2: "Never forget to charge a float again",
     body: "Start a 14 day free trial and set up your float shift charges in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/glade-civil',
+      title: 'Customer story',
+      text: 'How Glade Civil tracks machine profitability, servicing and float fees.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

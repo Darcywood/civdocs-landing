@@ -172,6 +172,19 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Video tutorials](https://www.civdocs.com.au/video-tutorials): Video tutorials for CivDocs.
 - [Blog](https://www.civdocs.com.au/blog): Guides on timesheets, prestarts, logbooks, job costs and software.
 
+## Customer case studies
+
+- [CivDocs case studies](https://www.civdocs.com.au/case-studies): Hub for nine real CivDocs customer stories across plant hire, grader hire, earthworks and civil contracting.
+- [Glade Civil case study](https://www.civdocs.com.au/case-studies/glade-civil): Moved off DocketBook to track machine profitability, servicing and maintenance, with float fees flagged to the operator when a machine moves site.
+- [HLM Earthworks case study](https://www.civdocs.com.au/case-studies/hlm-earthworks): Moved off paper logbooks to prestarts, logbooks and project cost tracking, with end-of-month invoicing synced to Xero.
+- [Jovex Group case study](https://www.civdocs.com.au/case-studies/jovex-group): Started on CivDocs with no system before it, and uses truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
+- [Elev8 Earthworks case study](https://www.civdocs.com.au/case-studies/elev8-earthworks): Moved off paper docket books, so nothing has to be typed into Xero by hand and statements stop going missing.
+- [Bono's Excavations case study](https://www.civdocs.com.au/case-studies/bonos-excavations): Tried other systems that the office and the crew on the ground didn't want to use. With CivDocs, everyone across both companies picked it up quickly.
+- [Campbell Earthmoving case study](https://www.civdocs.com.au/case-studies/campbell-earthmoving): Moved off Excel spreadsheets and paper dockets. Payroll and invoicing brought admin down from around 30 hours a week to 2.
+- [RMF Concreting & Earthworks case study](https://www.civdocs.com.au/case-studies/rmf-concreting-earthworks): Tracks job costs between the earthworks and concrete sides of a project, with simple prestarts for the crew and the free capability statement and risk assessment tools.
+- [Fogarty Earthmoving case study](https://www.civdocs.com.au/case-studies/fogarty-earthmoving): Moved off a paper docket book and stopped missing attachments and float fees. Uses progress claims, truck tracking dockets and scope tracking on internal jobs.
+- [JAL Civil Earthworks case study](https://www.civdocs.com.au/case-studies/jal-civil-earthworks): Moved off paper dockets and paper prestarts to digital prestarts, day dockets and a service and maintenance history for each machine.
+
 ## Company
 
 - [About CivDocs](https://www.civdocs.com.au/about): About CivDocs and the company.

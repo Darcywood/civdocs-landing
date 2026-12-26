@@ -94,5 +94,12 @@ export const integrationsXeroPayroll: ContentPageData = {
     h2: "Stop retyping site hours into Xero payroll",
     body: "Start a 14 day free trial and send your crew's signed-off hours to Xero payroll. Or book a call and we'll walk you through the setup.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/campbell-earthmoving',
+      title: 'Customer story',
+      text: 'How Campbell Earthmoving cut admin from around 30 hours a week to 2.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

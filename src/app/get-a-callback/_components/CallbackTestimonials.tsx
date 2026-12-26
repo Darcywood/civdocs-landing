@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { DraggableMarquee } from '@/components/ui/DraggableMarquee';
 import { TestimonialCard } from '@/app/capability-statement/_components/TestimonialCard';
+import CaseStudyCardLink from '@/components/marketing/CaseStudyCardLink';
 import CallbackFAQ from './CallbackFAQ';
 
 type Card = {
@@ -252,6 +253,7 @@ export default function CallbackTestimonials() {
               <div>
                 <p className="text-lg font-bold leading-tight text-gray-900">{card.name}</p>
                 <p className="mt-0.5 text-base font-medium text-[#FF8C32]">{card.company}</p>
+                <CaseStudyCardLink company={card.company} />
               </div>
             </div>
           </article>

@@ -104,6 +104,16 @@ const CONTENT_PAGE_PATHS = new Set([
   '/features/suppliers',
   '/features/pipeline-leads',
   '/integrations/xero/purchase-orders',
+  '/case-studies',
+  '/case-studies/glade-civil',
+  '/case-studies/hlm-earthworks',
+  '/case-studies/jovex-group',
+  '/case-studies/elev8-earthworks',
+  '/case-studies/bonos-excavations',
+  '/case-studies/campbell-earthmoving',
+  '/case-studies/rmf-concreting-earthworks',
+  '/case-studies/fogarty-earthmoving',
+  '/case-studies/jal-civil-earthworks',
 ]);
 
 const STATIC_PATHS = [
@@ -207,6 +217,16 @@ const STATIC_PATHS = [
   '/features/suppliers',
   '/features/pipeline-leads',
   '/integrations/xero/purchase-orders',
+  '/case-studies',
+  '/case-studies/glade-civil',
+  '/case-studies/hlm-earthworks',
+  '/case-studies/jovex-group',
+  '/case-studies/elev8-earthworks',
+  '/case-studies/bonos-excavations',
+  '/case-studies/campbell-earthmoving',
+  '/case-studies/rmf-concreting-earthworks',
+  '/case-studies/fogarty-earthmoving',
+  '/case-studies/jal-civil-earthworks',
   '/pricing',
   '/start-trial',
   '/signup',
@@ -239,7 +259,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,
-        lastModified: new Date('2026-12-24'),
+        lastModified: path.startsWith('/case-studies') ? new Date('2026-12-26') : new Date('2026-12-24'),
       };
     }
     return {
