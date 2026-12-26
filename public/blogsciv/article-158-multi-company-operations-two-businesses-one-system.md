@@ -2,7 +2,7 @@
 
 Two related civil businesses can run dockets, prestarts and timesheets in one system when both the office and the crews on the ground will actually use it.
 
-Bono's Excavations and Tableland Traffic Services are an example. Both companies use CivDocs, with 84 users and 44 machines between them.
+Bono's Excavations and Tableland Traffic Services are an example. Both companies use CivDocs, with roughly 85 users and 44 machines between them.
 
 ## Why two companies make records harder
 
@@ -18,15 +18,13 @@ With CivDocs, everyone across both companies, office and field, picked it up qui
 
 ## What the two companies logged
 
-| Company | Users | Machines | Dockets | Prestarts | Timesheets |
-|---|---|---|---|---|---|
-| Bono's Excavations | 43 | 30 | 2,526 | 2,296 | 2,141 |
-| Tableland Traffic Services | 41 | 14 | 94 | 151 | 1,156 |
-| Combined | 84 | 44 | 2,620 | 2,447 | 3,297 |
+| Company | Users | Machines |
+|---|---|---|
+| Bono's Excavations | Roughly 45 | 30 |
+| Tableland Traffic Services | Roughly 40 | 14 |
+| Combined | Roughly 85 | 44 |
 
-That's over 8,300 logged dockets, prestarts and timesheets across Bono's Excavations and Tableland Traffic Services.
-
-The split shows the two companies do different work. Tableland Traffic Services logged far more timesheets than dockets, while Bono's logged thousands of dockets and prestarts.
+The two companies do different work. Tableland Traffic Services spends more of its time on labour, while Bono's logs more machine dockets and prestarts.
 
 ## Records both companies use
 
@@ -73,7 +71,7 @@ Yes. Tableland Traffic Services is part of Bono's Excavations, and both companie
 
 ### How many people use CivDocs at Bono's and Tableland Traffic Services?
 
-There are 84 users and 44 machines across the two companies, and together they have logged over 8,300 dockets, prestarts and timesheets.
+There are roughly 85 users and 44 machines across the two companies.
 
 ### What did Bono's use before CivDocs?
 

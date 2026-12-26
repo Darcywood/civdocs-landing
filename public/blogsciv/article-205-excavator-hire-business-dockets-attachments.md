@@ -41,7 +41,7 @@ Materials and charges can be priced per tonne, per item, per load or however you
 
 ## Customer examples
 
-Jovex Group runs mostly small excavators from 1.7T to 10T, with 9 users and 8 machines. Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
+Jovex Group runs mostly small excavators from 1.7T to 10T, with roughly 10 users and 8 machines. Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
 
 Morgan at Fogarty Earthmoving says CivDocs "makes sure I never forget to invoice hours or attachments."
 

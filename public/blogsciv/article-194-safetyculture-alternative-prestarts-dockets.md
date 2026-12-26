@@ -65,7 +65,7 @@ After the prestart and the day's logbook or timesheet, the supervisor signs off.
 
 ## Customer example
 
-JAL Civil Earthworks moved off paper dockets and paper morning prestarts. Since January 2026 the team has logged 848 prestarts, 764 dockets and 646 timesheets in CivDocs.
+JAL Civil Earthworks moved off paper dockets and paper morning prestarts. Since January 2026 the team has used CivDocs for prestarts, dockets and timesheets.
 
 ## Frequently asked questions
 

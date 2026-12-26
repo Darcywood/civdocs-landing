@@ -75,7 +75,7 @@ Once submitted, a prestart opens in the PDF viewer. It also shows in the logbook
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) runs a mixed fleet on the Atherton Tablelands: excavators from 8 to 35 tonne, Cat 299D tracked loaders, rollers, 4 Cat 12M graders with GPS, a Cat D8T dozer with GPS, water trucks and articulated dump trucks. Across Bono's and Tableland Traffic Services, crews have logged 2,447 prestarts in CivDocs. That's the kind of fleet where one checklist for every machine starts to fall short.
+[Bono's Excavations](/case-studies/bonos-excavations) runs a mixed fleet on the Atherton Tablelands: excavators from 8 to 35 tonne, Cat 299D tracked loaders, rollers, 4 Cat 12M graders with GPS, a Cat D8T dozer with GPS, water trucks and articulated dump trucks. Across Bono's and Tableland Traffic Services, crews log prestarts in CivDocs. That's the kind of fleet where one checklist for every machine starts to fall short.
 
 ## Frequently asked questions
 

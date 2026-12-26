@@ -30,7 +30,7 @@ Signed-off hours push into Xero, MYOB or QuickBooks payroll as a draft timesheet
 
 ## Customer example
 
-Glade Civil uses CivDocs for machine profitability, servicing, float fees and UTS/GPS attachments. Since March 2026, Glade has logged 635 prestarts, 635 timesheets and 631 dockets.
+Glade Civil uses CivDocs for machine profitability, servicing, float fees and UTS/GPS attachments. Since March 2026, Glade has used CivDocs for prestarts, timesheets and dockets.
 
 ## Checklist for civil and plant businesses
 

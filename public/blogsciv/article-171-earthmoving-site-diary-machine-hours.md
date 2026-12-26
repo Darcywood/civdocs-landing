@@ -40,7 +40,7 @@ Machine hours also feed servicing. Service reminders can be set by hours, and th
 
 ## Jovex Group
 
-[Jovex Group](/case-studies/jovex-group) runs mostly small excavators from 1.7T to 10T, and uses prestarts and logbooks along with truck load tracking. In the last 90 days the team logged 214 prestarts and 205 logbooks.
+[Jovex Group](/case-studies/jovex-group) runs mostly small excavators from 1.7T to 10T, and uses prestarts and logbooks along with truck load tracking. The team logs prestarts and logbooks in CivDocs.
 
 ## Daily checklist for machine hours in the diary
 

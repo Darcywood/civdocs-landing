@@ -54,7 +54,7 @@ The CivDocs logbook needs reception, so it doesn't work offline. On remote WA si
 
 ## Customer proof
 
-Bono's Excavations and Tableland Traffic Services have 84 users and 44 machines, and have logged over 8,300 dockets, prestarts and timesheets across both companies. Cirsty says: "Out of everything we've tried, CivDocs is the best system out there."
+Bono's Excavations and Tableland Traffic Services have roughly 85 users and 44 machines across both companies. Cirsty says: "Out of everything we've tried, CivDocs is the best system out there."
 
 ## Servicing machines far from the workshop
 

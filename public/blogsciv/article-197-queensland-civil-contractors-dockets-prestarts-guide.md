@@ -30,7 +30,7 @@ HLM moved off paper logbooks. Harry says: "Pulling hours out of the paper logboo
 
 ## Bono's Excavations
 
-Bono's Excavations, including Tableland Traffic Services, is based on the Atherton Tablelands in Far North Queensland. Across both companies there are 84 users and 44 machines, and together they have logged over 8,300 dockets, prestarts and timesheets. Cirsty says everyone across both companies, office and field, picked it up quickly.
+Bono's Excavations, including Tableland Traffic Services, is based on the Atherton Tablelands in Far North Queensland. Across both companies there are roughly 85 users and 44 machines. Cirsty says everyone across both companies, office and field, picked it up quickly.
 
 ## Records that help across long distances
 

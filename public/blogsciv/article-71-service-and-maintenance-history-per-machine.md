@@ -71,7 +71,7 @@ If a machine is sold, archive it rather than deleting it. Archived machines keep
 
 ## JAL Civil Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) uses CivDocs for digital prestarts, day dockets and the service and maintenance history on each machine. Since January 2026 the team has logged 848 prestarts across 4 machines, so each machine builds up its own prestart and service record.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) uses CivDocs for digital prestarts, day dockets and the service and maintenance history on each machine. The team has 4 machines in CivDocs, so each machine builds up its own prestart and service record.
 
 [Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have 44 machines between them, which is where keeping history per machine matters most.
 

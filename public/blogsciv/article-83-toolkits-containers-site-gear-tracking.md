@@ -75,7 +75,7 @@ If items keep going missing from a toolkit, check the audit history to see which
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have 84 users across both companies. With crews from two companies on different jobs, assigning toolkits to people helps keep track of which crew has which gear.
+[Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have roughly 85 users across both companies. With crews from two companies on different jobs, assigning toolkits to people helps keep track of which crew has which gear.
 
 See [site equipment](/features/site-equipment) for what can be tracked, and the free [risk assessment](/free-tools/risk-assessment) tool for machine risk assessments.
 

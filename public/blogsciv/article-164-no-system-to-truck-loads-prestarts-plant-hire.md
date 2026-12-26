@@ -10,11 +10,9 @@ Without a system, loads might be remembered, written on scraps of paper or not c
 
 ## Jovex Group
 
-[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola. The team has 9 users and 8 machines in CivDocs, mostly small excavators from 1.7T to 10T.
+[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola. The team has roughly 10 users and 8 machines in CivDocs, mostly small excavators from 1.7T to 10T.
 
 Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges. It makes invoicing much easier for him, and he can keep track of where everyone is across jobs.
-
-In the last 90 days the team logged 165 dockets, 205 logbooks, 214 prestarts and 194 timesheets.
 
 ## A simple order to start in
 

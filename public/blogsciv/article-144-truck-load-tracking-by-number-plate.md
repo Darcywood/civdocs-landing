@@ -37,7 +37,7 @@ On a plant hire cut and fill job, every load a Moxie does is calculated and char
 
 ## Jovex Group and seeing the loads
 
-[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola, with 9 users and 8 machines, mostly small excavators from 1.7T to 10T. Before CivDocs there was no formal system for tracking truck loads or invoicing them. Nikola now uses truck load tracking along with prestarts, logbooks, invoicing, and materials and charges. His words: "I can actually see how many loads my trucks are doing, and invoicing off it is straightforward now."
+[Jovex Group](/case-studies/jovex-group) is a plant hire business run by Nikola, with roughly 10 users and 8 machines, mostly small excavators from 1.7T to 10T. Before CivDocs there was no formal system for tracking truck loads or invoicing them. Nikola now uses truck load tracking along with prestarts, logbooks, invoicing, and materials and charges. His words: "I can actually see how many loads my trucks are doing, and invoicing off it is straightforward now."
 
 ## Why the plate matters
 

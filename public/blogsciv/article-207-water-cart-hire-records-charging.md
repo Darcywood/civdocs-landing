@@ -48,7 +48,7 @@ Each water cart's page keeps its prestart history, faults, hours, and service an
 
 ## Customer example
 
-Bono's Excavations runs a fleet that includes water trucks, along with excavators, graders, rollers and articulated dump trucks. Across Bono's Excavations and Tableland Traffic Services there are 84 users and 44 machines.
+Bono's Excavations runs a fleet that includes water trucks, along with excavators, graders, rollers and articulated dump trucks. Across Bono's Excavations and Tableland Traffic Services there are roughly 85 users and 44 machines.
 
 ## Water cart hire checklist
 

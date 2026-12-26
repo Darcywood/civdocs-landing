@@ -41,7 +41,7 @@ Once dockets are signed, invoicing pulls everything logged on the job by date ra
 
 ## Customer example
 
-Elev8 Earthworks moved from paper docket books to CivDocs. Jackson says: "My bookkeeper loves it." Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets.
+Elev8 Earthworks moved from paper docket books to CivDocs. Jackson says: "My bookkeeper loves it." Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs.
 
 ## Paper vs digital records
 

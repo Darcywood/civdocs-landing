@@ -80,7 +80,7 @@ Download the sign-off record at the end of each day and keep it with the job's p
 
 ## Bono's Excavations
 
-[Bono's Excavations](/case-studies/bonos-excavations) includes Tableland Traffic Services, and together they have 84 users across both companies. On crews that size, passing a clipboard around for signatures takes time, and a QR code lets each person sign on their own phone.
+[Bono's Excavations](/case-studies/bonos-excavations) includes Tableland Traffic Services, and together they have roughly 85 users across both companies. On crews that size, passing a clipboard around for signatures takes time, and a QR code lets each person sign on their own phone.
 
 ## Frequently asked questions
 

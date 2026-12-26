@@ -24,7 +24,7 @@ export const campbellEarthmoving: CaseStudyData = {
     { label: 'Company', value: 'Campbell Earthmoving' },
     { label: 'Contact', value: 'Ryan (Ryan James Campbell)' },
     { label: 'Segment', value: 'Plant hire and earthmoving' },
-    { label: 'Crew and fleet', value: '3 users, 6 machines' },
+    { label: 'Crew and fleet', value: 'Roughly 5 users, 6 machines' },
     { label: 'Using CivDocs since', value: 'May 2026' },
     { label: 'Replaced', value: 'Excel spreadsheets and paper dockets' },
     { label: 'Key features used', value: 'Payroll, invoicing' },
@@ -34,7 +34,7 @@ export const campbellEarthmoving: CaseStudyData = {
     {
       id: 'the-business',
       h2: 'The business',
-      body: 'Campbell Earthmoving is a plant hire and earthmoving business run by Ryan, with 3 users and 6 machines in CivDocs.',
+      body: 'Campbell Earthmoving is a plant hire and earthmoving business run by Ryan, with roughly 5 users and 6 machines in CivDocs.',
     },
     {
       id: 'the-challenge-before-civdocs',

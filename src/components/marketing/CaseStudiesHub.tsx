@@ -47,7 +47,7 @@ export default function CaseStudiesHub() {
                   Admin cut from around 30 hours a week to 2 hours (Ryan, Campbell Earthmoving)
                 </li>
                 <li className="rounded-2xl border border-orange-100 bg-white p-4 text-sm text-gray-700 shadow-sm">
-                  84 users and 44 machines across Bono&apos;s Excavations and Tableland Traffic Services
+                  Roughly 85 users and 44 machines across Bono&apos;s Excavations and Tableland Traffic Services
                 </li>
               </ul>
               <div className="flex flex-col sm:flex-row gap-3">

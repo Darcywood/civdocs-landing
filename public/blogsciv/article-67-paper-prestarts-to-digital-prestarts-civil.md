@@ -68,9 +68,9 @@ A prestart is the daily check. A risk assessment covers the hazards of the machi
 
 ## JAL Civil Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) used paper dockets and paper morning prestarts before CivDocs. Since January 2026 the team has logged 848 prestarts. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) used paper dockets and paper morning prestarts before CivDocs. Since January 2026 the team has used digital prestarts. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
 
-[HLM Earthworks](/case-studies/hlm-earthworks) ran on paper logbooks before CivDocs, and in the last 90 days logged 220 prestarts.
+[HLM Earthworks](/case-studies/hlm-earthworks) ran on paper logbooks before CivDocs.
 
 ## Frequently asked questions
 

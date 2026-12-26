@@ -22,7 +22,7 @@ The operator does the prestart, logs hours and work completed, adds attachments,
 
 ## Glade Civil's switch
 
-[Glade Civil](/case-studies/glade-civil) is a Victorian wet hire grader specialist running 7 Caterpillar 140M to 150M graders with Trimble GPS and UTS machine control, plus CAT 299 Posi Track loaders. Since March 2026 the team has logged 635 prestarts, 635 timesheets and 631 dockets in CivDocs.
+[Glade Civil](/case-studies/glade-civil) is a Victorian wet hire grader specialist running 7 Caterpillar 140M to 150M graders with Trimble GPS and UTS machine control, plus CAT 299 Posi Track loaders. Since March 2026 the team has used CivDocs for prestarts, timesheets and dockets.
 
 Reece, the director, explains why the detail matters on Tier 1 work: "Every hour and UTS attachment needs to be logged correctly or the invoice to the head contractor is wrong. CivDocs captures it on site, supervisor signs it off, and it goes straight to billing."
 

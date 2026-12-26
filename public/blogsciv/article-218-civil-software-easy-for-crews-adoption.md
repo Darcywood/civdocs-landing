@@ -22,7 +22,7 @@ Civil crews log timesheets by picking the project, which is pre-selected if they
 
 As Riley at RMF Concreting & Earthworks puts it: "It's simple. Select the job, log the hours, submit. The blokes picked it up without needing a training day."
 
-Cirsty at [Bono's Excavations](/case-studies/bonos-excavations) says everyone across both companies, office and field, picked it up quickly and loves using it. Across Bono's Excavations and Tableland Traffic Services there are 84 users.
+Cirsty at [Bono's Excavations](/case-studies/bonos-excavations) says everyone across both companies, office and field, picked it up quickly and loves using it. Across Bono's Excavations and Tableland Traffic Services there are roughly 85 users.
 
 Jacko at Elev8 Earthworks says: "I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way."
 

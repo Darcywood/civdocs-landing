@@ -107,7 +107,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         },
         label: 'Tier 1 wet hire grader specialist, Victoria',
         since: 'March 2026',
-        facts: '19 users, 15 machines',
+        facts: 'Roughly 20 users, 15 machines',
         summary:
           'Moved off DocketBook to track machine profitability, servicing and maintenance, with float fees flagged to the operator when a machine moves site.',
         quote: 'Perfect for tracking UTS/GPS and float movements.',
@@ -142,7 +142,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
           kind: 'logo',
         },
         label: 'Plant hire',
-        facts: '9 users, 8 machines',
+        facts: 'Roughly 10 users, 8 machines',
         summary:
           'Started on CivDocs with no system before it, and uses truck load tracking, prestarts, logbooks, invoicing, and materials and charges.',
         quote: 'I can actually see how many loads my trucks are doing, and invoicing off it is straightforward now.',
@@ -160,7 +160,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         },
         label: 'Plant hire and earthmoving',
         since: 'May 2026',
-        facts: '3 users, 6 machines',
+        facts: 'Roughly 5 users, 6 machines',
         summary:
           'Moved off Excel spreadsheets and paper dockets. Payroll and invoicing brought admin down from around 30 hours a week to 2.',
         quote:
@@ -201,7 +201,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         },
         label: 'Bulk earthworks, civil construction and plant hire, Ipswich QLD',
         since: 'March 2026',
-        facts: '6 users, 13 machines',
+        facts: 'Roughly 5 users, 13 machines',
         summary:
           'Moved off paper logbooks to prestarts, logbooks and project cost tracking, with end-of-month invoicing synced to Xero.',
         quote: 'End of month invoicing takes 20 minutes, not half a day.',
@@ -218,7 +218,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         },
         label: 'Excavation, earthmoving and traffic services, Atherton Tablelands QLD',
         facts:
-          "84 users, 44 machines, and over 8,300 logged dockets, prestarts, and timesheets across both companies",
+          "Roughly 85 users and 44 machines across both companies",
         summary:
           "Tried other systems that the office and the crew on the ground didn't want to use. With CivDocs, everyone across both companies picked it up quickly.",
         quote: "Out of everything we've tried, CivDocs is the best system out there.",
@@ -252,7 +252,7 @@ export const caseStudiesHubGroups: CaseStudyHubGroup[] = [
         },
         label: 'Civil contractor and earthworks',
         since: 'January 2026',
-        facts: '11 users, 4 machines, 848 prestarts, 764 dockets',
+        facts: 'Roughly 10 users, 4 machines',
         summary:
           'Moved off paper dockets and paper prestarts to digital prestarts, day dockets and a service and maintenance history for each machine.',
         quote:

@@ -71,7 +71,7 @@ The mechanic, supervisor or office admin can check a machine's prestart history,
 
 ## JAL Civil Earthworks and HLM Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) has logged 848 prestarts since January 2026 across 4 machines. [HLM Earthworks](/case-studies/hlm-earthworks) logged 220 prestarts in the last 90 days across 13 machines.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) has used digital prestarts since January 2026 across 4 machines. [HLM Earthworks](/case-studies/hlm-earthworks) uses prestarts across 13 machines.
 
 See [plant and equipment](/features/plant-and-equipment) for what each machine's page holds.
 

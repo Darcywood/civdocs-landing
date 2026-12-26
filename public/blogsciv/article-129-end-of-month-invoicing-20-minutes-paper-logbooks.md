@@ -19,8 +19,6 @@ Harry describes it like this: "End of month used to take me half a day, pulling 
 | End-of-month invoicing | Date range picked, everything selected, invoice created |
 | Xero sync | Invoice lands in Xero as a draft with the day dockets attached |
 
-In the last 90 days the team logged 220 prestarts and 222 logbooks.
-
 ## How the end of month works now
 
 1. Operators log their days through the month in the logbook.

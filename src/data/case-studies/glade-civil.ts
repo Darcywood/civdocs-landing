@@ -35,7 +35,7 @@ export const gladeCivil: CaseStudyData = {
     },
     {
       label: 'CivDocs usage',
-      value: '19 users, 15 machines, 635 prestarts, 635 timesheets and 631 dockets since March 2026',
+      value: 'Roughly 20 users and 15 machines since March 2026',
     },
     { label: 'Using CivDocs since', value: 'March 2026' },
     { label: 'Replaced', value: 'DocketBook' },
@@ -95,7 +95,7 @@ export const gladeCivil: CaseStudyData = {
     {
       id: 'the-result',
       h2: 'The result',
-      body: 'Glade Civil now tracks machine profitability and servicing and maintenance in CivDocs, and float fees are flagged to the operator when a machine moves site. Since March 2026 the team has logged 635 prestarts, 635 timesheets and 631 dockets across 19 users and 15 machines.',
+      body: 'Glade Civil now tracks machine profitability and servicing and maintenance in CivDocs, and float fees are flagged to the operator when a machine moves site. Since March 2026 the team has used CivDocs across roughly 20 users and 15 machines.',
     },
   ],
   quotes: [
@@ -125,7 +125,7 @@ export const gladeCivil: CaseStudyData = {
     {
       question: 'How long has Glade Civil used CivDocs?',
       answer:
-        'Glade Civil has used CivDocs since March 2026. Since then the team has logged 635 prestarts, 635 timesheets and 631 dockets.',
+        'Glade Civil has used CivDocs since March 2026. The team has roughly 20 users and 15 machines.',
     },
   ],
   relatedCaseStudies: [
@@ -211,7 +211,7 @@ export const gladeCivil: CaseStudyData = {
             name: 'How long has Glade Civil used CivDocs?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Glade Civil has used CivDocs since March 2026. Since then the team has logged 635 prestarts, 635 timesheets and 631 dockets.',
+              text: 'Glade Civil has used CivDocs since March 2026. The team has roughly 20 users and 15 machines.',
             },
           },
         ],

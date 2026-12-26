@@ -8,7 +8,7 @@ With dozens of users, small problems multiply. If a few operators skip prestarts
 
 [Bono's Excavations](/case-studies/bonos-excavations), including Tableland Traffic Services, is based on the Atherton Tablelands in Far North Queensland. The fleet includes excavators from 8 to 35 tonne, Cat 299D tracked loaders, rollers, 4 Cat 12M graders with GPS, a Cat D8T dozer with GPS, water trucks, truck and dogs, articulated dump trucks and a low loader.
 
-Across both companies there are 84 users and 44 machines, and together they have logged over 8,300 dockets, prestarts and timesheets. Cirsty says everyone across both companies, office and field, picked it up quickly and loves using it.
+Across both companies there are roughly 85 users and 44 machines. Cirsty says everyone across both companies, office and field, picked it up quickly and loves using it.
 
 ## What to look for
 
@@ -73,7 +73,7 @@ Scheduling is a drag-and-drop dispatch board showing every job, project and pers
 
 ### How many users does Bono's Excavations have in CivDocs?
 
-Across Bono's Excavations and Tableland Traffic Services there are 84 users and 44 machines.
+Across Bono's Excavations and Tableland Traffic Services there are roughly 85 users and 44 machines.
 
 ### Can admins fix wrong hours?
 

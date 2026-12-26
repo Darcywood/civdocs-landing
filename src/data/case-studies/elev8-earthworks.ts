@@ -24,7 +24,7 @@ export const elev8Earthworks: CaseStudyData = {
     { label: 'Contact', value: 'Jackson Edwards (Jacko)' },
     { label: 'Segment', value: 'Final trim grader hire' },
     { label: 'Fleet', value: 'A grader and a posi track. 8 machines in CivDocs' },
-    { label: 'CivDocs usage', value: '156 dockets, 164 prestarts and 160 timesheets since May 2026' },
+    { label: 'CivDocs usage', value: '8 machines since May 2026' },
     { label: 'Using CivDocs since', value: 'May 2026' },
     { label: 'Replaced', value: 'Paper docket books' },
     { label: 'Key features used', value: 'Logbook, day dockets, invoicing, Xero sync' },
@@ -58,7 +58,7 @@ export const elev8Earthworks: CaseStudyData = {
     {
       id: 'the-result',
       h2: 'The result',
-      body: 'Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets in CivDocs. The dockets are captured on site instead of in a paper book, and they flow through to invoicing and Xero without being typed up by hand.',
+      body: 'Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs. The dockets are captured on site instead of in a paper book, and they flow through to invoicing and Xero without being typed up by hand.',
       images: [
         {
           src: '/images/case-studies/elev8-earthworks/grader-golden-hour-site.jpg',
@@ -102,7 +102,7 @@ export const elev8Earthworks: CaseStudyData = {
     {
       question: 'How long has Elev8 Earthworks used CivDocs?',
       answer:
-        'Elev8 Earthworks has used CivDocs since May 2026. Since then they have logged 156 dockets, 164 prestarts and 160 timesheets.',
+        'Elev8 Earthworks has used CivDocs since May 2026.',
     },
   ],
   relatedCaseStudies: [
@@ -184,7 +184,7 @@ export const elev8Earthworks: CaseStudyData = {
             name: 'How long has Elev8 Earthworks used CivDocs?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Elev8 Earthworks has used CivDocs since May 2026. Since then they have logged 156 dockets, 164 prestarts and 160 timesheets.',
+              text: 'Elev8 Earthworks has used CivDocs since May 2026.',
             },
           },
         ],

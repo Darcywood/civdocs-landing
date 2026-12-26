@@ -41,7 +41,7 @@ QuickBooks also takes invoices from CivDocs. Invoices built from day dockets lan
 
 [Campbell Earthmoving](/case-studies/campbell-earthmoving) struggled with payroll before CivDocs, using Excel spreadsheets and paper dockets. Payroll and invoicing brought their admin from around 30 hours a week down to 2.
 
-[Elev8 Earthworks](/case-studies/elev8-earthworks) was typing everything into Xero by hand from paper docket books. Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets in CivDocs, and the records flow through without being typed up again.
+[Elev8 Earthworks](/case-studies/elev8-earthworks) was typing everything into Xero by hand from paper docket books. Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs, and the records flow through without being typed up again.
 
 ## A weekly QuickBooks payroll routine
 

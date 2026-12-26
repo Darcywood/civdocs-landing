@@ -47,7 +47,7 @@ Hours sync through to payroll automatically once the supervisor signs off. If an
 
 ## Customers using the logbook
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper dockets to CivDocs in January 2026, and has logged 764 dockets since. Each day docket is emailed to the people listed on the job.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper dockets to CivDocs in January 2026. Each day docket is emailed to the people listed on the job.
 
 [HLM Earthworks](/case-studies/hlm-earthworks) ran on paper logbooks before CivDocs. Harry says end-of-month invoicing now takes 20 minutes, not half a day.
 

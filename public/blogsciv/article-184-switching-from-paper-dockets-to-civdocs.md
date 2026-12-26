@@ -23,7 +23,7 @@ In CivDocs the operator logs the day in the logbook on the phone. The supervisor
 
 [Elev8 Earthworks](/case-studies/elev8-earthworks) does final trim grader hire with a grader and a posi track. Before CivDocs, Jackson used paper docket books, and the headache was typing everything into Xero by hand and missing statements.
 
-Since May 2026, Elev8 has logged 156 dockets, 164 prestarts and 160 timesheets in CivDocs. Jackson puts it simply: "I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way."
+Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs. Jackson puts it simply: "I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way."
 
 ## JAL Civil Earthworks: paper dockets and paper prestarts
 

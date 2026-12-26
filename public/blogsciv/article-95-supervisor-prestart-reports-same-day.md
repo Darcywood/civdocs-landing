@@ -82,7 +82,7 @@ The Prestarts tab in Forms lists prestarts for all machines, so supervisors can 
 
 [JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper morning prestarts in January 2026. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
 
-[HLM Earthworks](/case-studies/hlm-earthworks) logged 220 prestarts in the last 90 days.
+[HLM Earthworks](/case-studies/hlm-earthworks) uses prestarts in CivDocs.
 
 See [forms and safety](/features/forms-and-safety) and the free [risk assessment](/free-tools/risk-assessment) tool.
 
