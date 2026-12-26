@@ -1,0 +1,183 @@
+# CivDocs
+
+> CivDocs is Australian software for civil construction and plant hire operations. Crews capture prestarts, logbooks, timesheets, dockets, site diary notes, truck loads and safety forms on site. The office uses that data for scheduling, payroll, invoicing, job costs and machine utilisation.
+
+CivDocs is built for Australian civil contractors, plant hire companies, earthmoving businesses and quarry operators. It connects to Xero, MYOB and QuickBooks for invoicing and payroll. Pricing is custom and based on team size, fleet size and the modules a business needs. There are no public pricing tiers.
+
+Website: https://www.civdocs.com.au
+App: https://app.civdocs.com.au
+Phone: 1300 071 577
+Email: support@civdocs.com.au
+Company: CivDocs Pty Ltd, ABN 16 691 993 049
+
+## Product
+
+- [CivDocs home](https://www.civdocs.com.au/): Australian civil construction and plant hire operations software.
+- [Plant hire software](https://www.civdocs.com.au/plant-hire): Logbooks, machine hours, attachments and billing for plant hire companies.
+- [Civil contractor software](https://www.civdocs.com.au/civil-contractors): Cost tracking, prestarts and timesheets for civil projects.
+- [Pricing](https://www.civdocs.com.au/pricing): Custom pricing based on team and fleet size. Book a call or start a trial.
+- [Start a free trial](https://www.civdocs.com.au/signup): 14 day free trial of CivDocs.
+- [Start trial form](https://www.civdocs.com.au/start-trial): Trial signup for CivDocs.
+- [Book a call](https://www.civdocs.com.au/book): Book a short fit check with CivDocs.
+- [Get a call back](https://www.civdocs.com.au/get-a-callback): Request a call back about CivDocs.
+- [Crank.ai](https://www.civdocs.com.au/crank-ai): AI estimating built into CivDocs for civil contractors.
+- [Crank.ai cheat sheet](https://www.civdocs.com.au/crank-ai-cheat-sheet): Quick reference for Crank.ai prompts and queries.
+
+## Features
+
+- [Logbook](https://www.civdocs.com.au/features/logbook): Digital plant hire logbook for wet hire and hourly hire jobs.
+- [Day dockets](https://www.civdocs.com.au/features/logbook/day-dockets): Branded PDF day dockets emailed to each job's recipients.
+- [Supervisor sign-off](https://www.civdocs.com.au/features/logbook/supervisor-sign-off): Sign off logbook days on site, or by SMS or email.
+- [Master day dockets](https://www.civdocs.com.au/features/logbook/master-day-dockets): One master docket for hourly hire sites with many machines.
+- [Overtime and rate types](https://www.civdocs.com.au/features/logbook/overtime-and-rate-types): Custom charge rates such as overtime, night shift and inclement weather.
+- [Admin logbook overview](https://www.civdocs.com.au/features/logbook/admin-logbook-overview): Admins can review and correct any employee's logbook.
+- [Prestarts](https://www.civdocs.com.au/features/prestarts): Digital prestart app for plant and machinery.
+- [Fault reporting](https://www.civdocs.com.au/features/prestarts/fault-reporting): Prestart faults notify the mechanic and stay visible until fixed.
+- [Custom prestarts by machine type](https://www.civdocs.com.au/features/prestarts/custom-prestarts-by-machine-type): Custom prestart templates for each machine type.
+- [Machine hours check](https://www.civdocs.com.au/features/prestarts/machine-hours-check): Prestart hours checked against the last recorded hours.
+- [Timesheets and leave](https://www.civdocs.com.au/features/timesheets-and-leave): Crew timesheets, weekly sign-off and leave requests.
+- [Leave requests](https://www.civdocs.com.au/features/timesheets-and-leave/leave-requests): Crew leave requests, medical certificates and supervisor approval.
+- [Payroll](https://www.civdocs.com.au/features/payroll): Site hours pushed into Xero, MYOB or QuickBooks payroll.
+- [Overtime rules](https://www.civdocs.com.au/features/payroll/overtime-rules): Daily or weekly overtime rules for payroll.
+- [Allowances](https://www.civdocs.com.au/features/payroll/allowances): Travel, meal, site and custom allowances, including charge-back to clients.
+- [Scheduling](https://www.civdocs.com.au/features/scheduling): Drag and drop scheduling for crews and plant.
+- [SMS dispatch](https://www.civdocs.com.au/features/scheduling/sms-dispatch): Released schedules send crew an SMS with site details.
+- [Clash warnings](https://www.civdocs.com.au/features/scheduling/clash-warnings): Leave and double-booking warnings before a schedule is released.
+- [Plant and equipment](https://www.civdocs.com.au/features/plant-and-equipment): Machines, attachments, combos, float fees and servicing.
+- [Machine profitability](https://www.civdocs.com.au/features/plant-and-equipment/machine-profitability): Earnings and upkeep for each machine, owned or hired in.
+- [Service reminders](https://www.civdocs.com.au/features/plant-and-equipment/service-reminders): Service reminder emails before a machine is due.
+- [Attachments](https://www.civdocs.com.au/features/plant-and-equipment/attachments): GPS, hammers and other attachments charged daily or hourly.
+- [Float fees](https://www.civdocs.com.au/features/plant-and-equipment/float-fees): Float shift charges with distance and waiting time.
+- [Combos](https://www.civdocs.com.au/features/plant-and-equipment/combos): Plant that goes out together, charged at one combo rate.
+- [Light vehicles](https://www.civdocs.com.au/features/plant-and-equipment/light-vehicles): Ute and light vehicle prestarts with kilometre service reminders.
+- [Trucks and trailers](https://www.civdocs.com.au/features/plant-and-equipment/trucks-and-trailers): Tippers, dog trailers and customer quarry trucks in one fleet register.
+- [Jobs](https://www.civdocs.com.au/features/jobs): Revenue, hours and ready to invoice items on every plant hire job.
+- [Materials and charges](https://www.civdocs.com.au/features/jobs/materials-and-charges): Custom materials and charges logged on the job and day docket.
+- [Clients](https://www.civdocs.com.au/features/clients): Clients above their jobs, with rates for each client.
+- [Per-client rates and fuel levy](https://www.civdocs.com.au/features/clients/per-client-rates-and-fuel-levy): Machine and labour rates, payment terms and fuel levy per client.
+- [Client onboarding](https://www.civdocs.com.au/features/clients/client-onboarding): Client onboarding forms and trade agreement packs sent by SMS or email.
+- [Invoicing](https://www.civdocs.com.au/features/invoicing): Invoices built from signed day dockets.
+- [Dockets attached](https://www.civdocs.com.au/features/invoicing/dockets-attached): Day dockets attached to invoices in Xero and QuickBooks.
+- [No double billing](https://www.civdocs.com.au/features/invoicing/no-double-billing): Invoiced days and charges marked so they are not billed twice.
+- [Civil project invoicing](https://www.civdocs.com.au/features/invoicing/civil-projects): Hourly and day-rate work invoiced from a civil project.
+- [Forms and safety](https://www.civdocs.com.au/features/forms-and-safety): SWMS, safety forms and custom forms.
+- [SWMS](https://www.civdocs.com.au/features/forms-and-safety/swms): SWMS written or filled in inside CivDocs.
+- [QR code SWMS sign-on](https://www.civdocs.com.au/features/forms-and-safety/qr-code-swms-sign-on): Crew sign SWMS by scanning a QR code.
+- [Custom form builder](https://www.civdocs.com.au/features/forms-and-safety/custom-form-builder): Custom forms with signatures, PDF uploads and assigned people.
+- [Machine documents](https://www.civdocs.com.au/features/forms-and-safety/machine-documents): Send a machine's risk assessment and documents with a public link.
+- [Recurring forms](https://www.civdocs.com.au/features/forms-and-safety/recurring-forms): Weekly, monthly or yearly forms that block timesheets until submitted.
+- [Site diary](https://www.civdocs.com.au/features/site-diary): Digital site diary for dockets, notes, plant, labour and materials.
+- [Docket photos](https://www.civdocs.com.au/features/site-diary/docket-photos): Truck docket photos uploaded in the site diary.
+- [Daily tasks, notes and photos](https://www.civdocs.com.au/features/site-diary/daily-tasks-notes-photos): Daily site notes, checklist tasks and site photos.
+- [Site docs](https://www.civdocs.com.au/features/site-docs): Plans, permits and survey files for each job.
+- [CSV to KML survey files](https://www.civdocs.com.au/features/site-docs/csv-to-kml-survey-files): Turn a survey CSV into a KML for control points.
+- [Plan viewer and versions](https://www.civdocs.com.au/features/site-docs/plan-viewer-and-versions): Plans zoomed in on site, with old versions kept.
+- [Machine control files](https://www.civdocs.com.au/features/site-docs/machine-control-files): Upload machine control files and open them on an in-cab tablet.
+- [Truck tracking](https://www.civdocs.com.au/features/truck-tracking): Truck load tracking by number plate.
+- [Loads to project quantities](https://www.civdocs.com.au/features/truck-tracking/loads-to-project-quantities): Loads come off the quantity still to come in on civil projects.
+- [Quarry invoice matching](https://www.civdocs.com.au/features/truck-tracking/quarry-invoice-matching): Quarry invoices matched against dockets photographed on site.
+- [Site equipment](https://www.civdocs.com.au/features/site-equipment): Track tools and site gear, including check in, check out and test and tag.
+- [Check in and check out](https://www.civdocs.com.au/features/site-equipment/check-in-check-out): Check gear out of the yard or back in, with audit history.
+- [Test and tag register](https://www.civdocs.com.au/features/site-equipment/test-and-tag-register): Test and tag register with email warnings and CSV export.
+- [Purchase orders](https://www.civdocs.com.au/features/purchase-orders): Purchase orders for projects, machines and the business.
+- [Quote to PO](https://www.civdocs.com.au/features/purchase-orders/quote-to-po): Turn a supplier PDF quote into purchase order line items.
+- [Suppliers](https://www.civdocs.com.au/features/suppliers): Supplier directory with ABNs, materials and quote scanning.
+- [Pipeline leads](https://www.civdocs.com.au/features/pipeline-leads): Construction CRM for incoming enquiries and tender due dates.
+- [Employees and onboarding](https://www.civdocs.com.au/features/employees-and-onboarding): Employees, tickets and licences, and new starter onboarding.
+- [Tickets and licences](https://www.civdocs.com.au/features/employees-and-onboarding/tickets-and-licences): Tickets and licences with expiry reminders.
+- [Employee onboarding](https://www.civdocs.com.au/features/employees-and-onboarding/employee-onboarding): Digital new starter onboarding into CivDocs and Xero.
+- [Dashboard](https://www.civdocs.com.au/features/dashboard): Ready to claim, ready to invoice, jobs and machines on one screen.
+- [Ready to claim and invoice](https://www.civdocs.com.au/features/dashboard/ready-to-claim-and-invoice): Work done but not yet claimed or invoiced.
+- [Machine utilisation](https://www.civdocs.com.au/features/dashboard/machine-utilisation): Plant hire machine utilisation per machine and across the fleet.
+- [Quarry](https://www.civdocs.com.au/features/quarry): Quarry dockets and monthly invoicing.
+- [Quarry dockets in the quarry module](https://www.civdocs.com.au/features/quarry/quarry-dockets): Create quarry dockets with rego, client, tonnes and signatures.
+
+## Industries
+
+- [Plant hire](https://www.civdocs.com.au/plant-hire): Software for Australian plant hire companies.
+- [Wet hire dockets](https://www.civdocs.com.au/plant-hire/wet-hire-dockets): Wet hire day dockets from the operator logbook.
+- [End of month invoicing](https://www.civdocs.com.au/plant-hire/end-of-month-invoicing): Plant hire invoicing from a date range into Xero, MYOB or QuickBooks.
+- [Dry hire](https://www.civdocs.com.au/plant-hire/dry-hire): Dry hire machines and attachments scheduled onto a job.
+- [Client rates](https://www.civdocs.com.au/plant-hire/client-rates): Different charge-out rates and fuel levy for each client.
+- [Machine profit](https://www.civdocs.com.au/plant-hire/machine-profit): Real profit per machine each month.
+- [Civil contractors](https://www.civdocs.com.au/civil-contractors): Software for Australian civil contractors.
+- [Job cost tracking](https://www.civdocs.com.au/civil-contractors/job-cost-tracking): Timesheets, prestarts, materials and truck loads costed to the project scope.
+- [Civil contractor timesheets](https://www.civdocs.com.au/civil-contractors/timesheets): Crew hours logged against the project and scope.
+- [Project budgets](https://www.civdocs.com.au/civil-contractors/project-budgets): Projects shown as on target, running hot or over budget.
+- [Hourly work invoicing](https://www.civdocs.com.au/civil-contractors/hourly-work-invoicing): Hourly and day-rate work invoiced from a project.
+- [Earthmoving](https://www.civdocs.com.au/industries/earthmoving): Truck loads, machine hours and site diary for earthmoving crews.
+- [Earthmoving truck loads](https://www.civdocs.com.au/industries/earthmoving/truck-loads): Load counting by number plate for earthmoving.
+- [Earthmoving machine hours](https://www.civdocs.com.au/industries/earthmoving/machine-hours): Machine hours captured from prestarts.
+- [Earthmoving site diary](https://www.civdocs.com.au/industries/earthmoving/site-diary): Daily site diary for earthworks crews.
+- [Earthmoving survey and machine control](https://www.civdocs.com.au/industries/earthmoving/survey-and-machine-control): Survey files and machine control transfer for earthmoving crews.
+- [Trucks and haulage](https://www.civdocs.com.au/industries/trucks-and-haulage): Software for tipper, truck and dog, and haulage businesses.
+- [Haulage load tracking](https://www.civdocs.com.au/industries/trucks-and-haulage/load-tracking): Count tipper and truck-and-dog loads by number plate.
+- [Truck earnings](https://www.civdocs.com.au/industries/trucks-and-haulage/truck-earnings): What each haulage truck earns and costs.
+- [Haulage float shifts](https://www.civdocs.com.au/industries/trucks-and-haulage/float-shifts): Float shift charges and plant transport dockets.
+- [Quarries](https://www.civdocs.com.au/industries/quarries): Quarry dockets and monthly invoicing for quarry operators.
+- [Quarry dockets](https://www.civdocs.com.au/industries/quarries/quarry-dockets): Quarry dockets with tonnes, client and signatures.
+- [Monthly quarry invoicing](https://www.civdocs.com.au/industries/quarries/monthly-invoicing): Invoice each quarry client from the month's loads.
+- [Per-client quarry pricing](https://www.civdocs.com.au/industries/quarries/per-client-pricing): Material prices and fuel levy rates per quarry client.
+
+## Integrations
+
+CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These pages describe what syncs.
+
+- [Integrations](https://www.civdocs.com.au/integrations): CivDocs connections with Xero, MYOB and QuickBooks.
+- [Xero](https://www.civdocs.com.au/integrations/xero): Invoices, payroll, clients and purchase orders with Xero.
+- [Xero invoicing](https://www.civdocs.com.au/integrations/xero/invoicing): Draft invoices from dockets, with day dockets attached.
+- [Xero payroll](https://www.civdocs.com.au/integrations/xero/payroll): Signed-off site hours sent to Xero payroll as draft timesheets.
+- [Xero purchase orders](https://www.civdocs.com.au/integrations/xero/purchase-orders): Approved purchase orders pushed into Xero.
+- [MYOB](https://www.civdocs.com.au/integrations/myob): Invoices and payroll hours into MYOB as drafts.
+- [MYOB payroll](https://www.civdocs.com.au/integrations/myob/payroll): Signed-off site hours sent to MYOB payroll.
+- [QuickBooks](https://www.civdocs.com.au/integrations/quickbooks): Payroll, plus invoices with day dockets attached.
+- [QuickBooks payroll](https://www.civdocs.com.au/integrations/quickbooks/payroll): Signed-off site hours sent to QuickBooks payroll.
+
+## Comparisons
+
+- [Compare CivDocs](https://www.civdocs.com.au/compare): CivDocs compared with other civil, plant hire and construction software.
+- [CivDocs vs Procore](https://www.civdocs.com.au/compare/civdocs-vs-procore): Comparison for Australian civil and plant hire businesses.
+- [CivDocs vs Simpro](https://www.civdocs.com.au/compare/civdocs-vs-simpro): Comparison with Simpro field service software.
+- [CivDocs vs Varicon](https://www.civdocs.com.au/compare/civdocs-vs-varicon): Comparison with Varicon civil software.
+- [CivDocs vs Assignar](https://www.civdocs.com.au/compare/civdocs-vs-assignar): Comparison with Assignar for civil contractors.
+- [CivDocs vs HammerTech](https://www.civdocs.com.au/compare/civdocs-vs-hammertech): Comparison with HammerTech construction safety software.
+- [CivDocs vs Record TIME](https://www.civdocs.com.au/compare/civdocs-vs-record-time): Comparison with Record TIME forms and dockets.
+- [CivDocs vs Cloudcon](https://www.civdocs.com.au/compare/civdocs-vs-cloudcon): Comparison with Cloudcon civil construction software.
+- [CivDocs vs Docketbook](https://www.civdocs.com.au/compare/civdocs-vs-docketbook): Comparison with Docketbook dockets and purchase-to-pay.
+- [CivDocs vs Kynection](https://www.civdocs.com.au/compare/civdocs-vs-kynection): Comparison with Kynection KIM.
+- [CivDocs vs Neo Intelligence](https://www.civdocs.com.au/compare/civdocs-vs-neo-intelligence): Comparison with Neo Intelligence subcontractor software.
+- [CivDocs vs Prestartr](https://www.civdocs.com.au/compare/civdocs-vs-prestartr): Comparison with Prestartr.
+- [CivDocs vs EQUIPR](https://www.civdocs.com.au/compare/civdocs-vs-equipr): Comparison with EQUIPR.
+- [CivDocs vs CivilPro](https://www.civdocs.com.au/compare/civdocs-vs-civilpro): Comparison with CivilPro.
+- [CivDocs vs Workbench](https://www.civdocs.com.au/compare/civdocs-vs-workbench): Comparison with Workbench.
+- [CivDocs vs Plant Assessor](https://www.civdocs.com.au/compare/civdocs-vs-plant-assessor): Comparison with Plant Assessor.
+- [CivDocs vs SafetyCulture](https://www.civdocs.com.au/compare/civdocs-vs-safetyculture): Comparison with SafetyCulture.
+- [CivDocs vs Baseplan](https://www.civdocs.com.au/compare/civdocs-vs-baseplan): Comparison with Baseplan.
+- [CivDocs vs QuarryLink](https://www.civdocs.com.au/compare/civdocs-vs-quarrylink): Comparison with QuarryLink quarry software.
+- [CivDocs vs MyTrucking](https://www.civdocs.com.au/compare/civdocs-vs-mytrucking): Comparison with MyTrucking.
+
+## Free tools
+
+- [Free tools](https://www.civdocs.com.au/free-tools): Free utilities for civil contractors and plant hire.
+- [Machine risk assessment generator](https://www.civdocs.com.au/free-tools/risk-assessment): Free plant risk assessment PDF for common machine types.
+- [CSV to KML converter](https://www.civdocs.com.au/free-tools/csv-to-kml): Convert survey control points from CSV to Google Earth KML.
+- [Capability statement generator](https://www.civdocs.com.au/capability-statement): Free capability statement PDF for tenders.
+
+## Guides
+
+- [Guides](https://www.civdocs.com.au/guides): Setup guides for CivDocs.
+- [Civil contractor setup guide](https://www.civdocs.com.au/guides/civil-contractor): How to set up CivDocs for a civil contracting business.
+- [Plant hire setup guide](https://www.civdocs.com.au/guides/plant-hire): How to set up CivDocs for a plant hire company.
+- [View switching](https://www.civdocs.com.au/guides/view-switching): How to switch between civil contractor and plant hire views.
+- [Video tutorials](https://www.civdocs.com.au/video-tutorials): Video tutorials for CivDocs.
+- [Blog](https://www.civdocs.com.au/blog): Guides on timesheets, prestarts, logbooks, job costs and software.
+
+## Company
+
+- [About CivDocs](https://www.civdocs.com.au/about): About CivDocs and the company.
+- [Darcy Wood](https://www.civdocs.com.au/darcy-wood): Founder page for CivDocs.
+- [Support](https://www.civdocs.com.au/support): FAQs, support and enterprise enquiries.
+- [Affiliate partners](https://www.civdocs.com.au/affiliate-partners): Referral program for CivDocs.
+- [Privacy policy](https://www.civdocs.com.au/privacy): How CivDocs collects, stores and uses personal information.
+- [Terms of service](https://www.civdocs.com.au/terms): Terms for using CivDocs.
+- [Sitemap](https://www.civdocs.com.au/sitemap.xml): XML sitemap of public CivDocs pages.

@@ -1,24 +1,43 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Plant Hire Company Setup Guide | CivDocs';
+const DESCRIPTION =
+  'How to set up CivDocs for your plant hire company. Configure machines, operators, logbooks and invoicing, then go live.';
 
 export const metadata: Metadata = {
-  title: 'Plant Hire Company Setup Guide | CivDocs',
-  description:
-    'How to set up CivDocs for your plant hire company. Configure machines, operators, logbooks, and invoicing — be live in minutes.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/guides/plant-hire' },
   openGraph: {
-    title: 'Plant Hire Company Setup Guide | CivDocs',
-    description: 'Configure CivDocs for plant hire — machines, operators, logbooks, invoicing.',
+    title: TITLE,
+    description: 'Configure CivDocs for plant hire: machines, operators, logbooks and invoicing.',
     url: 'https://www.civdocs.com.au/guides/plant-hire',
     type: 'article',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Plant Hire Company Setup Guide | CivDocs',
-    description: 'Configure CivDocs for plant hire — get live in minutes.',
+    title: TITLE,
+    description: 'Configure CivDocs for plant hire and get live quickly.',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd
+        path="/guides/plant-hire"
+        name={TITLE}
+        description={DESCRIPTION}
+        breadcrumbs={[
+          { name: 'CivDocs', path: '/' },
+          { name: 'Guides', path: '/guides' },
+          { name: 'Plant hire', path: '/guides/plant-hire' },
+        ]}
+      />
+      {children}
+    </>
+  );
 }

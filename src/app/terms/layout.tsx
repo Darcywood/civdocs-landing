@@ -1,19 +1,29 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Terms of Service | CivDocs';
+const DESCRIPTION =
+  'CivDocs Terms of Service for civil contractors and plant hire companies using the CivDocs platform.';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | CivDocs',
-  description:
-    'CivDocs Terms of Service for civil contractors and plant hire companies using the CivDocs platform.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/terms' },
   openGraph: {
-    title: 'Terms of Service | CivDocs',
+    title: TITLE,
     description: 'CivDocs Terms of Service.',
     url: 'https://www.civdocs.com.au/terms',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd path="/terms" name={TITLE} description={DESCRIPTION} />
+      {children}
+    </>
+  );
 }

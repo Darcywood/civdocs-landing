@@ -1,24 +1,43 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Civil Contractor Setup Guide | CivDocs';
+const DESCRIPTION =
+  'How to set up CivDocs for your civil contracting business. Configure jobs, crew, plant, cost codes and EBA payroll, then go live.';
 
 export const metadata: Metadata = {
-  title: 'Civil Contractor Setup Guide | CivDocs',
-  description:
-    'How to set up CivDocs for your civil contracting business. Configure jobs, crew, plant, cost codes, and EBA payroll — be live in minutes.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/guides/civil-contractor' },
   openGraph: {
-    title: 'Civil Contractor Setup Guide | CivDocs',
-    description: 'Configure CivDocs for civil contracting — jobs, crew, plant, cost codes, EBA payroll.',
+    title: TITLE,
+    description: 'Configure CivDocs for civil contracting: jobs, crew, plant, cost codes and EBA payroll.',
     url: 'https://www.civdocs.com.au/guides/civil-contractor',
     type: 'article',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Civil Contractor Setup Guide | CivDocs',
-    description: 'Configure CivDocs for civil contracting — get live in minutes.',
+    title: TITLE,
+    description: 'Configure CivDocs for civil contracting and get live quickly.',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd
+        path="/guides/civil-contractor"
+        name={TITLE}
+        description={DESCRIPTION}
+        breadcrumbs={[
+          { name: 'CivDocs', path: '/' },
+          { name: 'Guides', path: '/guides' },
+          { name: 'Civil contractor', path: '/guides/civil-contractor' },
+        ]}
+      />
+      {children}
+    </>
+  );
 }

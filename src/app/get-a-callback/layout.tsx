@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 
-const TITLE = 'Get a Call Back — Civil Contractor Software | CivDocs';
+const TITLE = 'Get a Call Back: Civil Contractor Software | CivDocs';
 const DESCRIPTION =
-  'Request a call back from CivDocs. We will ring you about cutting civil admin — timesheets, plant logbooks, dockets and invoicing. No demo script, no slide deck.';
+  'Request a call back from CivDocs. We will ring you about cutting civil admin: timesheets, plant logbooks, dockets and invoicing. No demo script, no slide deck.';
 const URL = 'https://www.civdocs.com.au/get-a-callback';
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ const faqSchema = JSON.stringify({
       name: 'Is there a free trial?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. 14 days, no credit card required. Add your projects, machines and crew — then start with one live job. No complex onboarding. Just mirror how you already run work.',
+        text: 'Yes. 14 days, no credit card required. Add your projects, machines and crew, then start with one live job. No complex onboarding. Just mirror how you already run work.',
       },
     },
     {
@@ -51,7 +51,7 @@ const faqSchema = JSON.stringify({
       name: 'Can I test this without involving the whole team?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Trial it with one job or a small group first — no full rollout required. Test it properly, then decide.',
+        text: 'Yes. Trial it with one job or a small group first, no full rollout required. Test it properly, then decide.',
       },
     },
     {
@@ -67,7 +67,7 @@ const faqSchema = JSON.stringify({
       name: 'Can we cancel anytime?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. There are no lock-in contracts. Cancel during the trial and you will not be charged. Not happy? We will refund you — no questions asked.',
+        text: 'Yes. There are no lock-in contracts. Cancel during the trial and you will not be charged. Not happy? We will refund you, no questions asked.',
       },
     },
     {
@@ -75,7 +75,7 @@ const faqSchema = JSON.stringify({
       name: 'Do older operators struggle with the app?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'CivDocs is built for site use — big buttons, minimal steps, no clutter. If someone can use basic apps on their phone, they can use this. Most crews pick it up in minutes because it mirrors how they already think about their day.',
+        text: 'CivDocs is built for site use, big buttons, minimal steps, no clutter. If someone can use basic apps on their phone, they can use this. Most crews pick it up in minutes because it mirrors how they already think about their day.',
       },
     },
   ],

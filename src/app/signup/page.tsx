@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd'
 import StartTrialForm from '@/app/start-trial/_components/StartTrialForm'
 import WebsiteSignupBeacon from './_components/WebsiteSignupBeacon'
 
@@ -14,12 +15,18 @@ export const metadata: Metadata = {
     url: 'https://www.civdocs.com.au/signup',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
 }
 
 export default function SignupPage() {
   return (
     <div className="min-h-[100dvh] bg-[#F9FAFB] px-4 py-8 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-6 sm:py-12">
+      <MarketingJsonLd
+        path="/signup"
+        name="Start your free trial | CivDocs"
+        description="14 days free. No credit card required."
+      />
       <WebsiteSignupBeacon />
       <div className="mx-auto w-full max-w-[640px]">
         <div className="mb-8 flex justify-center">

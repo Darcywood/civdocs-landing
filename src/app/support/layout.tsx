@@ -1,24 +1,34 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'Support and Help Centre | CivDocs';
+const DESCRIPTION =
+  'Get help with CivDocs. Browse FAQs, contact our support team, or book a call. Australian-based support team in Melbourne.';
 
 export const metadata: Metadata = {
-  title: 'Support & Help Centre | CivDocs',
-  description:
-    'Get help with CivDocs — browse FAQs, contact our support team, or book a call. Australian-based support team in Melbourne.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/support' },
   openGraph: {
-    title: 'Support & Help Centre | CivDocs',
+    title: TITLE,
     description: 'Browse FAQs, contact our Australian support team, or book a call with CivDocs.',
     url: 'https://www.civdocs.com.au/support',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Support & Help Centre | CivDocs',
+    title: TITLE,
     description: 'Browse FAQs or contact the CivDocs support team.',
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd path="/support" name={TITLE} description={DESCRIPTION} />
+      {children}
+    </>
+  );
 }

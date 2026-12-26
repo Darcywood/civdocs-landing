@@ -1,25 +1,34 @@
 import type { Metadata } from 'next';
+import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+
+const TITLE = 'CivDocs Pricing: Civil Contractor and Plant Hire Software';
+const DESCRIPTION =
+  'Custom CivDocs pricing for Australian civil contractors and plant hire companies, based on team and fleet size. 14 day free trial, no credit card required.';
 
 export const metadata: Metadata = {
-  title: 'CivDocs Pricing — Civil Contractor & Plant Hire Software | 14-Day Free Trial',
-  description:
-    'Simple, flat pricing for Australian civil contractors and plant hire companies. Pre-starts, timesheets, plant logbooks, job costing, and invoicing in one system. 14-day free trial — no credit card required.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://www.civdocs.com.au/pricing' },
   openGraph: {
-    title: 'CivDocs Pricing — Civil Contractor & Plant Hire Software',
-    description:
-      'Simple, flat pricing for Australian civil contractors and plant hire companies. 14-day free trial, no credit card required.',
+    title: TITLE,
+    description: DESCRIPTION,
     url: 'https://www.civdocs.com.au/pricing',
     type: 'website',
     siteName: 'CivDocs',
+    locale: 'en_AU',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CivDocs Pricing — Civil Contractor & Plant Hire Software',
-    description: 'Simple, flat pricing for Australian civil contractors. 14-day free trial — no credit card required.',
+    title: TITLE,
+    description: DESCRIPTION,
   },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <MarketingJsonLd path="/pricing" name={TITLE} description={DESCRIPTION} />
+      {children}
+    </>
+  );
 }
