@@ -20,7 +20,7 @@ The operator adds the attachment in the logbook and records the day.
 
 An hourly rate charges the attachment for the hours it was used.
 
-It works well when:
+An hourly rate works well when:
 
 - The attachment is used for part of the day
 - Clients want to pay for actual attachment hours
@@ -40,9 +40,9 @@ The operator adds the attachment and enters how long it was used, for example 4 
 
 ## Setting attachment rates in CivDocs
 
-1. Go to Plant > Attachments and add an attachment.
-2. Set a flat daily rate or an hourly rate.
-3. Save.
+1. Open Plant > Attachments and create the attachment.
+2. Choose whether it is charged at a flat daily rate or an hourly rate.
+3. Save the attachment.
 
 All attachments are shown in one list, and you can click in to change the rates.
 

@@ -79,7 +79,7 @@ If a client queries a levy, check:
 
 ### Can each client have a different fuel levy?
 
-Yes. A fuel levy can be set for each client.
+Yes. Each client can have its own fuel levy set.
 
 ### What is a budgeted fuel rate?
 

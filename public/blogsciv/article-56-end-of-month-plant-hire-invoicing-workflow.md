@@ -71,7 +71,7 @@ Yes. It syncs to Xero, MYOB or QuickBooks as a draft, so you can make changes th
 
 ### Are day dockets attached to the invoice?
 
-For Xero and QuickBooks, yes. MYOB doesn't support attaching dockets.
+Yes for Xero and QuickBooks. MYOB doesn't support attaching dockets.
 
 ### Can I invoice from the dashboard?
 

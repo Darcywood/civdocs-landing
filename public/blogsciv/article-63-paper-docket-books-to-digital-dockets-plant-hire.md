@@ -83,7 +83,7 @@ No. The logbook needs reception.
 
 ### Are digital day dockets branded?
 
-Yes. Upload your logo and dockets are branded with your logo and company colours.
+Yes. Once your logo is uploaded, dockets carry your logo and company colours.
 
 ### Are digital dockets emailed to the client?
 

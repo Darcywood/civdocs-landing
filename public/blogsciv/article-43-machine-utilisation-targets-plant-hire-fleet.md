@@ -52,7 +52,7 @@ Look at both before making decisions about a machine.
 
 ## Worked example
 
-The numbers are made up to show the comparison.
+The figures in this example are made up, just to show how the comparison works.
 
 | Machine | Target hours | Hours worked | Utilisation against target |
 |---|---|---|---|

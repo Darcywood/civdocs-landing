@@ -86,7 +86,7 @@ Many hire agreements charge the hammer as an extra on top of the machine. If you
 
 ### Can a hammer be charged at a daily rate instead?
 
-Yes. Each attachment can be charged at a flat daily rate or an hourly rate.
+Yes. Attachments can be set up with either a flat daily rate or an hourly rate, depending on how you charge for them.
 
 ### What if the hammer was used on two jobs in one day?
 

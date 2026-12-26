@@ -41,7 +41,7 @@ Set up day docket recipients on the job. Whenever a docket is created for that j
 
 ## Sign-off settings
 
-If a job doesn't need day dockets, turn on No supervisor sign off required in that job's setup. Operators can still do their prestarts and log their hours, they just won't create a day docket. It's set per job.
+If a job doesn't need day dockets, switch on No supervisor sign off required when you set that job up. Operators can still do their prestarts and log their hours, they just won't create a day docket. It's set per job.
 
 ## Site location, floats and scheduling
 
@@ -80,7 +80,7 @@ It's used to work out float distances between jobs, and scheduling uses it to se
 
 ### Can sign-off be turned off for a job?
 
-Yes. Turn on No supervisor sign off required in that job's setup.
+Yes. Switch on No supervisor sign off required in the setup for that job.
 
 ### Can site documents be saved on a job?
 

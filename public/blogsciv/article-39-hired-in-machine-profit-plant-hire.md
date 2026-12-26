@@ -113,6 +113,6 @@ Hire, fuel and levies.
 
 ### Can I compare hired-in machines with owned machines?
 
-Yes. The dashboard shows the actual profit or loss for every machine and the whole fleet each month.
+Yes. For hired-in machines as well as owned ones, the dashboard shows the actual profit or loss for every machine and for the whole fleet each month.
 
 See [machine profit](/plant-hire/machine-profit), [machine profitability](/features/plant-and-equipment/machine-profitability) and [plant and equipment](/features/plant-and-equipment).
