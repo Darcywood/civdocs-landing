@@ -49,7 +49,7 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     {
       id: "services-due-on-the-dashboard-and-the-machine-page",
       h2: "Services due on the dashboard and the machine page",
-      body: "The [owner dashboard](/features/dashboard) lists services due and open faults: machines overdue for a service by hours or kilometres, plus faults raised on [prestarts](/features/prestarts). Faults are covered in [plant fault reporting](/features/prestarts/fault-reporting).\n\nEach machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, plus service history and maintenance history, all in one place. A machine's page can flag a service overdue and show when the next service is due.",
+      body: "The [owner dashboard](/features/dashboard) lists services due and open faults: machines overdue for a service by hours or kilometres, plus faults raised on [prestarts](/features/prestarts). Faults are covered in [plant fault reporting](/features/prestarts/fault-reporting).\n\nEach machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, plus its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), which are kept separately. A machine's page can flag a service overdue and show when the next service is due.",
       screenshot: {
         src: "/images/pages/features-plant-and-equipment-detail.webp",
         alt: "CivDocs machine page for GRD-019 showing current hours, next service due at 2,000 hours and a Service overdue flag",
@@ -92,10 +92,20 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: "/features/plant-and-equipment/service-history",
+      title: "Service history",
+      text: "Record each planned service by uploading a service sheet or creating a service report in CivDocs.",
+    },
+    {
+      href: "/features/plant-and-equipment/maintenance",
+      title: "Maintenance",
+      text: "Breakdown repairs and expendables, kept separate from scheduled services.",
+    },
+    {
       href: '/case-studies/jal-civil-earthworks',
       title: 'Customer story',
       text: 'How JAL Civil Earthworks moved prestarts and day dockets off paper.',
     },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-27',
 };

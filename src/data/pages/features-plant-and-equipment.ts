@@ -4,7 +4,7 @@ export const featuresPlantAndEquipment: ContentPageData = {
   slug: "plant-and-equipment",
   route: "/features/plant-and-equipment",
   title: "Plant and Equipment Management Software for Civil and Plant Hire | CivDocs",
-  description: "Manage machines, trucks, attachments, combos and float fees in CivDocs. See what each machine earns and costs, get service reminders, and keep prestart, fault and service history in one place.",
+  description: "Manage machines, trucks, attachments, combos and float fees in CivDocs. See what each machine earns and costs, get service reminders, keep planned service history on a timeline, and log breakdown repairs and expendables.",
   breadcrumb: [
     { name: "CivDocs", href: "/" },
     { name: "Features" },
@@ -37,7 +37,7 @@ export const featuresPlantAndEquipment: ContentPageData = {
     {
       id: "each-machine-s-page",
       h2: "Each machine's page",
-      body: "Each machine's page shows its prestart history, faults, service reminders and hours, plus service history and maintenance history, all in one place. When an engineer or client needs the machine's documents, they can be sent to anyone with a public link from the Machines tab in Forms. See [prestarts](/features/prestarts) for how faults and prestart history are captured.",
+      body: "Each machine's page shows its prestart history, faults, service reminders and hours, plus service history and maintenance, which are kept separately. [Service history](/features/plant-and-equipment/service-history) is the timeline of planned services, and [maintenance](/features/plant-and-equipment/maintenance) is for breakdown repairs and expendables. When an engineer or client needs the machine's documents, they can be sent to anyone with a public link from the Machines tab in Forms. See [prestarts](/features/prestarts) for how faults and prestart history are captured.",
       screenshot: {
         src: "/images/pages/features-plant-and-equipment-detail.webp",
         alt: "CivDocs machine profile showing the machine photo, current hours, a service overdue alert, cross hire details, fuel levy method and rates",
@@ -45,6 +45,11 @@ export const featuresPlantAndEquipment: ContentPageData = {
         width: 1440,
         height: 804,
       },
+    },
+    {
+      id: "service-history-and-maintenance",
+      h2: "Service history and maintenance",
+      body: "Each machine keeps its planned services and its breakdown repairs separately.\n\n- **[Service history](/features/plant-and-equipment/service-history):** planned service intervals and completed work, on a timeline by hours. Record a service by uploading a service sheet, PDF or photo, or create a field service report in CivDocs if you service your own machines.\n- **[Maintenance](/features/plant-and-equipment/maintenance):** breakdown repairs, such as failed components, tyres and electrical faults, plus expendables like fuel, cutting edges and ripper tines.\n\nService, repair and expendable costs go into the machine's Earnings and upkeep. Service reminders are covered on [plant service reminders](/features/plant-and-equipment/service-reminders).",
     },
     {
       id: "earnings-and-upkeep-real-profit-per-machine",
@@ -129,6 +134,16 @@ export const featuresPlantAndEquipment: ContentPageData = {
       text: "Service reminder emails before a machine is due by hours, and by kilometres for light vehicles.",
     },
     {
+      href: "/features/plant-and-equipment/service-history",
+      title: "Service history",
+      text: "Planned services on a timeline by hours, recorded by upload or with a service report created in CivDocs.",
+    },
+    {
+      href: "/features/plant-and-equipment/maintenance",
+      title: "Maintenance",
+      text: "Breakdown repairs and expendables, with costs going into earnings and upkeep.",
+    },
+    {
       href: "/features/plant-and-equipment/attachments",
       title: "Attachments",
       text: "GPS, UTS, hammers and other attachments charged at a flat daily or hourly rate.",
@@ -154,5 +169,5 @@ export const featuresPlantAndEquipment: ContentPageData = {
       text: "Trucks, trailers and customer quarry trucks.",
     },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-27',
 };
