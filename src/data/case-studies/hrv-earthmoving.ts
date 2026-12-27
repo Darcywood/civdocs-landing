@@ -205,6 +205,10 @@ export const hrvEarthmoving: CaseStudyData = {
       href: "/plant-hire",
       title: "Plant hire software",
     },
+    {
+      href: "/plant-hire/wet-hire-dockets",
+      title: "Wet hire dockets",
+    },
   ],
   jsonLd: {
     "@context": "https://schema.org",

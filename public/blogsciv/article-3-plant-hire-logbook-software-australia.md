@@ -1,6 +1,6 @@
 # Plant Hire Logbook Software Australia: What to Look For in 2026
 
-If you run a plant hire business in Australia, your logbook is the foundation of your invoicing. Every hour your machines run, every attachment used, every overtime shift — it all needs to be captured correctly, approved by the right person, and translated into an accurate invoice.
+If you run a plant hire business in Australia, your logbook is the foundation of your invoicing. CivDocs is [plant hire software](/plant-hire) built around that logbook. Every hour your machines run, every attachment used, every overtime shift — it all needs to be captured correctly, approved by the right person, and translated into an accurate invoice.
 
 When that process breaks down, you lose money. And in most plant hire businesses running off paper logbooks, it breaks down constantly.
 
@@ -58,7 +58,7 @@ The right logbook software eliminates all of these problems by digitising the pr
 
 ## How CivDocs Works for Plant Hire Logbooks
 
-CivDocs was built for civil contractors and plant hire operators across Australia. The logbook feature is designed around how plant hire actually works on site.
+CivDocs was built for civil contractors and plant hire operators across Australia. The [logbook](/features/logbook) feature is designed around how plant hire actually works on site.
 
 Operators record machine hours, overtime, and attachments directly on site at the end of each shift. The entry includes the machine, the job, the hours, and any attachments used. The operator submits from their phone in under two minutes.
 

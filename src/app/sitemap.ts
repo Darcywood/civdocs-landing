@@ -136,6 +136,12 @@ const CONTENT_PAGE_PATHS = new Set([
   '/case-studies/litcon-earthworks',
 ]);
 
+const PLANT_HIRE_UPDATED_PATHS = new Set([
+  '/plant-hire',
+  '/plant-hire/wet-hire-dockets',
+  '/plant-hire/dry-hire',
+]);
+
 const STATIC_PATHS = [
   '/',
   '/civil-contractors',
@@ -296,6 +302,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => {
     const url = `${SITE}${path === '/' ? '' : path}`;
+    if (PLANT_HIRE_UPDATED_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2026-12-27'),
+      };
+    }
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,

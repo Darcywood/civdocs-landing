@@ -20,7 +20,7 @@ A wet hire day record should show:
 - The work completed
 - Supervisor sign-off
 
-In CivDocs, that record comes from the [logbook](/features/logbook). The operator does the prestart, logs hours, adds attachments and charges, gets the supervisor to sign off on the phone or by SMS or email, then creates the branded [day docket](/features/logbook/day-dockets). The docket is emailed to the recipients set on the job.
+In CivDocs, that record comes from the [logbook](/features/logbook). The operator does the prestart, logs hours, adds attachments and charges, gets the supervisor to sign off on the phone or by SMS or email, then creates the branded [day docket](/features/logbook/day-dockets). The docket is emailed to the recipients set on the job. More detail is on the [wet hire dockets](/plant-hire/wet-hire-dockets) page.
 
 ## What dry hire records need to show
 

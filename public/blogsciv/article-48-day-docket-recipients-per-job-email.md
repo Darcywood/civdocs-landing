@@ -90,4 +90,4 @@ Yes. Whenever a docket is created for that job, it's emailed to the recipients a
 
 Yes. Upload your logo and dockets are branded with your logo and company colours.
 
-See [day dockets](/features/logbook/day-dockets), [jobs](/features/jobs), [clients](/features/clients) and [JAL Civil Earthworks case study](/case-studies/jal-civil-earthworks).
+See [plant hire software](/plant-hire), [day dockets](/features/logbook/day-dockets), [jobs](/features/jobs), [clients](/features/clients) and [JAL Civil Earthworks case study](/case-studies/jal-civil-earthworks).

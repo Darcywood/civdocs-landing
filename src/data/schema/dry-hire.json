@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.civdocs.com.au/plant-hire/dry-hire#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CivDocs",
+          "item": "https://www.civdocs.com.au"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plant hire",
+          "item": "https://www.civdocs.com.au/plant-hire"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dry hire",
+          "item": "https://www.civdocs.com.au/plant-hire/dry-hire"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.civdocs.com.au/plant-hire/dry-hire#webpage",
+      "url": "https://www.civdocs.com.au/plant-hire/dry-hire",
+      "name": "Dry Hire Software Australia: Schedule Machines and Charge the Job | CivDocs",
+      "description": "Dry hire software for Australian plant hire companies. Schedule machines and attachments onto a job, and they're added to the job's revenue automatically, ready to invoice in Xero, MYOB or QuickBooks.",
+      "dateModified": "2026-12-27",
+      "inLanguage": "en-AU",
+      "isPartOf": {
+        "@id": "https://www.civdocs.com.au/#website"
+      },
+      "about": {
+        "@id": "https://www.civdocs.com.au/#software"
+      },
+      "breadcrumb": {
+        "@id": "https://www.civdocs.com.au/plant-hire/dry-hire#breadcrumb"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.civdocs.com.au/#software",
+      "name": "CivDocs",
+      "url": "https://www.civdocs.com.au",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, iOS, Android",
+      "description": "Australian software for civil contractors and plant hire companies: logbooks, day dockets, prestarts, timesheets, payroll with automatic EBA and CFMEU allowances, invoicing, plant and equipment, and job costs.",
+      "publisher": {
+        "@id": "https://www.civdocs.com.au/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.civdocs.com.au/plant-hire/dry-hire#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is dry hire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dry hire is when a machine or attachment is hired out without an operator. The client runs it themselves, and the hire company charges for the hire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does CivDocs charge dry hire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scheduling a machine or attachment on a job adds it to the job's revenue automatically, so dry hire charges are already there at invoicing time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can attachments be dry hired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Attachments can be dry hired out to people, and scheduling an attachment on a job adds it to the job's revenue automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can site equipment be charged as dry hire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Site equipment can be marked as dry hired, but it can't be charged out to a client through CivDocs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does scheduling warn about clashes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Scheduling warns you if someone is on approved leave, and warns you if someone's already scheduled on another job that day, and lets you split them between the two jobs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the dry hire invoice go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The invoice is created from the job and lands in Xero, MYOB or QuickBooks as a draft, so you can check it and send it from your accounting software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is dry hire software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dry hire software helps a hire company keep track of machines and attachments hired out without an operator, and charge for them. In CivDocs, dry hire is scheduled onto a job, and the machine or attachment is added to the job's revenue automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run wet hire and dry hire in CivDocs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wet hire days are logged in the plant hire logbook and turned into day dockets. Dry hire charges come from scheduling. Both land on the job for invoicing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CivDocs handle EBA and CFMEU allowances automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CivDocs handles EBA and CFMEU allowances automatically. Once the supervisor signs off, hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet."
+          }
+        }
+      ]
+    }
+  ]
+}

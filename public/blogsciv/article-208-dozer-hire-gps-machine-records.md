@@ -94,4 +94,4 @@ Yes. Machine control files can be pulled straight onto the machine's tablet thro
 
 Yes. Attachments are available for dry hire.
 
-See [plant and equipment](/features/plant-and-equipment), [attachments](/features/plant-and-equipment/attachments), the [Glade Civil case study](/case-studies/glade-civil) and [all case studies](/case-studies).
+See [wet hire dockets](/plant-hire/wet-hire-dockets), [plant and equipment](/features/plant-and-equipment), [attachments](/features/plant-and-equipment/attachments), the [Glade Civil case study](/case-studies/glade-civil) and [all case studies](/case-studies).

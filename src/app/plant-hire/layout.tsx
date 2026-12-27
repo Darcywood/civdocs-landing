@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Plant Hire Software Australia: Logbooks, Machine Hours and Invoicing | CivDocs';
+const TITLE = 'Plant Hire Software Australia: Docket Software from Logbook to Invoice | CivDocs';
 const DESCRIPTION =
-  'CivDocs manages plant hire logbooks, machine-hour costing, day dockets and invoicing for Australian plant hire companies. No missed charges, no paperwork. Free 14 day trial.';
+  'Plant hire docket software for Australian plant hire companies. Operators log wet hire days, supervisors sign off on site or by SMS, and signed dockets become draft invoices in Xero, MYOB or QuickBooks.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -10,8 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.civdocs.com.au/plant-hire' },
   openGraph: {
     title: TITLE,
-    description:
-      'Manage plant hire logbooks, machine-hour costing, day dockets and invoicing in one system. Built for Australian plant hire companies.',
+    description: DESCRIPTION,
     url: 'https://www.civdocs.com.au/plant-hire',
     type: 'website',
     siteName: 'CivDocs',
@@ -20,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Plant Hire Software Australia | CivDocs',
-    description: 'Plant hire logbooks, machine-hour costing, day dockets and invoicing. Built for Australian plant hire companies.',
+    description: 'Plant hire logbooks, digital day dockets and invoicing from dockets. Built for Australian plant hire companies.',
   },
 };
 

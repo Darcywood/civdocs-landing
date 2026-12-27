@@ -3,7 +3,7 @@ import type { ContentPageData } from '@/data/pages/types';
 const SITE = 'https://www.civdocs.com.au';
 
 const SOFTWARE_DESCRIPTION =
-  'Australian software for civil contractors and plant hire companies: logbooks, day dockets, prestarts, timesheets, payroll, invoicing, plant and equipment, and job costs.';
+  'Australian software for civil contractors and plant hire companies: logbooks, day dockets, prestarts, timesheets, payroll with automatic EBA and CFMEU allowances, invoicing, plant and equipment, and job costs.';
 
 function absoluteUrl(path: string): string {
   if (path.startsWith('http')) return path;

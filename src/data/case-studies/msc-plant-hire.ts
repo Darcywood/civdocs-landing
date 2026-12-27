@@ -167,6 +167,10 @@ export const mscPlantHire: CaseStudyData = {
       href: "/plant-hire",
       title: "Plant hire software",
     },
+    {
+      href: "/plant-hire/wet-hire-dockets",
+      title: "Wet hire dockets",
+    },
   ],
   jsonLd: {
     "@context": "https://schema.org",

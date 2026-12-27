@@ -3,15 +3,15 @@ import type { ContentPageData } from '@/data/pages/types';
 export const plantHireDryHire: ContentPageData = {
   slug: "dry-hire",
   route: "/plant-hire/dry-hire",
-  title: "Dry Hire Software for Plant Hire: Schedule Machines and Charge the Job | CivDocs",
-  description: "CivDocs helps plant hire companies schedule dry hire. Drag machines and attachments onto a job in scheduling, and they're added to the job's revenue automatically, so dry hire charges are there at invoicing.",
+  title: "Dry Hire Software Australia: Schedule Machines and Charge the Job | CivDocs",
+  description: "Dry hire software for Australian plant hire companies. Schedule machines and attachments onto a job, and they're added to the job's revenue automatically, ready to invoice in Xero, MYOB or QuickBooks.",
   breadcrumb: [
     { name: "CivDocs", href: "/" },
     { name: "Plant hire", href: "/plant-hire" },
     { name: "Dry hire" },
   ],
-  h1: "Dry hire software for plant hire companies",
-  topAnswer: "CivDocs helps plant hire companies manage dry hire, where a machine or attachment goes out without an operator. In scheduling, you drag the job on and drop machines and attachments onto it. Scheduling a machine or attachment on a job adds it to the job's revenue automatically, so the dry hire charges are already there at invoicing time.",
+  h1: "Dry hire software for Australian plant hire companies",
+  topAnswer: "CivDocs is dry hire software for Australian plant hire companies that hire machines or attachments out without an operator. In scheduling, you drag the job on and drop machines and attachments onto it. Scheduling a machine or attachment on a job adds it to the job's revenue automatically, so the dry hire charges are already there at invoicing time, and the invoice lands in Xero, MYOB or QuickBooks as a draft.",
   audience: "For Australian plant hire companies that hire machines and attachments out without an operator.",
   proof: {
     text: "\"Perfect for tracking UTS/GPS and float movements.\"",
@@ -57,6 +57,16 @@ export const plantHireDryHire: ContentPageData = {
       h2: "Seeing where the fleet is",
       body: "Scheduling has month, week and day views, so you can plan the fleet a month out, fine-tune the week, or drill into one busy day. Click into a job for a detailed view of it. The [plant hire jobs](/features/jobs) list shows each job's machines, hours and revenue.\n\nDry hire is one part of [CivDocs for plant hire companies](/plant-hire).",
     },
+    {
+      id: "dry-hire-and-wet-hire-in-one-system",
+      h2: "Dry hire and wet hire in one system",
+      body: "Plenty of plant hire companies do both. In CivDocs, wet hire days are logged by the operator in the logbook and turned into day dockets, and dry hire charges come from scheduling the machine or attachment onto the job. Both end up on the job, ready to invoice from the same place. Attachments such as GPS, a UTS or a hammer can be dry hired out too.\n\nSee [wet hire dockets](/plant-hire/wet-hire-dockets), [plant hire software Australia](/plant-hire) and [attachments](/features/plant-and-equipment/attachments).",
+    },
+    {
+      id: "payroll-and-allowances",
+      h2: "Payroll with automatic EBA and CFMEU allowances",
+      body: "CivDocs handles EBA and CFMEU allowances automatically. Hours logged in CivDocs push into Xero, MYOB or QuickBooks payroll as a draft timesheet once the supervisor signs off, with overtime and allowances included.\n\nSee [payroll](/features/payroll).",
+    },
   ],
   faqs: [
     {
@@ -83,10 +93,22 @@ export const plantHireDryHire: ContentPageData = {
       question: "Where does the dry hire invoice go?",
       answer: "The invoice is created from the job and lands in Xero, MYOB or QuickBooks as a draft, so you can check it and send it from your accounting software.",
     },
+    {
+      question: "What is dry hire software?",
+      answer: "Dry hire software helps a hire company keep track of machines and attachments hired out without an operator, and charge for them. In CivDocs, dry hire is scheduled onto a job, and the machine or attachment is added to the job's revenue automatically.",
+    },
+    {
+      question: "Can I run wet hire and dry hire in CivDocs?",
+      answer: "Yes. Wet hire days are logged in the plant hire logbook and turned into day dockets. Dry hire charges come from scheduling. Both land on the job for invoicing.",
+    },
+    {
+      question: "Does CivDocs handle EBA and CFMEU allowances automatically?",
+      answer: "Yes. CivDocs handles EBA and CFMEU allowances automatically. Once the supervisor signs off, hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet.",
+    },
   ],
   cta: {
     h2: "Schedule dry hire and have the charges ready to invoice",
     body: "Start a 14 day free trial and schedule your next dry hire job in CivDocs. Or book a call and we'll walk you through it.",
   },
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-27',
 };

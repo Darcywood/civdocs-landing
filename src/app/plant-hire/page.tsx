@@ -1,14 +1,21 @@
-import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
 import PlantHirePage from '@/components/marketing/PlantHirePage';
+import plantHireJsonLd from '@/data/schema/plant-hire.json';
 
-const TITLE = 'Plant Hire Software Australia: Logbooks, Machine Hours and Invoicing | CivDocs';
+const TITLE = 'Plant Hire Software Australia: Docket Software from Logbook to Invoice | CivDocs';
 const DESCRIPTION =
-  'CivDocs manages plant hire logbooks, machine-hour costing, day dockets and invoicing for Australian plant hire companies.';
+  'Plant hire docket software for Australian plant hire companies. Operators log wet hire days, supervisors sign off on site or by SMS, and signed dockets become draft invoices in Xero, MYOB or QuickBooks.';
 
 export default function Page() {
+  const jsonLd = JSON.stringify({
+    ...plantHireJsonLd,
+    '@graph': plantHireJsonLd['@graph'].map((node) =>
+      node['@type'] === 'WebPage' ? { ...node, name: TITLE, description: DESCRIPTION } : node,
+    ),
+  }).replace(/</g, '\\u003c');
+
   return (
     <>
-      <MarketingJsonLd path="/plant-hire" name={TITLE} description={DESCRIPTION} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <PlantHirePage />
     </>
   );
