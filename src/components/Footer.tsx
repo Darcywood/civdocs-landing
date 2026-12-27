@@ -1,5 +1,6 @@
 import OptimizedImage from '@/components/OptimizedImage';
 import CookiePreferencesButton from '@/components/legal/CookiePreferencesButton';
+import FooterReviewRatings from '@/components/marketing/FooterReviewRatings';
 
 export default function Footer() {
   return (
@@ -354,6 +355,9 @@ export default function Footer() {
               </a>
             </div>
           </div>
+
+          {/* Review ratings */}
+          <FooterReviewRatings />
 
           {/* Copyright */}
           <div className="border-t border-gray-200 pt-8">
