@@ -10,6 +10,8 @@ import HeroTestimonialList from '@/components/marketing/HeroTestimonialList';
 import HeroProofSection from '@/components/marketing/HeroProofSection';
 import HeroStackedTestimonials from '@/components/marketing/HeroStackedTestimonials';
 import HeroViewModeCards from '@/components/marketing/HeroViewModeCards';
+import FaqSection from '@/components/marketing/FaqSection';
+import { HOME_FAQS, faqPageJsonLd } from '@/data/faqs/buyerFaqs';
 import { CIVDOCS_SAME_AS, FOUNDER_ID, FOUNDER_PAGE_URL } from '@/lib/founder';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import type { Swiper as SwiperType } from 'swiper';
@@ -116,6 +118,12 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(allSchemas) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqPageJsonLd(HOME_FAQS, 'https://www.civdocs.com.au/#faq')).replace(/</g, '\\u003c'),
+        }}
       />
     <div className="min-h-screen bg-white font-sans antialiased">
       <Header />
@@ -861,6 +869,19 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        faqs={HOME_FAQS}
+        heading="Frequently asked questions"
+        intro="Short answers for civil contractors and plant hire companies looking at CivDocs."
+        id="home-faq"
+        links={[
+          { href: '/pricing', label: 'Pricing' },
+          { href: '/book', label: 'Book a call' },
+          { href: '/signup', label: 'Start a free trial' },
+          { href: '/support', label: 'Support and FAQs' },
+        ]}
+      />
 
       <Footer />
       </div>
