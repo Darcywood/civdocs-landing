@@ -162,6 +162,11 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Machine risk assessment generator](https://www.civdocs.com.au/free-tools/risk-assessment): Free plant risk assessment PDF for common machine types.
 - [CSV to KML converter](https://www.civdocs.com.au/free-tools/csv-to-kml): Convert survey control points from CSV to Google Earth KML.
 - [Capability statement generator](https://www.civdocs.com.au/capability-statement): Free capability statement PDF for tenders.
+- [Free templates](https://www.civdocs.com.au/free-tools/templates): Free PDF and Excel templates for civil contractors and plant hire.
+- [Plant hire day docket template](https://www.civdocs.com.au/free-tools/templates/plant-hire-day-docket): Free day docket template for wet and dry hire.
+- [Plant prestart checklist template](https://www.civdocs.com.au/free-tools/templates/plant-prestart-checklist): Free plant prestart checklist template with 23 checks.
+- [Daily site diary template](https://www.civdocs.com.au/free-tools/templates/daily-site-diary): Free daily site diary template for civil sites.
+- [Weekly timesheet template](https://www.civdocs.com.au/free-tools/templates/weekly-timesheet): Free weekly timesheet template with blank allowance fields.
 
 ## Guides
 

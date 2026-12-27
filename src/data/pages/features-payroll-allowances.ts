@@ -95,4 +95,11 @@ export const featuresPayrollAllowances: ContentPageData = {
     body: "Start a 14 day free trial and set up your allowances. Or book a call and we'll set up travel, fuel and charge-backs for your crew.",
   },
   dateModified: "2026-12-24",
+  relatedLinks: [
+    {
+      href: '/free-tools/templates/weekly-timesheet',
+      title: 'Free weekly timesheet template',
+      text: 'A blank weekly timesheet with blank allowance fields for site, meal or travel.',
+    },
+  ],
 };

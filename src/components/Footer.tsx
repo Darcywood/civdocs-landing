@@ -221,6 +221,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/free-tools/templates" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Free templates
+                    </a>
+                  </li>
+                  <li>
                     <a href="/blog" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Blog
                     </a>

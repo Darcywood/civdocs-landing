@@ -83,3 +83,5 @@ Yes. Each machine has a day rate or an hourly rate, and you choose which to use 
 Yes. When an employee does their timesheet and selects the project and project scope, it pops up in the site diary.
 
 See [site diary for earthmoving](/industries/earthmoving/site-diary), [site diary](/features/site-diary) and [prestarts](/features/prestarts).
+
+For a paper record, download our free [daily site diary template](/free-tools/templates/daily-site-diary) as a PDF or Excel file.

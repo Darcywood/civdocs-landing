@@ -94,3 +94,5 @@ Yes. Day dockets are emailed automatically to the recipients set on the job.
 Yes. The operator can send the sign-off to the supervisor by SMS or email.
 
 See [plant hire software](/plant-hire), [wet hire dockets](/plant-hire/wet-hire-dockets), [day dockets](/features/logbook/day-dockets), [Elev8 Earthworks case study](/case-studies/elev8-earthworks) and [what is a plant hire docket](/blog/what-is-plant-hire-docket-australia-2026).
+
+If you still use paper, you can download our free [plant hire day docket template](/free-tools/templates/plant-hire-day-docket) as a PDF or Excel file.

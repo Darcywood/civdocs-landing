@@ -89,3 +89,5 @@ They open in the PDF viewer and show in Forms, in the logbook in plant hire view
 ### Do phone prestarts work for civil contractors and plant hire?
 
 Yes. In civil contractor view, operators go into Forms and do as many prestarts as needed.
+
+You can also download our free [plant prestart checklist template](/free-tools/templates/plant-prestart-checklist) as a PDF or Excel file.
