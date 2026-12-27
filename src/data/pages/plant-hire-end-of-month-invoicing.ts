@@ -60,7 +60,7 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
     {
       id: "where-the-charges-come-from",
       h2: "Where the charges come from",
-      body: "Every line on the invoice comes from what was logged on the job through the logbook and site diary: machine hours, attachments, labour hours, materials and charges, fuel levy and allowances paid. Rates come from the [client the job is linked to](/features/clients), so a client with its own machine or labour rates is charged at those rates. See [plant hire jobs](/features/jobs) for what a job shows.\n\nFor invoices going to Xero, see [Xero invoicing from dockets](/integrations/xero/invoicing). For the full invoicing feature, see [construction invoicing from dockets](/features/invoicing), and for everything CivDocs does for [plant hire companies](/plant-hire), start at the plant hire page.",
+      body: "Every line on the invoice comes from what was logged on the job through the logbook and site diary: machine hours, attachments, labour hours, materials and charges, fuel levy and allowances paid. Rates come from the [client the job is linked to](/features/clients), so a client with its own machine or labour rates is charged at those rates. See [plant hire jobs](/features/jobs) for what a job shows.\n\nFor invoices going to Xero, see [Xero invoicing from dockets](/integrations/xero/invoicing). For the full invoicing feature, see [construction invoicing from dockets](/features/invoicing), and for everything CivDocs does for [plant hire companies](/plant-hire), start at the plant hire page. Wet hire days start as [wet hire dockets](/plant-hire/wet-hire-dockets).",
     },
   ],
   faqs: [
@@ -98,6 +98,11 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       href: '/case-studies/hlm-earthworks',
       title: 'Customer story',
       text: 'How HLM Earthworks does end-of-month invoicing in 20 minutes.',
+    },
+    {
+      href: '/case-studies/hrv-earthmoving',
+      title: 'HRV Earthmoving',
+      text: 'Stopped paying an employee to drive around collecting paper dockets, and saves around 30 hours a week.',
     },
   ],
   dateModified: '2026-12-24',

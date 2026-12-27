@@ -82,4 +82,4 @@ Yes. Each line shows the docket number in the description.
 
 It gives the client the record behind each charge, which helps settle queries faster.
 
-See [dockets attached to invoices](/features/invoicing/dockets-attached), [invoicing](/features/invoicing), [Xero invoicing](/integrations/xero/invoicing) and [Elev8 Earthworks case study](/case-studies/elev8-earthworks).
+See [end-of-month invoicing](/plant-hire/end-of-month-invoicing), [dockets attached to invoices](/features/invoicing/dockets-attached), [invoicing](/features/invoicing), [Xero invoicing](/integrations/xero/invoicing) and [Elev8 Earthworks case study](/case-studies/elev8-earthworks).

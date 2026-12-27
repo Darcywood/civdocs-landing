@@ -79,4 +79,4 @@ Yes. They show on the day docket along with the machine hours and attachments.
 
 Yes. Add line item pulls up materials and charges on the job when creating the invoice.
 
-See [materials and charges](/features/jobs/materials-and-charges), the [logbook](/features/logbook), [day dockets](/features/logbook/day-dockets) and [Jovex Group case study](/case-studies/jovex-group).
+See [plant hire software](/plant-hire), [materials and charges](/features/jobs/materials-and-charges), the [logbook](/features/logbook), [day dockets](/features/logbook/day-dockets) and [Jovex Group case study](/case-studies/jovex-group).

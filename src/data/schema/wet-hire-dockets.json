@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CivDocs",
+          "item": "https://www.civdocs.com.au"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plant hire",
+          "item": "https://www.civdocs.com.au/plant-hire"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wet hire dockets",
+          "item": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets#webpage",
+      "url": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets",
+      "name": "Wet Hire Software Australia: Digital Dockets from the Logbook | CivDocs",
+      "description": "Wet hire software for Australian plant hire companies. Operators log machine hours, attachments and charges on their phone, supervisors sign off on site or by SMS, and a branded day docket is emailed to the job.",
+      "dateModified": "2026-12-27",
+      "inLanguage": "en-AU",
+      "isPartOf": {
+        "@id": "https://www.civdocs.com.au/#website"
+      },
+      "about": {
+        "@id": "https://www.civdocs.com.au/#software"
+      },
+      "breadcrumb": {
+        "@id": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets#breadcrumb"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.civdocs.com.au/#software",
+      "name": "CivDocs",
+      "url": "https://www.civdocs.com.au",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, iOS, Android",
+      "description": "Australian software for civil contractors and plant hire companies: logbooks, day dockets, prestarts, timesheets, payroll with automatic EBA and CFMEU allowances, invoicing, plant and equipment, and job costs.",
+      "publisher": {
+        "@id": "https://www.civdocs.com.au/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a wet hire docket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A wet hire docket records the work done on a day when a machine goes out with an operator and the client is charged for the hours. In CivDocs it's a branded PDF day docket created from the operator's logbook after supervisor sign-off, showing the machine and its hours, labour and travel, attachments, and materials and charges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the supervisor sign the docket if he's not on site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Once the day's prestart, hours, attachments and materials and charges are in, the operator taps the purple Supervisor sign-off button. They can hand the phone to the supervisor on site, or send the sign-off to him by SMS or email if he's off site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who receives the wet hire day docket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The day docket is emailed automatically to whoever is listed as a day docket recipient in the job setup. Each recipient is tagged as supervisor, engineer, office staff or other, and dockets only go to that job's list, not every contact for the client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the operator add the client's own docket number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The operator can add the client's own docket, and it shows on your day docket as well, which is handy for cross-referencing when a client queries the hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the wet hire docket app work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The logbook needs reception and doesn't work offline. Operators need phone signal or a connection on site to log their day and create the docket."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a docket is wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clear the day and void the day docket, then make the changes and create it again. The new docket is emailed to the recipients automatically, with a note that the old docket has been voided."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is wet hire software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wet hire software runs jobs where a machine goes out with an operator. CivDocs handles the operator's prestart and logbook, supervisor sign-off, the branded day docket, and invoicing those signed days to Xero, MYOB or QuickBooks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can different clients be charged different wet hire rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Rates are set per client, and client rates override the standard machine rates, so any job linked to that client is charged at the client's rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CivDocs handle EBA and CFMEU allowances automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CivDocs handles EBA and CFMEU allowances automatically for wet hire operators, including site, meal and crib, and travel allowances. Once the supervisor signs off, the hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet."
+          }
+        }
+      ]
+    }
+  ]
+}

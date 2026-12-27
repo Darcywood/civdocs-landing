@@ -8,7 +8,7 @@ Elev8 Earthworks and JAL Civil Earthworks both came off paper dockets and presta
 
 A paper docket book only works if the carbon copy makes it back to the office, gets read correctly and gets typed into an invoice. Each of those steps is a chance for a docket to go missing or a charge to be left off.
 
-In CivDocs the operator logs the day in the logbook on the phone. The supervisor signs off on the phone, or by SMS or email if he's off site, and the branded day docket is created from what's logged. Nothing has to be carried back to the office.
+In CivDocs [plant hire software](/plant-hire) the operator logs the day in the logbook on the phone. The supervisor signs off on the phone, or by SMS or email if he's off site, and the branded day docket is created from what's logged. Nothing has to be carried back to the office.
 
 ## A step-by-step switch
 

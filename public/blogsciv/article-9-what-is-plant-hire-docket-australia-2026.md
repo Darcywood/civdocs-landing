@@ -1,6 +1,6 @@
 # What Is a Plant Hire Docket and How Should It Work? (Australia 2026)
 
-A plant hire docket is the daily record that proves what your machine did, how long it worked, and what it's owed.
+A plant hire docket is the daily record that proves what your machine did, how long it worked, and what it's owed. CivDocs is [plant hire docket software](/plant-hire) built around that daily record, including [wet hire dockets](/plant-hire/wet-hire-dockets).
 
 For plant hire operators in Australia, the docket is the foundation of every invoice. Get it right and billing is clean, disputes are rare, and month-end is straightforward. Get it wrong — or rely on paper — and you're chasing operators for missing entries, arguing with clients over hours, and writing off revenue you were owed.
 

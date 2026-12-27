@@ -81,4 +81,4 @@ Once the supervisor signs off, the hours are sent to Xero or QuickBooks payroll.
 
 Yes. Turn on No supervisor sign off required in that job's setup.
 
-See [supervisor sign-off](/features/logbook/supervisor-sign-off), the [logbook](/features/logbook), [day dockets](/features/logbook/day-dockets) and [JAL Civil Earthworks case study](/case-studies/jal-civil-earthworks).
+See [plant hire software](/plant-hire), [supervisor sign-off](/features/logbook/supervisor-sign-off), the [logbook](/features/logbook), [day dockets](/features/logbook/day-dockets) and [JAL Civil Earthworks case study](/case-studies/jal-civil-earthworks).

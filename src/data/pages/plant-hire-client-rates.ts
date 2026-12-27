@@ -88,5 +88,12 @@ export const plantHireClientRates: ContentPageData = {
     h2: "Charge every client at their agreed rate",
     body: "Start a 14 day free trial and set up your client rates in CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/case-studies/hrv-earthmoving',
+      title: 'HRV Earthmoving sets different rates for different clients',
+      text: 'HRV Earthmoving sets different rates for different clients.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

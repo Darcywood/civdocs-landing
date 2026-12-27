@@ -13,7 +13,7 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 ## Product
 
 - [CivDocs home](https://www.civdocs.com.au/): Australian civil construction and plant hire operations software.
-- [Plant hire software](https://www.civdocs.com.au/plant-hire): Logbooks, machine hours, attachments and billing for plant hire companies.
+- [Plant hire software](https://www.civdocs.com.au/plant-hire): Plant hire docket software for Australian plant hire companies: logbooks, machine hours, attachments, day dockets, invoicing, and automatic EBA and CFMEU allowances.
 - [Civil contractor software](https://www.civdocs.com.au/civil-contractors): Cost tracking, prestarts and timesheets for civil projects.
 - [Pricing](https://www.civdocs.com.au/pricing): Custom pricing based on team and fleet size. Book a call or start a trial.
 - [Start a free trial](https://www.civdocs.com.au/signup): 14 day free trial of CivDocs.
@@ -94,10 +94,10 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 
 ## Industries
 
-- [Plant hire](https://www.civdocs.com.au/plant-hire): Software for Australian plant hire companies.
-- [Wet hire dockets](https://www.civdocs.com.au/plant-hire/wet-hire-dockets): Wet hire day dockets from the operator logbook.
+- [Plant hire software](https://www.civdocs.com.au/plant-hire): Plant hire and docket software for Australian plant hire companies, from the operator logbook and supervisor sign-off to branded day dockets and draft invoices in Xero, MYOB or QuickBooks. Handles EBA and CFMEU allowances automatically.
+- [Wet hire software](https://www.civdocs.com.au/plant-hire/wet-hire-dockets): Wet hire day dockets from the operator logbook, signed off on site or by SMS or email, with automatic EBA and CFMEU allowances for operators.
 - [End of month invoicing](https://www.civdocs.com.au/plant-hire/end-of-month-invoicing): Plant hire invoicing from a date range into Xero, MYOB or QuickBooks.
-- [Dry hire](https://www.civdocs.com.au/plant-hire/dry-hire): Dry hire machines and attachments scheduled onto a job.
+- [Dry hire software](https://www.civdocs.com.au/plant-hire/dry-hire): Dry hire machines and attachments scheduled onto a job, with charges added to the job's revenue automatically, and automatic EBA and CFMEU allowances in payroll.
 - [Client rates](https://www.civdocs.com.au/plant-hire/client-rates): Different charge-out rates and fuel levy for each client.
 - [Machine profit](https://www.civdocs.com.au/plant-hire/machine-profit): Real profit per machine each month.
 - [Civil contractors](https://www.civdocs.com.au/civil-contractors): Software for Australian civil contractors.

@@ -75,4 +75,4 @@ Yes. CivDocs has a 14 day free trial you can start yourself with no credit card 
 
 The CivDocs logbook needs reception, so it doesn't work offline.
 
-Compare the details on [CivDocs vs Cloudcon](/compare/civdocs-vs-cloudcon), see [civil contractors](/civil-contractors), read the [Glade Civil case study](/case-studies/glade-civil), or [start a free trial](/start-trial).
+Compare the details on [CivDocs vs Cloudcon](/compare/civdocs-vs-cloudcon), see [plant hire software](/plant-hire) and [civil contractors](/civil-contractors), read the [Glade Civil case study](/case-studies/glade-civil), or [start a free trial](/start-trial).

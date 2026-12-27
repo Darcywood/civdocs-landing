@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.civdocs.com.au/plant-hire#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CivDocs",
+          "item": "https://www.civdocs.com.au"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plant hire",
+          "item": "https://www.civdocs.com.au/plant-hire"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.civdocs.com.au/plant-hire#webpage",
+      "url": "https://www.civdocs.com.au/plant-hire",
+      "name": "Plant Hire Software Australia: Docket Software from Logbook to Invoice | CivDocs",
+      "description": "Plant hire docket software for Australian plant hire companies. Operators log wet hire days, supervisors sign off on site or by SMS, and signed dockets become draft invoices in Xero, MYOB or QuickBooks.",
+      "dateModified": "2026-12-27",
+      "inLanguage": "en-AU",
+      "isPartOf": {
+        "@id": "https://www.civdocs.com.au/#website"
+      },
+      "about": {
+        "@id": "https://www.civdocs.com.au/#software"
+      },
+      "breadcrumb": {
+        "@id": "https://www.civdocs.com.au/plant-hire#breadcrumb"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.civdocs.com.au/#software",
+      "name": "CivDocs",
+      "url": "https://www.civdocs.com.au",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, iOS, Android",
+      "description": "Australian software for civil contractors and plant hire companies: logbooks, day dockets, prestarts, timesheets, payroll with automatic EBA and CFMEU allowances, invoicing, plant and equipment, and job costs.",
+      "publisher": {
+        "@id": "https://www.civdocs.com.au/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.civdocs.com.au/plant-hire#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is plant hire docket software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plant hire docket software replaces the paper docket book. In CivDocs, the operator logs the day in the plant hire logbook, the supervisor signs off, and a branded PDF day docket is created and emailed to the job's recipients. Those signed days then feed straight into invoicing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is plant hire software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plant hire software runs the day-to-day work of a plant hire company: booking machines and operators, recording hours and dockets, and invoicing clients. CivDocs covers the logbook, day dockets, scheduling, prestarts, jobs, client rates, invoicing, payroll hours and machine profit for Australian plant hire companies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CivDocs handle both wet hire and dry hire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wet hire days are logged in the logbook and turned into day dockets. For dry hire, scheduling a machine or attachment on a job adds it to the job's revenue automatically, so the charges are there at invoicing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a plant hire docket become an invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Signed logbook days, materials and charges, and floats land on the job. Open the job, click Create invoice, click Add line item, pick the date range and Select all. The invoice syncs to Xero, MYOB or QuickBooks as a draft, so you can check it and send it from your accounting software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the supervisor sign off if he's not on site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The operator can hand the phone to the supervisor on site, or send the sign-off to him by SMS or email."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who receives the day docket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each job has its own list of day docket recipients, tagged as supervisor, engineer, office staff or other. Every docket created on that job is emailed to them automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the CivDocs logbook work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The logbook needs reception, so operators need phone signal or a connection on site to log their day and create the docket."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I charge different rates to different clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set different machine and labour charge-out rates for each client. If the job is linked to that client, CivDocs charges the client's rate. Payment terms and a fuel levy can also be set per client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CivDocs connect to Xero, MYOB and QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Invoices sync to Xero, MYOB or QuickBooks as drafts, and signed-off hours push into Xero, MYOB or QuickBooks payroll as a draft timesheet. Day dockets are attached to the invoice for Xero and QuickBooks. MYOB doesn't support attachments on invoices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does CivDocs stop the same day being invoiced twice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Once a logbook day or charge is invoiced, it's marked as invoiced, and the job shows what's still left to invoice. If something does get billed twice, CivDocs flags it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CivDocs handle sites with lots of machines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On big hourly hire sites, operators do their prestart and log their hours, and the admin creates one master day docket for the day. A month of master dockets can be selected and invoiced in one go."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CivDocs handle EBA and CFMEU allowances automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CivDocs handles EBA and CFMEU allowances automatically, including site, meal and crib, and travel allowances, calculated on the job. Once the supervisor signs off, the hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet for your payroll team to check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does CivDocs cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing is custom for each business, based on its size, crew, fleet and the modules it needs. Book a call or start a 14 day free trial."
+          }
+        }
+      ]
+    }
+  ]
+}
