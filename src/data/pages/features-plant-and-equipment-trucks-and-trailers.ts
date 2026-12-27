@@ -33,7 +33,7 @@ export const featuresPlantAndEquipmentTrucksAndTrailers: ContentPageData = {
     {
       id: "same-depth-as-machines",
       h2: "Rates, rego, documents and earnings just like Machines",
-      body: "For your own trucks and trailers, the Trucks tab works the same way as [Plant > Machines](/features/plant-and-equipment):\n\n- Store rego, serial or VIN details, risk assessments, operator manuals, insurances and service records in one place so rego and services stop slipping.\n- Set charge-out rates per truck (including overtime, night shift and client-specific overrides).\n- Review **Earnings and upkeep** over any time frame to compare logged truck revenue against servicing, maintenance, finance repayments and fuel burn.\n- Set each company truck's capacity in cubic metres so [Truck Tracking](/features/truck-tracking) calculates every load automatically instead of working loads out by hand from a docket book.",
+      body: "For your own trucks and trailers, the Trucks tab works the same way as [Plant > Machines](/features/plant-and-equipment):\n\n- Store rego, serial or VIN details, risk assessments, operator manuals, insurances and service records in one place so rego and services stop slipping.\n- Set charge-out rates per truck (including overtime, night shift and client-specific overrides).\n- Keep planned services in [service history](/features/plant-and-equipment/service-history), which trucks show on a timeline by kilometres, and breakdown repairs and expendables in [maintenance](/features/plant-and-equipment/maintenance).\n- Review **Earnings and upkeep** over any time frame to compare logged truck revenue against servicing, maintenance, finance repayments and fuel burn.\n- Set each company truck's capacity in cubic metres so [Truck Tracking](/features/truck-tracking) calculates every load automatically instead of working loads out by hand from a docket book.",
       screenshot: {
         src: "/images/pages/wave2-machine-profitability.webp",
         alt: "CivDocs Earnings and upkeep report comparing fleet revenue against maintenance and repayments",
@@ -92,5 +92,5 @@ export const featuresPlantAndEquipmentTrucksAndTrailers: ContentPageData = {
       text: "Pick saved customer quarry trucks by rego on quarry dockets.",
     },
   ],
-  dateModified: '2026-12-26',
+  dateModified: '2026-12-27',
 };

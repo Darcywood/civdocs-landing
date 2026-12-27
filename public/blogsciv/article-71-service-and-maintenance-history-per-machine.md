@@ -1,6 +1,6 @@
 # Where to Keep the Service and Maintenance History for Each Machine
 
-Keep each machine's service and maintenance history with the machine itself. In CivDocs, each machine's page in Plant holds its service history and maintenance history in one place, alongside its prestart history, faults, service reminders and hours.
+Keep each machine's service and maintenance history with the machine itself. In CivDocs, each machine's page in Plant holds its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) separately, alongside its prestart history, faults, service reminders and hours.
 
 When service records are spread across invoices, emails, workshop notebooks and the mechanic's memory, it's hard to answer a simple question: when was this machine last serviced, and what was done?
 
@@ -24,8 +24,8 @@ If those are in different places, someone has to piece them together each time.
 | Faults | Faults raised on prestarts |
 | Service reminders | When the next service is coming up |
 | Hours | The machine's current hours |
-| Service history | Services done on the machine |
-| Maintenance history | Repairs and maintenance done |
+| [Service history](/features/plant-and-equipment/service-history) | Planned services and completed work, on a timeline by hours |
+| [Maintenance](/features/plant-and-equipment/maintenance) | Breakdown repairs and expendables |
 
 The machine's page can flag a service overdue and show when the next service is due.
 
@@ -40,7 +40,7 @@ The Machines tab in [forms and safety](/features/forms-and-safety) shows every m
 A history is only useful if it's kept current. A simple habit:
 
 1. After each service, record it in the machine's service history.
-2. After each repair, record it in the maintenance history.
+2. After each repair, record it in maintenance.
 3. Note the hours at the time of the work.
 4. Keep invoices or workshop reports with the record.
 5. Check the next service due on the machine's page.
@@ -79,7 +79,7 @@ If a machine is sold, archive it rather than deleting it. Archived machines keep
 
 ### Where is a machine's service history kept in CivDocs?
 
-On the machine's page in Plant, with its maintenance history, prestart history, faults, service reminders and hours.
+On the machine's page in Plant, in service history, with maintenance kept separately, alongside prestart history, faults, service reminders and hours.
 
 ### Can we upload an older service history?
 

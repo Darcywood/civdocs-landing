@@ -45,7 +45,7 @@ export const industriesTrucksAndHaulageTruckEarnings: ContentPageData = {
     {
       id: "multiple-rates-and-reminders",
       h2: "Up to 6 rates per truck and service reminders that don't slip",
-      body: "Each truck can hold up to 6 charge-out rates, such as normal time, overtime (time and a half and double time), inclement weather and night shift, plus client-specific overrides when you bill different clients different rates.\n\nService history, prestart history, faults and service reminders sit on the same page, so rego and scheduled services don't slip while the truck is busy on a project. For the broader plant fleet view, see [Plant and Equipment](/features/plant-and-equipment) and [Machine profitability](/features/plant-and-equipment/machine-profitability).",
+      body: "Each truck can hold up to 6 charge-out rates, such as normal time, overtime (time and a half and double time), inclement weather and night shift, plus client-specific overrides when you bill different clients different rates.\n\nService history, prestart history, faults and service reminders sit on the same page, so rego and scheduled services don't slip while the truck is busy on a project. See [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) for how planned services and breakdown repairs are recorded. For the broader plant fleet view, see [Plant and Equipment](/features/plant-and-equipment) and [Machine profitability](/features/plant-and-equipment/machine-profitability).",
     },
     {
       id: "how-to-check-truck-profit",
