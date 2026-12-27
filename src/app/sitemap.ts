@@ -295,6 +295,7 @@ const STATIC_PATHS = [
   '/support',
   '/blog',
   '/privacy',
+  '/security',
   '/terms',
 ];
 

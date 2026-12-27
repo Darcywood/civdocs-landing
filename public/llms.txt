@@ -213,4 +213,5 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Affiliate partners](https://www.civdocs.com.au/affiliate-partners): Referral program for CivDocs.
 - [Privacy policy](https://www.civdocs.com.au/privacy): How CivDocs collects, stores and uses personal information.
 - [Terms of service](https://www.civdocs.com.au/terms): Terms for using CivDocs.
+- [Security](https://www.civdocs.com.au/security): How CivDocs protects customer data, including hosting on Vercel and Supabase with the database in Sydney, encryption, backups and service providers.
 - [Sitemap](https://www.civdocs.com.au/sitemap.xml): XML sitemap of public CivDocs pages.
