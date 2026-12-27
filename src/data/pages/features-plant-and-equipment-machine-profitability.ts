@@ -96,6 +96,11 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/calculators/machine-utilisation',
+      title: 'Machine utilisation calculator',
+      text: 'Work out utilisation, idle hours and the cost of idle time.',
+    },
+    {
       href: '/case-studies/glade-civil',
       title: 'Customer story',
       text: 'How Glade Civil tracks machine profitability, servicing and float fees.',

@@ -95,4 +95,11 @@ export const industriesEarthmovingTruckLoads: ContentPageData = {
     body: "Start a 14 day free trial and count your next day's loads by number plate. Or book a call and we'll walk you through it.",
   },
   dateModified: '2026-12-24',
+  relatedLinks: [
+    {
+      href: '/free-tools/calculators/truck-loads',
+      title: 'Truck loads calculator',
+      text: 'Work out how many truck loads a volume of material needs, by volume and by payload.',
+    },
+  ],
 };

@@ -167,6 +167,10 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Plant prestart checklist template](https://www.civdocs.com.au/free-tools/templates/plant-prestart-checklist): Free plant prestart checklist template with 23 checks.
 - [Daily site diary template](https://www.civdocs.com.au/free-tools/templates/daily-site-diary): Free daily site diary template for civil sites.
 - [Weekly timesheet template](https://www.civdocs.com.au/free-tools/templates/weekly-timesheet): Free weekly timesheet template with blank allowance fields.
+- [Free calculators](https://www.civdocs.com.au/free-tools/calculators): Free calculators for civil contractors and plant hire.
+- [Wet and dry plant hire rate calculator](https://www.civdocs.com.au/free-tools/calculators/wet-and-dry-plant-hire-rate): Work out an hourly and daily plant hire rate from your own costs.
+- [Machine utilisation calculator](https://www.civdocs.com.au/free-tools/calculators/machine-utilisation): Work out machine utilisation, idle hours and progress against a target.
+- [Truck loads calculator](https://www.civdocs.com.au/free-tools/calculators/truck-loads): Work out how many truck loads a volume of material needs.
 
 ## Guides
 

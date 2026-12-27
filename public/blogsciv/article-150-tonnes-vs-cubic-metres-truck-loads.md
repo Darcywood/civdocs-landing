@@ -76,3 +76,5 @@ Because different materials weigh different amounts for the same volume, so each
 The export shows each truck's loads with the total tonnes underneath.
 
 For the module itself, see [truck tracking](/features/truck-tracking). Project costs are covered on [civil contractor job cost tracking](/civil-contractors/job-cost-tracking), and Riley's story is in the [RMF Concreting & Earthworks case study](/case-studies/rmf-concreting-earthworks).
+
+To estimate how many loads a volume needs, use the free [truck loads calculator](/free-tools/calculators/truck-loads).

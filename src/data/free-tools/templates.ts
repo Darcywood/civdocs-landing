@@ -105,7 +105,7 @@ export const dayDocketTemplate: FreeToolPage = {
   ],
   related: [
     { href: '/free-tools/templates', title: 'All free templates', text: 'Prestart checklist, daily site diary and weekly timesheet.' },
-    { href: '/plant-hire/wet-hire-dockets', title: 'Wet hire dockets', text: 'How CivDocs records wet hire day dockets.' },
+    { href: '/free-tools/calculators/wet-and-dry-plant-hire-rate', title: 'Wet and dry plant hire rate calculator', text: 'Work out an hourly and daily rate from your own costs.' },
     { href: '/blog/what-is-plant-hire-docket-australia-2026', title: 'What is a plant hire docket?', text: 'What goes on a docket and why it matters for billing.' },
   ],
   cta: {
@@ -279,7 +279,7 @@ export const siteDiaryTemplate: FreeToolPage = {
   ],
   related: [
     { href: '/free-tools/templates', title: 'All free templates', text: 'Day docket, prestart checklist and weekly timesheet.' },
-    { href: '/features/site-diary', title: 'Site diary in CivDocs', text: 'Daily tasks, notes, photos and docket photos kept with the job.' },
+    { href: '/free-tools/calculators/truck-loads', title: 'Truck loads calculator', text: 'Work out how many truck loads a volume of material needs.' },
     { href: '/blog/site-diary-daily-tasks-notes-photos', title: 'Site diary daily tasks, notes and photos', text: 'How supervisors keep the daily record in CivDocs.' },
   ],
   cta: {

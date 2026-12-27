@@ -104,3 +104,5 @@ Yes. The dashboard compares utilisation with last month.
 Not always, but they're related. Check machine profit alongside utilisation.
 
 See [machine utilisation](/features/dashboard/machine-utilisation), the [dashboard](/features/dashboard) and [machine profit](/plant-hire/machine-profit).
+
+To check one machine by hand, use the free [machine utilisation calculator](/free-tools/calculators/machine-utilisation).
