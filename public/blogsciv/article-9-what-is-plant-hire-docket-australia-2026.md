@@ -152,6 +152,8 @@ Because CivDocs sends approved docket summaries to the site supervisor and engin
 **Can CivDocs generate a plant hire invoice from logbook entries?**
 Yes. Approved logbook entries in CivDocs flow directly into plant hire billing. Hours, overtime, and attachments are captured with rates applied, and invoices can be generated and pushed to Xero automatically — without manual data entry.
 
+If you still use paper, you can download our free [plant hire day docket template](/free-tools/templates/plant-hire-day-docket) as a PDF or Excel file.
+
 ---
 
 ## Stop Losing Revenue to Paper Dockets

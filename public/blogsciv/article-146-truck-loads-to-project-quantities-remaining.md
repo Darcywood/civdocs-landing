@@ -86,3 +86,5 @@ No, it's optional. Each load can have the docket attached as a time-stamped phot
 No. Supervisors see progress as quantities still to be done, but no dollar figures. Admins see everything.
 
 See [loads to project quantities](/features/truck-tracking/loads-to-project-quantities), the [RMF Concreting & Earthworks case study](/case-studies/rmf-concreting-earthworks) and [truck tracking](/features/truck-tracking).
+
+To estimate how many loads a volume needs, use the free [truck loads calculator](/free-tools/calculators/truck-loads).

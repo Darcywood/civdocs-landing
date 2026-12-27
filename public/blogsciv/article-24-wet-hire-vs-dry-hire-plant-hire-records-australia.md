@@ -82,3 +82,7 @@ Yes. The records just change with the type of hire. When it's out with your oper
 In CivDocs, scheduling a machine or attachment on a job adds it to the job's revenue automatically, so it's there when you create the invoice for that job.
 
 If you run wet and dry hire side by side, [CivDocs for plant hire](/plant-hire) keeps both in one place. You can [start a free trial](/start-trial) or [book a call](/book) to see how it fits your fleet.
+
+If you still use paper, you can download our free [plant hire day docket template](/free-tools/templates/plant-hire-day-docket) as a PDF or Excel file.
+
+To work out a rate from your own costs, try the free [wet and dry plant hire rate calculator](/free-tools/calculators/wet-and-dry-plant-hire-rate).

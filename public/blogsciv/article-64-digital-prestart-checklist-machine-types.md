@@ -94,3 +94,5 @@ No. Templates are marked Draft or Live, and only Live templates are in use.
 ### Do custom prestarts still alert the mechanic about faults?
 
 Yes. On any prestart, an item marked Fault notifies the mechanic straight away and stays on the dashboard until the mechanic or an admin marks it fixed.
+
+You can also download our free [plant prestart checklist template](/free-tools/templates/plant-prestart-checklist) as a PDF or Excel file.

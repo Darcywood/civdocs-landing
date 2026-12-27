@@ -29,6 +29,18 @@ const toolListSchema = {
       name: 'CSV to KML Converter',
       url: 'https://www.civdocs.com.au/free-tools/csv-to-kml',
     },
+    {
+      '@type': 'ListItem',
+      position: 4,
+      name: 'Free Templates',
+      url: 'https://www.civdocs.com.au/free-tools/templates',
+    },
+    {
+      '@type': 'ListItem',
+      position: 5,
+      name: 'Free Calculators',
+      url: 'https://www.civdocs.com.au/free-tools/calculators',
+    },
   ],
 };
 
@@ -104,6 +116,32 @@ export default function FreeToolsPage() {
               </h3>
               <p className="text-gray-600 leading-relaxed">
                 Convert survey control points (MGA / GDA2020 / GDA94) from CSV to Google Earth KML in seconds. Preview on a live map and download instantly.
+              </p>
+            </Link>
+            <Link href="/free-tools/templates" className="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:-translate-y-0.5">
+              <div className="flex items-center justify-center w-14 h-14 bg-gradient-to-r from-[#FF8C32] to-[#F5B041] rounded-xl mb-6">
+                <svg className="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-3 tracking-tight group-hover:text-[#FF8C32] transition-colors">
+                Free Templates
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Free plant hire day docket, plant prestart checklist, daily site diary and weekly timesheet templates. PDF and Excel, no sign-up.
+              </p>
+            </Link>
+            <Link href="/free-tools/calculators" className="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:-translate-y-0.5">
+              <div className="flex items-center justify-center w-14 h-14 bg-gradient-to-r from-[#FF8C32] to-[#F5B041] rounded-xl mb-6">
+                <svg className="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m-6 4h.01M12 11h.01M15 11h.01M9 15h.01M12 15h.01M15 15h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-3 tracking-tight group-hover:text-[#FF8C32] transition-colors">
+                Free Calculators
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Free wet and dry plant hire rate, machine utilisation and truck loads calculators. No sign-up. Results are estimates.
               </p>
             </Link>
           </div>

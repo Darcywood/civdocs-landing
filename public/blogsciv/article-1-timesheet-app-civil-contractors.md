@@ -99,6 +99,8 @@ Yes. CivDocs integrates directly with Xero, so approved hours flow straight into
 **How much does timesheet software cost for civil contractors?**
 CivDocs starts at $300/month with a free 14-day trial and no credit card required.
 
+You can download our free [weekly timesheet template](/free-tools/templates/weekly-timesheet), with blank allowance fields, as a PDF or Excel file.
+
 ---
 
 ## Start Your Free Trial

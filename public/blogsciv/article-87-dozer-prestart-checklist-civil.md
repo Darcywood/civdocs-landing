@@ -77,3 +77,5 @@ On step 1 of the prestart, and they're checked against the last prestart for tha
 ### Who gets told about a dozer fault?
 
 The mechanic is notified straight away, and the fault shows on the dashboard until it's fixed.
+
+You can also download our free [plant prestart checklist template](/free-tools/templates/plant-prestart-checklist) as a PDF or Excel file.

@@ -85,4 +85,11 @@ export const featuresDashboardMachineUtilisation: ContentPageData = {
     body: "Start a 14 day free trial and set utilisation targets for your fleet. Or book a call and we'll walk you through the plant hire dashboard.",
   },
   dateModified: "2026-12-24",
+  relatedLinks: [
+    {
+      href: '/free-tools/calculators/machine-utilisation',
+      title: 'Machine utilisation calculator',
+      text: 'Work out utilisation, idle hours and progress against a target.',
+    },
+  ],
 };

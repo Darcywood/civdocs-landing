@@ -80,4 +80,11 @@ export const civilContractorsTimesheets: ContentPageData = {
     body: "Start a 14 day free trial and have the crew log next week's hours against your project scopes. Or book a call and we'll walk you through it.",
   },
   dateModified: '2026-12-24',
+  relatedLinks: [
+    {
+      href: '/free-tools/templates/weekly-timesheet',
+      title: 'Free weekly timesheet template',
+      text: 'A blank weekly timesheet with hours for each day and blank allowance fields.',
+    },
+  ],
 };

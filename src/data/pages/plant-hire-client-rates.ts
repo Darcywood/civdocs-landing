@@ -90,6 +90,11 @@ export const plantHireClientRates: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/calculators/wet-and-dry-plant-hire-rate',
+      title: 'Wet and dry plant hire rate calculator',
+      text: 'Work out an hourly and daily rate from your own owning and running costs.',
+    },
+    {
       href: '/case-studies/hrv-earthmoving',
       title: 'HRV Earthmoving sets different rates for different clients',
       text: 'HRV Earthmoving sets different rates for different clients.',

@@ -98,3 +98,5 @@ On the CivDocs dashboard, under Fleet and crew.
 Employee utilisation looks at people's billable and paid hours, while machine utilisation compares the hours each machine worked against its target.
 
 See [dashboard](/features/dashboard), [payroll](/features/payroll) and [timesheets and leave](/features/timesheets-and-leave).
+
+To check one machine by hand, use the free [machine utilisation calculator](/free-tools/calculators/machine-utilisation).

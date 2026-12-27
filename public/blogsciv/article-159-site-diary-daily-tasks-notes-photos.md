@@ -80,3 +80,5 @@ Admins and supervisors create tasks in Scheduling. They pop up in that employee'
 Yes. Inside the job or project, click Site Diary, then Export Data to export everything out.
 
 See [daily tasks, notes and photos](/features/site-diary/daily-tasks-notes-photos), [site diary](/features/site-diary) and the [Jovex Group case study](/case-studies/jovex-group).
+
+For a paper record, download our free [daily site diary template](/free-tools/templates/daily-site-diary) as a PDF or Excel file.

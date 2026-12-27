@@ -121,4 +121,11 @@ export const plantHireWetHireDockets: ContentPageData = {
     body: "Start a 14 day free trial and create your next wet hire day docket from the operator's phone. Or book a call and we'll walk you through it.",
   },
   dateModified: '2026-12-27',
+  relatedLinks: [
+    {
+      href: '/free-tools/templates/plant-hire-day-docket',
+      title: 'Free plant hire day docket template',
+      text: 'A blank day docket for wet and dry hire, as a PDF or Excel file.',
+    },
+  ],
 };

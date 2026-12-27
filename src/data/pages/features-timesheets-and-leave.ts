@@ -95,6 +95,11 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/templates/weekly-timesheet',
+      title: 'Free weekly timesheet template',
+      text: 'A blank weekly timesheet with hours for each day and blank allowance fields.',
+    },
+    {
       href: '/features/timesheets-and-leave/leave-requests',
       title: 'Leave requests and approvals',
       text: 'Crew request annual, sick or other leave from a calendar, and approved leave shows on the timesheet.',

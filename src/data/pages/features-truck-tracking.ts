@@ -95,6 +95,11 @@ export const featuresTruckTracking: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/calculators/truck-loads',
+      title: 'Truck loads calculator',
+      text: 'Work out how many truck loads a volume of material needs, by volume and by payload.',
+    },
+    {
       href: '/features/truck-tracking/loads-to-project-quantities',
       title: 'Loads to project quantities',
       text: 'On civil projects, each load comes off the quantity still to come in automatically.',

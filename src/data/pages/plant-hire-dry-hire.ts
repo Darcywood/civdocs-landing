@@ -111,4 +111,11 @@ export const plantHireDryHire: ContentPageData = {
     body: "Start a 14 day free trial and schedule your next dry hire job in CivDocs. Or book a call and we'll walk you through it.",
   },
   dateModified: '2026-12-27',
+  relatedLinks: [
+    {
+      href: '/free-tools/templates/plant-hire-day-docket',
+      title: 'Free plant hire day docket template',
+      text: 'Includes a dry hire section for hour meter, fuel and condition when the machine goes out and comes back.',
+    },
+  ],
 };

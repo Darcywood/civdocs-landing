@@ -94,6 +94,11 @@ export const featuresSiteDiary: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/templates/daily-site-diary',
+      title: 'Free daily site diary template',
+      text: 'A blank daily site diary for weather, work done, plant, labour and truck loads.',
+    },
+    {
       href: '/features/site-diary/docket-photos',
       title: 'Docket photos',
       text: 'Truck docket photos uploaded in the site diary and added to the project scope.',

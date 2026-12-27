@@ -125,6 +125,11 @@ export const featuresPrestarts: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/templates/plant-prestart-checklist',
+      title: 'Free plant prestart checklist template',
+      text: 'A blank prestart checklist with 23 checks, a faults section and sign-off.',
+    },
+    {
       href: "/features/prestarts/fault-reporting",
       title: "Fault reporting",
       text: "Faults marked on a prestart notify the mechanic straight away and stay on the dashboard until fixed.",

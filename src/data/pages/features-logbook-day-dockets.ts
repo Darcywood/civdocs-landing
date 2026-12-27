@@ -107,6 +107,11 @@ export const featuresLogbookDayDockets: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: '/free-tools/templates/plant-hire-day-docket',
+      title: 'Free plant hire day docket template',
+      text: 'A blank day docket for wet and dry hire, as a PDF or Excel file.',
+    },
+    {
       href: '/case-studies/elev8-earthworks',
       title: 'Customer story',
       text: 'How Elev8 Earthworks moved off paper docket books into Xero.',
