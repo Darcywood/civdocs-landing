@@ -54,7 +54,7 @@ For example, "oil dripping from the left lift ram, started yesterday" is more us
 
 The mechanic is notified straight away, and the fault shows on the main dashboard and on that machine's dashboard. The mechanic or an admin marks it as fixed, which clears it everywhere it shows.
 
-The machine's page in [plant and equipment](/features/plant-and-equipment) keeps its faults with its prestart history and service and maintenance history. Photos from earlier faults can help show whether a problem keeps coming back.
+The machine's page in [plant and equipment](/features/plant-and-equipment) keeps its faults with its prestart history and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Photos from earlier faults can help show whether a problem keeps coming back.
 
 ## Photos and risk assessments
 

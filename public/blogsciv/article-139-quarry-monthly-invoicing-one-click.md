@@ -93,4 +93,6 @@ Once a docket is sent, it goes onto the quarry page as a charge, ready for the a
 
 With the quarry toggle in Settings > Organisations.
 
+[Castle Equipment](/case-studies/castle-equipment), a plant hire and quarry business in Western Australia, uses the CivDocs quarry section for loads in and out, quarry dockets, material pricing and monthly invoicing.
+
 See [monthly quarry invoicing](/industries/quarries/monthly-invoicing), [quarry](/features/quarry) and [CivDocs integrations](/integrations).

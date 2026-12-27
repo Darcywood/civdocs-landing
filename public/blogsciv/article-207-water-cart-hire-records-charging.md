@@ -44,7 +44,7 @@ Clients can have different machine and labour charge-out rates, and CivDocs char
 
 ## Machine records
 
-Each water cart's page keeps its prestart history, faults, hours, and service and maintenance history. Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel.
+Each water cart's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel.
 
 ## Customer example
 

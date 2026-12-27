@@ -87,4 +87,6 @@ Yes. Float shifts can be added from the main dashboard, and operators can add th
 
 You can still record the float you charge the client. CivDocs tracks what you charge the client for the float, not the float company's cost.
 
+[Fogarty Earthmoving](/case-studies/fogarty-earthmoving) used a paper docket book before CivDocs and kept missing attachments and float fees on invoices. Since March 2026, Morgan has used CivDocs, including float fees, and those charges aren't getting missed anymore.
+
 See [float fees](/features/plant-and-equipment/float-fees) and [trucks and haulage](/industries/trucks-and-haulage) for more.

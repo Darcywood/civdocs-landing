@@ -86,7 +86,7 @@ Small ute faults, like a worn wiper or a slow puncture, are easy to put off. Bec
 
 ## JAL Civil Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps service and maintenance history on each machine in CivDocs. The same idea applies to utes, with service history kept on each light vehicle's page.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) on each machine in CivDocs. The same idea applies to utes, with service history kept on each light vehicle's page.
 
 See [light vehicles](/features/plant-and-equipment/light-vehicles) and [service reminders](/features/plant-and-equipment/service-reminders).
 

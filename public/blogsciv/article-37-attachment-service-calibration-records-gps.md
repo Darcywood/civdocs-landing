@@ -48,7 +48,7 @@ Machines have service reminders that can email before a machine is due. Attachme
 
 ## Service history on machines
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) uses CivDocs for a service and maintenance history for each machine, alongside digital prestarts and day dockets, after moving off paper dockets and paper prestarts.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) uses CivDocs for [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) for each machine, alongside digital prestarts and day dockets, after moving off paper dockets and paper prestarts.
 
 ## Why calibration records matter for GPS and UTS
 

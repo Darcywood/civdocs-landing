@@ -2,7 +2,7 @@
 
 There's a familiar scene on civil sites all over Australia. The survey company has sent a CSV of control points. The grader operator or site engineer arrives on site, sets up the total station somewhere sensible, and starts shooting marks. Third retro in, the coordinates still don't match. They move. Try again. It's forty minutes into the morning and they're still not set up.
 
-The problem isn't that the marks are wrong. It's that nobody knows where the marks actually are. The CSV is a list of coordinates. The marks are dots in a paddock. Without knowing which dot corresponds to which coordinate — before you arrive on site — you end up shooting everything until something matches.
+The problem isn't that the marks are wrong. It's that nobody knows where the marks actually are. The CSV is a list of coordinates. The marks are dots in a paddock. Without knowing which dot corresponds to which coordinate (before you arrive on site) you end up shooting everything until something matches.
 
 This is a solved problem. Converting your control point CSV to KML and opening it in Google Earth before you arrive on site takes less than three minutes and turns a guessing exercise into a planned setup with known sight lines, verified accessibility, and a clear map of where every mark is before the machine is off the truck.
 
@@ -18,9 +18,9 @@ CB001, 322387.109, 5812234.671, 91.023
 TBM-01, 321987.450, 5811895.230, 86.778
 ```
 
-The coordinates tell you precisely where each mark is — in MGA terms. But on the ground, a mark is a brass plug in a concrete block, a steel pin with a witness post, or a PK nail in a road kerb. They don't announce themselves.
+The coordinates tell you precisely where each mark is, in MGA terms. But on the ground, a mark is a brass plug in a concrete block, a steel pin with a witness post, or a PK nail in a road kerb. They don't announce themselves.
 
-Without a way to visualise the coordinate grid against the physical landscape, you're navigating by dead reckoning. You know the coordinates but you can't see where they are relative to the site features — the access track, the fence line, the cutting that's already been started, the utilities trench.
+Without a way to visualise the coordinate grid against the physical landscape, you're navigating by dead reckoning. You know the coordinates but you can't see where they are relative to the site features, the access track, the fence line, the cutting that's already been started, the utilities trench.
 
 A KML in Google Earth solves this by rendering every point as a named marker on satellite imagery. You can see RM1 is at the end of the gravel track, CB001 is on top of the embankment on the western boundary, and TBM-01 is in the middle of the proposed bulk cut (which means it's going to be buried if you don't use it before the 'dozer comes through).
 
@@ -43,7 +43,7 @@ Name, Easting, Northing, Elevation
 
 If the survey company sends you a Trimble JXL, DC file, or other proprietary job file, ask them to also export a CSV. Most survey software exports to CSV in two clicks. A surveyor who can't produce a CSV from their job file shouldn't be doing survey control.
 
-If you only have a PDF report with coordinates in a table, you can manually type the values into a CSV in a text editor or Excel — it's tedious but it works for small control networks.
+If you only have a PDF report with coordinates in a table, you can manually type the values into a CSV in a text editor or Excel. It's tedious but it works for small control networks.
 
 ---
 
@@ -51,9 +51,9 @@ If you only have a PDF report with coordinates in a table, you can manually type
 
 Go to [civdocs.com.au/free-tools/csv-to-kml](https://www.civdocs.com.au/free-tools/csv-to-kml).
 
-Upload your CSV. Select the datum (GDA2020 for most surveys since 2020; GDA94 for older projects). Select the MGA zone — if you're not sure which zone, hit "Find My Zone" to use your device's location.
+Upload your CSV. Select the datum (GDA2020 for most surveys since 2020; GDA94 for older projects). Select the MGA zone, if you're not sure which zone, hit "Find My Zone" to use your device's location.
 
-Click Generate. The tool converts your MGA coordinates to geographic coordinates (lat/lon) using the Redfearn series and produces a KML file. It also shows you an interactive preview map with all points plotted — a quick sanity check that the points appear in the right geographic area before you download.
+Click Generate. The tool converts your MGA coordinates to geographic coordinates (lat/lon) using the Redfearn series and produces a KML file. It also shows you an interactive preview map with all points plotted, a quick sanity check that the points appear in the right geographic area before you download.
 
 Download the KML file. The whole process takes under two minutes from CSV to downloaded KML.
 
@@ -71,7 +71,7 @@ All your control points appear as named markers on the satellite imagery.
 
 **Which marks are safe for the duration of the job.** A mark in the middle of the proposed cut is going to be destroyed. A mark on the existing road pavement is going to be overlaid. Identify which marks will survive the earthworks program and which need to be transferred before they're lost.
 
-**Which marks you can see from your proposed instrument positions.** For a backsight/foresight setup, you need two marks you can see from your instrument position. With marks on the map, you can visually trace whether a sight line from your proposed position to two marks is clear — or whether there's an embankment, a windrow, or a shed in the way.
+**Which marks you can see from your proposed instrument positions.** For a backsight/foresight setup, you need two marks you can see from your instrument position. With marks on the map, you can visually trace whether a sight line from your proposed position to two marks is clear, or whether there's an embankment, a windrow, or a shed in the way.
 
 **Mark separation and geometry.** For most control setups, you want your backsight and foresight marks to be as far apart as possible and at a reasonable angle to your instrument position. The map lets you assess this before you're on site with a tripod up and realising your two closest marks are 30 metres apart and directly in line with each other.
 
@@ -97,7 +97,7 @@ With this planned, your on-site setup is a confirmation exercise, not a discover
 
 ## The Shooting Retros Problem: Why It Happens and How to Stop It
 
-Shooting retros to establish position — selecting a random instrument position and observing marks until you find two that match the job coordinate system — is a time-consuming field method that's often used when proper planning hasn't been done.
+Shooting retros to establish position (selecting a random instrument position and observing marks until you find two that match the job coordinate system) is a time-consuming field method that's often used when proper planning hasn't been done.
 
 The specific failure mode:
 
@@ -108,7 +108,7 @@ The specific failure mode:
 
 This can take anywhere from 20 minutes to most of a morning, depending on how many marks are in the area and how carefully they were described in the survey report.
 
-The solution is not faster retro-shooting. It's knowing where the marks are before you start — which is exactly what a KML in Google Earth gives you.
+The answer is not faster retro-shooting. It's knowing where the marks are before you start, which is exactly what a KML in Google Earth gives you.
 
 With a KML on Google Earth, you walk straight to RM1 because you can see on the satellite image that it's beside the concrete headwall at the northern end of the drainage structure. You set up, observe CB001 and TBM-01 as your known points, and you're working inside twenty minutes.
 
@@ -127,7 +127,7 @@ This is the difference between navigating with a map and navigating with a GPS. 
 Before you go to site:
 
 1. Get the control point CSV from the survey company
-2. Convert to KML at [civdocs.com.au/free-tools/csv-to-kml](https://www.civdocs.com.au/free-tools/csv-to-kml) — takes under two minutes
+2. Convert to KML at [civdocs.com.au/free-tools/csv-to-kml](https://www.civdocs.com.au/free-tools/csv-to-kml): takes under two minutes
 3. Open in Google Earth, review mark locations, plan your instrument position and control marks
 
 On site:
@@ -145,17 +145,17 @@ The difference between planning this in the office and discovering it on site is
 
 [Open the CSV to KML Converter →](https://www.civdocs.com.au/free-tools/csv-to-kml)
 
-No login. No account. Works with Trimble, Topcon, Leica, and any total station CSV export. GDA2020 and GDA94, MGA Zones 46–56.
+No login. No account. Works with Trimble, Topcon, Leica, and any total station CSV export. GDA2020 and GDA94, MGA Zones 46 to 56.
 
 ---
 
 ## Frequently Asked Questions
 
 **What if the survey company hasn't sent me a CSV?**
-Ask for one. Any licensed surveyor can export a CSV from their job file. If they've provided a PDF report with coordinates in a table, you can manually create a CSV in a text editor (Name, Easting, Northing, Elevation, one row per point). For a small control network of 10–15 marks, this takes less than five minutes.
+Ask for one. Any licensed surveyor can export a CSV from their job file. If they've provided a PDF report with coordinates in a table, you can manually create a CSV in a text editor (Name, Easting, Northing, Elevation, one row per point). For a small control network of 10 to 15 marks, this takes less than five minutes.
 
 **What if the satellite imagery in Google Earth is out of date for my site?**
-Google Earth imagery is updated regularly but is not live. For a new development area, the satellite imagery may show paddock or pre-development condition. The marks will still appear in the correct geographic position — the imagery just won't show site works that are more recent than the last image capture. The mark locations relative to known permanent features (roads, buildings, boundaries) will still be identifiable.
+Google Earth imagery is updated regularly but is not live. For a new development area, the satellite imagery may show paddock or pre-development condition. The marks will still appear in the correct geographic position, but the imagery just won't show site works that are more recent than the last image capture. The mark locations relative to known permanent features (roads, buildings, boundaries) will still be identifiable.
 
 **Can I share the KML with the grader operator or machine control tech?**
 Yes. Email the KML file or share it via any file sharing service. Anyone with Google Earth (free) can open the KML and see the control point locations. For machine control techs, it's useful context for confirming the control network before calibrating.
@@ -164,7 +164,7 @@ Yes. Email the KML file or share it via any file sharing service. Anyone with Go
 If the survey company has provided marks in both datums (common on projects that connect to existing infrastructure), you need to be careful. Confirm with the surveyor which marks are in which datum, and whether the design model and machine control setup are referenced to one datum consistently. Mixing GDA94 and GDA2020 marks in the same setup introduces approximately 1.8 metres of systematic error.
 
 **Does this work for drainage setout as well as grading?**
-Yes. The workflow is the same for any setout task where control points are involved — bulk earthworks, drainage setout, pavement setout, structure setout. The KML shows you where the marks are; the total station setup on those marks is how you extend the coordinate system to the work area.
+Yes. The workflow is the same for any setout task where control points are involved, bulk earthworks, drainage setout, pavement setout, structure setout. The KML shows you where the marks are; the total station setup on those marks is how you extend the coordinate system to the work area.
 
 ---
 

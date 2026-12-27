@@ -98,4 +98,6 @@ Every job that's been worked but isn't on an invoice yet, with the total, number
 
 Yes. Hired-in machines can be set up with the hire rate, and profit is tracked against hire, fuel and levies.
 
+[Glade Civil](/case-studies/glade-civil) moved from DocketBook to CivDocs in March 2026 to track machine profitability and servicing and maintenance across the fleet. Each machine's Earnings and upkeep gives a running view of each grader.
+
 See [machine profit](/plant-hire/machine-profit), the [dashboard](/features/dashboard) and [ready to claim and invoice](/features/dashboard/ready-to-claim-and-invoice).

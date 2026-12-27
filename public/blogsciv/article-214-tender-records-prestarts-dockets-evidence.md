@@ -35,7 +35,7 @@ The Machines tab on the Forms page shows every machine with its risk assessment,
 
 ## Service history
 
-Each machine's page keeps its service and maintenance history, and service reminders can be emailed before a machine is due.
+Each machine's page keeps its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and service reminders can be emailed before a machine is due.
 
 ## Tickets and licences
 

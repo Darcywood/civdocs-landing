@@ -92,4 +92,6 @@ No. Only approved leave blocks the person in Scheduling.
 
 No. Nothing goes out until you click Release or Release all.
 
+[Bellcon Projects](/case-studies/bellcon-projects) uses job scheduling to organise crews across jobs. Scheduling warns about leave and double-bookings.
+
 See [scheduling](/features/scheduling), [scheduling clash warnings](/features/scheduling/clash-warnings) and [leave requests](/features/timesheets-and-leave/leave-requests).

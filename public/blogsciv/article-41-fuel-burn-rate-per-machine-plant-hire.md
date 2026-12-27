@@ -88,4 +88,6 @@ Yes. The fuel burn rate drives fuel levies.
 
 Yes. A fuel levy can be set for each client.
 
+[HRV Earthmoving](/case-studies/hrv-earthmoving) couldn't track fuel across the fleet before CivDocs. With CivDocs, fuel is tracked.
+
 See [machine profitability](/features/plant-and-equipment/machine-profitability), [client rates](/plant-hire/client-rates) and [per-client rates and fuel levy](/features/clients/per-client-rates-and-fuel-levy).

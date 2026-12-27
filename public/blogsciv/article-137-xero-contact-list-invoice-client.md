@@ -94,4 +94,6 @@ No. Editing a client in one system doesn't update the other.
 
 Client rates apply to jobs linked to that client, and client rates override the standard machine rates.
 
+[BGH & Civil](/case-studies/bgh-civil) uses the New Client Account Form in CivDocs, which they can send to clients and get back signed, with an option to add the client to Xero.
+
 See [Xero invoicing](/integrations/xero/invoicing), [clients](/features/clients) and [CivDocs and Xero](/integrations/xero).

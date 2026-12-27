@@ -93,4 +93,6 @@ The fuel levy shows on the job, along with other charges logged on it.
 
 Yes, for the budgeted fuel rate method, because CivDocs works off what the machine burns per hour.
 
+[Castle Equipment](/case-studies/castle-equipment) sets material prices and fuel levy rates per client in the CivDocs quarry section.
+
 See [per-client rates and fuel levy](/features/clients/per-client-rates-and-fuel-levy), [client rates](/plant-hire/client-rates) and [clients](/features/clients).

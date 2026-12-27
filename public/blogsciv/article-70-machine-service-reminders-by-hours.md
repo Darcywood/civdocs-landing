@@ -46,7 +46,7 @@ Each machine's page also shows its service reminders and hours, and can flag a s
 
 ## After the service
 
-Once the service is done, record it in the machine's service and maintenance history, which sits on the machine's page in [plant and equipment](/features/plant-and-equipment). That keeps a record of what was done and when, which helps at the next service and if the machine is sold later.
+Once the service is done, record it in the machine's [service history](/features/plant-and-equipment/service-history), which sits on the machine's page in [plant and equipment](/features/plant-and-equipment). That keeps a record of what was done and when, which helps at the next service and if the machine is sold later.
 
 ## Machines, utes and attachments
 

@@ -21,7 +21,7 @@ When an auditor or client asks for paperwork, it used to be a scramble. Records 
 
 1. Ask what records the auditor wants, and for which dates and machines.
 2. Gather prestarts for those machines and dates from Forms or each machine's page.
-3. Gather service and maintenance history for each machine.
+3. Gather [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) for each machine.
 4. Gather SWMS and their sign-off records.
 5. Check employee tickets and licences are current.
 6. Gather job documents like TMPs, TGSs and permits from Site Docs.

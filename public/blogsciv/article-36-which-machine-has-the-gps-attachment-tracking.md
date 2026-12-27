@@ -81,4 +81,6 @@ Attachments are set up in their own list under Plant > Attachments, and added to
 
 Any attachment, such as a mower attachment for a posi track, GPS, a UTS or hammers.
 
+[Glade Civil](/case-studies/glade-civil) is a Victorian wet hire specialist running 7 Caterpillar 140M to 150M graders with Trimble GPS and UTS 3D machine control. Glade uses CivDocs to track UTS/GPS attachments, and attachment charges stop getting missed.
+
 See [attachments](/features/plant-and-equipment/attachments), [plant and equipment](/features/plant-and-equipment) and [machine utilisation](/features/dashboard/machine-utilisation).

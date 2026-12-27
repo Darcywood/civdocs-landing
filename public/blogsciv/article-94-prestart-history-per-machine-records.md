@@ -39,7 +39,7 @@ If a client or auditor asks for prestart records for a machine, they can be foun
 
 ## Service history alongside
 
-The machine's page also keeps service and maintenance history. Looking at prestarts, faults and servicing together gives a fuller picture of how the machine has been looked after. See [service reminders](/features/plant-and-equipment/service-reminders).
+The machine's page also keeps [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Looking at prestarts, faults and servicing together gives a fuller picture of how the machine has been looked after. See [service reminders](/features/plant-and-equipment/service-reminders).
 
 ## Over the life of a machine
 

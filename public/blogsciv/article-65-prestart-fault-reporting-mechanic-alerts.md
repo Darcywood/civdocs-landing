@@ -43,7 +43,7 @@ A simple routine for the mechanic:
 2. Open the fault and read any note or photo the operator added.
 3. Inspect the machine and do the repair.
 4. Mark the fault as fixed once the work is done.
-5. Record the repair in the machine's service and maintenance history.
+5. Record the repair in the machine's [maintenance](/features/plant-and-equipment/maintenance).
 
 ## Making photos and notes compulsory
 

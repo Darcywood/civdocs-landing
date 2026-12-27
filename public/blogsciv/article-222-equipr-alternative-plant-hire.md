@@ -35,7 +35,7 @@ EQUIPR's site says it integrates with Xero, MYOB, QuickBooks and other accountin
 
 ## Customer example
 
-Morgan from Fogarty Earthmoving says CivDocs "makes sure I never forget to invoice hours or attachments."
+Morgan from [Fogarty Earthmoving](/case-studies/fogarty-earthmoving) says CivDocs "makes sure I never forget to invoice hours or attachments."
 
 ## Offline
 
@@ -51,7 +51,7 @@ CivDocs doesn't work offline, as the logbook needs reception. If your crews spen
 
 ## Prestarts and servicing
 
-Operators do prestarts on the phone, and faults alert the mechanic. Each machine's page keeps service and maintenance history, and service reminders can be emailed before a machine is due.
+Operators do prestarts on the phone, and faults alert the mechanic. Each machine's page keeps [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and service reminders can be emailed before a machine is due.
 
 ## Tickets and licences
 

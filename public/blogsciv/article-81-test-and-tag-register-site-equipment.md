@@ -73,7 +73,7 @@ Chains and slings often travel with toolkits or containers. If they're grouped i
 
 ## JAL Civil Earthworks and HLM Earthworks
 
-[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps service and maintenance history on each machine in CivDocs. [HLM Earthworks](/case-studies/hlm-earthworks) runs a mixed fleet across Queensland and into northern NSW. Site gear like chains and slings moves between jobs too, so a register with warnings helps keep testing on track.
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) keeps [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) on each machine in CivDocs. [HLM Earthworks](/case-studies/hlm-earthworks) runs a mixed fleet across Queensland and into northern NSW. Site gear like chains and slings moves between jobs too, so a register with warnings helps keep testing on track.
 
 The [test and tag register](/features/site-equipment/test-and-tag-register) page has more detail.
 

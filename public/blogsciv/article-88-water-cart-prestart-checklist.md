@@ -49,7 +49,7 @@ A water trailer towed behind a ute or truck is different from a water cart. In C
 
 ## Servicing
 
-Keep the water cart's service and maintenance history with the vehicle in Plant, and check the dashboard for services due so it doesn't run past its service.
+Keep the water cart's [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) with the vehicle in Plant, and check the dashboard for services due so it doesn't run past its service.
 
 ## Filling the tank
 

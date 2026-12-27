@@ -24,7 +24,7 @@ Plant that goes out together, like a truck and tag trailer carrying an excavator
 
 If an operator builds their own combo, it's flagged to admins to set a rate for that job.
 
-## Glade Civil's posi tracks
+## [Glade Civil](/case-studies/glade-civil)'s posi tracks
 
 Glade Civil backs up its grader fleet with CAT 299 Posi Track loaders with box blades and grading attachments. Glade uses CivDocs to track UTS/GPS and float movements, and float fees and attachment charges stop getting missed.
 

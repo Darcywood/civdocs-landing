@@ -41,7 +41,7 @@ Floats can be pulled into an invoice with logbook days and materials and charges
 
 ## Customer examples
 
-Glade Civil uses CivDocs for float fees, and Reece says it's "perfect for tracking UTS/GPS and float movements." Fogarty Earthmoving also uses float fees, and attachments and float fees are no longer missed.
+[Glade Civil](/case-studies/glade-civil) uses CivDocs for float fees, and Reece says it's "perfect for tracking UTS/GPS and float movements." Fogarty Earthmoving also uses float fees, and attachments and float fees are no longer missed.
 
 ## Float shift checklist
 

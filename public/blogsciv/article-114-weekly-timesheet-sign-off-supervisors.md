@@ -91,6 +91,8 @@ They go through to Xero, MYOB or QuickBooks as a draft timesheet, and onto the l
 
 No. Clients can't sign off timesheets.
 
+[Bellcon Projects](/case-studies/bellcon-projects) has used CivDocs timesheets since April 2026. The week is submitted for approval to an admin or supervisor, who checks the PDF and signs off, or rejects it with notes.
+
 See [civil contractor timesheets](/civil-contractors/timesheets), [timesheets and leave](/features/timesheets-and-leave) and [payroll](/features/payroll).
 
 You can download our free [weekly timesheet template](/free-tools/templates/weekly-timesheet), with blank allowance fields, as a PDF or Excel file.

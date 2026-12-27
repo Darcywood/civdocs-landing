@@ -84,4 +84,6 @@ Every docket has its own number, which can be searched in the Jobs menu.
 
 If hours were changed, the admin can send the supervisor sign-off link back to be signed again.
 
+[ML Excavations](/case-studies/ml-excavations) and ML Civil Group have run on CivDocs since May 2026. If an employee puts in the wrong hours, the admin fixes them in the logbook overview and sends the supervisor sign-off link back to be signed again.
+
 See [day dockets](/features/logbook/day-dockets), [admin logbook overview](/features/logbook/admin-logbook-overview), the [logbook](/features/logbook) and [wet hire dockets](/plant-hire/wet-hire-dockets).

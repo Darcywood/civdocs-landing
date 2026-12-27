@@ -86,4 +86,6 @@ Yes. Switch on No supervisor sign off required in the setup for that job.
 
 Yes, such as TMPs, TGSs, JSAs and site plans.
 
+[HRV Earthmoving](/case-studies/hrv-earthmoving) sets a job up in 20 seconds, and the operators then select it on their phones.
+
 See [jobs](/features/jobs), [clients](/features/clients), [day dockets](/features/logbook/day-dockets), [scheduling](/features/scheduling) and [plant hire](/plant-hire).

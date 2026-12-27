@@ -26,7 +26,7 @@ Each machine can hold its risk assessment. The free CivDocs risk assessment tool
 
 ## Service history
 
-Service and maintenance history is kept on each machine's page. Service reminders can be set to email the mechanic before a machine is due, which helps keep servicing on schedule.
+[service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) are kept separately on each machine's page. Service reminders can be set to email the mechanic before a machine is due, which helps keep servicing on schedule.
 
 ## Prestarts and faults
 
@@ -95,5 +95,7 @@ Yes. Service and maintenance history is kept for each attachment, including cali
 ### Is the risk assessment tool free?
 
 Yes. The CivDocs machine risk assessment generator is free, with no account required.
+
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) uses the free CivDocs capability statement tool, alongside digital prestarts, day dockets and the service and maintenance history on each machine.
 
 Read [capability statements for plant hire operators](/blog/capability-statement-plant-hire-operator-australia-2026), see [plant hire](/plant-hire), [all case studies](/case-studies) and the [compare hub](/compare).

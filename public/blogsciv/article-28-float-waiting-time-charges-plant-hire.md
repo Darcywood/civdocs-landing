@@ -73,4 +73,6 @@ The float shows on that day's docket and creates its own receipt, so the waiting
 
 If a docket needs changing, the day can be cleared and the day docket voided, then redone. It's much easier to record waiting time on the day, though.
 
+[Glade Civil](/case-studies/glade-civil) moved to CivDocs in March 2026. CivDocs flags a float fee to the operator when a machine moves site, so float fees and UTS/GPS attachment charges stop getting missed.
+
 See [float fees](/features/plant-and-equipment/float-fees) for how float shift charges are set up, [day dockets](/features/logbook/day-dockets) for how the day's record is created and emailed, and [float shifts](/industries/trucks-and-haulage/float-shifts) for haulage businesses.

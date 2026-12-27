@@ -27,7 +27,7 @@ CivDocs also handles dry hire. Attachments can be dry hired out, and scheduled d
 
 ## Fleet records
 
-Each machine's page shows prestarts, faults, service reminders, hours, and service and maintenance history. Earnings and upkeep shows what the machine earned over any time frame, minus servicing, repayments and fuel.
+Each machine's page shows prestarts, faults, service reminders, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Earnings and upkeep shows what the machine earned over any time frame, minus servicing, repayments and fuel.
 
 Machines can be added one by one or bulk uploaded from a CSV, with up to about 6 rates each.
 

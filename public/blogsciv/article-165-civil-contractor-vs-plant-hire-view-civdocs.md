@@ -31,7 +31,7 @@ Switching between plant hire and civil contractor view modes is done in Settings
 
 Some businesses do both. Civil contractors can invoice hourly and day-rate work straight from a project without switching to plant hire view mode. Turn invoicing on in the project settings, create day dockets as usual, then click Create invoice in Projects to pull in every machine hour, material and charge. It's separate from progress claims.
 
-Fogarty Earthmoving is a plant hire and earthmoving business that also does internal jobs, where it uses progress claims, truck tracking dockets and scope tracking.
+[Fogarty Earthmoving](/case-studies/fogarty-earthmoving) is a plant hire and earthmoving business that also does internal jobs, where it uses progress claims, truck tracking dockets and scope tracking.
 
 ## Truck tracking in both views
 
