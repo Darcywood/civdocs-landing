@@ -56,7 +56,7 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
     {
       id: "where-the-earnings-come-from",
       h2: "Where the earnings come from",
-      body: "Machine earnings are pulled from what's logged in CivDocs. On plant hire jobs, the [logbook](/features/logbook) records machine hours, and the [prestart](/features/prestarts) locks that machine's hourly rate to the job, so when the operator logs their hours the cost goes to that job. Those hours land on the job ready for [invoicing](/features/invoicing).\n\nEach machine's page also keeps its service history and maintenance history, all in one place. See [plant service reminders](/features/plant-and-equipment/service-reminders) for getting services done on time, and [attachment charges](/features/plant-and-equipment/attachments) for making sure GPS, hammers and other attachments get charged.",
+      body: "Machine earnings are pulled from what's logged in CivDocs. On plant hire jobs, the [logbook](/features/logbook) records machine hours, and the [prestart](/features/prestarts) locks that machine's hourly rate to the job, so when the operator logs their hours the cost goes to that job. Those hours land on the job ready for [invoicing](/features/invoicing).\n\nEach machine's page also keeps its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) separately, and service, repair and expendable costs go into Earnings and upkeep. See [plant service reminders](/features/plant-and-equipment/service-reminders) for getting services done on time, and [attachment charges](/features/plant-and-equipment/attachments) for making sure GPS, hammers and other attachments get charged.",
     },
     {
       id: "machine-profitability-across-your-fleet",
@@ -101,5 +101,5 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
       text: 'How Glade Civil tracks machine profitability, servicing and float fees.',
     },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-27',
 };

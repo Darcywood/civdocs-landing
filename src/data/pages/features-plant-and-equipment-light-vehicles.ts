@@ -33,7 +33,7 @@ export const featuresPlantAndEquipmentLightVehicles: ContentPageData = {
     {
       id: "what-light-vehicles-tracks",
       h2: "What Plant > Light Vehicles tracks for every ute and car",
-      body: "| Feature | How it works in CivDocs |\n|---|---|\n| Assigned driver | Assign each company car or ute to the person who drives it |\n| Digital prestarts with odometer | Drivers pick their vehicle, enter the odometer reading, work through the checklist and sign off |\n| Fault alerts | Any fault marked on a prestart works just like a machine fault: it alerts the mechanic and stays visible on the dashboard until fixed |\n| Kilometre service intervals | Set service intervals by kilometres so both the admin and the mechanic get a reminder when a service is due |\n| Documents and history | Upload each vehicle's risk assessment and keep its full service history in one place |\n| Weekly recurring enforcement | Pair with [recurring forms](/features/forms-and-safety) so a weekly ute prestart blocks the driver's timesheet until completed |",
+      body: "| Feature | How it works in CivDocs |\n|---|---|\n| Assigned driver | Assign each company car or ute to the person who drives it |\n| Digital prestarts with odometer | Drivers pick their vehicle, enter the odometer reading, work through the checklist and sign off |\n| Fault alerts | Any fault marked on a prestart works just like a machine fault: it alerts the mechanic and stays visible on the dashboard until fixed |\n| Kilometre service intervals | Set service intervals by kilometres so both the admin and the mechanic get a reminder when a service is due |\n| Documents and history | Upload each vehicle's risk assessment and keep its service history in one place. Light vehicles have [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) as well |\n| Weekly recurring enforcement | Pair with [recurring forms](/features/forms-and-safety) so a weekly ute prestart blocks the driver's timesheet until completed |",
       screenshot: {
         src: "/images/pages/wave2-faults.webp",
         alt: "CivDocs dashboard fault reporting showing active faults awaiting mechanic sign-off",
@@ -91,6 +91,16 @@ export const featuresPlantAndEquipmentLightVehicles: ContentPageData = {
       title: "Service reminders",
       text: "Automated service alerts across machines and fleet vehicles.",
     },
+    {
+      href: "/features/plant-and-equipment/service-history",
+      title: "Service history",
+      text: "Planned services and completed work for each machine, truck and light vehicle.",
+    },
+    {
+      href: "/features/plant-and-equipment/maintenance",
+      title: "Maintenance",
+      text: "Breakdown repairs and expendables.",
+    },
   ],
-  dateModified: '2026-12-26',
+  dateModified: '2026-12-27',
 };

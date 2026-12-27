@@ -51,7 +51,7 @@ export const featuresPrestartsMachineHoursCheck: ContentPageData = {
     {
       id: "where-the-machines-hours-show",
       h2: "Where the machine's hours show",
-      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its service and maintenance history in one place. Service reminder emails go out before a machine is due for a service. See [service reminders](/features/plant-and-equipment/service-reminders).",
+      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) kept separately. Service reminder emails go out before a machine is due for a service. See [service reminders](/features/plant-and-equipment/service-reminders).",
     },
     {
       id: "machine-hours-and-the-job",

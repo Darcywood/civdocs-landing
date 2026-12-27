@@ -61,7 +61,7 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
     {
       id: "where-faults-show-up-on-the-machine",
       h2: "Where faults show up on the machine",
-      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its service and maintenance history in one place. So a machine's faults sit with the rest of its history.\n\nIn plant hire view mode, completed prestarts also show in the [logbook](/features/logbook).",
+      body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) kept separately. So a machine's faults sit with the rest of its history.\n\nIn plant hire view mode, completed prestarts also show in the [logbook](/features/logbook).",
     },
     {
       id: "fault-reporting-for-plant-hire-and-civil-crews",

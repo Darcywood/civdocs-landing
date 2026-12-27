@@ -46,6 +46,8 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 - [Plant and equipment](https://www.civdocs.com.au/features/plant-and-equipment): Machines, attachments, combos, float fees and servicing.
 - [Machine profitability](https://www.civdocs.com.au/features/plant-and-equipment/machine-profitability): Earnings and upkeep for each machine, owned or hired in.
 - [Service reminders](https://www.civdocs.com.au/features/plant-and-equipment/service-reminders): Service reminder emails before a machine is due.
+- [Service history](https://www.civdocs.com.au/features/plant-and-equipment/service-history): Planned services for each machine on a timeline by hours, recorded by uploading a service sheet or creating a field service report in CivDocs.
+- [Maintenance](https://www.civdocs.com.au/features/plant-and-equipment/maintenance): Breakdown repairs and expendables for each machine, with costs going into earnings and upkeep.
 - [Attachments](https://www.civdocs.com.au/features/plant-and-equipment/attachments): GPS, hammers and other attachments charged daily or hourly.
 - [Float fees](https://www.civdocs.com.au/features/plant-and-equipment/float-fees): Float shift charges with distance and waiting time.
 - [Combos](https://www.civdocs.com.au/features/plant-and-equipment/combos): Plant that goes out together, charged at one combo rate.
