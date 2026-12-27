@@ -261,6 +261,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/security" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Security
+                    </a>
+                  </li>
+                  <li>
                     <CookiePreferencesButton className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm" />
                   </li>
                 </ul>
