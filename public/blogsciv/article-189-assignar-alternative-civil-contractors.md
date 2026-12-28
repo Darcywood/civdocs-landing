@@ -68,4 +68,4 @@ It's one docket for everything that happened on a site that day, created by the 
 
 Yes. The 14 day free trial needs no credit card.
 
-See [CivDocs vs Assignar](/compare/civdocs-vs-assignar), the [Glade Civil case study](/case-studies/glade-civil), the [compare hub](/compare) and [start a free trial](/start-trial).
+See [CivDocs vs Assignar](/compare/civdocs-vs-assignar), the [Assignar alternatives](/alternatives/assignar) guide, the [Glade Civil case study](/case-studies/glade-civil), the [compare hub](/compare) and [start a free trial](/start-trial).

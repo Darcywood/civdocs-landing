@@ -158,6 +158,32 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [CivDocs vs QuarryLink](https://www.civdocs.com.au/compare/civdocs-vs-quarrylink): Comparison with QuarryLink quarry software.
 - [CivDocs vs MyTrucking](https://www.civdocs.com.au/compare/civdocs-vs-mytrucking): Comparison with MyTrucking.
 
+## Alternatives
+
+- [Software alternatives hub](https://www.civdocs.com.au/alternatives): Multi-option Australian alternatives guides for civil and plant hire software.
+- [Cloudcon alternatives](https://www.civdocs.com.au/alternatives/cloudcon): Top 5 Cloudcon alternatives in Australia.
+- [Varicon alternatives](https://www.civdocs.com.au/alternatives/varicon): Top 5 Varicon alternatives in Australia.
+- [Assignar alternatives](https://www.civdocs.com.au/alternatives/assignar): Top 5 Assignar alternatives in Australia.
+- [Docketbook alternatives](https://www.civdocs.com.au/alternatives/docketbook): Top 5 Docketbook alternatives in Australia.
+- [Record TIME alternatives](https://www.civdocs.com.au/alternatives/record-time): Top 5 Record TIME alternatives in Australia.
+- [Kynection alternatives](https://www.civdocs.com.au/alternatives/kynection): Top 5 Kynection alternatives in Australia.
+- [EQUIPR alternatives](https://www.civdocs.com.au/alternatives/equipr): Top 5 EQUIPR alternatives in Australia.
+- [Baseplan alternatives](https://www.civdocs.com.au/alternatives/baseplan): Top 5 Baseplan alternatives in Australia.
+
+## Best Plant Hire Software Guides
+
+- [Best plant hire software Australia](https://www.civdocs.com.au/best/plant-hire-software-australia): Comparison of the 6 best plant hire software platforms in Australia.
+- [Best plant hire docket app Australia](https://www.civdocs.com.au/best/plant-hire-docket-app-australia): Comparison of the 5 best digital plant hire docket apps in Australia.
+- [Best wet hire software Australia](https://www.civdocs.com.au/best/wet-hire-software-australia): Comparison of the 5 best wet hire software platforms in Australia.
+- [Best dry hire software Australia](https://www.civdocs.com.au/best/dry-hire-software-australia): Comparison of the 5 best dry hire software platforms in Australia.
+- [Best plant hire invoicing software Australia](https://www.civdocs.com.au/best/plant-hire-invoicing-software-australia): Comparison of the 5 best plant hire invoicing software platforms in Australia.
+
+## Best Civil Cost Tracking Software Guides
+
+- [Best civil cost tracking software Australia](https://www.civdocs.com.au/best/civil-cost-tracking-software-australia): Comparison of the 5 best civil cost tracking software options in Australia: CivDocs, Varicon, Cloudcon, Workbench and Assignar.
+- [Best civil job costing software Australia](https://www.civdocs.com.au/best/civil-job-costing-software-australia): Comparison of the 5 best civil job costing software options in Australia: CivDocs, Varicon, Workbench, Cloudcon and NextMinute.
+- [Best construction budget tracking software for civil contractors](https://www.civdocs.com.au/best/construction-budget-tracking-software-civil-contractors): Comparison of the 5 best construction budget tracking software options for civil contractors: CivDocs, Varicon, Cloudcon, Workbench and NextMinute.
+
 ## Free tools
 
 - [Free tools](https://www.civdocs.com.au/free-tools): Free utilities for civil contractors and plant hire.

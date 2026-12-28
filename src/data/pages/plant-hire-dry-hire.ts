@@ -117,5 +117,15 @@ export const plantHireDryHire: ContentPageData = {
       title: 'Free plant hire day docket template',
       text: 'Includes a dry hire section for hour meter, fuel and condition when the machine goes out and comes back.',
     },
+    {
+      href: '/best/dry-hire-software-australia',
+      title: 'Best dry hire software in Australia',
+      text: 'Comparing plant hire software? See how CivDocs sits against other dry hire options.',
+    },
+    {
+      href: '/best/plant-hire-software-australia',
+      title: 'Best plant hire software in Australia',
+      text: 'A multi-option guide to plant hire software used by Australian fleets.',
+    },
   ],
 };

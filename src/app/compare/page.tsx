@@ -282,6 +282,13 @@ export default function ComparePage() {
               We make CivDocs. Each comparison notes where the other product is the better fit, and we
               checked the facts against public product docs as of December 2026.
             </p>
+            <p className="text-sm text-gray-700 leading-relaxed mb-4 max-w-3xl">
+              Looking for a multi-option shortlist?{' '}
+              <Link href="/alternatives" className="text-[#FF8C32] hover:underline">
+                Browse our software alternatives guides
+              </Link>
+              .
+            </p>
             <p className="text-sm text-gray-500 mb-2">
               Checked by Darcy Wood, Founder of CivDocs · Last checked December 2026
             </p>

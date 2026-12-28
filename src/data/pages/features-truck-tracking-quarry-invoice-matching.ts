@@ -78,5 +78,12 @@ export const featuresTruckTrackingQuarryInvoiceMatching: ContentPageData = {
     h2: "Check the quarry invoice against what came onto site",
     body: "Start a 14 day free trial and photograph your dockets on site for a month. Or book a call and we'll walk you through quarry invoice matching.",
   },
+  relatedLinks: [
+    {
+      href: '/best/civil-cost-tracking-software-australia',
+      title: 'Best civil cost tracking software',
+      text: 'See how bill matching fits into civil cost tracking software.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

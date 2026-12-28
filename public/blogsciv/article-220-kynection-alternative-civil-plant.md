@@ -90,4 +90,4 @@ Yes. Different machine and labour charge-out rates can be set for each client, a
 
 Yes. The 14 day free trial can be started yourself with no credit card required.
 
-See [CivDocs vs Kynection](/compare/civdocs-vs-kynection), the [Glade Civil case study](/case-studies/glade-civil), [all case studies](/case-studies) and the [compare hub](/compare).
+See [CivDocs vs Kynection](/compare/civdocs-vs-kynection), the [Kynection alternatives](/alternatives/kynection) guide, the [Glade Civil case study](/case-studies/glade-civil), [all case studies](/case-studies) and the [compare hub](/compare).

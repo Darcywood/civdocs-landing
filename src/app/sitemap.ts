@@ -357,6 +357,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // If blog dir is missing in an edge environment, still serve static URLs
   }
 
+  const alternativesAndBestEntries: MetadataRoute.Sitemap = [
+    { url: `${SITE}/alternatives`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/cloudcon`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/varicon`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/assignar`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/docketbook`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/record-time`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/kynection`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/equipr`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/baseplan`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/plant-hire-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/plant-hire-docket-app-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/wet-hire-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/dry-hire-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/plant-hire-invoicing-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/civil-cost-tracking-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/civil-job-costing-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/construction-budget-tracking-software-civil-contractors`, lastModified: new Date('2026-12-28') },
+  ];
+
   const compareEntries: MetadataRoute.Sitemap = [
     {
       url: `${SITE}/compare`,
@@ -368,5 +388,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   ];
 
-  return [...staticEntries, ...compareEntries, ...blogEntries];
+  return [...staticEntries, ...compareEntries, ...alternativesAndBestEntries, ...blogEntries];
 }

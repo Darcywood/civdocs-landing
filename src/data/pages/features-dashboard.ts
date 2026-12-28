@@ -119,6 +119,11 @@ export const featuresDashboard: ContentPageData = {
       title: "Machine utilisation",
       text: "Plant hire machine utilisation per machine and across the fleet, compared with last month, against the target hours you set.",
     },
+    {
+      href: "/best/construction-budget-tracking-software-civil-contractors",
+      title: "Best construction budget tracking software",
+      text: "Compare how civil contractors can track project budgets.",
+    },
   ],
   dateModified: '2026-12-24',
 };

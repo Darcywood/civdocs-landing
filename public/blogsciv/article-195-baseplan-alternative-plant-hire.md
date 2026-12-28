@@ -91,4 +91,4 @@ Day dockets are attached to the invoice for Xero and QuickBooks.
 
 Yes. Machines can be added one by one or bulk uploaded from a CSV, with up to about 6 rates each.
 
-See [CivDocs vs Baseplan](/compare/civdocs-vs-baseplan), the [Glade Civil case study](/case-studies/glade-civil), [plant hire](/plant-hire) and [start a free trial](/start-trial).
+See [CivDocs vs Baseplan](/compare/civdocs-vs-baseplan), the [Baseplan alternatives](/alternatives/baseplan) guide, the [Glade Civil case study](/case-studies/glade-civil), [plant hire](/plant-hire) and [start a free trial](/start-trial).

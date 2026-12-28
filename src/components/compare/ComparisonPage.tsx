@@ -150,8 +150,28 @@ function fallbackOptionProfiles(data: ComparisonData): NonNullable<ComparisonDat
   };
 }
 
+const costTrackingCompareSlugs = new Set([
+  'civdocs-vs-varicon',
+  'civdocs-vs-cloudcon',
+  'civdocs-vs-workbench',
+  'civdocs-vs-assignar',
+]);
+
+const alternativesByCompareSlug: Record<string, string> = {
+  'civdocs-vs-cloudcon': '/alternatives/cloudcon',
+  'civdocs-vs-varicon': '/alternatives/varicon',
+  'civdocs-vs-assignar': '/alternatives/assignar',
+  'civdocs-vs-docketbook': '/alternatives/docketbook',
+  'civdocs-vs-record-time': '/alternatives/record-time',
+  'civdocs-vs-kynection': '/alternatives/kynection',
+  'civdocs-vs-equipr': '/alternatives/equipr',
+  'civdocs-vs-baseplan': '/alternatives/baseplan',
+};
+
 export default function ComparisonPage({ data }: ComparisonPageProps) {
   const otherComparisons = comparisons.filter((c) => c.slug !== data.slug);
+  const alternativesHref = alternativesByCompareSlug[data.slug];
+  const showCostTrackingGuide = costTrackingCompareSlugs.has(data.slug);
   const deepDiveSections = [
     ...data.differentiationThesis.sections,
     ...data.featureDeepDive.sections,
@@ -210,6 +230,26 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
             <p className="text-sm text-gray-600 leading-relaxed mb-3 max-w-3xl">
               {disclosure}
             </p>
+
+            {alternativesHref ? (
+              <p className="text-sm text-gray-700 leading-relaxed mb-3 max-w-3xl">
+                Comparing more than CivDocs and {data.competitor}? See our{' '}
+                <Link href={alternativesHref} className="text-[#FF8C32] hover:underline">
+                  {data.competitor} alternatives
+                </Link>{' '}
+                guide.
+              </p>
+            ) : null}
+
+            {showCostTrackingGuide ? (
+              <p className="text-sm text-gray-700 leading-relaxed mb-3 max-w-3xl">
+                Looking at cost tracking across several systems? See the{' '}
+                <Link href="/best/civil-cost-tracking-software-australia" className="text-[#FF8C32] hover:underline">
+                  best civil cost tracking software
+                </Link>{' '}
+                guide.
+              </p>
+            ) : null}
 
             <p className="text-sm text-gray-500 mb-2">
               {`${checkedBy} · Last checked ${lastChecked}`}

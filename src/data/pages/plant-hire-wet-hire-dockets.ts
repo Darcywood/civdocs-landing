@@ -123,5 +123,15 @@ export const plantHireWetHireDockets: ContentPageData = {
       title: 'Free plant hire day docket template',
       text: 'A blank day docket for wet and dry hire, as a PDF or Excel file.',
     },
+    {
+      href: '/best/wet-hire-software-australia',
+      title: 'Best wet hire software in Australia',
+      text: 'Comparing plant hire software? See how CivDocs sits against other wet hire options.',
+    },
+    {
+      href: '/best/plant-hire-software-australia',
+      title: 'Best plant hire software in Australia',
+      text: 'A multi-option guide to plant hire software used by Australian fleets.',
+    },
   ],
 };

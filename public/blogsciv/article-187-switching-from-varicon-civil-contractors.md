@@ -78,4 +78,4 @@ CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours go 
 
 Each project shows as on target, running hot or over budget while the job is still running.
 
-See [CivDocs vs Varicon](/compare/civdocs-vs-varicon), [civil contractors](/civil-contractors), [plant hire](/plant-hire) and [start a free trial](/start-trial).
+See [CivDocs vs Varicon](/compare/civdocs-vs-varicon), the [Varicon alternatives](/alternatives/varicon) guide, [civil contractors](/civil-contractors), [plant hire](/plant-hire) and [start a free trial](/start-trial).

@@ -110,6 +110,7 @@ export const fogartyEarthmoving: CaseStudyData = {
     { href: '/features/invoicing/civil-projects', title: 'Invoicing civil projects' },
     { href: '/industries/earthmoving/machine-hours', title: 'Machine hours for earthmoving' },
     { href: '/plant-hire', title: 'Plant hire software' },
+    { href: '/best/civil-cost-tracking-software-australia', title: 'Best civil cost tracking software' },
   ],
   jsonLd: {
     '@context': 'https://schema.org',

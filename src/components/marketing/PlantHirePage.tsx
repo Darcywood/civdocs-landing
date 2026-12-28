@@ -755,7 +755,12 @@ export default function PlantHirePage() {
               <p className="text-xl text-gray-600 leading-relaxed">
                 If you&apos;re weighing up CivDocs against another system, see{' '}
                 <Link href="/compare/civdocs-vs-cloudcon" className={linkClass}>CivDocs vs Cloudcon</Link> and{' '}
-                <Link href="/compare" className={linkClass}>all comparisons</Link>.
+                <Link href="/compare" className={linkClass}>all comparisons</Link>.{' '}
+                Comparing plant hire software? Start with the{' '}
+                <Link href="/best/plant-hire-software-australia" className={linkClass}>
+                  best plant hire software in Australia
+                </Link>{' '}
+                guide.
               </p>
             </FadeUp>
           </div>

@@ -104,6 +104,16 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       title: 'HRV Earthmoving',
       text: 'Stopped paying an employee to drive around collecting paper dockets, and saves around 30 hours a week.',
     },
+    {
+      href: '/best/plant-hire-invoicing-software-australia',
+      title: 'Best plant hire invoicing software in Australia',
+      text: 'Comparing plant hire software? See invoicing options for Xero, MYOB and QuickBooks.',
+    },
+    {
+      href: '/best/plant-hire-software-australia',
+      title: 'Best plant hire software in Australia',
+      text: 'A multi-option guide to plant hire software used by Australian fleets.',
+    },
   ],
   dateModified: '2026-12-24',
 };
