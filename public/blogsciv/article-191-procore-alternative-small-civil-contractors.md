@@ -8,7 +8,7 @@ Procore is a global construction management platform. Its site lists project man
 
 A small civil crew usually needs a short list done well: morning prestarts, hours, dockets, supervisor sign-off, payroll, invoices and a view of job costs. If the software is built around coordinating documents across a large head contractor project, a small crew can end up paying for a lot they don't use.
 
-Jacko at Elev8 Earthworks puts the crew's view plainly: "I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way."
+Jacko at [Elev8 Earthworks](/case-studies/elev8-earthworks) puts the crew's view plainly: "I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way."
 
 ## The daily routine in CivDocs
 
@@ -63,7 +63,7 @@ Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a
 
 ## Plant records without a separate system
 
-Small contractors still own machines that need servicing. Each machine's page keeps its prestart history, faults, hours, and service and maintenance history, and service reminders can be emailed before a machine is due. That keeps plant records with the job records instead of in a separate folder or app.
+Small contractors still own machines that need servicing. Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and service reminders can be emailed before a machine is due. That keeps plant records with the job records instead of in a separate folder or app.
 
 ## Frequently asked questions
 

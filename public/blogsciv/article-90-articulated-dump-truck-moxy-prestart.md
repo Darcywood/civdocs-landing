@@ -44,7 +44,7 @@ If your moxys need checks that the standard prestart doesn't cover, such as the 
 
 ## Moxy hours and servicing
 
-Machine hours are entered on step 1 of the prestart and checked against the last prestart for that machine. The moxy's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its service and maintenance history.
+Machine hours are entered on step 1 of the prestart and checked against the last prestart for that machine. The moxy's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, with its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance).
 
 ## Faults with photos
 

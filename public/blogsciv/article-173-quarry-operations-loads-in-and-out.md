@@ -96,4 +96,6 @@ Turn on the quarry toggle under Settings > Organisations.
 
 The customer gets a copy straight away by email and SMS, and it goes onto the quarry page as a charge.
 
+[Castle Equipment](/case-studies/castle-equipment) has its quarry operators log loads in and out in the CivDocs quarry section.
+
 See [quarry software](/industries/quarries), [quarry dockets](/features/quarry/quarry-dockets) and [truck tracking](/features/truck-tracking).

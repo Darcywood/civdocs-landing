@@ -1,6 +1,6 @@
 # Plant Hire Logbook Software Australia: What to Look For in 2026
 
-If you run a plant hire business in Australia, your logbook is the foundation of your invoicing. CivDocs is [plant hire software](/plant-hire) built around that logbook. Every hour your machines run, every attachment used, every overtime shift — it all needs to be captured correctly, approved by the right person, and translated into an accurate invoice.
+If you run a plant hire business in Australia, your logbook is the foundation of your invoicing. CivDocs is [plant hire software](/plant-hire) built around that logbook. Every hour your machines run, every attachment used, every overtime shift. It all needs to be captured correctly, approved by the right person, and translated into an accurate invoice.
 
 When that process breaks down, you lose money. And in most plant hire businesses running off paper logbooks, it breaks down constantly.
 
@@ -20,13 +20,13 @@ A plant hire logbook is a daily record of machine usage. For each day a machine 
 - Any faults or incidents
 - Supervisor sign-off
 
-This record is the basis for invoicing. When a client hires your machine, you invoice them based on the hours and usage recorded in the logbook. If the logbook is inaccurate, incomplete, or disputed — your invoice is too.
+This record is the basis for invoicing. When a client hires your machine, you invoice them based on the hours and usage recorded in the logbook. If the logbook is inaccurate, incomplete, or disputed, your invoice is too.
 
 ---
 
 ## The Problem with Paper Plant Hire Logbooks
 
-Paper logbooks have been the standard in Australian plant hire for decades. They work — until they don't.
+Paper logbooks have been the standard in Australian plant hire for decades. They work, until they don't.
 
 **Hours get missed.** An operator forgets to log a late shift. An attachment gets used but nobody writes it down. By the end of the week, the paper record doesn't match what actually happened on site.
 
@@ -46,13 +46,13 @@ The right logbook software eliminates all of these problems by digitising the pr
 
 **Operators log on site.** Hours, attachments, overtime, and job allocation are all entered by the operator on their phone at the end of each shift. No paper. No memory required.
 
-**Supervisors sign off digitally.** The supervisor reviews and approves the entry on their phone with a digital signature. The approval is timestamped and linked to their account — a proper audit trail.
+**Supervisors sign off digitally.** The supervisor reviews and approves the entry on their phone with a digital signature. The approval is timestamped and linked to their account, giving a proper audit trail.
 
 **Every entry is tied to the right job.** Hours don't float. Every entry is allocated to a specific job and client from the moment it's submitted.
 
 **Invoices are generated automatically.** Once entries are approved, they flow directly into an invoice. No retyping. No reconciliation. No missing charges.
 
-**Everything is stored permanently.** Every logbook entry, every supervisor sign-off, every invoice — all stored digitally and accessible at any time.
+**Everything is stored permanently.** Every logbook entry, every supervisor sign-off, every invoice, all stored digitally and accessible at any time.
 
 ---
 
@@ -62,13 +62,13 @@ CivDocs was built for civil contractors and plant hire operators across Australi
 
 Operators record machine hours, overtime, and attachments directly on site at the end of each shift. The entry includes the machine, the job, the hours, and any attachments used. The operator submits from their phone in under two minutes.
 
-The supervisor reviews the entry and signs off digitally — capturing a digital signature, a timestamp, and a job reference. Once approved, the entry is locked.
+The supervisor reviews the entry and signs off digitally, capturing a digital signature, a timestamp, and a job reference. Once approved, the entry is locked.
 
 From there, CivDocs generates an invoice directly from the approved logbook entries. Hours are allocated per job automatically. Attachments are charged at the correct rate. The invoice is ready to send without anyone having to retype a single number.
 
-Reece from Glade Civil described running graders across Tier One infrastructure:
+Reece from [Glade Civil](/case-studies/glade-civil) described running graders across Tier One infrastructure:
 
-"We're running graders across Tier One infrastructure — night shifts, live rail corridors, multiple machines on multiple sites. Every hour and UTS attachment needs to be logged correctly or the invoice to the head contractor is wrong. CivDocs captures it on site, supervisor signs it off, and it goes straight to billing. No more chasing operators at the end of the week."
+"We're running graders across Tier One infrastructure, night shifts, live rail corridors, multiple machines on multiple sites. Every hour and UTS attachment needs to be logged correctly or the invoice to the head contractor is wrong. CivDocs captures it on site, supervisor signs it off, and it goes straight to billing. No more chasing operators at the end of the week."
 
 ---
 
@@ -96,16 +96,16 @@ For plant hire operators already using Xero for accounting, this integration eli
 ## Frequently Asked Questions
 
 **What is the best plant hire logbook software in Australia?**
-CivDocs is purpose-built for Australian plant hire operators and civil contractors. It handles daily logbook entries, supervisor sign-offs, attachment tracking, automatic invoice generation, and Xero integration — all from a mobile app designed for site use.
+CivDocs is purpose-built for Australian plant hire operators and civil contractors. It handles daily logbook entries, supervisor sign-offs, attachment tracking, automatic invoice generation, and Xero integration, all from a mobile app designed for site use.
 
 **How does plant hire invoicing software work?**
-In CivDocs, operators log hours and attachments on site. Supervisors approve digitally. CivDocs generates the invoice automatically from the approved entries — allocating hours and attachments to the correct job at the correct rate.
+In CivDocs, operators log hours and attachments on site. Supervisors approve digitally. CivDocs generates the invoice automatically from the approved entries, allocating hours and attachments to the correct job at the correct rate.
 
 **Can plant hire logbook software help with WHS compliance?**
 Yes. Digital logbooks provide a complete, timestamped record of machine usage and supervisor sign-offs that paper systems can't match.
 
 **How much does plant hire logbook software cost in Australia?**
-CivDocs starts at $300/month with a 14-day free trial and no credit card required.
+CivDocs pricing is custom, based on the size of the business, its crew, fleet and the modules it needs. There's a 14 day free trial with no credit card required.
 
 **Does CivDocs work for multi-machine plant hire businesses?**
 Yes. CivDocs supports multiple machines, multiple operators, and multiple jobs simultaneously. Each machine has its own logbook history and each job has its own cost allocation.

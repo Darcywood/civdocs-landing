@@ -85,4 +85,6 @@ It's only confirmed for Xero.
 
 No. The client's PO number is given by your client, while CivDocs purchase orders are raised to your suppliers.
 
+For [Cave Earthworks](/case-studies/cave-earthworks), the job name and PO number can go through to the Xero draft invoice, with the PO in the reference field.
+
 See [Xero invoicing](/integrations/xero/invoicing), [invoicing](/features/invoicing) and [jobs](/features/jobs).

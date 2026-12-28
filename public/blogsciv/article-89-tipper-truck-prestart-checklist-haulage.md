@@ -36,7 +36,7 @@ If the tipper pulls a dog trailer, check the trailer too: couplings, safety chai
 
 ## Trucks in CivDocs
 
-Plant > Trucks works pretty much the same as Machines, with details, rates, documents, service and maintenance history, and earnings and upkeep. Keeping the tipper's risk assessment, operator manual, insurances and service records there means rego and services stop slipping. See [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers).
+Plant > Trucks works pretty much the same as Machines, with details, rates, documents, [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and earnings and upkeep. Keeping the tipper's risk assessment, operator manual, insurances and service records there means rego and services stop slipping. See [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers).
 
 ## Truck capacity and loads
 

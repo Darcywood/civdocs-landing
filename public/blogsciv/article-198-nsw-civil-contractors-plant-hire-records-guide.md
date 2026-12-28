@@ -17,7 +17,7 @@ Whether the job is a subdivision on the edge of Sydney or roadworks out west, th
 
 ## Plant records
 
-Each machine's page in CivDocs keeps its prestart history, faults, hours, and service and maintenance history. Machines can also hold their risk assessment, manual and insurances, which can be sent to an engineer or client by SMS or email.
+Each machine's page in CivDocs keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Machines can also hold their risk assessment, manual and insurances, which can be sent to an engineer or client by SMS or email.
 
 Service reminders can be set to email the mechanic before a machine is due, for example 100 hours out.
 
@@ -47,7 +47,7 @@ Crews working off an old plan can cause rework. Site Docs keeps every document f
 
 ## Customer example
 
-HLM Earthworks works from far north Queensland across to northern NSW. Harry says end of month invoicing takes 20 minutes, not half a day, because approved hours flow straight into the invoice and it syncs to Xero.
+[HLM Earthworks](/case-studies/hlm-earthworks) works from far north Queensland across to northern NSW. Harry says end of month invoicing takes 20 minutes, not half a day, because approved hours flow straight into the invoice and it syncs to Xero.
 
 ## Supervisor sign-off and dockets
 

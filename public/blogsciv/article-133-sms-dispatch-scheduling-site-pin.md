@@ -95,4 +95,6 @@ Yes. Crew see their week in the app as well as by SMS.
 
 In Settings > Organisations.
 
+[JMC Construction & Developments](/case-studies/jmc-construction-developments) uses scheduling in CivDocs. When the schedule is released, the crew get an SMS with the site details.
+
 See [SMS dispatch](/features/scheduling/sms-dispatch), [scheduling](/features/scheduling) and [jobs](/features/jobs).

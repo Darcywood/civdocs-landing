@@ -35,7 +35,7 @@ For light vehicles, the admin and the mechanic get the reminder when a service i
 
 ## Trucks
 
-Plant > Trucks works pretty much the same as Machines, with details, rates, documents, service and maintenance history, and earnings and upkeep, just for trucks. Trailers such as dog trailers can be added too, with their own details, documents and service history.
+Plant > Trucks works pretty much the same as Machines, with details, rates, documents, [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and earnings and upkeep, just for trucks. Trailers such as dog trailers can be added too, with their own details, documents and service history.
 
 Keeping truck service records in [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers) means rego and services stop slipping, because they're in one place with the truck's documents.
 

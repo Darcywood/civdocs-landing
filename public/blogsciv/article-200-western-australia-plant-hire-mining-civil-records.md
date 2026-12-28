@@ -58,7 +58,7 @@ Bono's Excavations and Tableland Traffic Services have roughly 85 users and 44 m
 
 ## Servicing machines far from the workshop
 
-Each machine's page keeps its prestart history, faults, hours, and service and maintenance history. Service reminders can be set to email the mechanic before a machine is due, for example 100 hours out, which helps when machines are working a long way from the workshop.
+Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Service reminders can be set to email the mechanic before a machine is due, for example 100 hours out, which helps when machines are working a long way from the workshop.
 
 ## Payroll for crews on site
 

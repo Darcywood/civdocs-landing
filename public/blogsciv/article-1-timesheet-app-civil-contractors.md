@@ -2,9 +2,9 @@
 
 If you run a civil contracting or earthworks business in Australia, you already know how painful timesheet management can be.
 
-Operators submit hours late. Supervisors chase paper dockets. Someone spends Friday afternoon piecing together who worked where, on which job, for how long — and by the time it's done, something's always missing.
+Operators submit hours late. Supervisors chase paper dockets. Someone spends Friday afternoon piecing together who worked where, on which job, for how long, and by the time it's done, something's always missing.
 
-This guide covers what to look for in a timesheet app built specifically for civil contractors, and why getting this right is one of the highest-leverage things you can do for your business margins.
+This guide covers what to look for in a timesheet app built specifically for civil contractors, and why getting this right is one of the things that matters most for your business margins.
 
 ---
 
@@ -14,7 +14,7 @@ Most timesheet apps on the market were built for office workers or retail staff.
 
 Civil construction doesn't work like that.
 
-Your crew might be across multiple jobs in a single week. Machines move between sites. Supervisors aren't always on site to verify hours. And the hours logged need to be tied to specific cost codes, specific jobs, and specific plant — not just a generic "hours worked" field.
+Your crew might be across multiple jobs in a single week. Machines move between sites. Supervisors aren't always on site to verify hours. And the hours logged need to be tied to specific cost codes, specific jobs, and specific plant, not just a generic "hours worked" field.
 
 Generic timesheet apps fail civil contractors because they don't understand the relationship between hours, plant, cost codes, and job tracking that civil work requires.
 
@@ -38,17 +38,17 @@ Before you choose any timesheet software, make sure it covers these non-negotiab
 
 ## How CivDocs Handles Timesheets for Civil Contractors
 
-CivDocs was built specifically for civil contractors and earthworks businesses across Australia. Timesheets are one of its core features — and the way it works is designed around how civil sites actually operate.
+CivDocs was built specifically for civil contractors and earthworks businesses across Australia. Timesheets are one of its core features, and the way it works is designed around how civil sites actually operate.
 
 Operators submit their hours directly from their phone on site. They select the job, log their hours, and submit. No paper. No texts to the office. No end-of-week reconstructions.
 
-Supervisors receive the submission and approve it on their phone. Once approved, those hours are locked to the job and flow directly into labour cost codes in real time — so your budget vs actuals is always current.
+Supervisors receive the submission and approve it on their phone. Once approved, those hours are locked to the job and flow directly into labour cost codes in real time, so your budget vs actuals is always current.
 
 At the end of the week or month, there's no chasing, no retyping, and no guessing. Every hour is approved, allocated, and ready to use.
 
-Harry from HLM Earthworks in Brisbane described his experience before CivDocs:
+Harry from [HLM Earthworks](/case-studies/hlm-earthworks) in Ipswich described his experience before CivDocs:
 
-"End of month used to take me half a day — pulling hours from the logbook, typing it all up, checking it twice. Now the approved hours flow straight into the invoice and it syncs to Xero. I'm done in 20 minutes and I know it's right."
+"End of month used to take me half a day, pulling hours from the logbook, typing it all up, checking it twice. Now the approved hours flow straight into the invoice and it syncs to Xero. I'm done in 20 minutes and I know it's right."
 
 ---
 
@@ -56,7 +56,7 @@ Harry from HLM Earthworks in Brisbane described his experience before CivDocs:
 
 Most civil contractors underestimate how much poor timesheet management is actually costing them.
 
-It's not just the admin time — though that's significant. It's the margin leakage that comes from hours that don't get captured correctly.
+It's not just the admin time, though that's significant. It's the margin leakage that comes from hours that don't get captured correctly.
 
 Overtime that wasn't logged. Hours allocated to the wrong job. A day that got missed because the operator forgot to submit and nobody followed up. These things happen constantly in businesses running off paper or generic apps, and they add up to real money every month.
 
@@ -85,19 +85,19 @@ Paper is the worst option for a civil business in 2026. Dockets get lost. Handwr
 ## Frequently Asked Questions
 
 **What is the best timesheet app for civil contractors in Australia?**
-CivDocs is purpose-built for civil contractors and earthworks businesses in Australia. It handles job-allocated timesheets, supervisor approvals, real-time cost tracking, and direct integration with Xero — all from a mobile app designed for site use.
+CivDocs is purpose-built for civil contractors and earthworks businesses in Australia. It handles job-allocated timesheets, supervisor approvals, real-time cost tracking, and direct integration with Xero, all from a mobile app designed for site use.
 
 **Do civil contractor timesheet apps work offline?**
-CivDocs is designed for Australian construction sites where connectivity can be unreliable. Check the app's offline capabilities before committing to any timesheet solution.
+CivDocs is designed for Australian construction sites where connectivity can be unreliable. Check the app's offline capabilities before committing to any timesheet app.
 
 **How do I stop chasing operators for timesheets?**
-The best way to stop chasing timesheets is to make submission so simple that operators do it at the end of every shift as a habit. CivDocs is designed to take under a minute to submit — select the job, log the hours, done.
+The best way to stop chasing timesheets is to make submission so simple that operators do it at the end of every shift as a habit. CivDocs is designed to take under a minute to submit: select the job, log the hours, done.
 
 **Can timesheet apps integrate with Xero for civil contractors?**
 Yes. CivDocs integrates directly with Xero, so approved hours flow straight into your accounting without manual re-entry.
 
 **How much does timesheet software cost for civil contractors?**
-CivDocs starts at $300/month with a free 14-day trial and no credit card required.
+CivDocs pricing is custom, based on the size of the business, its crew, fleet and the modules it needs. There's a 14 day free trial with no credit card required.
 
 You can download our free [weekly timesheet template](/free-tools/templates/weekly-timesheet), with blank allowance fields, as a PDF or Excel file.
 

@@ -90,4 +90,6 @@ Yes. Operators can add labour hours in the logbook.
 
 They land on the job, and Add line item pulls through travel when creating the invoice.
 
+[Litcon Earthworks](/case-studies/litcon-earthworks) has used CivDocs since March 2026, including a custom travel option so the crew can do timesheets separate from the hours billed to the customer.
+
 See the [logbook](/features/logbook), [wet hire dockets](/plant-hire/wet-hire-dockets), [day dockets](/features/logbook/day-dockets) and [plant hire](/plant-hire).

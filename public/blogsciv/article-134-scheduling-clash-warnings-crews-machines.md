@@ -88,4 +88,6 @@ Drop one card onto the other.
 
 No. Messages to the crew wait until the schedule is released.
 
+[Bellcon Projects](/case-studies/bellcon-projects) uses job scheduling to organise crews across jobs. Scheduling warns about leave and double-bookings, and when the schedule is released the crew get an SMS with the site, a map pin and the supervisor's number.
+
 See [scheduling clash warnings](/features/scheduling/clash-warnings), [scheduling](/features/scheduling) and [SMS dispatch](/features/scheduling/sms-dispatch).

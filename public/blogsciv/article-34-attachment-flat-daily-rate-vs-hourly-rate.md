@@ -105,4 +105,6 @@ The operator adds the attachment and records the day, rather than hours.
 
 Yes. Attachments added in the logbook roll onto the day docket, the job and invoicing at the attachment's rate.
 
+[MSC Plant Hire](/case-studies/msc-plant-hire) logs GPS and UTS hours in CivDocs. GPS and UTS are attachments, charged at a flat rate for the day or an hourly rate, and they land on the day docket.
+
 See [attachments](/features/plant-and-equipment/attachments), [client rates](/plant-hire/client-rates) and [plant and equipment](/features/plant-and-equipment).

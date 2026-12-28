@@ -12,7 +12,7 @@ If a docket is wrong, it can be voided. The replacement is re-sent with an email
 
 ## Organising prestarts
 
-Each machine's page keeps its prestart history, along with faults, hours, and service and maintenance history. That makes it easy to look back at what was checked on a machine and when.
+Each machine's page keeps its prestart history, along with faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). That makes it easy to look back at what was checked on a machine and when.
 
 Prestarts can be customised for each machine type, so an excavator and a roller get the checks that suit them.
 
@@ -41,7 +41,7 @@ Once dockets are signed, invoicing pulls everything logged on the job by date ra
 
 ## Customer example
 
-Elev8 Earthworks moved from paper docket books to CivDocs. Jackson says: "My bookkeeper loves it." Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs.
+[Elev8 Earthworks](/case-studies/elev8-earthworks) moved from paper docket books to CivDocs. Jackson says: "My bookkeeper loves it." Since May 2026, Elev8 has run its dockets, prestarts and timesheets through CivDocs.
 
 ## Paper vs digital records
 

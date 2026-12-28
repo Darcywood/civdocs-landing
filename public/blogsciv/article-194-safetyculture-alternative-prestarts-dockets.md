@@ -35,7 +35,7 @@ CivDocs also covers SWMS, with QR code sign-on, a custom form builder, recurring
 
 ## Machine history
 
-Each machine's page keeps its prestart history, faults, hours, and service and maintenance history in one place. Service reminders can be emailed before a machine is due.
+Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), kept separately. Service reminders can be emailed before a machine is due.
 
 ## Customer view
 

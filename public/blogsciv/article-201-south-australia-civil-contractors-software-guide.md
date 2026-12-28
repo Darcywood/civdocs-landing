@@ -29,7 +29,7 @@ Invoiced items are marked so nothing gets billed twice.
 
 ## Plant records
 
-Each machine's page keeps prestart history, faults, hours, and service and maintenance history. Earnings and upkeep shows what each machine is making or losing after servicing, repayments and fuel.
+Each machine's page keeps prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Earnings and upkeep shows what each machine is making or losing after servicing, repayments and fuel.
 
 ## Site records and safety
 

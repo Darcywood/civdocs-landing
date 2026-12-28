@@ -86,4 +86,6 @@ Yes. Set up different rates for different clients, for machines and for labour c
 
 Yes. You can bring existing clients across from Xero, or upload a CSV of all your clients.
 
+[HRV Earthmoving](/case-studies/hrv-earthmoving) sets different rates for different clients in CivDocs.
+
 See [clients](/features/clients), [jobs](/features/jobs) and [per-client rates and fuel levy](/features/clients/per-client-rates-and-fuel-levy).

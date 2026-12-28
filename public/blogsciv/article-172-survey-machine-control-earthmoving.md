@@ -78,4 +78,6 @@ CivDocs keeps previous versions automatically and numbers new uploads as V2, V3 
 
 If you set up your total station the day before, the main dashboard asks if you want to see the setup. Tap Open Map to view your control points.
 
+[Glade Civil](/case-studies/glade-civil) runs precision GPS and UTS final trim for Tier 1 contractors, with 7 Caterpillar 140M to 150M graders fitted with Trimble GPS and UTS 3D machine control.
+
 See [survey and machine control for earthmoving](/industries/earthmoving/survey-and-machine-control), [machine control files](/features/site-docs/machine-control-files) and [CSV to KML survey files](/features/site-docs/csv-to-kml-survey-files).

@@ -80,4 +80,6 @@ Yes. It shows the age of the oldest unbilled work, as well as the total and the 
 
 No. Dashboard figures run month to date and are all shown ex GST.
 
+[Fogarty Earthmoving](/case-studies/fogarty-earthmoving) used to keep missing attachments and float fees on invoices. Since March 2026, Morgan has used CivDocs, and Morgan says it "makes sure I never forget to invoice hours or attachments."
+
 See [end-of-month invoicing](/plant-hire/end-of-month-invoicing), [ready to claim and invoice](/features/dashboard/ready-to-claim-and-invoice), the [dashboard](/features/dashboard), [no double billing](/features/invoicing/no-double-billing) and [jobs](/features/jobs).

@@ -90,4 +90,6 @@ From the exact tonnes on the quarry docket, typed in by hand or from the weighbr
 
 They go straight into MYOB, Xero or QuickBooks for that client when Create invoice is clicked.
 
+[Castle Equipment](/case-studies/castle-equipment) sets material prices and fuel levy rates per client in the CivDocs quarry section.
+
 See [quarry per-client pricing](/industries/quarries/per-client-pricing), [monthly quarry invoicing](/industries/quarries/monthly-invoicing) and [quarries](/industries/quarries).

@@ -62,7 +62,7 @@ When you hit Release, the crew get an SMS with the site, a map pin, the supervis
 
 ## Customer proof
 
-Campbell Earthmoving moved from Excel spreadsheets and paper dockets, and Ryan says payroll and invoicing admin dropped from around 30 hours a week to 2. Glade Civil, a grader hire specialist, uses CivDocs to track UTS/GPS attachments and float movements.
+[Campbell Earthmoving](/case-studies/campbell-earthmoving) moved from Excel spreadsheets and paper dockets, and Ryan says payroll and invoicing admin dropped from around 30 hours a week to 2. Glade Civil, a grader hire specialist, uses CivDocs to track UTS/GPS attachments and float movements.
 
 ## Frequently asked questions
 

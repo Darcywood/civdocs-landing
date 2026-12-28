@@ -87,4 +87,6 @@ Yes. Turn on charging for the clients and jobs you want to charge, and the allow
 
 Yes. Generic allowances such as meal, trip and site are already set up, and you can make your own custom ones, for example an asbestos allowance.
 
+[Bellcon Projects](/case-studies/bellcon-projects), a Brisbane civil contractor, has used CivDocs timesheets since April 2026. The crew selects the project, enters the hours for the day, adds any allowances and picks the project scope they worked on.
+
 See [payroll allowances](/features/payroll/allowances), [payroll](/features/payroll) and [invoicing](/features/invoicing).

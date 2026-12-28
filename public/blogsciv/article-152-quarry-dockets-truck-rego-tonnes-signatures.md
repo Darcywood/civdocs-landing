@@ -87,4 +87,6 @@ The driver signs off, and the customer can sign off too.
 
 Yes. Save it as a draft, or send it straight away.
 
+[Castle Equipment](/case-studies/castle-equipment) makes quarry dockets in the site diary's truck tracking, recording the truck rego, client, exact tonnes, and driver and customer signatures.
+
 See [quarry dockets](/industries/quarries/quarry-dockets), [quarry software](/industries/quarries) and [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers).

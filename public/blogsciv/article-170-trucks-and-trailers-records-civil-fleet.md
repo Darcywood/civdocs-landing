@@ -8,7 +8,7 @@ In CivDocs, these records live under Plant > Trucks, which works the same way as
 
 | Type | What you store | Where it's used |
 |---|---|---|
-| Your own trucks | Details, rates, documents, service and maintenance history, Earnings and upkeep, plus capacity in cubic metres | Prestarts, scheduling, day dockets, truck tracking load calculations and truck profitability |
+| Your own trucks | Details, rates, documents, [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), Earnings and upkeep, plus capacity in cubic metres | Prestarts, scheduling, day dockets, truck tracking load calculations and truck profitability |
 | Trailers | Details, rates, documents and service history for trailers such as dog trailers | Fleet register, compliance documents, servicing and combos |
 | Customer quarry trucks | Saved separately by registration number | Fast selection on quarry dockets |
 
@@ -86,5 +86,7 @@ Truck tracking uses the truck's capacity in cubic metres and the site's material
 ### Can we track what each truck earns and costs?
 
 Yes. Company trucks include the same Earnings and upkeep view as machines.
+
+[HLM Earthworks](/case-studies/hlm-earthworks) runs tippers and truck-and-dog combinations alongside its excavators, dozers and graders, and has used CivDocs since March 2026.
 
 See [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers), [plant and equipment](/features/plant-and-equipment) and [truck tracking](/features/truck-tracking).

@@ -50,7 +50,7 @@ Grader fleets are often backed up by posi track loaders with box blades and grad
 
 ## Beyond the docket
 
-Each machine's page keeps its prestart history, faults, hours, and service and maintenance history in one place. Each grader's Earnings and upkeep pulls everything that machine has earned over any time frame, then takes off servicing, repayments and fuel, giving a running view of each grader.
+Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), kept separately. Each grader's Earnings and upkeep pulls everything that machine has earned over any time frame, then takes off servicing, repayments and fuel, giving a running view of each grader.
 
 ## Checks before invoicing grader hire
 

@@ -41,7 +41,7 @@ Site inductions and incident reporting aren't listed in the CivDocs feature docs
 
 ## Prestarts that supervisors see quickly
 
-JAL Civil Earthworks moved off paper morning prestarts. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
+[JAL Civil Earthworks](/case-studies/jal-civil-earthworks) moved off paper morning prestarts. John Lynch says: "Pre-start paperwork used to take ages every morning. CivDocs makes it quick and supervisors get reports instantly."
 
 ## Checklist
 

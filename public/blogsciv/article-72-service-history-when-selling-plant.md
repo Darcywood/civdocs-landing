@@ -16,7 +16,7 @@ If the records are spread across invoices and notebooks, answering takes time, a
 
 ## Where the records sit in CivDocs
 
-Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, plus its service history and maintenance history.
+Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours, plus its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), kept separately.
 
 The machine's documents, including its service history, can also be seen in the Machines tab in Forms. Export data sends a public link with the machine's documents to anyone by SMS or email, which can be handy when a buyer or dealer asks for paperwork.
 

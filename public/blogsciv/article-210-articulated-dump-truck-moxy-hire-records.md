@@ -25,7 +25,7 @@ For plant hire jobs, each load becomes a charge on the job under materials and c
 
 ## Machine hours on earthmoving crews
 
-Machine hours recorded on prestarts help with servicing and costing. Each machine's page keeps its prestart history, faults, hours, and service and maintenance history, and service reminders can be emailed before a machine is due.
+Machine hours recorded on prestarts help with servicing and costing. Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and service reminders can be emailed before a machine is due.
 
 ## Master day dockets
 
@@ -33,7 +33,7 @@ On hourly hire jobs with lots of machines on site, operators just do their prest
 
 ## Customer fleets
 
-HLM Earthworks runs articulated dump trucks among its fleet, and Bono's Excavations also runs articulated dump trucks. Both log dockets and prestarts in CivDocs.
+[HLM Earthworks](/case-studies/hlm-earthworks) runs articulated dump trucks among its fleet, and Bono's Excavations also runs articulated dump trucks. Both log dockets and prestarts in CivDocs.
 
 ## Moxy hire checklist
 

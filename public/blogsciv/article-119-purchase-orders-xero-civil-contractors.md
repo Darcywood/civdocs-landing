@@ -66,7 +66,7 @@ A PO is a record of what was ordered, from whom, and what it was for. When that 
 
 ## Machine POs
 
-Machine POs, like a new bucket, are linked straight to the machine. When working out what a machine costs to run, having repair parts and attachments linked to it helps. Each machine's page in plant and equipment keeps its service and maintenance history, so machine spending sits alongside servicing.
+Machine POs, like a new bucket, are linked straight to the machine. When working out what a machine costs to run, having repair parts and attachments linked to it helps. Each machine's page in plant and equipment keeps its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), so machine spending sits alongside servicing.
 
 ## General business POs
 

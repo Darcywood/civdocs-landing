@@ -15,7 +15,7 @@ Looking at each truck on its own, more often, makes it easier to spot one that's
 | Line item | Where the number comes from |
 |---|---|
 | Truck revenue | Pulled from the hours and work logged against that truck in CivDocs |
-| Service and maintenance costs | Taken off from the truck's logged service and maintenance history |
+| Service and maintenance costs | Taken off from the truck's logged [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) records |
 | Finance repayments | Enter the repayment if the truck is financed, or leave it blank if you own it outright |
 | Fuel burn rate | Set a litres-per-hour burn rate for a rough fuel cost |
 | Owned or hired-in trucks | Hired-in trucks can be added with what you pay for them |

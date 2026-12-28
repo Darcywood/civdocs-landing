@@ -20,7 +20,7 @@ CivDocs is built for civil contractors, plant hire companies and quarries. It go
 
 ## Scheduling, SWMS and plant
 
-CivDocs also covers scheduling with a drag-and-drop board, clash warnings and SMS dispatch. SWMS can be written by AI or filled in from your own Word SWMS, with QR code sign-on. Each machine's page keeps service and maintenance history, with service reminders.
+CivDocs also covers scheduling with a drag-and-drop board, clash warnings and SMS dispatch. SWMS can be written by AI or filled in from your own Word SWMS, with QR code sign-on. Each machine's page keeps [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), with service reminders.
 
 Tickets and licences are kept for each employee with expiry reminders to admins.
 

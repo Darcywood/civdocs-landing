@@ -57,7 +57,7 @@ If the same fault keeps coming back on a machine, look at the machine's maintena
 
 ## Recording repairs
 
-The machine's page in [plant and equipment](/features/plant-and-equipment) keeps its service and maintenance history. A history that shows each repair helps at the next service and if the machine is sold later.
+The machine's page in [plant and equipment](/features/plant-and-equipment) keeps its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). A maintenance history that shows each repair helps at the next service and if the machine is sold later.
 
 ## Telling the operator
 

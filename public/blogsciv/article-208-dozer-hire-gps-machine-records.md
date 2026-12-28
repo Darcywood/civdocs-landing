@@ -44,7 +44,7 @@ HLM Earthworks runs dozers, among other plant, and has GPS on dozers, graders an
 
 ## Dozer records and profit
 
-Each dozer's page keeps its prestart history, faults, hours, and service and maintenance history. Earnings and upkeep shows what the dozer earned over any time frame, minus servicing, repayments and fuel.
+Each dozer's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Earnings and upkeep shows what the dozer earned over any time frame, minus servicing, repayments and fuel.
 
 ## Dozer hire with GPS checklist
 

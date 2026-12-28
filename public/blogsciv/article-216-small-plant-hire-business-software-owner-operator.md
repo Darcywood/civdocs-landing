@@ -60,7 +60,7 @@ Small businesses without admin staff can use the free capability statement tool 
 
 ## Keeping track of machines
 
-Even with a few machines, servicing matters. Each machine's page keeps its prestart history, faults, hours, and service and maintenance history, and service reminders can be emailed before a machine is due.
+Even with a few machines, servicing matters. Each machine's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and service reminders can be emailed before a machine is due.
 
 Earnings and upkeep shows what each machine earned over any time frame, minus servicing, repayments and fuel, so a small owner can see which machines are paying their way.
 

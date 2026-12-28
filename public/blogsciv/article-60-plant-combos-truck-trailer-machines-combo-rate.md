@@ -84,4 +84,6 @@ It flags to the admins, and the admin puts a rate in for that combo on that job.
 
 Yes. A prestart pops up for each item in the combo, and all of them are required.
 
+[Maxx Civil](/case-studies/maxx-civil) is an owner-operator plant hire business running a combo setup: a posi-track, an excavator and a truck, hired out on hourly rates. With CivDocs, that hourly hire work is recorded in the app instead of on paper.
+
 See [combos](/features/plant-and-equipment/combos), [trucks and trailers](/features/plant-and-equipment/trucks-and-trailers), [prestarts](/features/prestarts) and [plant and equipment](/features/plant-and-equipment).

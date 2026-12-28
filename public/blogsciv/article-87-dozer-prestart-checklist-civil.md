@@ -50,7 +50,7 @@ Many dozers run GPS machine control. The design files for the machine can be kep
 
 ## Dozer hours and servicing
 
-The dozer's page in Plant shows its prestart history, faults, service reminders and hours, with its service and maintenance history. Checking it regularly helps plan undercarriage work and services. [Service reminders](/features/plant-and-equipment/service-reminders) can email the mechanic before the dozer is due for a service, for example 100 hours out.
+The dozer's page in Plant shows its prestart history, faults, service reminders and hours, with its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Checking it regularly helps plan undercarriage work and services. [Service reminders](/features/plant-and-equipment/service-reminders) can email the mechanic before the dozer is due for a service, for example 100 hours out.
 
 ## Undercarriage wear and servicing
 

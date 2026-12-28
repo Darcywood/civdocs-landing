@@ -39,7 +39,7 @@ Reece, Glade's director, says: "We're running graders across Tier One infrastruc
 
 ## Machine profitability and servicing
 
-Glade uses CivDocs to see machine profitability and keep on top of servicing and maintenance. Each machine's Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel. Each machine's page keeps its service and maintenance history, and reminders can be emailed before a service is due.
+Glade uses CivDocs to see machine profitability and keep on top of servicing and maintenance. Each machine's Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel. Each machine's page keeps its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and reminders can be emailed before a service is due.
 
 ## Elev8 Earthworks
 

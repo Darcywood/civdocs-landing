@@ -115,4 +115,6 @@ Hire, fuel and levies.
 
 Yes. For hired-in machines as well as owned ones, the dashboard shows the actual profit or loss for every machine and for the whole fleet each month.
 
+[Glade Civil](/case-studies/glade-civil) moved from DocketBook to CivDocs in March 2026 to track machine profitability and servicing and maintenance across the fleet.
+
 See [machine profit](/plant-hire/machine-profit), [machine profitability](/features/plant-and-equipment/machine-profitability) and [plant and equipment](/features/plant-and-equipment).

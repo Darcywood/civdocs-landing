@@ -14,7 +14,7 @@ If your main need is running the crew, plant and money side of the business, tha
 
 The dashboard shows what's ready to claim across projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.
 
-Riley at RMF Concreting & Earthworks uses job cost tracking to see costs between the earthworks and concrete sides of a project.
+Riley at [RMF Concreting & Earthworks](/case-studies/rmf-concreting-earthworks) uses job cost tracking to see costs between the earthworks and concrete sides of a project.
 
 ## Site records
 
@@ -60,7 +60,7 @@ HLM Earthworks uses CivDocs for prestarts, logbooks, project cost tracking, end-
 
 ## Machine records
 
-Each machine's page keeps prestart history, faults, hours, and service and maintenance history, and Earnings and upkeep shows profit or loss per machine.
+Each machine's page keeps prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and Earnings and upkeep shows profit or loss per machine.
 
 ## Site diary
 

@@ -43,7 +43,7 @@ Materials and charges can be priced per tonne, per item, per load or however you
 
 Jovex Group runs mostly small excavators from 1.7T to 10T, with roughly 10 users and 8 machines. Nikola uses CivDocs for truck load tracking, prestarts, logbooks, invoicing, and materials and charges.
 
-Morgan at Fogarty Earthmoving says CivDocs "makes sure I never forget to invoice hours or attachments."
+Morgan at [Fogarty Earthmoving](/case-studies/fogarty-earthmoving) says CivDocs "makes sure I never forget to invoice hours or attachments."
 
 ## Excavator hire docket checklist
 
@@ -73,7 +73,7 @@ Invoices are built by choosing a date range and selecting everything logged on t
 
 ## Machine records
 
-Each excavator's page keeps its prestart history, faults, hours, and service and maintenance history. Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel.
+Each excavator's page keeps its prestart history, faults, hours, and [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance). Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments and fuel.
 
 ## Frequently asked questions
 

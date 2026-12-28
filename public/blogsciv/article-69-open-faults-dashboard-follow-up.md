@@ -47,7 +47,7 @@ Ute faults work the same way. A fault marked on a light vehicle prestart alerts 
 
 The dashboard lists services due next to open faults. If a machine is close to a service and has an open fault, it can make sense to do both in one workshop visit. [Service reminders](/features/plant-and-equipment/service-reminders) email the mechanic before a machine is due.
 
-Record repairs in the machine's service and maintenance history, which sits on the machine's page in [plant and equipment](/features/plant-and-equipment).
+Record repairs in the machine's [maintenance](/features/plant-and-equipment/maintenance), which sits on the machine's page in [plant and equipment](/features/plant-and-equipment).
 
 ## Closing faults properly
 

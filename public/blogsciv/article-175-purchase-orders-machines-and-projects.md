@@ -75,7 +75,7 @@ A project PO keeps supplier and subbie costs with the project. A machine PO keep
 
 ## Machine POs and machine costs
 
-Each machine's page shows its service and maintenance history, and Earnings and upkeep shows what the machine is really making or losing, with servicing counted. Linking a machine PO straight to the machine keeps the purchase tied to that machine's records.
+Each machine's page shows its [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance), and Earnings and upkeep shows what the machine is really making or losing, with servicing counted. Linking a machine PO straight to the machine keeps the purchase tied to that machine's records.
 
 ## Project POs and project spending
 
