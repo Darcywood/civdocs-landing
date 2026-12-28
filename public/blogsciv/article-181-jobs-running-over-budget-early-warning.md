@@ -108,4 +108,4 @@ From what's logged on site, including prestarts, timesheets, dockets and truck l
 
 Admins see all the dashboard metrics, including budget tracking.
 
-See [project budgets](/civil-contractors/project-budgets), [job cost tracking](/civil-contractors/job-cost-tracking) and [dashboard](/features/dashboard).
+See [project budgets](/civil-contractors/project-budgets), [job cost tracking](/civil-contractors/job-cost-tracking), [dashboard](/features/dashboard) and the [best construction budget tracking software](/best/construction-budget-tracking-software-civil-contractors) guide.

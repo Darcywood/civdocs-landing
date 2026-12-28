@@ -88,5 +88,12 @@ export const civilContractorsProjectBudgets: ContentPageData = {
     h2: "Catch overspend while there's still time to fix it",
     body: "Start a 14 day free trial and see your projects as on target, running hot or over budget. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/best/construction-budget-tracking-software-civil-contractors',
+      title: 'Best construction budget tracking software',
+      text: 'Compare budget tracking options for civil contractors.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

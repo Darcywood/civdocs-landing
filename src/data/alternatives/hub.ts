@@ -164,6 +164,10 @@ export const alternativesHub: ListPageData = {
     {
       "label": "CivDocs case studies",
       "href": "/case-studies"
+    },
+    {
+      "label": "Best civil cost tracking software in Australia",
+      "href": "/best/civil-cost-tracking-software-australia"
     }
   ],
   "jsonLd": {

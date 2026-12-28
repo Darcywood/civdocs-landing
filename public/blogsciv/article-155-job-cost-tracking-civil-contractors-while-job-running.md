@@ -83,4 +83,4 @@ Yes. On civil projects, each load lands on the project scope as a cost and comes
 
 No. Supervisors see progress as quantities still to be done, but no dollar figures.
 
-See [civil contractor job cost tracking](/civil-contractors/job-cost-tracking), [site diary](/features/site-diary) and [truck tracking](/features/truck-tracking).
+See [civil contractor job cost tracking](/civil-contractors/job-cost-tracking), [site diary](/features/site-diary), [truck tracking](/features/truck-tracking) and the [best civil cost tracking software](/best/civil-cost-tracking-software-australia) guide.

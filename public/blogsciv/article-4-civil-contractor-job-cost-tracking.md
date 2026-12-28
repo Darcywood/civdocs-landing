@@ -132,4 +132,4 @@ Try CivDocs free for 14 days. Set up your projects, add your cost codes, and sta
 
 [Start Your Free Trial →](https://www.civdocs.com.au/signup)
 
-Built for civil contractors and earthworks businesses across Australia.
+Built for civil contractors and earthworks businesses across Australia. For a multi-option shortlist, see the [best civil cost tracking software in Australia](/best/civil-cost-tracking-software-australia).

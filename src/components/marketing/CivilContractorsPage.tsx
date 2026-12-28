@@ -1440,6 +1440,13 @@ export default function CivilContractorsPage() {
               </a>
             ))}
           </div>
+          <p className="mt-10 text-center text-lg text-gray-600">
+            Comparing cost tracking software? See the{' '}
+            <Link href="/best/civil-cost-tracking-software-australia" className="text-[#FF8C32] font-medium hover:underline">
+              best civil cost tracking software in Australia
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

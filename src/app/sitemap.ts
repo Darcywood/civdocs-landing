@@ -372,6 +372,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/best/wet-hire-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/dry-hire-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/plant-hire-invoicing-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/civil-cost-tracking-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/civil-job-costing-software-australia`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/construction-budget-tracking-software-civil-contractors`, lastModified: new Date('2026-12-28') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

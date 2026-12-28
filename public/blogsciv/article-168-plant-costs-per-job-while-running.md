@@ -83,4 +83,4 @@ Yes. Each machine has a day rate or an hourly rate, and when it's added to the s
 
 These are machine hours that have been logged but not yet assigned to any job.
 
-See the [Fogarty Earthmoving case study](/case-studies/fogarty-earthmoving), [job cost tracking](/civil-contractors/job-cost-tracking) and [site diary](/features/site-diary).
+See the [Fogarty Earthmoving case study](/case-studies/fogarty-earthmoving), [job cost tracking](/civil-contractors/job-cost-tracking), [site diary](/features/site-diary) and the [best civil job costing software](/best/civil-job-costing-software-australia) guide.

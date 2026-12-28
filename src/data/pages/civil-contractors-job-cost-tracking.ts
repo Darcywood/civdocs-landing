@@ -122,6 +122,16 @@ export const civilContractorsJobCostTracking: ContentPageData = {
       title: 'Customer story',
       text: 'How RMF Concreting & Earthworks tracks job costs between earthworks and concrete.',
     },
+    {
+      href: '/best/civil-job-costing-software-australia',
+      title: 'Best civil job costing software',
+      text: 'Compare the best civil job costing software used by Australian contractors.',
+    },
+    {
+      href: '/best/civil-cost-tracking-software-australia',
+      title: 'Best civil cost tracking software',
+      text: 'A multi-option shortlist of civil cost tracking software in Australia.',
+    },
   ],
   dateModified: '2026-12-24',
 };

@@ -263,6 +263,10 @@ export const variconAlternatives: ListPageData = {
     {
       "label": "All software alternatives",
       "href": "/alternatives"
+    },
+    {
+      "label": "Best civil cost tracking software in Australia",
+      "href": "/best/civil-cost-tracking-software-australia"
     }
   ],
   "jsonLd": {
