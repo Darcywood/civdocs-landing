@@ -87,4 +87,4 @@ The prestart locks the machine's rate to the job, so the day's hours are costed 
 
 Yes. CivDocs offers a 14 day free trial, with no credit card needed to start.
 
-See [CivDocs vs Record Time](/compare/civdocs-vs-record-time), the [Glade Civil case study](/case-studies/glade-civil), the [compare hub](/compare) and [start a free trial](/start-trial).
+See [CivDocs vs Record Time](/compare/civdocs-vs-record-time), the [Record TIME alternatives](/alternatives/record-time) guide, the [Glade Civil case study](/case-studies/glade-civil), the [compare hub](/compare) and [start a free trial](/start-trial).

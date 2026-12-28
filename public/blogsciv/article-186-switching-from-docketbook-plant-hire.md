@@ -76,4 +76,4 @@ Yes. Invoices land in Xero, MYOB or QuickBooks as a draft, and signed-off hours 
 
 Yes. CivDocs has a 14 day free trial with no credit card required.
 
-Read the [CivDocs vs DocketBook comparison](/compare/civdocs-vs-docketbook), the [Glade Civil case study](/case-studies/glade-civil), [plant hire](/plant-hire) and [all case studies](/case-studies).
+Read the [CivDocs vs DocketBook comparison](/compare/civdocs-vs-docketbook), the [Docketbook alternatives](/alternatives/docketbook) guide, the [Glade Civil case study](/case-studies/glade-civil), [plant hire](/plant-hire) and [all case studies](/case-studies).

@@ -121,6 +121,11 @@ export const featuresLogbookDayDockets: ContentPageData = {
       title: 'Customer story',
       text: 'How JAL Civil Earthworks moved prestarts and day dockets off paper.',
     },
+    {
+      href: '/best/plant-hire-docket-app-australia',
+      title: 'Best plant hire docket app in Australia',
+      text: 'Comparing plant hire software? See digital docket apps used by Australian fleets.',
+    },
   ],
   dateModified: '2026-12-24',
 };
