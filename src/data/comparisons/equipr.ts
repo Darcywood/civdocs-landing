@@ -48,7 +48,6 @@ const equipr: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You book a free consultation.",
         "Master day dockets, attachments, float fees, plant combos, prestarts, truck loads and quarries are not listed on their site.",
-        "EQUIPR says its operator app works offline in remote areas.",
       ],
     },
   },

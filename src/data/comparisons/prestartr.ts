@@ -48,7 +48,6 @@ const prestartr: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You get a quote.",
         "Master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
-        "Prestartr says timesheets and dockets can be collected on its mobile app even when offline.",
       ],
     },
   },

@@ -47,7 +47,6 @@ const cloudcon: ComparisonData = {
       ],
       limits: [
         'No free trial is mentioned on the site. Their team sets it up after a demo.',
-        'Cloudcon says its forms, dockets and timesheets work with no signal and sync later.',
         'Master day dockets, float fees, combos, truck loads and quarry dockets are marked not compared here where Cloudcon\'s site did not cover them.',
       ],
     },

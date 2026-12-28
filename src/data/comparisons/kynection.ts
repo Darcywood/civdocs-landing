@@ -48,7 +48,6 @@ const kynection: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You book a free demo.",
         "Plant hire logbooks, master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
-        "Kynection says its mobile platform lets workers complete timesheets, log job updates and submit forms without signal.",
       ],
     },
   },

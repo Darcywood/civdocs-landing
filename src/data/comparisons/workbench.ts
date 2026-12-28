@@ -49,7 +49,6 @@ const workbench: ComparisonData = {
         "No free trial is mentioned on the pages checked.",
         "Crews record hours and plant use in the paid Workbench Go mobile app.",
         "Master day dockets, attachments, floats, combos, per-client rates, quarries and truck loads are not listed on their site.",
-        "Workbench says crews can enter hours, plant usage and site forms in Workbench Go even offline.",
       ],
     },
   },
