@@ -53,10 +53,6 @@ Each employee's page shows every prestart and custom form they've completed, so 
 
 If someone keeps missing forms, talk to them and find out why. It might be reception, a confusing question, or not knowing where the form is. Ask crews what slows them down when filling in forms, and fix those things.
 
-## Reception
-
-The logbook needs reception and doesn't work offline. On remote sites, check coverage so crews aren't stuck trying to submit forms.
-
 ## Office support
 
 The office can help crews who are stuck by checking completed forms and following up.

@@ -59,10 +59,6 @@ GPS attachments can keep their own service, maintenance and calibration records 
 
 Moving files by USB stick or email can lead to old files being loaded. Downloading from Site Docs on the tablet means operators get the file that's stored with the job.
 
-## Reception on site
-
-Downloading files on the tablet needs a connection, so check coverage on remote sites.
-
 ## Operators pulling files themselves
 
 Because everyone on the job can open Site Docs, operators don't have to wait for someone to send them the files.

@@ -25,7 +25,7 @@
       "url": "https://www.civdocs.com.au/plant-hire",
       "name": "Plant Hire Software Australia: Docket Software from Logbook to Invoice | CivDocs",
       "description": "Plant hire docket software for Australian plant hire companies. Operators log wet hire days, supervisors sign off on site or by SMS, and signed dockets become draft invoices in Xero, MYOB or QuickBooks.",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-28",
       "inLanguage": "en-AU",
       "isPartOf": {
         "@id": "https://www.civdocs.com.au/#website"
@@ -99,14 +99,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Each job has its own list of day docket recipients, tagged as supervisor, engineer, office staff or other. Every docket created on that job is emailed to them automatically."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the CivDocs logbook work offline?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The logbook needs reception, so operators need phone signal or a connection on site to log their day and create the docket."
           }
         },
         {

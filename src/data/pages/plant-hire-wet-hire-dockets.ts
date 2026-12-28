@@ -96,10 +96,6 @@ export const plantHireWetHireDockets: ContentPageData = {
       answer: "Yes. The operator can add the client's own docket, and it shows on your day docket as well, which is handy for cross-referencing when a client queries the hours.",
     },
     {
-      question: "Does the wet hire docket app work offline?",
-      answer: "No. The logbook needs reception and doesn't work offline. Operators need phone signal or a connection on site to log their day and create the docket.",
-    },
-    {
       question: "What happens if a docket is wrong?",
       answer: "Clear the day and void the day docket, then make the changes and create it again. The new docket is emailed to the recipients automatically, with a note that the old docket has been voided.",
     },
@@ -120,7 +116,7 @@ export const plantHireWetHireDockets: ContentPageData = {
     h2: "Swap the paper docket book for wet hire software built around the docket",
     body: "Start a 14 day free trial and create your next wet hire day docket from the operator's phone. Or book a call and we'll walk you through it.",
   },
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   relatedLinks: [
     {
       href: '/free-tools/templates/plant-hire-day-docket',

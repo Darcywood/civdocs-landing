@@ -35,9 +35,7 @@ const workbench: ComparisonData = {
         "Branded day dockets emailed to each job's own recipient list.",
         "Real profit per machine, owned or hired in, from Earnings and upkeep.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Civil contractors of every size, from small to medium council and developer jobs to larger civil contractors, following the estimate, crew and plant costs, forecast and progress claims on one job.",
@@ -51,7 +49,7 @@ const workbench: ComparisonData = {
         "No free trial is mentioned on the pages checked.",
         "Crews record hours and plant use in the paid Workbench Go mobile app.",
         "Master day dockets, attachments, floats, combos, per-client rates, quarries and truck loads are not listed on their site.",
-        "Workbench says crews can enter hours, plant usage and site forms in Workbench Go even offline. The CivDocs logbook needs reception.",
+        "Workbench says crews can enter hours, plant usage and site forms in Workbench Go even offline.",
       ],
     },
   },
@@ -261,14 +259,9 @@ const workbench: ComparisonData = {
       answer:
         "Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. Workbench says crews can enter hours, plant usage and site forms in Workbench Go even offline, and entries sync after reconnection. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default workbench;

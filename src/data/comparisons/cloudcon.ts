@@ -35,9 +35,7 @@ const cloudcon: ComparisonData = {
         'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
         'A 14 day free trial you can start yourself, with no credit card.',
       ],
-      limits: [
-        'The CivDocs logbook needs reception, so it does not work offline.',
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: 'Australian civil and hire businesses from small crews to enterprise, including wet, dry and crane hire, mining, utilities and infrastructure.',
@@ -49,7 +47,7 @@ const cloudcon: ComparisonData = {
       ],
       limits: [
         'No free trial is mentioned on the site. Their team sets it up after a demo.',
-        'Cloudcon says its forms, dockets and timesheets work with no signal and sync later. CivDocs logbook needs reception.',
+        'Cloudcon says its forms, dockets and timesheets work with no signal and sync later.',
         'Master day dockets, float fees, combos, truck loads and quarry dockets are marked not compared here where Cloudcon\'s site did not cover them.',
       ],
     },
@@ -307,14 +305,9 @@ const cloudcon: ComparisonData = {
       answer:
         'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
     },
-    {
-      question: 'Does CivDocs work offline?',
-      answer:
-        'The CivDocs logbook needs reception, so it doesn\'t work offline. Cloudcon says its forms, dockets and timesheets work with no signal and sync later. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default cloudcon;

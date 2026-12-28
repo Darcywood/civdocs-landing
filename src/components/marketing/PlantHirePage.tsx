@@ -55,11 +55,6 @@ const faqs = [
       "Each job has its own list of day docket recipients, tagged as supervisor, engineer, office staff or other. Every docket created on that job is emailed to them automatically.",
   },
   {
-    question: 'Does the CivDocs logbook work offline?',
-    answer:
-      'No. The logbook needs reception, so operators need phone signal or a connection on site to log their day and create the docket.',
-  },
-  {
     question: 'Can I charge different rates to different clients?',
     answer:
       "Yes. Set different machine and labour charge-out rates for each client. If the job is linked to that client, CivDocs charges the client's rate. Payment terms and a fuel levy can also be set per client.",

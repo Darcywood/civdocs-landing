@@ -37,10 +37,6 @@ EQUIPR's site says it integrates with Xero, MYOB, QuickBooks and other accountin
 
 Morgan from [Fogarty Earthmoving](/case-studies/fogarty-earthmoving) says CivDocs "makes sure I never forget to invoice hours or attachments."
 
-## Offline
-
-CivDocs doesn't work offline, as the logbook needs reception. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.
-
 ## Checklist
 
 1. Are attachments, floats, materials and loads charged on the docket?
@@ -90,9 +86,5 @@ Yes. Hired-in machines are tracked with what you're paying for them, and Earning
 ### What does scheduling warn about?
 
 Scheduling warns about leave and double-bookings.
-
-### Does CivDocs work offline?
-
-No, the CivDocs logbook needs reception, so it doesn't work offline.
 
 See [CivDocs vs EQUIPR](/compare/civdocs-vs-equipr), [plant hire](/plant-hire), [civil contractors](/civil-contractors) and [all case studies](/case-studies).

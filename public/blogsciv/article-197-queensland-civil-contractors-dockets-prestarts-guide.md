@@ -43,10 +43,6 @@ Bono's Excavations, including Tableland Traffic Services, is based on the Athert
 | Site Docs | Plans, permits and survey files on the job, with old versions kept |
 | Scheduling | SMS dispatch with the site, a map pin and the supervisor's contact |
 
-## Planning for reception
-
-Because the CivDocs logbook needs reception, it doesn't work offline. If a job is in a blackspot with no signal at all, plan when records will be logged, for example when the crew is back in range.
-
 ## Checklist for remote Queensland jobs
 
 1. Set up each job with its docket recipients.
@@ -68,9 +64,5 @@ Yes. The supervisor can sign off by SMS or email if he's off site.
 ### Who receives day dockets?
 
 Each job has its own recipient list, such as the supervisor, engineer or office staff, and every docket created on that job is emailed to them automatically.
-
-### Does CivDocs work without reception?
-
-No, it doesn't. The CivDocs logbook needs reception to work.
 
 Read the [HLM Earthworks case study](/case-studies/hlm-earthworks), the [Bono's Excavations case study](/case-studies/bonos-excavations), [plant hire](/plant-hire) and the [compare hub](/compare).

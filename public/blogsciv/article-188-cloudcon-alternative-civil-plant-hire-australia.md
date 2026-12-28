@@ -55,8 +55,6 @@ Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin ev
 5. Check whether you can see profit per machine after servicing, repayments and fuel.
 6. Try the system with your own crew before deciding.
 
-One practical point: the CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time with no signal at all, check that before you switch.
-
 ## Frequently asked questions
 
 ### Is CivDocs a good Cloudcon alternative?
@@ -70,9 +68,5 @@ Yes. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hour
 ### Can I try CivDocs without booking a demo?
 
 Yes. CivDocs has a 14 day free trial you can start yourself with no credit card required.
-
-### Does CivDocs work offline?
-
-The CivDocs logbook needs reception, so it doesn't work offline.
 
 Compare the details on [CivDocs vs Cloudcon](/compare/civdocs-vs-cloudcon), see [plant hire software](/plant-hire) and [civil contractors](/civil-contractors), read the [Glade Civil case study](/case-studies/glade-civil), or [start a free trial](/start-trial).

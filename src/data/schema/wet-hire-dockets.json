@@ -31,7 +31,7 @@
       "url": "https://www.civdocs.com.au/plant-hire/wet-hire-dockets",
       "name": "Wet Hire Software Australia: Digital Dockets from the Logbook | CivDocs",
       "description": "Wet hire software for Australian plant hire companies. Operators log machine hours, attachments and charges on their phone, supervisors sign off on site or by SMS, and a branded day docket is emailed to the job.",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-28",
       "inLanguage": "en-AU",
       "isPartOf": {
         "@id": "https://www.civdocs.com.au/#website"
@@ -89,14 +89,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. The operator can add the client's own docket, and it shows on your day docket as well, which is handy for cross-referencing when a client queries the hours."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the wet hire docket app work offline?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The logbook needs reception and doesn't work offline. Operators need phone signal or a connection on site to log their day and create the docket."
           }
         },
         {

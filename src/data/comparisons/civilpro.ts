@@ -35,9 +35,7 @@ const civilpro: ComparisonData = {
         "Plant hire logbooks, master day dockets, attachments, float fees and combos, all feeding straight into invoicing.",
         "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Civil contractors, councils and asset owners running Lot-based QA across Australia and New Zealand. CivilPro says its payment and cost tools are the strongest fit for contractors running claims without an ERP or finance system, and for TMR-style measured works.",
@@ -260,14 +258,9 @@ const civilpro: ComparisonData = {
       answer:
         "Yes. Site Docs keeps plans, TGSs, TMPs, Dial Before You Dig, permits and survey files on each job, with old versions kept. You can upload a survey CSV and CivDocs builds a KML for GDA94 or GDA2020.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default civilpro;

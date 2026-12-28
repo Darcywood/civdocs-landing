@@ -35,9 +35,7 @@ const equipr: ComparisonData = {
         "Per-client machine and labour rates, and real profit per machine from Earnings and upkeep.",
         "Prestarts that alert the mechanic when there is a fault, and stay on the dashboard until it is fixed.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Owners, operations managers and schedulers at mobile crane, earthmoving, concrete pumping, plant hire, road sweeping and civil businesses across Australia, New Zealand, the UK and Europe.",
@@ -50,7 +48,7 @@ const equipr: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You book a free consultation.",
         "Master day dockets, attachments, float fees, plant combos, prestarts, truck loads and quarries are not listed on their site.",
-        "EQUIPR says its operator app works offline in remote areas. The CivDocs logbook needs reception.",
+        "EQUIPR says its operator app works offline in remote areas.",
       ],
     },
   },
@@ -270,14 +268,9 @@ const equipr: ComparisonData = {
       answer:
         "Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. EQUIPR says its operator app works offline in remote areas. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default equipr;
