@@ -62,8 +62,6 @@ A prestart is the daily check. A risk assessment covers the hazards of the machi
 
 **Will older operators use their phones?** The prestart is 3 steps, and the name, company and signature are filled in for them.
 
-**What if there's no reception?** The logbook needs reception and doesn't work offline, so check coverage on remote sites before you switch.
-
 **Will we lose old paper records?** Keep the old books for as long as you need them. New prestarts are stored digitally from the day you switch.
 
 ## JAL Civil Earthworks

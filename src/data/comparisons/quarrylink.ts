@@ -35,9 +35,7 @@ const quarrylink: ComparisonData = {
         "Truck Tracking that counts every load by number plate.",
         "Plant hire logbooks, day dockets, floats, timesheets and payroll in the same system.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Quarries, from weighbridge-first operations to scheduled deliveries and multi-site material transfers.",
@@ -255,14 +253,9 @@ const quarrylink: ComparisonData = {
       answer:
         "Yes. CivDocs pushes invoices into Xero, MYOB and QuickBooks, and signed-off hours go into Xero, MYOB or QuickBooks payroll as a draft timesheet.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default quarrylink;

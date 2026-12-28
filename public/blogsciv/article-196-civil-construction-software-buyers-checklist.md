@@ -50,9 +50,7 @@ Riley from RMF Concreting & Earthworks describes it this way: "It's simple. Sele
 
 ## 6. Check the practical limits
 
-Every system has limits. CivDocs is no exception: its logbook needs reception, so it doesn't work offline. If your crews work in blackspots with no signal at all, plan for that.
-
-On security, 2FA is mandatory for CivDocs admin accounts, each company's data is isolated at the database level, and there are nightly offsite backups.
+2FA is mandatory for CivDocs admin accounts, each company's data is isolated at the database level, and there are nightly offsite backups.
 
 ## 7. Look at businesses like yours
 
@@ -78,10 +76,6 @@ Check that site records such as prestarts, hours, dockets and loads flow through
 ### How can I tell if crews will use new software?
 
 Run a trial with your own crew on real jobs for a week, and see whether prestarts, hours and dockets get logged without chasing.
-
-### Does CivDocs work offline?
-
-No. The CivDocs logbook needs reception, which means it doesn't work offline.
 
 ### Where can I compare CivDocs with other software?
 

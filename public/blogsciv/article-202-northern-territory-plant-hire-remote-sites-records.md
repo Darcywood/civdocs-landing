@@ -31,10 +31,6 @@ Scheduling is a drag-and-drop board showing every job, project and person by mon
 
 Site Docs keeps plans, TGSs, TMPs, Dial Before You Dig, permits and survey files on each job, open to the whole crew, with old versions kept.
 
-## Reception
-
-The CivDocs logbook doesn't work offline, because it needs reception. On remote NT sites, check signal coverage and plan when records will be logged.
-
 ## Remote site records checklist
 
 | Record | How it's handled |
@@ -79,9 +75,5 @@ It includes the site, a map pin, the supervisor's number and the site contact.
 ### Can fault photos be made compulsory?
 
 Yes. Plant and equipment settings can make faults need a photo and note.
-
-### Does CivDocs work in areas with no signal?
-
-No. Reception is needed for the CivDocs logbook, so it won't work offline.
 
 See [plant hire](/plant-hire), the [Glade Civil case study](/case-studies/glade-civil), [all case studies](/case-studies) and the [compare hub](/compare).

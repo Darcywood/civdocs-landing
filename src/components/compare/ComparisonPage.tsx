@@ -103,14 +103,18 @@ function OptionCard({ name, profile }: { name: string; profile: OptionProfile })
           </li>
         ))}
       </ul>
-      <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Limits</p>
-      <ul className="space-y-2">
-        {profile.limits.map((item) => (
-          <li key={item} className="text-sm text-gray-700 leading-relaxed">
-            {item}
-          </li>
-        ))}
-      </ul>
+      {profile.limits.length > 0 ? (
+        <>
+          <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Limits</p>
+          <ul className="space-y-2">
+            {profile.limits.map((item) => (
+              <li key={item} className="text-sm text-gray-700 leading-relaxed">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
     </div>
   );
 }
@@ -129,9 +133,7 @@ function fallbackOptionProfiles(data: ComparisonData): NonNullable<ComparisonDat
       strengths: data.whyCivdocsWins?.bullets ?? [
         'Plant hire logbooks, day dockets, payroll, invoicing and job costs in one system.',
       ],
-      limits: [
-        'The CivDocs logbook needs reception, so it does not work offline.',
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: paragraphs[1] ?? `${data.competitor} is covered in the comparison table on this page.`,

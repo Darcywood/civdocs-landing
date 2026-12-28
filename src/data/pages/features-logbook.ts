@@ -92,10 +92,6 @@ export const featuresLogbook: ContentPageData = {
   ],
   faqs: [
     {
-      question: "Does the CivDocs logbook work offline?",
-      answer: "No. The logbook needs reception and doesn't work offline. Operators need phone signal or a connection on site to log their day.",
-    },
-    {
       question: "How does the supervisor sign off if he's not on site?",
       answer: "Once the day's prestart, hours, attachments and materials and charges are in, the operator taps the purple Supervisor sign-off button. They can hand the phone to the supervisor on site, or send the sign-off to him by SMS or email if he's off site.",
     },
@@ -132,5 +128,5 @@ export const featuresLogbook: ContentPageData = {
       text: "Admins can open any employee's logbook, fix wrong hours and spot days with no data or no sign-off.",
     },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };

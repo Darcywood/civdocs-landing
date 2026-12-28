@@ -35,9 +35,7 @@ const procore: ComparisonData = {
         'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
         'Real profit per machine, owned or hired in, plus services due and open faults on the dashboard.',
       ],
-      limits: [
-        'The CivDocs logbook needs reception, so it does not work offline.',
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: 'Owners, head contractors, subcontractors and government coordinating documents and stakeholders across a large project.',
@@ -323,14 +321,9 @@ const procore: ComparisonData = {
       answer:
         'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
     },
-    {
-      question: 'Does CivDocs work offline?',
-      answer:
-        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
-    },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default procore;

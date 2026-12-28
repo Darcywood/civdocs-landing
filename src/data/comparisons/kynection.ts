@@ -35,9 +35,7 @@ const kynection: ComparisonData = {
         "Payroll with overtime, public holidays, RDOs, inclement weather, night shift and allowances worked out from the yard.",
         "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Civil construction businesses managing projects, teams, compliance and subcontractors across multiple sites. KIM is also sold to transport and other industries.",
@@ -50,7 +48,6 @@ const kynection: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You book a free demo.",
         "Plant hire logbooks, master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
-        "Kynection says its mobile platform lets workers complete timesheets, log job updates and submit forms without signal. The CivDocs logbook needs reception.",
       ],
     },
   },
@@ -265,14 +262,9 @@ const kynection: ComparisonData = {
       answer:
         "Yes. The dashboard shows what's ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. Kynection says its mobile platform lets workers complete timesheets, log job updates and submit forms without signal, and syncs once back online. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default kynection;

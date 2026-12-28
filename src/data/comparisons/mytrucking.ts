@@ -35,9 +35,7 @@ const mytrucking: ComparisonData = {
         "Payroll with overtime, public holidays, RDOs, inclement weather, night shift and allowances worked out from the yard.",
         "Quarry dockets and one-click monthly invoicing per client.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Australian transport operators, from 5 vehicles to 50, moving goods such as cattle, produce, grain or retail.",
@@ -254,14 +252,9 @@ const mytrucking: ComparisonData = {
       answer:
         "Yes. The quarry module makes dockets with the truck rego, client, exact tonnes and signatures, and sends the customer a copy by email and SMS. At the end of the month you invoice each client in one click, with their own material prices and fuel levy, straight into MYOB, Xero or QuickBooks.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default mytrucking;

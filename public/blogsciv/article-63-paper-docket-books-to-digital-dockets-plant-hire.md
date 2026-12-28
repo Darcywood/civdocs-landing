@@ -29,8 +29,6 @@ Paper docket books work until they don't:
 
 Operators do their prestart, then log their hours and breaks. They add attachments, labour and travel hours, the client's docket if there is one, and materials and charges. Then they get supervisor sign-off and create the day docket, checking the preview first.
 
-One thing to know: the logbook needs reception. It doesn't work offline.
-
 ## What changes for supervisors
 
 Supervisors can sign off on the phone, or by SMS or email if they're off site. If they're on the job's recipient list, they also get a copy of each day docket by email at the end of the day.
@@ -76,10 +74,6 @@ Admins can see every logbook at all times, so there's less chasing operators for
 After the first month, compare the time spent on invoicing with paper.
 
 ## Frequently asked questions
-
-### Does the CivDocs logbook work offline?
-
-No. The logbook needs reception.
 
 ### Are digital day dockets branded?
 

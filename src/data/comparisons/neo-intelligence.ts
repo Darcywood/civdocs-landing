@@ -35,9 +35,7 @@ const neoIntelligence: ComparisonData = {
         "Per-client machine and labour rates, so the right rate is charged on every job.",
         "Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Subcontractors managing crews across multiple sites, including concrete placement, concrete pumping, formwork, steel fixing, civil construction and labour hire.",
@@ -270,14 +268,9 @@ const neoIntelligence: ComparisonData = {
       answer:
         "Yes. The dashboard shows what's ready to claim across your projects, tracks the amount claimed, retention and variations, and shows each project as on target, running hot or over budget. Timesheet, prestart and docket costs land on the right project scope.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default neoIntelligence;

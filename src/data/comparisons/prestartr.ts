@@ -35,22 +35,19 @@ const prestartr: ComparisonData = {
         "Real profit per machine, owned or hired in, from Earnings and upkeep.",
         "Quarry dockets and one-click monthly invoicing per client.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Civil and mining contractors managing people, plant, fleet, compliance, costs and payroll on complex operations and large-scale projects.",
       pricing: "Prestartr's pricing page lists per user, per month pricing across Lite, Pro and Pro+ user levels, but does not show the amounts. It says pricing is tailored to your needs and asks you to get a quote.",
       strengths: [
-        "Timesheets and dockets collected on the mobile app, including when offline.",
+        "Timesheets and dockets collected on the mobile app.",
         "Digital site diary with cost coding, fleet servicing and QR code prestarts.",
         "Work orders from defects, SWMS and JHAs, wet and dry hire agreements and invoices, and certifications with expiry alerts.",
       ],
       limits: [
         "No free trial is mentioned on the pages checked. You get a quote.",
         "Master day dockets, attachments, floats, combos and per-client rates are not listed on their site.",
-        "Prestartr says timesheets and dockets can be collected on its mobile app even when offline. The CivDocs logbook needs reception.",
       ],
     },
   },
@@ -207,7 +204,7 @@ const prestartr: ComparisonData = {
   whenCompetitorWins: {
     heading: "When Prestartr is the better pick",
     body:
-      "Prestartr says it is built for civil and mining contractors that need flexible software to manage complex operations and large-scale projects, covering people, plant, fleet, compliance, costs and payroll. If offline timesheet and docket capture is a must for your crews, Prestartr says its mobile app can collect those even when offline.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
+      "Prestartr says it is built for civil and mining contractors that need flexible software to manage complex operations and large-scale projects, covering people, plant, fleet, compliance, costs and payroll.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -265,14 +262,9 @@ const prestartr: ComparisonData = {
       answer:
         "Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. Prestartr says timesheets and dockets can be collected on its mobile app even when offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default prestartr;

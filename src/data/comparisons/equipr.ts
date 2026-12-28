@@ -35,9 +35,7 @@ const equipr: ComparisonData = {
         "Per-client machine and labour rates, and real profit per machine from Earnings and upkeep.",
         "Prestarts that alert the mechanic when there is a fault, and stay on the dashboard until it is fixed.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Owners, operations managers and schedulers at mobile crane, earthmoving, concrete pumping, plant hire, road sweeping and civil businesses across Australia, New Zealand, the UK and Europe.",
@@ -50,7 +48,6 @@ const equipr: ComparisonData = {
       limits: [
         "No free trial is mentioned on the pages checked. You book a free consultation.",
         "Master day dockets, attachments, float fees, plant combos, prestarts, truck loads and quarries are not listed on their site.",
-        "EQUIPR says its operator app works offline in remote areas. The CivDocs logbook needs reception.",
       ],
     },
   },
@@ -212,7 +209,7 @@ const equipr: ComparisonData = {
   whenCompetitorWins: {
     heading: "When EQUIPR is the better pick",
     body:
-      "EQUIPR says it is purpose-built for operated plant hire operations, and its Core product is for owners, operations managers and schedulers at mobile crane, earthmoving, concrete pumping, plant hire, road sweeping and civil businesses across Australia, New Zealand, the UK and Europe. If allocating machines and crews and getting dockets back from operators is the main job, that is where its site puts its focus. EQUIPR also says its operator app works offline in remote areas.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
+      "EQUIPR says it is purpose-built for operated plant hire operations, and its Core product is for owners, operations managers and schedulers at mobile crane, earthmoving, concrete pumping, plant hire, road sweeping and civil businesses across Australia, New Zealand, the UK and Europe. If allocating machines and crews and getting dockets back from operators is the main job, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
     quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
     bullets: [],
   },
@@ -270,14 +267,9 @@ const equipr: ComparisonData = {
       answer:
         "Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. EQUIPR says its operator app works offline in remote areas. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default equipr;

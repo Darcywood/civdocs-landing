@@ -48,10 +48,6 @@ Employees' tickets and licences are kept with expiry reminders to admins, which 
 | Tickets | Tickets and licences with expiry reminders |
 | Servicing | Service history and service reminders |
 
-## Reception on remote sites
-
-The CivDocs logbook needs reception, so it doesn't work offline. On remote WA sites with no signal, check coverage before relying on phone records through the shift.
-
 ## Customer proof
 
 Bono's Excavations and Tableland Traffic Services have roughly 85 users and 44 machines across both companies. Cirsty says: "Out of everything we've tried, CivDocs is the best system out there."

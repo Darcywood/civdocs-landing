@@ -35,9 +35,7 @@ const varicon: ComparisonData = {
         'Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.',
         'Truck Tracking and a quarry module for loads, tonnes and monthly quarry invoicing.',
       ],
-      limits: [
-        'The CivDocs logbook needs reception, so it does not work offline.',
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: 'Civil contractors with crews on site and a small office behind them, with site records, timesheets, dockets, claims, costs and payables.',
@@ -304,14 +302,9 @@ const varicon: ComparisonData = {
       answer:
         'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
     },
-    {
-      question: 'Does CivDocs work offline?',
-      answer:
-        'The CivDocs logbook needs reception, so it doesn\'t work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
-    },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default varicon;

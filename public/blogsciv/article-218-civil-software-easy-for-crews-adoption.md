@@ -60,10 +60,6 @@ If an operator puts in the wrong hours, an admin can fix them in the employee's 
 
 When an operator marks a fault on a prestart, it alerts the mechanic and stays on the dashboard until fixed. If crews see faults getting fixed, they're more likely to keep reporting them.
 
-## Offline limits
-
-The CivDocs logbook needs reception, so it doesn't work offline. If crews work where there's no signal, plan when records will be logged.
-
 ## Rolling it out
 
 1. Start with prestarts and hours.

@@ -35,9 +35,7 @@ const baseplan: ComparisonData = {
         "Per-client machine and labour rates, and real profit per machine from Earnings and upkeep.",
         "Prestarts, timesheets and payroll in the same system as the dockets.",
       ],
-      limits: [
-        "The CivDocs logbook needs reception, so it does not work offline.",
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: "Growing rental, dealership and service operations, including heavy equipment, construction, aerial and access, pump and power, forklift and scaffolding hire. Baseplan names customers such as Kennards Hire and Allcott Hire on its site.",
@@ -254,14 +252,9 @@ const baseplan: ComparisonData = {
       answer:
         "Yes. The quarry module makes dockets with the truck rego, client, exact tonnes and signatures, and sends the customer a copy by email and SMS. At the end of the month you invoice each client in one click, with their own material prices and fuel levy, straight into MYOB, Xero or QuickBooks.",
     },
-    {
-      question: "Does CivDocs work offline?",
-      answer:
-        "The CivDocs logbook needs reception, so it doesn't work offline. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.",
-    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default baseplan;

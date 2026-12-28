@@ -58,7 +58,7 @@ Hours sync to Xero automatically once the supervisor signs off, with a manual Sy
 
 ## Admins doing prestarts and day dockets
 
-Admins can also do prestarts and day dockets in an employee's logbook. That helps if an operator couldn't complete something on the day, for example if their phone was flat or they lost reception. The logbook needs reception and doesn't work offline.
+Admins can also do prestarts and day dockets in an employee's logbook. That helps if an operator couldn't complete something on the day, for example if their phone was flat.
 
 ## Elev8 Earthworks
 

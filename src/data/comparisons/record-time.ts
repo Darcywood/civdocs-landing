@@ -35,16 +35,13 @@ const recordTime: ComparisonData = {
         'Invoices push into Xero, MYOB or QuickBooks, with day dockets attached for Xero and QuickBooks.',
         'Progress claims, truck loads and a quarry module for civil and quarry businesses.',
       ],
-      limits: [
-        'The CivDocs logbook needs reception, so it does not work offline.',
-      ],
+      limits: [],
     },
     competitor: {
       bestFor: 'Teams that mainly want a digital docket and forms app. Record TIME\'s site lists construction and civil, cleaning, delivery and courier, and field teams.',
       pricing: 'Record TIME publishes modular pricing. Its pricing page lists Docketing at $25 a month, Scheduling at $25, Plant Management at $25 and Invoicing at $10, each plus a fee per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. It notes further module fees may apply and prices are indicative of minimum cost.',
       strengths: [
         'Digital forms and dockets, plant and asset management, custom invoicing, job scheduling and job site management.',
-        'Record TIME says dockets stored in its app work offline and sync when the connection returns.',
         'Xero integration in its Invoicing module, and custom integrations for payroll, accounting and ERP.',
       ],
       limits: [
@@ -289,14 +286,9 @@ const recordTime: ComparisonData = {
       answer:
         'Yes. CivDocs has a 14 day free trial with no credit card required, and it\'s set up in a day.',
     },
-    {
-      question: 'Does CivDocs work offline?',
-      answer:
-        'The CivDocs logbook needs reception, so it doesn\'t work offline. Record TIME says dockets stored in its app work offline and sync when the connection returns. If your crews spend a lot of time in blackspots with no signal at all, check this before you switch.',
-    },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-28',
 };
 
 export default recordTime;
