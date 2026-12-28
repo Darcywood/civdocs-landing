@@ -371,14 +371,18 @@ export function FreeToolPageView({ page, children }: { page: FreeToolPage; child
           ) : null}
         </Section>
 
-        <Section title={page.caseStudy.heading} tint>
-          <p className="leading-relaxed text-gray-700">{page.caseStudy.text}</p>
-          <p className="mt-4">
-            <a href={page.caseStudy.href} className="font-semibold text-[#C25E10] underline-offset-2 hover:underline">
-              {page.caseStudy.linkText}
-            </a>
-          </p>
-        </Section>
+        {page.caseStudy ? (
+          <>
+          <Section title={page.caseStudy.heading} tint>
+            <p className="leading-relaxed text-gray-700">{page.caseStudy.text}</p>
+            <p className="mt-4">
+              <a href={page.caseStudy.href} className="font-semibold text-[#C25E10] underline-offset-2 hover:underline">
+                {page.caseStudy.linkText}
+              </a>
+            </p>
+          </Section>
+          </>
+        ) : null}
 
         <Section title="Questions">
           <Faqs faqs={page.faqs} />

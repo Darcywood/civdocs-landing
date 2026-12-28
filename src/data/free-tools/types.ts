@@ -46,7 +46,8 @@ export interface FreeToolPage {
     linkText: string;
     extraLinks?: { href: string; text: string }[];
   };
-  caseStudy: { heading: string; text: string; href: string; linkText: string };
+  /** Optional. Leave it out when no live case study matches the topic. */
+  caseStudy?: { heading: string; text: string; href: string; linkText: string };
   faqs: Faq[];
   related: LinkCard[];
   cta: { heading: string; text: string };

@@ -169,10 +169,22 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Plant prestart checklist template](https://www.civdocs.com.au/free-tools/templates/plant-prestart-checklist): Free plant prestart checklist template with 23 checks.
 - [Daily site diary template](https://www.civdocs.com.au/free-tools/templates/daily-site-diary): Free daily site diary template for civil sites.
 - [Weekly timesheet template](https://www.civdocs.com.au/free-tools/templates/weekly-timesheet): Free weekly timesheet template with blank allowance fields.
+- [Truck load tally sheet template](https://www.civdocs.com.au/free-tools/templates/truck-load-tally-sheet): Free truck load tally sheet with daily totals.
+- [Machine service and maintenance log template](https://www.civdocs.com.au/free-tools/templates/machine-service-and-maintenance-log): Free service, repair and expendables log for one machine.
+- [Float shift docket template](https://www.civdocs.com.au/free-tools/templates/float-shift-docket): Free float shift docket for one machine move.
+- [Excavator prestart checklist template](https://www.civdocs.com.au/free-tools/templates/excavator-prestart-checklist): Free excavator prestart checklist with checks grouped by area.
+- [Loader prestart checklist template](https://www.civdocs.com.au/free-tools/templates/loader-prestart-checklist): Free loader prestart checklist with checks grouped by area.
+- [Skid steer prestart checklist template](https://www.civdocs.com.au/free-tools/templates/skid-steer-prestart-checklist): Free skid steer prestart checklist with checks grouped by area.
+- [Dozer prestart checklist template](https://www.civdocs.com.au/free-tools/templates/dozer-prestart-checklist): Free dozer prestart checklist with checks grouped by area.
+- [Water cart prestart checklist template](https://www.civdocs.com.au/free-tools/templates/water-cart-prestart-checklist): Free water cart prestart checklist with checks grouped by area.
+- [Tipper truck prestart checklist template](https://www.civdocs.com.au/free-tools/templates/tipper-prestart-checklist): Free tipper truck prestart checklist with checks grouped by area.
+- [Articulated dump truck prestart checklist template](https://www.civdocs.com.au/free-tools/templates/articulated-dump-truck-prestart-checklist): Free articulated dump truck prestart checklist with checks grouped by area.
 - [Free calculators](https://www.civdocs.com.au/free-tools/calculators): Free calculators for civil contractors and plant hire.
 - [Wet and dry plant hire rate calculator](https://www.civdocs.com.au/free-tools/calculators/wet-and-dry-plant-hire-rate): Work out an hourly and daily plant hire rate from your own costs.
 - [Machine utilisation calculator](https://www.civdocs.com.au/free-tools/calculators/machine-utilisation): Work out machine utilisation, idle hours and progress against a target.
 - [Truck loads calculator](https://www.civdocs.com.au/free-tools/calculators/truck-loads): Work out how many truck loads a volume of material needs.
+- [Machine profitability calculator](https://www.civdocs.com.au/free-tools/calculators/machine-profitability): Work out profit or loss for one machine from revenue and costs.
+- [Fuel use and fuel levy calculator](https://www.civdocs.com.au/free-tools/calculators/fuel-use-and-fuel-levy): Work out litres used, fuel cost and a fuel levy.
 
 ## Guides
 
