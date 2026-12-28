@@ -8,6 +8,7 @@ export const jmcConstructionDevelopments: CaseStudyData = {
   h1: "JMC Construction & Developments case study: earthworks and hire, with scheduling, the logbook overview and risk assessments",
   heroSummary: "JMC Construction & Developments is an earthworks and plant hire company in Loganholme, Queensland, with Gen McHugh as the contact. They use CivDocs for their company doing earthworks and hire. The main features they use are scheduling, the logbook, the logbook overview and the risk assessment generator.",
   breadcrumbName: "JMC Construction & Developments",
+  customerWebsite: "https://jmcplanthire.com.au/",
   ogImage: "/images/case-studies/jmc-construction-developments/jmc-construction-photo-1-reinforcement-steel-in-excavated-footing.jpg",
   heroImage: {
     src: "/images/case-studies/jmc-construction-developments/jmc-construction-photo-1-reinforcement-steel-in-excavated-footing.jpg",

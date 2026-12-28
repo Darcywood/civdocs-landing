@@ -11,6 +11,7 @@ export const campbellEarthmoving: CaseStudyData = {
   heroSummary:
     'Campbell Earthmoving used Excel spreadsheets and paper dockets before CivDocs. They kept missing items on invoices and struggled with payroll, and admin took around 30 hours every week. Since May 2026 they have used CivDocs, and payroll and invoicing have brought that admin down to 2 hours a week.',
   breadcrumbName: 'Campbell Earthmoving',
+  customerWebsite: 'https://www.campbellearthmoving.com.au/',
   ogImage: '/homepage_logos/6.png',
   since: 'May 2026',
   logo: {

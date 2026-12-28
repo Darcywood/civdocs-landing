@@ -10,6 +10,7 @@ export const hlmEarthworks: CaseStudyData = {
   heroSummary:
     'HLM Earthworks is an Ipswich-based bulk earthworks, civil construction and plant hire business working across Queensland and into northern NSW. Since March 2026 they have used CivDocs for prestarts, logbooks, project cost tracking and end-of-month invoicing with Xero sync, after running on paper logbooks. Harry says end-of-month invoicing now takes 20 minutes, not half a day.',
   breadcrumbName: 'HLM Earthworks',
+  customerWebsite: 'https://www.hlmearthworks.au',
   ogImage: '/images/case-studies/hlm-earthworks/hlm-photo-1-hx145-excavator-site.jpg',
   since: 'March 2026',
   heroImage: {

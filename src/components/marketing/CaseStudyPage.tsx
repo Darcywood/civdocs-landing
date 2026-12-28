@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -68,19 +69,49 @@ function CaseStudyFigure({
   );
 }
 
-function SnapshotTable({ rows }: { rows: CaseStudyData['snapshot'] }) {
+function customerWebsiteCompanyName(data: CaseStudyData): string {
+  if (data.slug === 'ml-excavations') {
+    return 'ML Excavations';
+  }
+  return data.breadcrumbName;
+}
+
+function SnapshotTable({ data }: { data: CaseStudyData }) {
+  const rows = data.snapshot;
+  const insertWebsiteAfter = rows.some((row) => row.label === 'Location') ? 'Location' : 'Company';
+  const websiteCompanyName = customerWebsiteCompanyName(data);
+
   return (
     <div className="overflow-x-auto rounded-2xl border border-orange-100 bg-white shadow-sm">
       <table className="min-w-full text-left text-sm sm:text-base text-gray-700">
         <caption className="sr-only">Case study snapshot</caption>
         <tbody>
           {rows.map((row) => (
-            <tr key={row.label} className="border-b border-gray-100 last:border-b-0">
-              <th scope="row" className="w-48 px-4 py-3 font-semibold text-[#1E1E1E] align-top bg-orange-50/40">
-                {row.label}
-              </th>
-              <td className="px-4 py-3 align-top">{row.value}</td>
-            </tr>
+            <Fragment key={row.label}>
+              <tr className="border-b border-gray-100 last:border-b-0">
+                <th scope="row" className="w-48 px-4 py-3 font-semibold text-[#1E1E1E] align-top bg-orange-50/40">
+                  {row.label}
+                </th>
+                <td className="px-4 py-3 align-top">{row.value}</td>
+              </tr>
+              {data.customerWebsite && row.label === insertWebsiteAfter ? (
+                <tr className="border-b border-gray-100 last:border-b-0">
+                  <th scope="row" className="w-48 px-4 py-3 font-semibold text-[#1E1E1E] align-top bg-orange-50/40">
+                    Website
+                  </th>
+                  <td className="px-4 py-3 align-top min-w-0">
+                    <a
+                      href={data.customerWebsite}
+                      target="_blank"
+                      rel="noopener"
+                      className="text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a] break-words"
+                    >
+                      Visit {websiteCompanyName} website
+                    </a>
+                  </td>
+                </tr>
+              ) : null}
+            </Fragment>
           ))}
         </tbody>
       </table>
@@ -169,7 +200,7 @@ export default function CaseStudyPage({ data }: { data: CaseStudyData }) {
               <h2 className="text-3xl sm:text-4xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
                 Snapshot
               </h2>
-              <SnapshotTable rows={data.snapshot} />
+              <SnapshotTable data={data} />
             </div>
           </div>
         </section>

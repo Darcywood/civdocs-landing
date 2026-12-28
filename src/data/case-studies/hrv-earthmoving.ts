@@ -9,6 +9,7 @@ export const hrvEarthmoving: CaseStudyData = {
   h1: "HRV Earthmoving case study: no more paying someone to collect paper dockets, and around 30 hours a week saved",
   heroSummary: "HRV Earthmoving is a plant hire business in Boisdale, Victoria, known for final trim graders and dozers. Before CivDocs they used paper, and they had to pay an employee to drive around picking dockets up from different sites. They also couldn't track fuel, and didn't know if employees were overstating their hours. With CivDocs, Rob's team sets a job up in 20 seconds and the operators select it on their phones, runs in plant hire view mode, sets different rates for different clients, and uses the logbook overview to see where employees were. Cutting out the docket runs and manual chasing saves around 30 hours a week.",
   breadcrumbName: "HRV Earthmoving",
+  customerWebsite: "https://www.hrvearthmoving.com.au/",
   ogImage: "/images/case-studies/hrv-earthmoving/hrv-earthmoving-photo-1-cat-d6r-dozer-hrv-branded.jpg",
   heroImage: {
     src: "/images/case-studies/hrv-earthmoving/hrv-earthmoving-photo-1-cat-d6r-dozer-hrv-branded.jpg",

@@ -10,6 +10,7 @@ export const jalCivilEarthworks: CaseStudyData = {
   heroSummary:
     "JAL Civil Earthworks is a civil contractor and earthworks business that used paper dockets and paper morning prestarts before CivDocs. Since January 2026, John Lynch's team has used CivDocs for digital prestarts, day dockets and the service and maintenance history on each machine.",
   breadcrumbName: 'JAL Civil Earthworks',
+  customerWebsite: 'https://www.jalcivil.com.au',
   ogImage: '/images/case-studies/jal-civil-earthworks/jal-02-kobelco-branded.jpg',
   since: 'January 2026',
   heroImage: {

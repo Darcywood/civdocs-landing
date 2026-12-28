@@ -8,6 +8,7 @@ export const dirtTechNt: CaseStudyData = {
   h1: "Dirt Tech NT case study: dozer machine hours and operator labour hours kept straight on digital day dockets",
   heroSummary: "Dirt Tech NT runs a dozer and earthmoving fleet in the Northern Territory. Before CivDocs they used paper dockets and everything was unorganised. The biggest headache was trying to remember what hours the dozers had done, because they charge hourly wet hire for the machine and hourly labour separately. With CivDocs, clean digital day dockets keep machine hours and operator labour hours separate, so wet hire billing matches what the dozers actually worked.",
   breadcrumbName: "Dirt Tech NT",
+  customerWebsite: "https://dirttechnt.com/",
   ogImage: "/images/case-studies/dirt-tech-nt/dirt-tech-nt-photo-2-cat-d6-gps-nt-ridge.jpg",
   heroImage: {
     src: "/images/case-studies/dirt-tech-nt/dirt-tech-nt-photo-2-cat-d6-gps-nt-ridge.jpg",

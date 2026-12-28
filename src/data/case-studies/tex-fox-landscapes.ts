@@ -8,6 +8,7 @@ export const texFoxLandscapes: CaseStudyData = {
   h1: "Tex Fox Landscapes case study: tracking landscaping and earthmoving jobs to stay in budget",
   heroSummary: "Tex Fox Landscapes does landscaping and earthmoving jobs around Melbourne, with Tex Fox as the contact. Since January 2026, Tex has used CivDocs to track his landscaping and earthmoving jobs and make sure he is in budget.",
   breadcrumbName: "Tex Fox Landscapes",
+  customerWebsite: "https://texfoxlandscapes.com.au",
   since: "January 2026",
   snapshot: [
     {
