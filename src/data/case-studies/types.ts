@@ -53,6 +53,7 @@ export interface CaseStudyData {
   h1: string;
   heroSummary: string;
   breadcrumbName: string;
+  customerWebsite?: string;
   ogImage?: string;
   heroImage?: CaseStudyImage;
   logo?: CaseStudyImage;

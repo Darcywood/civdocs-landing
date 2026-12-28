@@ -8,6 +8,7 @@ export const litconEarthworks: CaseStudyData = {
   h1: "Litcon Earthworks case study: off paper hourly hire and timesheet forms, with travel hours kept separate from billed hours",
   heroSummary: "Litcon Earthworks is a family run earthmoving and plant wet hire business servicing Moreton Bay, the Sunshine Coast and North Brisbane, with Ben Little as the contact. Before CivDocs they used paper hourly hire and timesheet forms, and those forms were not always filled out properly by the crew. Since March 2026, Litcon has used CivDocs, including a custom travel option so the crew can do timesheets separate from the hours billed to the customer.",
   breadcrumbName: "Litcon Earthworks",
+  customerWebsite: "https://litconearthworks.com.au/",
   ogImage: "/images/case-studies/litcon-earthworks/litcon-earthworks-photo-1-branded-trucks-and-plant-lineup.jpg",
   heroImage: {
     src: "/images/case-studies/litcon-earthworks/litcon-earthworks-photo-1-branded-trucks-and-plant-lineup.jpg",

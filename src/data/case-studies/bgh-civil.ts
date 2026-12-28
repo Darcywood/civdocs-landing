@@ -8,6 +8,7 @@ export const bghCivil: CaseStudyData = {
   h1: "BGH & Civil case study: final trim grader hire, with a New Client Account Form and prestarts attached to docket emails",
   heroSummary: "BGH & Civil is a plant hire business wet hiring final trim graders, with Krystal Bubke as the contact. They run two CAT 140M graders. Before CivDocs they were using other software. With CivDocs, they have a New Client Account Form they can send to clients and get back signed, with an option to add the client to Xero, and the prestart can be attached to the docket email.",
   breadcrumbName: "BGH & Civil",
+  customerWebsite: "https://finaltrimgradersforhire.com.au/",
   ogImage: "/images/case-studies/bgh-civil/bgh-civil-photo-1-cat-140m-grader-cab-sunset.jpg",
   heroImage: {
     src: "/images/case-studies/bgh-civil/bgh-civil-photo-1-cat-140m-grader-cab-sunset.jpg",

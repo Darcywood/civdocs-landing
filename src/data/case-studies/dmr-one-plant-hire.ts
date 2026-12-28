@@ -8,6 +8,7 @@ export const dmrOnePlantHire: CaseStudyData = {
   h1: "DMR One Plant Hire case study: wet hire grader work, with the logbook and cost tracking",
   heroSummary: "DMR One Plant Hire is a grader wet hire business working around Roma and Central Queensland, with Dennis Read as the contact. Since February 2026, DMR has used the CivDocs logbook and cost tracking for wet hire grader work.",
   breadcrumbName: "DMR One Plant Hire",
+  customerWebsite: "https://www.dmroneplanthire.com.au/",
   since: "February 2026",
   snapshot: [
     {

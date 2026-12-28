@@ -8,6 +8,7 @@ export const mlExcavations: CaseStudyData = {
   h1: "ML Excavations and ML Civil Group case study: off paper dockets, with the fleet and payroll in one place",
   heroSummary: "ML Excavations is a family-run excavation and civil business in Lysterfield, south-east Melbourne, and ML Civil Group runs alongside it under the same CivDocs admin, Karsten Rodenberg. Before CivDocs they used paper dockets, and the biggest headaches were payroll and not tracking everything in the right spot. Since May 2026 both businesses have run on CivDocs, with roughly 40 users across the two. The logbook overview makes it easy to keep track of the fleet, everything syncs through to Xero, and the civil contractor side handles cost tracking, dockets, bills, forms and progress claims on their internal jobs.",
   breadcrumbName: "ML Excavations & ML Civil Group",
+  customerWebsite: "https://www.mlexc.com.au/",
   ogImage: "/images/case-studies/ml-excavations/ml-photo-1-branded-truck-fleet-lineup.jpg",
   heroImage: {
     src: "/images/case-studies/ml-excavations/ml-photo-1-branded-truck-fleet-lineup.jpg",

@@ -10,6 +10,7 @@ export const bonosExcavations: CaseStudyData = {
   heroSummary:
     "Bono's Excavations is a family-owned excavation and earthmoving business on the Atherton Tablelands in Far North Queensland, and Tableland Traffic Services is part of Bono's. Before CivDocs they tried other systems, but those weren't user friendly and neither the office staff nor the people on the ground wanted to use them. With CivDocs, everyone across both companies picked it up quickly. Together they have roughly 85 users and 44 machines.",
   breadcrumbName: "Bono's Excavations",
+  customerWebsite: "https://www.bonos.com.au",
   ogImage: '/images/case-studies/bonos-excavations/bonos-photo-1-cat-grader-gps-front-mountain.jpg',
   heroImage: {
     src: '/images/case-studies/bonos-excavations/bonos-photo-1-cat-grader-gps-front-mountain.jpg',

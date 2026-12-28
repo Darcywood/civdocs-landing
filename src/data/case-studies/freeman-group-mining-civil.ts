@@ -9,6 +9,7 @@ export const freemanGroupMiningCivil: CaseStudyData = {
   h1: "Freeman Group Mining & Civil case study: from paper dockets that took ages to write up to digital dockets signed off by SMS",
   heroSummary: "Freeman Group Mining & Civil (FGMC) does earthmoving, civil construction and wet plant hire throughout South East Queensland and Northern New South Wales. Before CivDocs they used paper dockets, and writing everything up was taking ages. With CivDocs, Luke's team runs fast digital day dockets, prestarts, logbooks and timesheets, and supervisors can sign off right from an SMS.",
   breadcrumbName: "Freeman Group Mining & Civil",
+  customerWebsite: "https://www.fgmc.au/",
   ogImage: "/images/case-studies/freeman-group-mining-civil/fgmc-photo-1-branded-cat-excavator-fg12.jpg",
   heroImage: {
     src: "/images/case-studies/freeman-group-mining-civil/fgmc-photo-1-branded-cat-excavator-fg12.jpg",

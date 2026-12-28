@@ -8,6 +8,7 @@ export const castleEquipment: CaseStudyData = {
   h1: "Castle Equipment case study: quarry loads, logbooks and operator hours in one place, with proof behind every hour",
   heroSummary: "Castle Equipment is a plant hire and quarry business in Western Australia, tied in with Narrogin Quarries and Premium Lime. Before CivDocs they had no software system, just paper dockets and scattered sources. The biggest headache was getting different data from different places, and supervisors from other companies disputing hours. With CivDocs, Castle uses the quarry section for loads in and out, quarry dockets, material pricing and monthly invoicing, and the logbook and logbook overview keep all operator and machine hours in one place with clear proof.",
   breadcrumbName: "Castle Equipment",
+  customerWebsite: "https://castleequipment.com.au/",
   ogImage: "/images/case-studies/castle-equipment/castle-equipment-photo-1.jpg",
   heroImage: {
     src: "/images/case-studies/castle-equipment/castle-equipment-photo-1.jpg",
