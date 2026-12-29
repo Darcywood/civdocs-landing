@@ -8,6 +8,7 @@ import { civilCostTrackingSoftwareAustralia } from './civil-cost-tracking-softwa
 import { civilJobCostingSoftwareAustralia } from './civil-job-costing-software-australia';
 import { constructionBudgetTrackingSoftwareCivilContractors } from './construction-budget-tracking-software-civil-contractors';
 import { operatedPlantHireSoftwareAustralia } from './operated-plant-hire-software-australia';
+import { craneHireSoftwareAustralia } from './crane-hire-software-australia';
 
 export const bestPages: ListPageData[] = [
   plantHireSoftwareAustralia,
@@ -19,6 +20,7 @@ export const bestPages: ListPageData[] = [
   civilJobCostingSoftwareAustralia,
   constructionBudgetTrackingSoftwareCivilContractors,
   operatedPlantHireSoftwareAustralia,
+  craneHireSoftwareAustralia,
 ];
 
 export const bestBySlug: Record<string, ListPageData> = Object.fromEntries(

@@ -24,6 +24,7 @@ import garySoftware from './gary-software';
 import mcsRentalSoftware from './mcs-rental-software';
 import burgy from './burgy';
 import stayonhire from './stayonhire';
+import visualDispatch from './visual-dispatch';
 
 // CivDocs presented first in the hub; ordered by differentiation clarity / search volume
 export const comparisons: ComparisonData[] = [
@@ -50,6 +51,7 @@ export const comparisons: ComparisonData[] = [
   mcsRentalSoftware,
   burgy,
   stayonhire,
+  visualDispatch,
 ];
 
 export const comparisonsBySlug: Record<string, ComparisonData> = Object.fromEntries(
@@ -80,5 +82,6 @@ export {
   mcsRentalSoftware,
   burgy,
   stayonhire,
+  visualDispatch,
 };
 export type { ComparisonData };

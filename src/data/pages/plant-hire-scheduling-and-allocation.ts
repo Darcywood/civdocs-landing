@@ -92,6 +92,10 @@ export const plantHireSchedulingAndAllocation: ContentPageData = {
     {
       "href": "/best/operated-plant-hire-software-australia",
       "title": "Best operated plant hire software in Australia"
+    },
+    {
+      "href": "/plant-hire/crane-scheduling-and-dispatch",
+      "title": "Crane scheduling and dispatch"
     }
   ],
   "dateModified": "2026-12-29",

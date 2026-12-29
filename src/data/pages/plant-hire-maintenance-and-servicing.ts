@@ -93,6 +93,10 @@ export const plantHireMaintenanceAndServicing: ContentPageData = {
     {
       "href": "/best/operated-plant-hire-software-australia",
       "title": "Best operated plant hire software in Australia"
+    },
+    {
+      "href": "/plant-hire/crane-prestarts-and-maintenance",
+      "title": "Crane prestarts and maintenance"
     }
   ],
   "dateModified": "2026-12-29",

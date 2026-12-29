@@ -295,6 +295,14 @@ export const wetHireSoftwareAustralia: ListPageData = {
     {
       "label": "Best operated plant hire software in Australia",
       "href": "/best/operated-plant-hire-software-australia"
+    },
+    {
+      "label": "Best crane hire software in Australia",
+      "href": "/best/crane-hire-software-australia"
+    },
+    {
+      "label": "Crane hire software",
+      "href": "/plant-hire/crane-hire-software"
     }
   ],
   "jsonLd": {

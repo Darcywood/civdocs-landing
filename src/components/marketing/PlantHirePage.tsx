@@ -138,7 +138,7 @@ export default function PlantHirePage() {
                   Plant hire software Australia, from the logbook to the invoice
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                  CivDocs is plant hire software for Australian fleets running operated plant hire (wet hire) and dry hire. Operators log prestarts, machine hours, attachments, allowances and supervisor sign-off on their phone, and signed day dockets turn into draft invoices in Xero, MYOB or QuickBooks in minutes.
+                  CivDocs is plant hire software for Australian fleets running operated plant hire (wet hire) and dry hire, including mobile crane and Franna fleets. Operators log prestarts, machine hours, attachments, allowances and supervisor sign-off on their phone, and signed day dockets turn into draft invoices in Xero, MYOB or QuickBooks in minutes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
                   <Link
@@ -765,6 +765,11 @@ export default function PlantHirePage() {
                 <Link href="/best/plant-hire-software-australia" className={linkClass}>
                   best plant hire software in Australia
                 </Link>{' '}
+                guide.{' '}
+                For crane fleets, see the{' '}
+                <Link href="/best/crane-hire-software-australia" className={linkClass}>
+                  best crane hire software in Australia
+                </Link>{' '}
                 guide.
               </p>
             </FadeUp>
@@ -838,6 +843,7 @@ export default function PlantHirePage() {
                 { href: '/plant-hire/maintenance-and-servicing', title: 'Plant hire maintenance and servicing', description: 'Phone prestarts, mechanic fault alerts, hour and km service reminders and upkeep cost per machine.' },
                 { href: '/plant-hire/small-fleet-software', title: 'Plant hire software for small fleets', description: 'Day-one setup for Australian plant hire businesses running 1 to 20 machines.' },
                 { href: '/best/operated-plant-hire-software-australia', title: 'Best operated plant hire software in Australia', description: 'Buyer guide comparing CivDocs, EQUIPR, Gary Software, MCS Rental Software, Burgy and StayOnHire.' },
+                { href: '/plant-hire/crane-hire-software', title: 'Crane hire software', description: 'Scheduling, prestarts, signed day dockets, EBA allowances and invoicing for mobile crane and Franna fleets.' },
                 { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
                 { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, with supplier quotes turned into line items.' },
                 { href: '/features/plant-and-equipment/combos', title: 'Plant combos', description: 'A truck, trailer and machines sent out together, charged at one combo rate.' },

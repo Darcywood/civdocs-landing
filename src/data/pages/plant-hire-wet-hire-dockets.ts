@@ -147,5 +147,10 @@ export const plantHireWetHireDockets: ContentPageData = {
       title: 'Best operated plant hire software in Australia',
       text: 'Buyer guide comparing operated plant hire software used by Australian fleets.',
     },
+    {
+      href: '/plant-hire/crane-hire-dockets',
+      title: 'Crane hire dockets',
+      text: 'Digital crane day dockets with on-site or SMS supervisor sign-off.',
+    },
   ],
 };

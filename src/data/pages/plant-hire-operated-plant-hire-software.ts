@@ -93,6 +93,10 @@ export const plantHireOperatedPlantHireSoftware: ContentPageData = {
     {
       "href": "/plant-hire/dry-hire",
       "title": "Dry hire software in CivDocs"
+    },
+    {
+      "href": "/plant-hire/crane-hire-software",
+      "title": "Crane hire software"
     }
   ],
   "dateModified": "2026-12-29",

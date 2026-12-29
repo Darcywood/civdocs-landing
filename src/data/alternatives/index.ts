@@ -12,6 +12,7 @@ import { garySoftwareAlternatives } from './gary-software';
 import { mcsRentalSoftwareAlternatives } from './mcs-rental-software';
 import { burgyAlternatives } from './burgy';
 import { stayonhireAlternatives } from './stayonhire';
+import { visualDispatchAlternatives } from './visual-dispatch';
 
 export { alternativesHub };
 
@@ -28,6 +29,7 @@ export const alternativesPages: ListPageData[] = [
   mcsRentalSoftwareAlternatives,
   burgyAlternatives,
   stayonhireAlternatives,
+  visualDispatchAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

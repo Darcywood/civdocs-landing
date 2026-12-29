@@ -38,7 +38,7 @@ export const operatedPlantHireSoftwareAustralia: ListPageData = {
     },
     {
       "type": "p",
-      "text": "Looking for a narrower focus? See our guides on [best plant hire software in Australia](/best/plant-hire-software-australia), [best wet hire software in Australia](/best/wet-hire-software-australia), [best plant hire docket apps](/best/plant-hire-docket-app-australia) and [best dry hire software in Australia](/best/dry-hire-software-australia)."
+      "text": "Looking for a narrower focus? See our guides on [best plant hire software in Australia](/best/plant-hire-software-australia), [best wet hire software in Australia](/best/wet-hire-software-australia), [best plant hire docket apps](/best/plant-hire-docket-app-australia), [best dry hire software in Australia](/best/dry-hire-software-australia) and [best crane hire software in Australia](/best/crane-hire-software-australia)."
     },
     {
       "type": "quote",
@@ -128,7 +128,7 @@ export const operatedPlantHireSoftwareAustralia: ListPageData = {
       "blocks": [
         {
           "type": "p",
-          "text": "Operated plant hire leaks money in the gaps between the cab and the office. A machine goes out with an operator, picks up a hydraulic hammer or UTS kit, moves across town mid-week, works past 8 hours on an EBA site, and has to be signed off by a supervisor who has already left the job. Software built properly for Australian operated plant hire needs to cover:"
+          "text": "Operated plant hire leaks money in the gaps between the cab and the office. A machine goes out with an operator, picks up a hydraulic hammer or UTS kit, moves across town mid-week, works past 8 hours on an EBA site, and has to be signed off by a supervisor who has already left the job. CivDocs also runs operated mobile crane and Franna hire fleets, covering scheduling, prestarts, signed day dockets, Master Day Dockets, automatic EBA and CFMEU allowances and invoicing. See [crane hire software in CivDocs](/plant-hire/crane-hire-software). Software built properly for Australian operated plant hire needs to cover:"
         },
         {
           "type": "ul",
@@ -312,6 +312,14 @@ export const operatedPlantHireSoftwareAustralia: ListPageData = {
     {
       "label": "All software alternatives in Australia",
       "href": "/alternatives"
+    },
+    {
+      "label": "Best crane hire software in Australia",
+      "href": "/best/crane-hire-software-australia"
+    },
+    {
+      "label": "Crane hire software in CivDocs",
+      "href": "/plant-hire/crane-hire-software"
     }
   ],
   "jsonLd": {

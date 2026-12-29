@@ -4,7 +4,7 @@ export const alternativesHub: ListPageData = {
   "slug": "hub",
   "path": "/alternatives",
   "titleTag": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy and StayOnHire. Checked December 2026.",
+  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire and Visual Dispatch. Checked December 2026.",
   "h1": "Civil construction and plant hire software alternatives in Australia",
   "pageType": "alternatives-hub",
   "datePublished": "2026-12-28",
@@ -22,7 +22,7 @@ export const alternativesHub: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all twelve Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
+      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all thirteen Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
     },
     {
       "type": "p",
@@ -113,6 +113,11 @@ export const alternativesHub: ListPageData = {
               "**StayOnHire**",
               "[Best StayOnHire alternatives](/alternatives/stayonhire)",
               "[CivDocs vs StayOnHire](/compare/civdocs-vs-stayonhire)"
+            ],
+            [
+              "**Visual Dispatch**",
+              "[Best Visual Dispatch alternatives](/alternatives/visual-dispatch)",
+              "[CivDocs vs Visual Dispatch](/compare/civdocs-vs-visual-dispatch)"
             ]
           ]
         }
@@ -220,7 +225,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#webpage",
         "url": "https://www.civdocs.com.au/alternatives",
         "name": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy and StayOnHire. Checked December 2026.",
+        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire and Visual Dispatch. Checked December 2026.",
         "isPartOf": {
           "@id": "https://www.civdocs.com.au/#website"
         },
@@ -254,7 +259,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#itemlist",
         "name": "Australian software alternatives guides",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "numberOfItems": 12,
+        "numberOfItems": 13,
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Cloudcon alternatives", "url": "https://www.civdocs.com.au/alternatives/cloudcon" },
           { "@type": "ListItem", "position": 2, "name": "Varicon alternatives", "url": "https://www.civdocs.com.au/alternatives/varicon" },
@@ -267,7 +272,8 @@ export const alternativesHub: ListPageData = {
           { "@type": "ListItem", "position": 9, "name": "Gary Software alternatives", "url": "https://www.civdocs.com.au/alternatives/gary-software" },
           { "@type": "ListItem", "position": 10, "name": "MCS Rental Software alternatives", "url": "https://www.civdocs.com.au/alternatives/mcs-rental-software" },
           { "@type": "ListItem", "position": 11, "name": "Burgy alternatives", "url": "https://www.civdocs.com.au/alternatives/burgy" },
-          { "@type": "ListItem", "position": 12, "name": "StayOnHire alternatives", "url": "https://www.civdocs.com.au/alternatives/stayonhire" }
+          { "@type": "ListItem", "position": 12, "name": "StayOnHire alternatives", "url": "https://www.civdocs.com.au/alternatives/stayonhire" },
+          { "@type": "ListItem", "position": 13, "name": "Visual Dispatch alternatives", "url": "https://www.civdocs.com.au/alternatives/visual-dispatch" }
         ]
       },
       {

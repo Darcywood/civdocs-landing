@@ -47,8 +47,16 @@ function BookCallCta() {
 }
 
 function renderInlineLinks(text: string) {
-  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   return parts.map((part, i) => {
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) {
+      return (
+        <strong key={i} className="font-semibold text-[#1E1E1E]">
+          {bold[1]}
+        </strong>
+      );
+    }
     const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (!match) return part;
     return (
@@ -95,14 +103,18 @@ function OptionCard({ name, profile }: { name: string; profile: OptionProfile })
         <span className="font-semibold text-[#1E1E1E]">Pricing: </span>
         {profile.pricing}
       </p>
-      <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Strengths</p>
-      <ul className="space-y-2 mb-4">
-        {profile.strengths.map((item) => (
-          <li key={item} className="text-sm text-gray-700 leading-relaxed">
-            {item}
-          </li>
-        ))}
-      </ul>
+      {profile.strengths.length > 0 ? (
+        <>
+          <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Strengths</p>
+          <ul className="space-y-2 mb-4">
+            {profile.strengths.map((item) => (
+              <li key={item} className="text-sm text-gray-700 leading-relaxed">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
       {profile.limits.length > 0 ? (
         <>
           <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Limits</p>
@@ -170,6 +182,7 @@ const alternativesByCompareSlug: Record<string, string> = {
   'civdocs-vs-mcs-rental-software': '/alternatives/mcs-rental-software',
   'civdocs-vs-burgy': '/alternatives/burgy',
   'civdocs-vs-stayonhire': '/alternatives/stayonhire',
+  'civdocs-vs-visual-dispatch': '/alternatives/visual-dispatch',
 };
 
 export default function ComparisonPage({ data }: ComparisonPageProps) {
@@ -218,7 +231,7 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
 
             {data.quickAnswer ? (
               <p className="text-base sm:text-lg text-gray-800 leading-relaxed mb-4 max-w-3xl font-medium">
-                {data.quickAnswer}
+                {renderInlineLinks(data.quickAnswer)}
               </p>
             ) : null}
 
@@ -228,7 +241,7 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
             />
 
             <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 max-w-3xl">
-              {proof}
+              {renderInlineLinks(proof)}
             </p>
 
             <p className="text-sm text-gray-600 leading-relaxed mb-3 max-w-3xl">

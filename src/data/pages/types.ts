@@ -50,8 +50,8 @@ export interface ContentPageData {
   breadcrumb: BreadcrumbItem[];
   h1: string;
   topAnswer: string;
-  audience: string;
-  proof: ContentProof;
+  audience?: string;
+  proof?: ContentProof;
   screenshot?: ContentScreenshot;
   sections: ContentSection[];
   faqs: ContentFaq[];
