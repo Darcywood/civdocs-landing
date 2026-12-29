@@ -106,6 +106,11 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
       title: 'Customer story',
       text: 'How JAL Civil Earthworks moved prestarts and day dockets off paper.',
     },
+    {
+      href: '/best/fleet-maintenance-software-civil-plant-australia',
+      title: 'Best fleet maintenance software for civil plant in Australia',
+      text: 'Buyer guide comparing fleet maintenance software for civil plant, with CivDocs listed first.',
+    },
   ],
   dateModified: '2026-12-27',
 };

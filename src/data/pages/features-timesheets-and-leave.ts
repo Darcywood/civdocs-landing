@@ -109,6 +109,11 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
       title: 'Customer story',
       text: "How Bono's Excavations and Tableland Traffic Services use one system both crews picked up.",
     },
+    {
+      href: '/best/civil-construction-timesheet-app-australia',
+      title: 'Best civil construction timesheet app in Australia',
+      text: 'Buyer guide comparing civil construction timesheet apps, with CivDocs listed first.',
+    },
   ],
   dateModified: '2026-12-24',
 };

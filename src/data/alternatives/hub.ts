@@ -4,7 +4,7 @@ export const alternativesHub: ListPageData = {
   "slug": "hub",
   "path": "/alternatives",
   "titleTag": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR and Baseplan. Checked December 2026.",
+  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking and QuarryLink. Checked December 2026.",
   "h1": "Civil construction and plant hire software alternatives in Australia",
   "pageType": "alternatives-hub",
   "datePublished": "2026-12-28",
@@ -22,7 +22,7 @@ export const alternativesHub: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all eight Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
+      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all sixteen Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
     },
     {
       "type": "p",
@@ -93,6 +93,46 @@ export const alternativesHub: ListPageData = {
               "**Baseplan**",
               "[Best Baseplan alternatives](/alternatives/baseplan)",
               "[CivDocs vs Baseplan](/compare/civdocs-vs-baseplan)"
+            ],
+            [
+              "**NextMinute**",
+              "[Best NextMinute alternatives](/alternatives/nextminute)",
+              "[CivDocs vs NextMinute](/compare/civdocs-vs-nextminute)"
+            ],
+            [
+              "**Point of Rental**",
+              "[Best Point of Rental alternatives](/alternatives/point-of-rental)",
+              "[CivDocs vs Point of Rental](/compare/civdocs-vs-point-of-rental)"
+            ],
+            [
+              "**HireHop**",
+              "[Best HireHop alternatives](/alternatives/hirehop)",
+              "[CivDocs vs HireHop](/compare/civdocs-vs-hirehop)"
+            ],
+            [
+              "**Jobpac Connect**",
+              "[Best Jobpac Connect alternatives](/alternatives/jobpac)",
+              "[CivDocs vs Jobpac Connect](/compare/civdocs-vs-jobpac)"
+            ],
+            [
+              "**Procore**",
+              "[Best Procore alternatives](/alternatives/procore)",
+              "[CivDocs vs Procore](/compare/civdocs-vs-procore)"
+            ],
+            [
+              "**simPRO**",
+              "[Best simPRO alternatives](/alternatives/simpro)",
+              "[CivDocs vs simPRO](/compare/civdocs-vs-simpro)"
+            ],
+            [
+              "**MyTrucking**",
+              "[Best MyTrucking alternatives](/alternatives/mytrucking)",
+              "[CivDocs vs MyTrucking](/compare/civdocs-vs-mytrucking)"
+            ],
+            [
+              "**QuarryLink**",
+              "[Best QuarryLink alternatives](/alternatives/quarrylink)",
+              "[CivDocs vs QuarryLink](/compare/civdocs-vs-quarrylink)"
             ]
           ]
         }
@@ -199,7 +239,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#webpage",
         "url": "https://www.civdocs.com.au/alternatives",
         "name": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR and Baseplan. Checked December 2026.",
+        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking and QuarryLink. Checked December 2026.",
         "isPartOf": {
           "@id": "https://www.civdocs.com.au/#website"
         },

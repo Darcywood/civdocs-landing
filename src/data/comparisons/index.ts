@@ -20,6 +20,11 @@ import safetyculture from './safetyculture';
 import baseplan from './baseplan';
 import quarrylink from './quarrylink';
 import mytrucking from './mytrucking';
+import nextminute from './nextminute';
+import pointOfRental from './point-of-rental';
+import hirehop from './hirehop';
+import jobpac from './jobpac';
+import fleetio from './fleetio';
 
 // CivDocs presented first in the hub; ordered by differentiation clarity / search volume
 export const comparisons: ComparisonData[] = [
@@ -42,6 +47,11 @@ export const comparisons: ComparisonData[] = [
   baseplan,
   quarrylink,
   mytrucking,
+  nextminute,
+  pointOfRental,
+  hirehop,
+  jobpac,
+  fleetio,
 ];
 
 export const comparisonsBySlug: Record<string, ComparisonData> = Object.fromEntries(
@@ -68,5 +78,10 @@ export {
   baseplan,
   quarrylink,
   mytrucking,
+  nextminute,
+  pointOfRental,
+  hirehop,
+  jobpac,
+  fleetio,
 };
 export type { ComparisonData };

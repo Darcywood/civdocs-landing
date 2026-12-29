@@ -375,6 +375,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/best/civil-cost-tracking-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/civil-job-costing-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/construction-budget-tracking-software-civil-contractors`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/nextminute`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/point-of-rental`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/hirehop`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/jobpac`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/procore`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/simpro`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/mytrucking`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/quarrylink`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/earthmoving-software-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/plant-prestart-app-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/civil-construction-timesheet-app-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/trucking-haulage-docket-software-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/quarry-docket-and-invoicing-software-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/fleet-maintenance-software-civil-plant-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/civil-safety-forms-and-swms-app-australia`, lastModified: new Date('2026-12-29') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

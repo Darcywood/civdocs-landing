@@ -1445,6 +1445,10 @@ export default function CivilContractorsPage() {
             <Link href="/best/civil-cost-tracking-software-australia" className="text-[#FF8C32] font-medium hover:underline">
               best civil cost tracking software in Australia
             </Link>
+            . For earthmoving crews, see the{' '}
+            <Link href="/best/earthmoving-software-australia" className="text-[#FF8C32] font-medium hover:underline">
+              best earthmoving software in Australia
+            </Link>
             .
           </p>
         </div>

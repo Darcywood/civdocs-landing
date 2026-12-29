@@ -8,6 +8,14 @@ import { recordTimeAlternatives } from './record-time';
 import { kynectionAlternatives } from './kynection';
 import { equiprAlternatives } from './equipr';
 import { baseplanAlternatives } from './baseplan';
+import { nextminuteAlternatives } from './nextminute';
+import { pointOfRentalAlternatives } from './point-of-rental';
+import { hirehopAlternatives } from './hirehop';
+import { jobpacAlternatives } from './jobpac';
+import { procoreAlternatives } from './procore';
+import { simproAlternatives } from './simpro';
+import { mytruckingAlternatives } from './mytrucking';
+import { quarrylinkAlternatives } from './quarrylink';
 
 export { alternativesHub };
 
@@ -20,6 +28,14 @@ export const alternativesPages: ListPageData[] = [
   kynectionAlternatives,
   equiprAlternatives,
   baseplanAlternatives,
+  nextminuteAlternatives,
+  pointOfRentalAlternatives,
+  hirehopAlternatives,
+  jobpacAlternatives,
+  procoreAlternatives,
+  simproAlternatives,
+  mytruckingAlternatives,
+  quarrylinkAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

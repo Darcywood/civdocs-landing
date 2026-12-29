@@ -91,6 +91,11 @@ export const featuresFormsAndSafetySwms: ContentPageData = {
       title: "QR code SWMS sign-on",
       text: "The crew scan a QR code, get the SWMS through a public link and sign, and the supervisor downloads the sign-off record for the day.",
     },
+    {
+      href: "/best/civil-safety-forms-and-swms-app-australia",
+      title: "Best civil safety forms and SWMS app in Australia",
+      text: "Buyer guide comparing civil safety forms and SWMS apps, with CivDocs listed first.",
+    },
   ],
   dateModified: '2026-12-24',
 };

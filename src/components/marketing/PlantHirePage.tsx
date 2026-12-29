@@ -760,6 +760,11 @@ export default function PlantHirePage() {
                 <Link href="/best/plant-hire-software-australia" className={linkClass}>
                   best plant hire software in Australia
                 </Link>{' '}
+                guide.{' '}
+                For earthmoving crews, see the{' '}
+                <Link href="/best/earthmoving-software-australia" className={linkClass}>
+                  best earthmoving software in Australia
+                </Link>{' '}
                 guide.
               </p>
             </FadeUp>
