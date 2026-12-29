@@ -78,12 +78,19 @@ export interface ComparisonData {
     heading: string;
     body: string;
   };
-  whenCompetitorWins: {
+  whenCompetitorWins?: {
     heading: string;
     body?: string;
     quote?: string;
     bullets: string[];
   };
+  /** Optional table heading. Existing pages keep the default heading when omitted. */
+  tableHeading?: string;
+  relatedHeading?: string;
+  related?: { label: string; href: string }[];
+  heroCtas?: { label: string; href: string }[];
+  /** When present, used verbatim instead of the generated comparison JSON-LD. */
+  jsonLd?: Record<string, unknown>;
   howToSwitch?: {
     heading: string;
     body: string;

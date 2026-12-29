@@ -120,7 +120,7 @@ function OptionCard({ name, profile }: { name: string; profile: OptionProfile })
 }
 
 function fallbackOptionProfiles(data: ComparisonData): NonNullable<ComparisonData['optionProfiles']> {
-  const paragraphs = (data.whenCompetitorWins.body ?? '').split(/\n\n+/).filter(Boolean);
+  const paragraphs = (data.whenCompetitorWins?.body ?? '').split(/\n\n+/).filter(Boolean);
   return {
     heading: 'Each option',
     civdocs: {
@@ -166,6 +166,10 @@ const alternativesByCompareSlug: Record<string, string> = {
   'civdocs-vs-kynection': '/alternatives/kynection',
   'civdocs-vs-equipr': '/alternatives/equipr',
   'civdocs-vs-baseplan': '/alternatives/baseplan',
+  'civdocs-vs-gary-software': '/alternatives/gary-software',
+  'civdocs-vs-mcs-rental-software': '/alternatives/mcs-rental-software',
+  'civdocs-vs-burgy': '/alternatives/burgy',
+  'civdocs-vs-stayonhire': '/alternatives/stayonhire',
 };
 
 export default function ComparisonPage({ data }: ComparisonPageProps) {
@@ -258,8 +262,26 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
             <TrademarkNotice className="mb-8 max-w-3xl" />
 
             <div className="flex flex-col sm:flex-row gap-3">
-              <TrialCta />
-              <BookCallCta />
+              {data.heroCtas && data.heroCtas.length > 0 ? (
+                data.heroCtas.map((cta, index) => (
+                  <Link
+                    key={cta.href}
+                    href={cta.href}
+                    className={
+                      index === 0
+                        ? 'inline-flex items-center justify-center px-6 py-3 bg-[#FF8C32] text-white font-semibold rounded-xl hover:bg-[#e67d2a] transition-colors text-sm sm:text-base'
+                        : 'inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-[#1E1E1E] font-semibold rounded-xl hover:border-[#FF8C32] hover:text-[#FF8C32] transition-colors text-sm sm:text-base'
+                    }
+                  >
+                    {cta.label}
+                  </Link>
+                ))
+              ) : (
+                <>
+                  <TrialCta />
+                  <BookCallCta />
+                </>
+              )}
             </div>
           </div>
         </section>
@@ -268,7 +290,7 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           <div className="max-w-5xl mx-auto px-6 lg:px-8">
             <SectionHeading>
               <span id="comparison-table-heading">
-                CivDocs vs {data.competitor}: feature comparison
+                {data.tableHeading ?? `CivDocs vs ${data.competitor}: feature comparison`}
               </span>
             </SectionHeading>
             <p className="text-gray-600 text-sm sm:text-base mb-3">
@@ -334,31 +356,33 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </section>
         ) : null}
 
-        <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="when-competitor-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="when-competitor-heading">{data.whenCompetitorWins.heading}</span>
-            </SectionHeading>
-            {data.whenCompetitorWins.body ? (
-              <Paragraphs text={data.whenCompetitorWins.body} className="mb-6" />
-            ) : null}
-            {data.whenCompetitorWins.bullets.length > 0 ? (
-              <ul className="space-y-3 mb-6">
-                {data.whenCompetitorWins.bullets.map((bullet, i) => (
-                  <li key={i} className="flex items-start gap-3 text-gray-700 text-sm sm:text-base">
-                    <span className="text-gray-400 mt-0.5 flex-shrink-0">•</span>
-                    <span className="leading-relaxed">{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-            {data.whenCompetitorWins.quote ? (
-              <blockquote className="border-l-4 border-[#FF8C32] pl-4 text-gray-700 italic text-sm sm:text-base">
-                {data.whenCompetitorWins.quote}
-              </blockquote>
-            ) : null}
-          </div>
-        </section>
+        {data.whenCompetitorWins ? (
+          <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="when-competitor-heading">
+            <div className="max-w-4xl mx-auto px-6 lg:px-8">
+              <SectionHeading>
+                <span id="when-competitor-heading">{data.whenCompetitorWins.heading}</span>
+              </SectionHeading>
+              {data.whenCompetitorWins.body ? (
+                <Paragraphs text={data.whenCompetitorWins.body} className="mb-6" />
+              ) : null}
+              {data.whenCompetitorWins.bullets.length > 0 ? (
+                <ul className="space-y-3 mb-6">
+                  {data.whenCompetitorWins.bullets.map((bullet, i) => (
+                    <li key={i} className="flex items-start gap-3 text-gray-700 text-sm sm:text-base">
+                      <span className="text-gray-400 mt-0.5 flex-shrink-0">•</span>
+                      <span className="leading-relaxed">{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {data.whenCompetitorWins.quote ? (
+                <blockquote className="border-l-4 border-[#FF8C32] pl-4 text-gray-700 italic text-sm sm:text-base">
+                  {data.whenCompetitorWins.quote}
+                </blockquote>
+              ) : null}
+            </div>
+          </section>
+        ) : null}
 
         <section className="py-12 sm:py-16" aria-labelledby="how-to-switch-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -427,6 +451,27 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
             </div>
           </div>
         </section>
+
+        {data.related && data.related.length > 0 ? (
+          <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
+            <div className="max-w-5xl mx-auto px-6 lg:px-8">
+              <h2 className="text-xl font-semibold text-gray-900 mb-6">
+                {data.relatedHeading ?? 'Related plant hire comparisons'}
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {data.related.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="block bg-white border border-gray-200 rounded-xl px-4 py-3 hover:border-[#FF8C32] hover:shadow-sm transition-all text-sm font-medium text-gray-700 hover:text-[#FF8C32]"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">

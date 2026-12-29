@@ -8,7 +8,7 @@ import { escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
 
 const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
 const HUB_DESCRIPTION =
-  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME, Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench, Plant Assessor, SafetyCulture, Baseplan, QuarryLink and MyTrucking. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
+  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME, Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench, Plant Assessor, SafetyCulture, Baseplan, QuarryLink, MyTrucking, Gary Software, MCS Rental Software, Burgy and StayOnHire. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
 const HUB_URL = 'https://www.civdocs.com.au/compare';
 
 export const metadata: Metadata = {
@@ -95,6 +95,14 @@ const competitorBlurbs: Record<string, string> = {
     'Quarry management software for quotes, dispatch, weighbridge dockets and invoicing. See how CivDocs covers quarry dockets alongside plant hire, trucks and civil work.',
   'civdocs-vs-mytrucking':
     'Transport management software for Australian trucking operators. See how CivDocs covers truck loads and haulage alongside plant hire, floats, payroll and invoicing.',
+  'civdocs-vs-gary-software':
+    'Operational ERP for Australia and New Zealand crane and plant hire, manufacturing and distribution. See how CivDocs covers operated plant hire dockets, floats, EBA allowances and Xero, MYOB and QuickBooks sync.',
+  'civdocs-vs-mcs-rental-software':
+    'International equipment rental software for plant, tool, access and crane hire. See how CivDocs covers Australian wet hire dockets, Master Day Dockets, EBA allowances and machine profit.',
+  'civdocs-vs-burgy':
+    'Australian safety, compliance, plant maintenance and wet hire docket app with Xero invoicing. See how CivDocs adds dry hire, Master Day Dockets, EBA allowances and MYOB and QuickBooks sync.',
+  'civdocs-vs-stayonhire':
+    'Perth-built equipment rental software for dry hire and wet hire fleets with Xero sync. See how CivDocs covers operator dockets, Master Day Dockets, EBA allowances and Xero, MYOB and QuickBooks sync.',
 };
 
 const pricingRows = [
@@ -238,6 +246,34 @@ const pricingRows = [
     builtFor: 'Australian transport operators',
     highlight: false,
   },
+  {
+    name: 'Gary Software',
+    trial: 'No free trial listed, tailored quote',
+    pricing: 'Tailored quote with fixed-price rollout',
+    builtFor: 'Crane and plant hire, manufacturing and distribution (AU/NZ)',
+    highlight: false,
+  },
+  {
+    name: 'MCS Rental Software',
+    trial: 'No free trial listed, custom quote',
+    pricing: 'Custom quote on enquiry',
+    builtFor: 'International plant, tool, access and crane hire',
+    highlight: false,
+  },
+  {
+    name: 'Burgy',
+    trial: '14 day free trial in metadata; site CTA is 30 minute demo',
+    pricing: 'Not published (book a demo)',
+    builtFor: 'Wet hire, safety and plant maintenance',
+    highlight: false,
+  },
+  {
+    name: 'StayOnHire',
+    trial: '14 day free trial, no card',
+    pricing: 'Per-asset modular pricing published on site (from $50/mo)',
+    builtFor: 'Heavy equipment dry hire and wet hire fleets',
+    highlight: false,
+  },
 ];
 
 export default function ComparePage() {
@@ -269,7 +305,7 @@ export default function ComparePage() {
               the other product is built for.
             </p>
             <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4 max-w-3xl">
-              Nineteen detailed comparisons between CivDocs and other software used by Australian civil
+              Twenty-three detailed comparisons between CivDocs and other software used by Australian civil
               contractors and plant hire businesses. Each page puts the features side by side, from
               plant hire logbooks and day dockets to payroll, invoicing and job costs, so you can see
               which one fits how your business gets paid.
@@ -411,7 +447,8 @@ export default function ComparePage() {
             <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
               We compared CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME,
               Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench,
-              Plant Assessor, SafetyCulture, Baseplan, QuarryLink and MyTrucking in December 2026 by
+              Plant Assessor, SafetyCulture, Baseplan, QuarryLink, MyTrucking, Gary Software, MCS Rental
+              Software, Burgy and StayOnHire in December 2026 by
               reviewing each competitor&apos;s public website and product or pricing pages, and by
               checking those points against CivDocs features that are live in the product. We did not
               run paid trials of the other products for these pages, and we have not published

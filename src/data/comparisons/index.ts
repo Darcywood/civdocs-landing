@@ -20,6 +20,10 @@ import safetyculture from './safetyculture';
 import baseplan from './baseplan';
 import quarrylink from './quarrylink';
 import mytrucking from './mytrucking';
+import garySoftware from './gary-software';
+import mcsRentalSoftware from './mcs-rental-software';
+import burgy from './burgy';
+import stayonhire from './stayonhire';
 
 // CivDocs presented first in the hub; ordered by differentiation clarity / search volume
 export const comparisons: ComparisonData[] = [
@@ -42,6 +46,10 @@ export const comparisons: ComparisonData[] = [
   baseplan,
   quarrylink,
   mytrucking,
+  garySoftware,
+  mcsRentalSoftware,
+  burgy,
+  stayonhire,
 ];
 
 export const comparisonsBySlug: Record<string, ComparisonData> = Object.fromEntries(
@@ -68,5 +76,9 @@ export {
   baseplan,
   quarrylink,
   mytrucking,
+  garySoftware,
+  mcsRentalSoftware,
+  burgy,
+  stayonhire,
 };
 export type { ComparisonData };

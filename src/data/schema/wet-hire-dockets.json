@@ -122,6 +122,14 @@
             "@type": "Answer",
             "text": "Yes. CivDocs handles EBA and CFMEU allowances automatically for wet hire operators, including site, meal and crib, and travel allowances. Once the supervisor signs off, the hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What is operated plant hire software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks."
+          }
         }
       ]
     }

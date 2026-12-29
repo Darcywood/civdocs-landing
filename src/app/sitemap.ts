@@ -62,6 +62,11 @@ const CONTENT_PAGE_PATHS = new Set([
   '/plant-hire/dry-hire',
   '/plant-hire/client-rates',
   '/plant-hire/machine-profit',
+  '/plant-hire/operated-plant-hire-software',
+  '/plant-hire/earthmoving-equipment-hire-software',
+  '/plant-hire/scheduling-and-allocation',
+  '/plant-hire/maintenance-and-servicing',
+  '/plant-hire/small-fleet-software',
   '/civil-contractors/project-budgets',
   '/civil-contractors/hourly-work-invoicing',
   '/industries/quarries/per-client-pricing',
@@ -144,6 +149,14 @@ const PLANT_HIRE_UPDATED_PATHS = new Set([
   '/plant-hire/dry-hire',
 ]);
 
+const BATCH3_PLANT_HIRE_PATHS = new Set([
+  '/plant-hire/operated-plant-hire-software',
+  '/plant-hire/earthmoving-equipment-hire-software',
+  '/plant-hire/scheduling-and-allocation',
+  '/plant-hire/maintenance-and-servicing',
+  '/plant-hire/small-fleet-software',
+]);
+
 const STATIC_PATHS = [
   '/',
   '/civil-contractors',
@@ -203,6 +216,11 @@ const STATIC_PATHS = [
   '/plant-hire/dry-hire',
   '/plant-hire/client-rates',
   '/plant-hire/machine-profit',
+  '/plant-hire/operated-plant-hire-software',
+  '/plant-hire/earthmoving-equipment-hire-software',
+  '/plant-hire/scheduling-and-allocation',
+  '/plant-hire/maintenance-and-servicing',
+  '/plant-hire/small-fleet-software',
   '/civil-contractors/project-budgets',
   '/civil-contractors/hourly-work-invoicing',
   '/industries/quarries/per-client-pricing',
@@ -334,6 +352,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date('2026-12-27'),
       };
     }
+    if (BATCH3_PLANT_HIRE_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2026-12-29'),
+      };
+    }
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,
@@ -367,6 +391,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/alternatives/kynection`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/equipr`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/baseplan`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives/gary-software`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/mcs-rental-software`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/burgy`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/alternatives/stayonhire`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/best/plant-hire-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/plant-hire-docket-app-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/wet-hire-software-australia`, lastModified: new Date('2026-12-28') },
@@ -375,6 +403,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/best/civil-cost-tracking-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/civil-job-costing-software-australia`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/construction-budget-tracking-software-civil-contractors`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/best/operated-plant-hire-software-australia`, lastModified: new Date('2026-12-29') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

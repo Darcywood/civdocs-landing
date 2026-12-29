@@ -58,4 +58,6 @@ export interface ContentPageData {
   cta: ContentCta;
   relatedLinks?: RelatedLink[];
   dateModified: string;
+  /** When present, used verbatim instead of the generated content-page JSON-LD. */
+  jsonLd?: Record<string, unknown>;
 }
