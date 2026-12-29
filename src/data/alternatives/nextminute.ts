@@ -56,7 +56,7 @@ export const nextminuteAlternatives: ListPageData = {
             "**General trade workflows instead of plant hire dockets:** Earthmoving and wet hire jobs need branded day dockets with attachments, float shifts, client rate cards and SMS supervisor sign-off, plus Master Day Dockets for multi-machine sites.",
             "**No hour-meter prestarts or mechanic fault alerts:** Civil fleets need 3-step prestarts that catch bad hour-meter entries and alert the mechanic straight away when a fault is logged.",
             "**Australian EBA and CFMEU payroll complexity:** Calculating daily/weekly overtime, Google Maps yard-to-job travel and custom allowances by hand eats hours every payroll run.",
-            "**True machine profitability:** Knowing whether a specific excavator or tipper made money after servicing, repayments and fuel requires machine-level tracking, not just general job charge-ups."
+            "**True machine profitability:** Knowing whether a specific excavator, grader or tipper made money after servicing, repayments and fuel requires machine-level tracking, not just general job charge-ups."
           ]
         }
       ]

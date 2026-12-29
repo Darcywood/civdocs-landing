@@ -61,7 +61,7 @@ export const plantPrestartAppAustralia: ListPageData = {
               "**1. CivDocs**",
               "Australian civil plant, earthmoving & crane fleets",
               "Checks hours vs last prestart with overwrite warning; instant mechanic fault alert; dashboard tracking until fixed",
-              "Yes (excavators, rollers, loaders, dozers, cranes, trucks, combos)",
+              "Yes (graders, excavators, rollers, loaders, dozers, cranes, trucks, combos)",
               "Yes: locks machine rate to job/project, links to day dockets, EBA payroll & Xero/MYOB/QB",
               "14 day free trial"
             ],
@@ -179,8 +179,8 @@ export const plantPrestartAppAustralia: ListPageData = {
       "answer": "CivDocs connects the prestart directly to the rest of the business. The same 3-step phone prestart validates machine hours against the previous entry, notifies your mechanic immediately on any fault, triggers planned service reminders, locks the machine's rate to the job or project, and flows straight into day dockets, EBA payroll and Xero, MYOB or QuickBooks invoicing."
     },
     {
-      "question": "Can we set different prestart checklists for excavators, trucks and cranes?",
-      "answer": "Yes. CivDocs supports custom prestarts by machine type (excavators, rollers, loaders, dozers, cranes, trucks, trailers and combos), plus recurring forms such as weekly ute prestarts that block timesheets until completed."
+      "question": "Can we set different prestart checklists for excavators, graders, trucks and cranes?",
+      "answer": "Yes. CivDocs supports custom prestarts by machine type (graders, excavators, rollers, loaders, dozers, cranes, trucks, trailers and combos), plus recurring forms such as weekly ute prestarts that block timesheets until completed."
     },
     {
       "question": "Can we trial CivDocs prestarts with our operators?",
@@ -285,10 +285,10 @@ export const plantPrestartAppAustralia: ListPageData = {
           },
           {
             "@type": "Question",
-            "name": "Can we set different prestart checklists for excavators, trucks and cranes?",
+            "name": "Can we set different prestart checklists for excavators, graders, trucks and cranes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. CivDocs supports custom prestarts by machine type (excavators, rollers, loaders, dozers, cranes, trucks, trailers and combos), plus recurring forms such as weekly ute prestarts that block timesheets until completed."
+              "text": "Yes. CivDocs supports custom prestarts by machine type (graders, excavators, rollers, loaders, dozers, cranes, trucks, trailers and combos), plus recurring forms such as weekly ute prestarts that block timesheets until completed."
             }
           },
           {

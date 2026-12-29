@@ -26,7 +26,7 @@ export const mytruckingAlternatives: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "**Quick answer:** CivDocs is the top MyTrucking alternative for Australian tipper, haulage, earthmoving and civil fleets that run trucks alongside excavators, loaders or quarries. While MyTrucking focuses strictly on general transport job logging, CivDocs combines live Truck Tracking (by number plate, tonnes or cubic metres, with time-stamped docket photos and automatic project quantity deductions) with 3-step phone prestarts, mechanic fault alerts, wet hire day dockets, Quarry dockets, automatic EBA and CFMEU allowances, per-truck profitability and Xero, MYOB and QuickBooks sync."
+      "text": "**Quick answer:** CivDocs is the top MyTrucking alternative for Australian tipper, haulage, earthmoving and civil fleets that run trucks alongside excavators, loaders, graders or quarries. While MyTrucking focuses strictly on general transport job logging, CivDocs combines live Truck Tracking (by number plate, tonnes or cubic metres, with time-stamped docket photos and automatic project quantity deductions) with 3-step phone prestarts, mechanic fault alerts, wet hire day dockets, Quarry dockets, automatic EBA and CFMEU allowances, per-truck profitability and Xero, MYOB and QuickBooks sync."
     },
     {
       "type": "p",

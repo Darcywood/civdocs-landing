@@ -53,7 +53,7 @@ export const simproAlternatives: ListPageData = {
         {
           "type": "ul",
           "items": [
-            "**Service-van workflows don't fit excavators and wet hire:** Heavy plant fleets need hour-meter prestarts, attachments charged flat daily or hourly, combo rates, automatic float prompts and signed day dockets, not trade van parts catalogues.",
+            "**Service-van workflows don't fit excavators, graders and wet hire:** Heavy plant fleets need hour-meter prestarts, attachments charged flat daily or hourly, combo rates, automatic float prompts and signed day dockets, not trade van parts catalogues.",
             "**Australian EBA and CFMEU allowances:** Civil operators need daily/weekly overtime, Google Maps yard-to-job travel and custom allowances calculated automatically and synced to payroll.",
             "**True machine profit and civil scope costing:** CivDocs tracks both Earnings and upkeep per machine (earned minus servicing, repayments and fuel) and live budget-to-actual project costs by scope."
           ]

@@ -103,7 +103,7 @@ const fleetio: ComparisonData = {
     "sections": [
       {
         "h3": "1. Prestarts and maintenance linked directly to revenue and job costing",
-        "body": "Fleetio tells you what a machine costs to maintain, but it cannot tell you whether that excavator is actually making money on site. In CivDocs, the operator's 3-step phone prestart validates machine hours, flags faults straight to your mechanic, locks the machine's charge-out rate to the job or project, and feeds straight into Earnings and upkeep so you see real profit after servicing, repayments and fuel."
+        "body": "Fleetio tells you what a machine costs to maintain, but it cannot tell you whether that excavator or grader is actually making money on site. In CivDocs, the operator's 3-step phone prestart validates machine hours, flags faults straight to your mechanic, locks the machine's charge-out rate to the job or project, and feeds straight into Earnings and upkeep so you see real profit after servicing, repayments and fuel."
       },
       {
         "h3": "2. One app for operators instead of two or three",
@@ -111,7 +111,7 @@ const fleetio: ComparisonData = {
       },
       {
         "h3": "3. Built for Australian heavy plant, combos and attachments",
-        "body": "CivDocs handles excavators, loaders, dozers, rollers, cranes, trucks, trailers, attachments and multi-item plant combos out of the box, plus Site Equipment check-in/out and a test and tag register for chains, slings and fire extinguishers."
+        "body": "CivDocs handles excavators, graders, loaders, dozers, rollers, cranes, trucks, trailers, attachments and multi-item plant combos out of the box, plus Site Equipment check-in/out and a test and tag register for chains, slings and fire extinguishers."
       }
     ]
   },
