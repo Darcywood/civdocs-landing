@@ -115,6 +115,11 @@ export const featuresFormsAndSafety: ContentPageData = {
       title: "Recurring forms that block the timesheet until done",
       text: "Weekly, monthly or yearly forms that block the Logbook or Timesheets until submitted.",
     },
+    {
+      href: "/best/civil-safety-forms-and-swms-app-australia",
+      title: "Best civil safety forms and SWMS app in Australia",
+      text: "Buyer guide comparing civil safety forms and SWMS apps, with CivDocs listed first.",
+    },
   ],
   dateModified: '2026-12-24',
 };

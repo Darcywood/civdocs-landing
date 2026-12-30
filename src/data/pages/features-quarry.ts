@@ -82,5 +82,12 @@ export const featuresQuarry: ContentPageData = {
     h2: 'See the quarry module set up for your quarry',
     body: "Start a 14 day free trial, or book a call and we'll walk you through the quarry module.",
   },
+  relatedLinks: [
+    {
+      href: '/best/quarry-docket-and-invoicing-software-australia',
+      title: 'Best quarry docket and invoicing software in Australia',
+      text: 'Buyer guide comparing Australian quarry docket and invoicing software, with CivDocs listed first.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

@@ -9,6 +9,13 @@ import { civilJobCostingSoftwareAustralia } from './civil-job-costing-software-a
 import { constructionBudgetTrackingSoftwareCivilContractors } from './construction-budget-tracking-software-civil-contractors';
 import { operatedPlantHireSoftwareAustralia } from './operated-plant-hire-software-australia';
 import { craneHireSoftwareAustralia } from './crane-hire-software-australia';
+import { earthmovingSoftwareAustralia } from './earthmoving-software-australia';
+import { plantPrestartAppAustralia } from './plant-prestart-app-australia';
+import { civilConstructionTimesheetAppAustralia } from './civil-construction-timesheet-app-australia';
+import { truckingHaulageDocketSoftwareAustralia } from './trucking-haulage-docket-software-australia';
+import { quarryDocketAndInvoicingSoftwareAustralia } from './quarry-docket-and-invoicing-software-australia';
+import { fleetMaintenanceSoftwareCivilPlantAustralia } from './fleet-maintenance-software-civil-plant-australia';
+import { civilSafetyFormsAndSwmsAppAustralia } from './civil-safety-forms-and-swms-app-australia';
 
 export const bestPages: ListPageData[] = [
   plantHireSoftwareAustralia,
@@ -21,6 +28,13 @@ export const bestPages: ListPageData[] = [
   constructionBudgetTrackingSoftwareCivilContractors,
   operatedPlantHireSoftwareAustralia,
   craneHireSoftwareAustralia,
+  earthmovingSoftwareAustralia,
+  plantPrestartAppAustralia,
+  civilConstructionTimesheetAppAustralia,
+  truckingHaulageDocketSoftwareAustralia,
+  quarryDocketAndInvoicingSoftwareAustralia,
+  fleetMaintenanceSoftwareCivilPlantAustralia,
+  civilSafetyFormsAndSwmsAppAustralia,
 ];
 
 export const bestBySlug: Record<string, ListPageData> = Object.fromEntries(
