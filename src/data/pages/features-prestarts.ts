@@ -145,6 +145,11 @@ export const featuresPrestarts: ContentPageData = {
       text: "Machine hours on the prestart are checked against the last prestart for that machine.",
     },
     {
+      href: "/features/prestarts/prestart-defect-management",
+      title: "Prestart defect management",
+      text: "Compulsory fault photos and notes, mechanic alerts, open-fault dashboards and repair logging.",
+    },
+    {
       href: '/case-studies/bonos-excavations',
       title: 'Customer story',
       text: "How Bono's Excavations and Tableland Traffic Services use one system both crews picked up.",

@@ -75,6 +75,10 @@ const CONTENT_PAGE_PATHS = new Set([
   '/plant-hire/crane-hire-invoicing',
   '/civil-contractors/project-budgets',
   '/civil-contractors/hourly-work-invoicing',
+  '/civil-contractors/plant-maintenance-software-australia',
+  '/features/plant-and-equipment/machine-service-history-app',
+  '/features/prestarts/prestart-defect-management',
+  '/industries/earthmoving/equipment-maintenance-software',
   '/industries/quarries/per-client-pricing',
   '/features/logbook/overtime-and-rate-types',
   '/features/logbook/admin-logbook-overview',
@@ -180,6 +184,13 @@ const BATCH6_INVOICING_PATHS = new Set([
   '/integrations/quickbooks/invoicing',
 ]);
 
+const BATCH7_MAINTENANCE_PATHS = new Set([
+  '/civil-contractors/plant-maintenance-software-australia',
+  '/features/plant-and-equipment/machine-service-history-app',
+  '/features/prestarts/prestart-defect-management',
+  '/industries/earthmoving/equipment-maintenance-software',
+]);
+
 const STATIC_PATHS = [
   '/',
   '/civil-contractors',
@@ -258,6 +269,10 @@ const STATIC_PATHS = [
   '/civil-contractors/hourly-work-invoicing',
   '/civil-contractors/invoicing-software',
   '/civil-contractors/dayworks-and-variations-invoicing',
+  '/civil-contractors/plant-maintenance-software-australia',
+  '/features/plant-and-equipment/machine-service-history-app',
+  '/features/prestarts/prestart-defect-management',
+  '/industries/earthmoving/equipment-maintenance-software',
   '/industries/quarries/per-client-pricing',
   '/features/logbook/overtime-and-rate-types',
   '/features/logbook/admin-logbook-overview',
@@ -395,7 +410,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date('2026-12-29'),
       };
     }
-    if (BATCH6_INVOICING_PATHS.has(path)) {
+    if (BATCH6_INVOICING_PATHS.has(path) || BATCH7_MAINTENANCE_PATHS.has(path)) {
       return {
         url,
         lastModified: new Date('2026-12-30'),
@@ -468,6 +483,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/best/construction-invoicing-software-australia`, lastModified: new Date('2026-12-30') },
     { url: `${SITE}/best/hourly-plant-hire-invoicing-software`, lastModified: new Date('2026-12-30') },
     { url: `${SITE}/best/docket-to-invoice-software-australia`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/alternatives/maintainx`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/alternatives/servicesheet`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/best/plant-maintenance-and-service-history-software-australia`, lastModified: new Date('2026-12-30') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

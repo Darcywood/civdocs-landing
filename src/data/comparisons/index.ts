@@ -30,6 +30,8 @@ import pointOfRental from './point-of-rental';
 import hirehop from './hirehop';
 import jobpac from './jobpac';
 import fleetio from './fleetio';
+import maintainx from './maintainx';
+import servicesheet from './servicesheet';
 
 // CivDocs presented first in the hub; ordered by differentiation clarity / search volume
 export const comparisons: ComparisonData[] = [
@@ -62,6 +64,8 @@ export const comparisons: ComparisonData[] = [
   hirehop,
   jobpac,
   fleetio,
+  maintainx,
+  servicesheet,
 ];
 
 export const comparisonsBySlug: Record<string, ComparisonData> = Object.fromEntries(
@@ -98,5 +102,7 @@ export {
   hirehop,
   jobpac,
   fleetio,
+  maintainx,
+  servicesheet,
 };
 export type { ComparisonData };

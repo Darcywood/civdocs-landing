@@ -5,7 +5,7 @@ const cloudcon: ComparisonData = {
   slug: 'civdocs-vs-cloudcon',
   competitor: 'Cloudcon',
   competitorShort: 'Cloudcon',
-  titleTag: 'CivDocs vs Cloudcon (2026): Plant Hire and Civil Software Compared',
+  titleTag: 'CivDocs vs Cloudcon: Plant Hire and Civil Software Compared',
   metaDescription:
     'CivDocs vs Cloudcon for Australian civil contractors, plant hire and quarries. Compare logbooks, dockets, floats, attachments, payroll, invoicing, job costs and trials.',
   h1: 'CivDocs vs Cloudcon: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -145,6 +145,11 @@ const cloudcon: ComparisonData = {
       competitor: { value: 'OEM telematics and GPS feeds (CAT, Komatsu, Volvo, Geotab and more) for engine hours, location and service scheduling, needing an active dealer API subscription' },
     },
     {
+      dimension: 'Service history, scheduling and maintenance',
+      civdocs: { value: 'Planned 0 hr service timeline with custom intervals (250, 500, 1,000 hr or any interval) by hours for plant and km intervals for trucks/utes; automated email reminders; built-in PDF Field Service Reports; prestart faults become maintenance records; separate Maintenance (breakdown repairs) and Expendables (fuel, cutting edges, ripper tines) tabs; bulk CSV/Excel import; full service history PDF export; feeds Earnings and upkeep machine profit' },
+      competitor: { value: 'Plant Hub covers prestarts, defect logs, service scheduling and engine hour imports from telematics such as CAT VisionLink and Komtrax' },
+    },
+    {
       dimension: 'Scheduling',
       civdocs: { value: 'Drag-and-drop board by month, week or day for people, machines, toolkits, subbies, LVs and trucks. Warns about leave and double-bookings. On release, crew get an SMS with start time, map pin, supervisor and site contact. Scheduled dry hire lands on the job\'s revenue' },
       competitor: { value: 'Live dispatch board for machines, attachments and operators, with hired-in equipment tracked. SMS and push alerts on publish' },
@@ -240,6 +245,11 @@ const cloudcon: ComparisonData = {
           'Each machine\'s Earnings and upkeep shows what it earned over any time frame, minus servicing, repayments or hire-in cost and fuel, so you see the real profit or loss for owned and hired-in machines. Service reminder emails go to the mechanic before a machine is due, and faults from prestarts stay on the dashboard until they\'re marked fixed.',
       },
       {
+        h3: 'Separate planned service history, breakdown repairs and machine profit',
+        body:
+          'CivDocs separates planned **Service history** (0 hr timeline with custom intervals, such as 250, 500, 1,000 hour or any custom interval, overdue red outlines, email reminders and built-in PDF Field Service Reports) from **Maintenance** (breakdown repairs with parts, labour and supplier invoices, plus Expendables for fuel litres, cutting edges and ripper tines). Older service history can be bulk imported from CSV or Excel (.xlsx), a machine\'s full service history can be exported as a PDF for audits and resale, and every servicing and repair dollar feeds automatically into **Earnings and upkeep** alongside job revenue, finance repayments and fuel burn rate.',
+      },
+      {
         h3: 'Civil projects, truck loads and quarries',
         body:
           'On civil projects, the site diary brings together docket photos, notes, plant, labour and materials, and hours from prestarts and timesheets land on the right project scope. The dashboard shows what\'s ready to claim, tracks retention and variations, and shows which projects are on target, running hot or over budget. Truck Tracking counts every load by number plate and takes it off the quantity still to come in, and quarry invoices dropped into Bills are matched by AI against the docket photos from site.\n\nQuarries get their own module. Quarry dockets record the truck rego, client, exact tonnes and signatures, the customer gets a copy by email and SMS, and at the end of the month each client is invoiced in one click with their own material prices and fuel levy.',
@@ -250,13 +260,6 @@ const cloudcon: ComparisonData = {
           'Site Docs keeps plans, TGSs, TMPs, Dial Before You Dig, permits and survey files on each job, with old versions kept. Upload a survey CSV and CivDocs builds a KML for GDA94 or GDA2020, with control points on a map for setting up the total station, and machine control files can be pulled onto the machine\'s tablet through the browser. AI can write a SWMS from a job description, or you can fill in your own Word SWMS inside CivDocs, and the crew sign on by QR code.',
       },
     ],
-  },
-  whenCompetitorWins: {
-    heading: 'When Cloudcon is the better pick',
-    body:
-      'Cloudcon says it\'s built for Australian civil and hire businesses from small crews to enterprise, including wet, dry and crane hire, mining, utilities and infrastructure. If pulling engine hours and location straight from OEM telematics is the main thing you\'re after, that\'s one of its listed strengths.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want to see every charge from site turn into an invoice without retyping, and know which machines are making money, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
   },
   howToSwitch: {
     heading: 'How to switch from Cloudcon to CivDocs',
@@ -304,9 +307,14 @@ const cloudcon: ComparisonData = {
       answer:
         'Yes. Each machine has Earnings and upkeep, which shows what it earned over any time frame minus servicing, repayments or hire-in cost and fuel, so you can see the real profit or loss for owned and hired-in machines.',
     },
+    {
+      question: 'How does CivDocs compare to Cloudcon for machine service history and maintenance?',
+      answer:
+        'CivDocs tracks planned service history on an hour or kilometre timeline with custom intervals (such as 250, 500, 1,000 hour or any custom interval) with email reminders before due, built-in PDF Field Service Reports, prestart faults that become maintenance records, separate breakdown repair and expendables tabs, bulk CSV/Excel import, full service history PDF export and automatic Earnings and upkeep profit tracking per machine. Cloudcon\'s Plant Hub focuses on prestarts, defect logs, service scheduling and telematics hour imports such as CAT VisionLink and Komtrax.',
+    },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-30',
 };
 
 export default cloudcon;

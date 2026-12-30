@@ -638,8 +638,11 @@ export default function PlantHirePage() {
                 Each machine&apos;s Earnings and upkeep shows everything it has earned in CivDocs over any time frame, minus servicing, repayments and fuel, owned or hired in. Service reminder emails go out before a machine is due.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                See <Link href="/plant-hire/machine-profit" className={linkClass}>machine profit</Link> and{' '}
-                <Link href="/features/plant-and-equipment/service-reminders" className={linkClass}>service reminders</Link>.
+                See <Link href="/plant-hire/machine-profit" className={linkClass}>machine profit</Link>,{' '}
+                <Link href="/features/plant-and-equipment/service-reminders" className={linkClass}>service reminders</Link>,{' '}
+                <Link href="/features/plant-and-equipment/service-history" className={linkClass}>machine service history</Link>,{' '}
+                <Link href="/civil-contractors/plant-maintenance-software-australia" className={linkClass}>plant maintenance software Australia</Link> and{' '}
+                <Link href="/best/plant-maintenance-and-service-history-software-australia" className={linkClass}>best plant maintenance and service history software</Link>.
               </p>
             </FadeUp>
           </div>

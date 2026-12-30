@@ -571,6 +571,9 @@ export default function Home() {
             <p className="text-xl text-neutral-700 leading-relaxed">
               Store risk assessments, service history, operator manuals, insurances, and operator tickets against each machine. When an engineer or project manager needs them, send a branded link in seconds, no Dropbox hunting, no email chains.
             </p>
+            <p className="text-base text-neutral-700 leading-relaxed mt-4">
+              See <a href="/features/plant-and-equipment/service-history" className="text-[#FF8C32] font-medium hover:underline">Machine service history</a> and <a href="/features/plant-and-equipment/maintenance" className="text-[#FF8C32] font-medium hover:underline">Plant maintenance records</a>.
+            </p>
           </div>
 
           {/* Two screenshots */}
