@@ -146,7 +146,7 @@ const cloudcon: ComparisonData = {
     },
     {
       dimension: 'Service history, scheduling and maintenance',
-      civdocs: { value: 'Planned 0 hr service timeline (250hr, 500hr, annual) by hours for plant and km for trucks/utes; automated email reminders; built-in PDF Field Service Reports; separate Maintenance (breakdown repairs) and Expendables (fuel, cutting edges, ripper tines) tabs; bulk CSV/Excel import; service history export; feeds Earnings and upkeep machine profit' },
+      civdocs: { value: 'Planned 0 hr service timeline with custom intervals (250, 500, 1,000 hr or any interval) by hours for plant and km intervals for trucks/utes; automated email reminders; built-in PDF Field Service Reports; prestart faults become maintenance records; separate Maintenance (breakdown repairs) and Expendables (fuel, cutting edges, ripper tines) tabs; bulk CSV/Excel import; full service history PDF export; feeds Earnings and upkeep machine profit' },
       competitor: { value: 'Plant Hub covers prestarts, defect logs, service scheduling and engine hour imports from telematics such as CAT VisionLink and Komtrax' },
     },
     {
@@ -247,7 +247,7 @@ const cloudcon: ComparisonData = {
       {
         h3: 'Separate planned service history, breakdown repairs and machine profit',
         body:
-          'CivDocs separates planned **Service history** (0 hr timeline with 250 hr and 500 hr intervals, overdue red outlines, email reminders and built-in PDF Field Service Reports) from **Maintenance** (breakdown repairs with parts, labour and supplier invoices, plus Expendables for fuel litres, cutting edges and ripper tines). Older service history can be bulk imported from CSV or Excel (.xlsx), records can be exported, and every servicing and repair dollar feeds automatically into **Earnings and upkeep** alongside job revenue, finance repayments and fuel burn rate.',
+          'CivDocs separates planned **Service history** (0 hr timeline with custom intervals, such as 250, 500, 1,000 hour or any custom interval, overdue red outlines, email reminders and built-in PDF Field Service Reports) from **Maintenance** (breakdown repairs with parts, labour and supplier invoices, plus Expendables for fuel litres, cutting edges and ripper tines). Older service history can be bulk imported from CSV or Excel (.xlsx), a machine\'s full service history can be exported as a PDF for audits and resale, and every servicing and repair dollar feeds automatically into **Earnings and upkeep** alongside job revenue, finance repayments and fuel burn rate.',
       },
       {
         h3: 'Civil projects, truck loads and quarries',
@@ -310,7 +310,7 @@ const cloudcon: ComparisonData = {
     {
       question: 'How does CivDocs compare to Cloudcon for machine service history and maintenance?',
       answer:
-        'CivDocs tracks planned service history on an hour or kilometre timeline (such as 250 hr and 500 hr services) with email reminders before due, built-in PDF Field Service Reports, separate breakdown repair and expendables tabs, bulk CSV/Excel import, service history export and automatic Earnings and upkeep profit tracking per machine. Cloudcon\'s Plant Hub focuses on prestarts, defect logs, service scheduling and telematics hour imports such as CAT VisionLink and Komtrax.',
+        'CivDocs tracks planned service history on an hour or kilometre timeline with custom intervals (such as 250, 500, 1,000 hour or any custom interval) with email reminders before due, built-in PDF Field Service Reports, prestart faults that become maintenance records, separate breakdown repair and expendables tabs, bulk CSV/Excel import, full service history PDF export and automatic Earnings and upkeep profit tracking per machine. Cloudcon\'s Plant Hub focuses on prestarts, defect logs, service scheduling and telematics hour imports such as CAT VisionLink and Komtrax.',
     },
   ],
   datePublished: '2026-12-24',

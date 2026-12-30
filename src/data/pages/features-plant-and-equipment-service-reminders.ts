@@ -4,7 +4,7 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
   "slug": "service-reminders",
   "route": "/features/plant-and-equipment/service-reminders",
   "title": "Plant Service Schedule & Reminder Software (Hours & Km) | CivDocs",
-  "description": "Automated plant service schedules and reminders by engine hours or kilometres. Email alerts to your mechanic before 250hr and 500hr services go overdue.",
+  "description": "Automated plant service schedules and reminders by engine hours or kilometres. Email alerts to your mechanic before 250, 500, 1,000 hour or any custom interval services go overdue.",
   "breadcrumb": [
     {
       "name": "CivDocs",
@@ -27,12 +27,12 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     {
       "id": "stop-missing-services-because-nobody-tracked-the-hours",
       "h2": "Stop missing services because nobody tracked the hours",
-      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr or 500 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far)."
+      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr, 500 hr or 1,000 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far)."
     },
     {
       "id": "machine-service-schedules-and-email-reminders",
       "h2": "Machine service schedules and email reminders",
-      "body": "1. Go to **Plant > Plant Settings > Service reminders**.\n2. Set how many hours before a service is due to send the reminder (for example, **100 hours** before due).\n3. Add your mechanic's email and as many other email addresses as you need.\n\nBefore the machine hits its scheduled interval on the [Service history](/features/plant-and-equipment/service-history) timeline, everyone on the email list gets a reminder so you can book parts and workshop time early."
+      "body": "1. Go to **Plant > Plant Settings > Service reminders**.\n2. Set how many hours before a service is due to send the reminder (for example, **100 hours** before due).\n3. Add your mechanic's email and as many other email addresses as you need.\n\nService intervals are custom, for example 250, 500, 1,000 hours or any interval you set, and trucks and light vehicles use km intervals.\n\nBefore the machine hits its scheduled interval on the [Service history](/features/plant-and-equipment/service-history) timeline, everyone on the email list gets a reminder so you can book parts and workshop time early."
     },
     {
       "id": "truck-and-light-vehicle-service-schedules-by-kilometres",
@@ -73,7 +73,7 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     },
     {
       "question": "Does CivDocs send kilometre service reminders for trucks and utes?",
-      "answer": "Yes. Trucks and light vehicles use kilometre-based service intervals fed from the odometer readings entered on prestarts."
+      "answer": "Yes. Trucks and light vehicles use custom kilometre service intervals fed from the odometer readings entered on prestarts."
     }
   ],
   "cta": {

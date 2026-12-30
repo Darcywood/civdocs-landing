@@ -9,7 +9,7 @@ const civdocs_vs_servicesheet: ComparisonData = {
   "h1": "CivDocs vs ServiceSheet for Australian civil and plant hire fleets",
   "summary": "",
   "proof": "Checked by the CivDocs team on 30 December 2026.",
-  "quickAnswer": "ServiceSheet is a lightweight Australian tracker built around QR stickers or 5-character codes so drivers can manually submit kilometres, engine hours or a fault photo without an app. CivDocs is a full Australian civil and plant hire platform that captures engine hours and kilometres inside structured 3-step phone prestarts (with hour-meter checks and compulsory fault photos), tracks planned 250 hr and 500 hr service timelines with built-in PDF field service reports, logs breakdown repairs and expendables, calculates true profit per machine, and handles your dockets, EBA/CFMEU payroll and Xero, MYOB or QuickBooks invoicing.",
+  "quickAnswer": "ServiceSheet is a lightweight Australian tracker built around QR stickers or 5-character codes so drivers can manually submit kilometres, engine hours or a fault photo without an app. CivDocs is a full Australian civil and plant hire platform that captures engine hours and kilometres inside structured 3-step phone prestarts (with hour-meter checks and compulsory fault photos), tracks planned service timelines with custom intervals such as 250, 500, 1,000 hours or any interval you set, with built-in PDF field service reports, logs breakdown repairs and expendables, calculates true profit per machine, and handles your dockets, EBA/CFMEU payroll and Xero, MYOB or QuickBooks invoicing.",
   "disclosure": "Disclosure: We make CivDocs. ServiceSheet details below were checked on servicesheet.com.au on 30 December 2026.",
   "checkedBy": "Checked by the CivDocs team",
   "lastChecked": "30 December 2026",
@@ -36,7 +36,7 @@ const civdocs_vs_servicesheet: ComparisonData = {
     {
       "dimension": "Prestarts and defect management",
       "civdocs": {
-        "value": "~19-item custom prestarts across ~20 machine types, compulsory fault photo/note toggle, saved signature, instant mechanic alert, dashboard open-fault tracking, recurring ute prestarts that block timesheets"
+        "value": "~19-item custom prestarts across ~20 machine types, compulsory fault photo/note toggle, saved signature, instant mechanic alert, prestart faults become maintenance records, dashboard open-fault tracking, recurring ute prestarts that block timesheets"
       },
       "competitor": {
         "value": "Basic issue report with description and photo; no full machine-type prestart checklist or timesheet blocking"
@@ -45,7 +45,7 @@ const civdocs_vs_servicesheet: ComparisonData = {
     {
       "dimension": "Planned service history",
       "civdocs": {
-        "value": "0 hr timeline (250hr, 500hr, annual), km for trucks/utes, red overdue outline, email reminders, built-in PDF Field Service Reports, CSV/Excel import, service history export, shareable Plant Pack link"
+        "value": "0 hr timeline with custom intervals (250, 500, 1,000 hr or any interval), km intervals for trucks/utes, red overdue outline, email reminders, built-in PDF Field Service Reports, CSV/Excel import, full service history PDF export, shareable Plant Pack link"
       },
       "competitor": {
         "value": "Schedules by km, engine hours or calendar; records services and workshop parts used"
@@ -108,7 +108,7 @@ const civdocs_vs_servicesheet: ComparisonData = {
       "pricing": "Custom pricing based on business size, crew, fleet and modules",
       "strengths": [
         "Entered during daily 3-step phone prestarts with automatic validation against the last recorded reading (warns on backwards or huge jumps)",
-        "0 hr timeline (250hr, 500hr, annual), km for trucks/utes, red overdue outline, email reminders, built-in PDF Field Service Reports, CSV/Excel import, service history export, shareable Plant Pack link",
+        "0 hr timeline with custom intervals (250, 500, 1,000 hr or any interval), km intervals for trucks/utes, red overdue outline, email reminders, built-in PDF Field Service Reports, CSV/Excel import, full service history PDF export, shareable Plant Pack link",
         "Automatic Earnings and upkeep report per machine (job revenue minus servicing, repairs, expendables, finance repayments and fuel burn rate)"
       ],
       "limits": []
@@ -213,6 +213,35 @@ const civdocs_vs_servicesheet: ComparisonData = {
             "position": 3,
             "name": "CivDocs vs ServiceSheet",
             "item": "https://www.civdocs.com.au/compare/civdocs-vs-servicesheet"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does CivDocs require QR stickers on every machine to track hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Operators simply pick the machine from your fleet list during their daily 3-step phone prestart and enter the current engine hours or kilometres. CivDocs checks the reading against the last prestart automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs handle both heavy machines and light vehicles like ServiceSheet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs tracks heavy plant by engine hours, trucks and light vehicles (utes and company cars) by kilometres, and attachments such as hammers, mowers, GPS and UTS units with their own service and calibration records."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can CivDocs send machine service records to clients or principal contractors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Tap Export data on any machine to send a public CivDocs Plant Pack link by SMS or email, showing the machine's latest service (viewable and downloadable as a PDF when created in CivDocs), risk assessment, operator's manual and insurances."
+            }
           }
         ]
       }

@@ -26,7 +26,7 @@ export const plantMaintenanceAndServiceHistorySoftwareAustralia: ListPageData = 
   "intro": [
     {
       "type": "p",
-      "text": "**Quick answer:** CivDocs is our #1 pick for plant maintenance and service history software for Australian civil contractors and plant hire fleets. It is the only option on this list that ties phone prestarts, hour-meter validation, mechanic fault alerts, planned 250 hr and 500 hr service timelines, built-in PDF field service reports, breakdown repairs, expendables and machine profitability straight into your daily dockets, timesheets, EBA/CFMEU payroll and Xero, MYOB or QuickBooks invoicing."
+      "text": "**Quick answer:** CivDocs is our #1 pick for plant maintenance and service history software for Australian civil contractors and plant hire fleets. It is the only option on this list that ties phone prestarts, hour-meter validation, mechanic fault alerts, prestart faults that become maintenance records, planned service timelines with custom intervals, built-in PDF field service reports, breakdown repairs, expendables and machine profitability straight into your daily dockets, timesheets, EBA/CFMEU payroll and Xero, MYOB or QuickBooks invoicing."
     },
     {
       "type": "p",
@@ -64,8 +64,8 @@ export const plantMaintenanceAndServiceHistorySoftwareAustralia: ListPageData = 
             [
               "**CivDocs**",
               "All-in-one Australian civil and plant hire operations + maintenance",
-              "0 hr timeline (250hr, 500hr, annual), km for trucks/utes, email reminders, PDF Field Service Reports, breakdown & expendables log, CSV/Excel import, export",
-              "3-step phone prestarts, hour-meter check, compulsory fault photos/notes, instant mechanic alert, dashboard tracking",
+              "0 hr timeline with custom intervals (250, 500, 1,000 hr or any interval), km intervals for trucks/utes, email reminders, PDF Field Service Reports, breakdown & expendables log, CSV/Excel import, full service history PDF export",
+              "3-step phone prestarts, hour-meter check, compulsory fault photos/notes, instant mechanic alert, prestart faults become maintenance records, dashboard tracking",
               "Custom pricing",
               "14 day free trial"
             ],
@@ -142,11 +142,12 @@ export const plantMaintenanceAndServiceHistorySoftwareAustralia: ListPageData = 
         {
           "type": "ul",
           "items": [
-            "**Planned service history timeline:** Every machine has a timeline starting at 0 hrs with planned intervals such as 250 hr and 500 hr services, current hours from prestarts, and a red outline when overdue. Trucks and light vehicles track by kilometres.",
+            "**Planned service history timeline:** Every machine has a timeline starting at 0 hrs with custom service intervals, such as 250, 500, 1,000 hour or any custom interval, current hours from prestarts, and a red outline when overdue. Trucks and light vehicles track by km intervals.",
             "**Service reminders before due:** Set your reminder lead time in **Plant > Plant Settings** (for example, 100 hours before due) to email your mechanic and office list automatically.",
             "**Three ways to log services:** Tick a service as done, upload an existing service sheet, PDF or photo, or complete the built-in **Field Service Report** (parts replaced, parts to order, parts/labour cost, work performed, technician signature) which saves as a PDF on the timeline.",
-            "**Breakdown repairs and expendables:** Logged separately under **Maintenance** with provider, invoice number, parts, labour, other costs and receipts, plus an **Expendables** tab for fuel (litres), cutting edges, ripper tines, cleaning products and custom categories.",
-            "**Import, export and plant packs:** Bulk import older service history from CSV or the Plant and Equipment Register Excel (.xlsx) file, export a machine's service history, and share a public Plant Pack link with the latest service PDF and machine documents by SMS or email.",
+            "**Prestart faults become maintenance records:** An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed.",
+            "**Breakdown repairs and expendables:** Logged separately from planned servicing under **Maintenance** with provider, invoice number, parts, labour, other costs and receipts, plus an **Expendables** tab for fuel (litres), cutting edges, ripper tines, cleaning products and custom categories.",
+            "**Import, export and plant packs:** Bulk import older service history from CSV or the Plant and Equipment Register Excel (.xlsx) file, export a machine's full service history as a PDF for audits and resale, and share a public Plant Pack link with the latest service PDF and machine documents by SMS or email.",
             "**Real machine profit:** Every service, repair and expendable feeds directly into **Earnings and upkeep** alongside revenue, finance repayments and fuel burn rate.",
             "**Full civil operations included:** Signed day dockets, draft invoices to Xero, MYOB or QuickBooks, automatic EBA and CFMEU allowances, crew scheduling and project cost tracking."
           ]
@@ -215,6 +216,18 @@ export const plantMaintenanceAndServiceHistorySoftwareAustralia: ListPageData = 
     {
       "question": "What happened to AusPlant maintenance software?",
       "answer": "AusPlant (ausplant.com.au) is a Western Australian wet and dry plant hire company rather than a software vendor, so it is not included in this software comparison."
+    },
+    {
+      "question": "Can I export a machine's service history?",
+      "answer": "Yes. CivDocs can export a machine's full service history as a PDF, which is useful for audits and resale."
+    },
+    {
+      "question": "Can I set custom service intervals?",
+      "answer": "Yes. CivDocs supports custom service intervals, for example 250, 500, 1,000 hours or any interval you set, and km intervals for trucks and light vehicles."
+    },
+    {
+      "question": "Do prestart faults become maintenance records?",
+      "answer": "Yes. An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed."
     }
   ],
   "relatedHeading": "Related pages",
@@ -277,6 +290,67 @@ export const plantMaintenanceAndServiceHistorySoftwareAustralia: ListPageData = 
             "@type": "ListItem",
             "position": 6,
             "name": "Samurai CMMS"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should a civil contractor buy separate maintenance software or an all-in-one system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you already need prestarts, dockets, timesheets and invoicing, keeping maintenance and service history in the same system avoids double entry. Every prestart automatically updates the machine's engine hours or kilometres for service reminders, and every service and repair cost feeds directly into machine profitability without paying for two apps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs track planned service history and breakdown repairs separately?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Planned services live on the machine's Service history timeline by hours or kilometres, while unscheduled breakdown repairs and expendables (fuel, cutting edges, ripper tines) live on the Maintenance tab. Both flow into Earnings and upkeep."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bring my old service spreadsheet into CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs supports bulk importing older service history from a CSV file or from the Plant and Equipment Register Excel (.xlsx) file, as well as uploading existing service sheets, PDFs and photos per service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happened to AusPlant maintenance software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AusPlant (ausplant.com.au) is a Western Australian wet and dry plant hire company rather than a software vendor, so it is not included in this software comparison."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export a machine's service history?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs can export a machine's full service history as a PDF, which is useful for audits and resale."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I set custom service intervals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs supports custom service intervals, for example 250, 500, 1,000 hours or any interval you set, and km intervals for trucks and light vehicles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do prestart faults become maintenance records?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed."
+            }
           }
         ]
       },

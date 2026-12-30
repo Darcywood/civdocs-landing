@@ -4,7 +4,7 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
   "slug": "service-history",
   "route": "/features/plant-and-equipment/service-history",
   "title": "Machine Service History & Maintenance History Software | CivDocs",
-  "description": "Track machine service history, planned 250hr and 500hr service schedules, PDF field service reports, CSV/Excel import and service history export in CivDocs.",
+  "description": "Track machine service history and custom service intervals such as 250, 500 or 1,000 hours, PDF field service reports, CSV/Excel import and full service history PDF export in CivDocs.",
   "breadcrumb": [
     {
       "name": "CivDocs",
@@ -22,17 +22,17 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
     }
   ],
   "h1": "Machine service history and planned service schedules, with built-in field service reports",
-  "topAnswer": "**Quick answer:** CivDocs keeps a full planned service history and service schedule for every machine, truck and light vehicle on a visual timeline by engine hours or kilometres. Record services by ticking them off, uploading an existing PDF or photo, or creating a Field Service Report PDF inside CivDocs. Bulk import old service records from CSV or Excel (.xlsx), export a machine's service history, and share the latest service through the Plant Pack link.",
+  "topAnswer": "**Quick answer:** CivDocs keeps a full planned service history and service schedule for every machine, truck and light vehicle on a visual timeline by engine hours or kilometres. Record services by ticking them off, uploading an existing PDF or photo, or creating a Field Service Report PDF inside CivDocs. Bulk import old service records from CSV or Excel (.xlsx), export a machine's full service history as a PDF for audits and resale, and share the latest service through the Plant Pack link.",
   "sections": [
     {
       "id": "service-history-and-maintenance-history-are-kept-separate",
       "h2": "Service history and maintenance history are kept separate",
-      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules (such as 250 hr, 500 hr and annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit."
+      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules with custom intervals (such as 250, 500, 1,000 hour or any custom interval, plus annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit."
     },
     {
       "id": "the-planned-service-schedule-timeline",
       "h2": "The planned service schedule timeline",
-      "body": "Open any machine under **Plant > Machines** and click **Service history**. You see a timeline starting at **0 hrs** (start of the hour meter) with each planned interval (for example, **250 hr service** and **500 hr service**), where the machine sits right now based on daily prestart hours (for example, **Machine now 310 hrs**), and a **red outline** on any service that is overdue.\n\nTrucks and light vehicles track their service history timeline by **kilometres**, updated from the odometer reading entered on prestarts. Service intervals and reminder lead times (such as 100 hours before due) are configured in **Plant > Plant Settings**."
+      "body": "Open any machine under **Plant > Machines** and click **Service history**. You see a timeline starting at **0 hrs** (start of the hour meter) with each planned interval (for example, **250 hr service**, **500 hr service** or **1,000 hr service**, or any custom interval you set), where the machine sits right now based on daily prestart hours (for example, **Machine now 310 hrs**), and a **red outline** on any service that is overdue.\n\nTrucks and light vehicles track their service history timeline by **kilometres**, updated from the odometer reading entered on prestarts, with km intervals set per vehicle. Service intervals and reminder lead times (such as 100 hours before due) are configured in **Plant > Plant Settings**."
     },
     {
       "id": "three-ways-to-record-a-completed-service",
@@ -54,7 +54,7 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
     {
       "id": "import-old-service-history-export-records-and-share-plant-packs",
       "h2": "Import old service history, export records and share plant packs",
-      "body": "- **Bulk import old records:** Bring your historical records in from a **CSV** file or from the **Plant and Equipment Register (.xlsx)** workbook so you start with your full history on day one.\n- **Export service history:** Export a machine's service history for audits, client checks or resale.\n- **Plant Pack link:** Tap **Export data** on a machine to send a public CivDocs link by SMS or email showing the machine's latest service (viewable and downloadable as a PDF when created in CivDocs), along with its risk assessment, operator's manual and insurances.\n- **Archived machines keep their records:** When you sell a machine and archive it in **Plant > Plant Settings > Archived machines**, CivDocs keeps all of its prestarts, earnings and service records, and you can restore it anytime."
+      "body": "- **Bulk import old records:** Bring your historical records in from a **CSV** file or from the **Plant and Equipment Register (.xlsx)** workbook so you start with your full history on day one.\n- **Export service history as a PDF:** Export a machine's full service history as a PDF, which is useful for audits, client checks and resale.\n- **Plant Pack link:** Tap **Export data** on a machine to send a public CivDocs link by SMS or email showing the machine's latest service (viewable and downloadable as a PDF when created in CivDocs), along with its risk assessment, operator's manual and insurances.\n- **Archived machines keep their records:** When you sell a machine and archive it in **Plant > Plant Settings > Archived machines**, CivDocs keeps all of its prestarts, earnings and service records, and you can restore it anytime."
     },
     {
       "id": "service-costs-feed-directly-into-earnings-and-upkeep",
@@ -73,20 +73,24 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
       "answer": "Yes. Every machine, truck and light vehicle has a Service history tab for planned services on an hour or kilometre timeline (with built-in PDF Field Service Reports) and a Maintenance tab for unscheduled breakdown repairs and expendables. Both flow into Earnings and upkeep."
     },
     {
-      "question": "Can I set up 250 hour and 500 hour service schedules in CivDocs?",
-      "answer": "Yes. The Service history timeline starts at 0 hrs and shows planned intervals such as 250 hr and 500 hr services, current hours from prestarts, and a red outline when a service is overdue. Service intervals and email reminders (for example, 100 hours before due) are configured in Plant > Plant Settings."
+      "question": "Can I set custom service intervals?",
+      "answer": "Yes. CivDocs supports custom service intervals, for example 250, 500, 1,000 hours or any interval you set, and km intervals for trucks and light vehicles. The Service history timeline starts at 0 hrs and shows each planned interval, current hours from prestarts, and a red outline when a service is overdue. Service intervals and email reminders (for example, 100 hours before due) are configured in Plant > Plant Settings."
     },
     {
       "question": "Can I import old service records from a spreadsheet?",
       "answer": "Yes. Older service history can be bulk imported from a CSV file or from the Plant and Equipment Register Excel (.xlsx) file, and you can also upload existing service sheets, PDFs or photos against any service."
     },
     {
-      "question": "Can I export a machine's service history or share it with a client?",
-      "answer": "Yes. A machine's service history can be exported, individual Field Service Reports created in CivDocs open as PDFs, and the Plant Pack link sent by SMS or email lets clients view or download the machine's latest service alongside its risk assessment, operator's manual and insurances."
+      "question": "Can I export a machine's service history?",
+      "answer": "Yes. CivDocs can export a machine's full service history as a PDF, which is useful for audits and resale. Individual Field Service Reports created in CivDocs also open as PDFs, and the Plant Pack link sent by SMS or email lets clients view or download the machine's latest service alongside its risk assessment, operator's manual and insurances."
     },
     {
       "question": "Who can log service history records in CivDocs?",
       "answer": "Both admins and mechanics can add service history records, upload external mechanic PDFs or photos, and create Field Service Reports."
+    },
+    {
+      "question": "Do prestart faults become maintenance records?",
+      "answer": "Yes. An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed."
     }
   ],
   "cta": {

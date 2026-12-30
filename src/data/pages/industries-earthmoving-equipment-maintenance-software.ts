@@ -4,7 +4,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
   "slug": "equipment-maintenance-software",
   "route": "/industries/earthmoving/equipment-maintenance-software",
   "title": "Earthmoving Equipment Maintenance Software Australia | CivDocs",
-  "description": "Earthmoving equipment maintenance software for Australian fleets. Track 250hr and 500hr service schedules, field service reports, cutting edges, ripper tines, hammer servicing and machine profit.",
+  "description": "Earthmoving equipment maintenance software for Australian fleets. Track custom service intervals such as 250, 500 or 1,000 hours, field service reports, cutting edges, ripper tines, hammer servicing and machine profit.",
   "breadcrumb": [
     {
       "name": "CivDocs",
@@ -22,7 +22,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
     }
   ],
   "h1": "Earthmoving equipment maintenance software for Australian fleets",
-  "topAnswer": "**Quick answer:** CivDocs is earthmoving equipment maintenance software built for Australian fleets running excavators, dozers, loaders, rollers, graders, posi tracks, tippers and attachments. Daily prestarts feed engine hours straight into each machine's 250 hr and 500 hr service timeline, faults alert your mechanic immediately, breakdown repairs and wear parts (cutting edges, ripper tines, fuel) are logged on the machine, and every upkeep dollar flows into **Earnings and upkeep** so you see true machine profit.",
+  "topAnswer": "**Quick answer:** CivDocs is earthmoving equipment maintenance software built for Australian fleets running excavators, dozers, loaders, rollers, graders, posi tracks, tippers and attachments. Daily prestarts feed engine hours straight into each machine's service timeline, with custom intervals such as 250, 500, 1,000 hours or any interval you set, faults alert your mechanic immediately, breakdown repairs and wear parts (cutting edges, ripper tines, fuel) are logged on the machine, and every upkeep dollar flows into **Earnings and upkeep** so you see true machine profit.",
   "sections": [
     {
       "id": "built-around-how-earthmoving-gear-actually-runs",
@@ -32,7 +32,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
     {
       "id": "everything-tracked-per-machine-truck-and-attachment",
       "h2": "Everything tracked per machine, truck and attachment",
-      "body": "| Asset type | How CivDocs tracks maintenance and service history |\n|---|---|\n| **Heavy earthmoving plant** (excavators, dozers, loaders, graders, rollers, skid steers) | Service history timeline from 0 hrs (e.g. 250 hr and 500 hr intervals), red overdue outline, email reminders (e.g. 100 hrs before due), built-in Field Service Report PDFs, breakdown repair log, Expendables tab, prestart hour validation and mechanic fault alerts. |\n| **Tipper trucks and trailers** | Same service history and maintenance records as machines, with the service timeline tracked by kilometres, plus cubic-metre capacity for truck load tracking. |\n| **Site utes and light vehicles** | Odometer entered on prestarts, kilometre service reminders to admin and mechanic, mechanic fault alerts, and optional recurring weekly prestarts that block timesheets until done. |\n| **Attachments and machine control** (hammers, mowers, GPS, UTS) | Dedicated service history, maintenance and GPS calibration records per attachment under **Plant > Attachments** (records only; due-date reminders are not live yet). |\n| **Site equipment** (DPUs, back plates, small gear) | Yard check-in and check-out audit history plus a full **Test and tag** register with CSV export and re-import. |"
+      "body": "| Asset type | How CivDocs tracks maintenance and service history |\n|---|---|\n| **Heavy earthmoving plant** (excavators, dozers, loaders, graders, rollers, skid steers) | Service history timeline from 0 hrs with custom intervals (e.g. 250, 500, 1,000 hour or any custom interval), red overdue outline, email reminders (e.g. 100 hrs before due), built-in Field Service Report PDFs, breakdown repair log, Expendables tab, prestart hour validation and mechanic fault alerts. |\n| **Tipper trucks and trailers** | Same service history and maintenance records as machines, with the service timeline tracked by kilometres, plus cubic-metre capacity for truck load tracking. |\n| **Site utes and light vehicles** | Odometer entered on prestarts, kilometre service reminders to admin and mechanic, mechanic fault alerts, and optional recurring weekly prestarts that block timesheets until done. |\n| **Attachments and machine control** (hammers, mowers, GPS, UTS) | Dedicated service history, maintenance and GPS calibration records per attachment under **Plant > Attachments** (records only; due-date reminders are not live yet). |\n| **Site equipment** (DPUs, back plates, small gear) | Yard check-in and check-out audit history plus a full **Test and tag** register with CSV export and re-import. |"
     },
     {
       "id": "track-wear-parts-fuel-and-breakdown-repairs-properly",
@@ -49,7 +49,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
     {
       "id": "bulk-import-old-service-registers-and-share-machine-packs",
       "h2": "Bulk import old service registers and share machine packs",
-      "body": "- **Import existing records:** Bulk import older service history from a CSV or from the Plant and Equipment Register Excel (.xlsx) workbook, and bulk upload your fleet from a CSV template.\n- **Export history and share plant packs:** Export a machine's service history, open individual Field Service Reports as PDFs, and send a public Plant Pack link by SMS or email with the machine's risk assessment, operator's manual, insurances and latest service."
+      "body": "- **Import existing records:** Bulk import older service history from a CSV or from the Plant and Equipment Register Excel (.xlsx) workbook, and bulk upload your fleet from a CSV template.\n- **Export history and share plant packs:** Export a machine's full service history as a PDF for audits and resale, open individual Field Service Reports as PDFs, and send a public Plant Pack link by SMS or email with the machine's risk assessment, operator's manual, insurances and latest service."
     }
   ],
   "faqs": [
@@ -113,7 +113,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web, iOS, Android",
         "url": "https://www.civdocs.com.au/industries/earthmoving/equipment-maintenance-software",
-        "description": "Earthmoving equipment maintenance software for Australian fleets covering 250hr and 500hr service timelines, field service report PDFs, breakdown repairs, cutting edges, ripper tines and machine profit.",
+        "description": "Earthmoving equipment maintenance software for Australian fleets covering custom service intervals such as 250, 500 or 1,000 hours, field service report PDFs, breakdown repairs, cutting edges, ripper tines and machine profit.",
         "areaServed": "AU"
       },
       {
@@ -136,6 +136,43 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
             "position": 3,
             "name": "Earthmoving Equipment Maintenance Software",
             "item": "https://www.civdocs.com.au/industries/earthmoving/equipment-maintenance-software"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can CivDocs track cutting edges, ripper tines and fuel against each earthmoving machine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each machine's Maintenance section has an Expendables tab with built-in categories for Fuel (with litres), Cutting edges, Ripper tines, Cleaning products and Other, plus custom categories you can add yourself. Every cost flows into that machine's Earnings and upkeep report."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs track attachment servicing and GPS calibration records?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Under Plant > Attachments, you can log service history, maintenance and calibration records for attachments such as hydraulic hammers, posi track mowers, GPS and UTS units. Attachment records do not currently have automated due-date reminders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do we stop operators entering the wrong engine hours on prestarts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CivDocs automatically checks the machine hours entered on each prestart against the last recorded prestart. If the hours go backwards or jump way up, a pop-up asks the operator to confirm before overwriting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can our own mechanic create field service reports in CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Mechanics and admins can fill out the built-in Field Service Report form on the machine's Service history timeline, including work performed, parts replaced, parts needing to be ordered, parts and labour costs, and technician signature. CivDocs turns it into a PDF saved on the timeline."
+            }
           }
         ]
       }

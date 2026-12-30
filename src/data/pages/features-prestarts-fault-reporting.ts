@@ -37,7 +37,7 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
     {
       "id": "open-fault-tracking-from-report-to-repair",
       "h2": "Open-fault tracking from report to repair",
-      "body": "- **Instant mechanic notification:** As soon as a fault is submitted, the mechanic is alerted immediately.\n- **Dashboard visibility:** Open faults appear in **Services due and open faults** on the main **Dashboard** and on the machine's own page, and you can act on them straight from the dashboard.\n- **Mechanic or admin sign-off:** Once fixed, the mechanic or an admin marks the fault as fixed, clearing it from the dashboard and machine view.\n- **Breakdown repair logging:** If the repair involved parts, labour or a workshop invoice, the mechanic or admin logs the cost and receipt under the machine's [Maintenance](/features/plant-and-equipment/maintenance) tab (kept separate from prestart faults), which feeds straight into **Earnings and upkeep**.",
+      "body": "- **Instant mechanic notification:** As soon as a fault is submitted, the mechanic is alerted immediately.\n- **Dashboard visibility:** Open faults appear in **Services due and open faults** on the main **Dashboard** and on the machine's own page, and you can act on them straight from the dashboard.\n- **Mechanic or admin sign-off:** Once fixed, the mechanic or an admin marks the fault as fixed, clearing it from the dashboard and machine view.\n- **Fault becomes a maintenance record:** The prestart fault becomes a maintenance record on the machine's [Maintenance](/features/plant-and-equipment/maintenance) tab, where the mechanic or admin records the parts, labour, cost and receipts, and it is closed off when fixed. Those costs feed straight into **Earnings and upkeep**.",
       "screenshot": {
         "src": "/images/pages/features-dashboard-lower.webp",
         "alt": "CivDocs dashboard showing services due for GRD-019 and Ute-01 TC, with Manage Fleet and overdue flags",
@@ -63,7 +63,7 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
     },
     {
       "question": "Where do we log the parts and labour cost for fixing a fault?",
-      "answer": "Log breakdown repair costs, service provider, invoice number, parts, labour and receipts under the machine's Maintenance tab. Prestart faults and maintenance records are kept separately in CivDocs, and all maintenance costs flow into Earnings and upkeep."
+      "answer": "An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed. All maintenance costs flow into Earnings and upkeep."
     }
   ],
   "cta": {

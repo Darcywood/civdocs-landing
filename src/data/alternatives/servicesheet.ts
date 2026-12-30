@@ -109,11 +109,11 @@ export const servicesheetAlternatives: ListPageData = {
         {
           "type": "ul",
           "items": [
-            "**Structured 3-step phone prestarts:** About 19 customisable checklist items across ~20 machine types, hour-meter validation against the last prestart, compulsory fault photo and note settings, instant mechanic alerts and open-fault dashboard tracking until marked fixed.",
-            "**Planned service history timelines:** 0 hr timeline (250 hr, 500 hr, annual and more) for machines, kilometre timelines for trucks and utes, red overdue outlines, email reminders before due, and built-in **Field Service Report PDFs**.",
+            "**Structured 3-step phone prestarts:** About 19 customisable checklist items across ~20 machine types, hour-meter validation against the last prestart, compulsory fault photo and note settings, instant mechanic alerts, prestart faults that become maintenance records, and open-fault dashboard tracking until marked fixed.",
+            "**Planned service history timelines:** 0 hr timeline with custom intervals (250, 500, 1,000 hour or any custom interval), km intervals for trucks and utes, red overdue outlines, email reminders before due, and built-in **Field Service Report PDFs**.",
             "**Breakdown repairs and expendables:** Separate **Maintenance** and **Expendables** tabs for unscheduled repairs, invoices, fuel litres, cutting edges, ripper tines and custom categories.",
             "**Earnings and upkeep:** Every service, repair and expendable feeds directly into each machine's profit report alongside job revenue, finance repayments and fuel burn rate.",
-            "**CSV/Excel import, export and Plant Packs:** Bulk import past service history from CSV or Excel (.xlsx), export service history, and share a public Plant Pack link (latest service PDF, risk assessment, manual and insurances) by SMS or email.",
+            "**CSV/Excel import, export and Plant Packs:** Bulk import past service history from CSV or Excel (.xlsx), export a machine's full service history as a PDF for audits and resale, and share a public Plant Pack link (latest service PDF, risk assessment, manual and insurances) by SMS or email.",
             "**Dockets, payroll and invoicing:** Signed day dockets, draft invoices to Xero, MYOB or QuickBooks, automatic EBA/CFMEU allowances, crew scheduling and project cost tracking."
           ]
         },
@@ -252,6 +252,35 @@ export const servicesheetAlternatives: ListPageData = {
             "position": 3,
             "name": "ServiceSheet Alternatives",
             "item": "https://www.civdocs.com.au/alternatives/servicesheet"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When should a fleet move from ServiceSheet to CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Once you need full signed prestart checklists by machine type, PDF field service reports, breakdown repair and wear-part cost tracking, machine profitability, and dockets, payroll and Xero/MYOB/QuickBooks invoicing in the same system instead of running multiple apps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import my existing service history into CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs lets you bulk import older service history from a CSV or from the Plant and Equipment Register Excel (.xlsx) file, or upload existing PDFs and photos per service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs work for utes and trucks as well as earthmoving plant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Heavy plant tracks by engine hours, trucks and light vehicles track by kilometres entered on prestarts, and attachments have their own service and calibration records."
+            }
           }
         ]
       }

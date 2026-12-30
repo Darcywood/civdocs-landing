@@ -73,12 +73,12 @@ export const PRICING_FAQS: Faq[] = [
   {
     question: 'Does CivDocs include machine service history, service schedules and maintenance tracking?',
     answer:
-      'Yes. CivDocs tracks planned service history on a timeline by engine hours (such as 250 hr and 500 hr intervals) for machines and by kilometres for trucks and light vehicles, with automated email reminders to your mechanic before a service is due. Mechanics and admins can create PDF Field Service Reports inside CivDocs, upload existing service sheets, and log unscheduled breakdown repairs and expendables (fuel, cutting edges, ripper tines) separately under Maintenance. All costs flow into each machine\'s Earnings and upkeep profit report.',
+      'Yes. CivDocs tracks planned service history on a timeline by engine hours, with custom intervals such as 250, 500, 1,000 hours or any interval you set, for machines and by kilometres for trucks and light vehicles, with automated email reminders to your mechanic before a service is due. Mechanics and admins can create PDF Field Service Reports inside CivDocs, upload existing service sheets, and log unscheduled breakdown repairs and expendables (fuel, cutting edges, ripper tines) separately under Maintenance. All costs flow into each machine\'s Earnings and upkeep profit report.',
   },
   {
     question: 'Can we import our old service history into CivDocs and export records later?',
     answer:
-      'Yes. Older service history can be bulk imported from a CSV file or from the Plant and Equipment Register Excel (.xlsx) workbook. A machine\'s service history can be exported, individual Field Service Reports open as PDFs, and the Plant Pack link shares a machine\'s latest service and compliance documents by SMS or email.',
+      'Yes. Older service history can be bulk imported from a CSV file or from the Plant and Equipment Register Excel (.xlsx) workbook. A machine\'s full service history can be exported as a PDF for audits and resale, individual Field Service Reports open as PDFs, and the Plant Pack link shares a machine\'s latest service and compliance documents by SMS or email.',
   },
 ];
 

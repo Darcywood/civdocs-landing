@@ -27,7 +27,7 @@ const civdocs_vs_maintainx: ComparisonData = {
     {
       "dimension": "Service schedules by hours and km",
       "civdocs": {
-        "value": "Built-in 0 hr timeline (250hr, 500hr, annual) for plant; kilometre timelines for trucks and utes; email reminders before due"
+        "value": "Built-in 0 hr timeline with custom intervals (250, 500, 1,000 hr or any interval) for plant; km intervals for trucks and utes; email reminders before due"
       },
       "competitor": {
         "value": "Meter-based maintenance is gated to the Premium plan (US$65/user/month annual or US$75 monthly)"
@@ -36,7 +36,7 @@ const civdocs_vs_maintainx: ComparisonData = {
     {
       "dimension": "Field service reports and service history",
       "civdocs": {
-        "value": "Create Field Service Report PDFs inside CivDocs, upload PDFs/photos, or tick done; bulk CSV and Excel (.xlsx) import; service history export"
+        "value": "Create Field Service Report PDFs inside CivDocs, upload PDFs/photos, or tick done; bulk CSV and Excel (.xlsx) import; full service history PDF export"
       },
       "competitor": {
         "value": "Work orders and repeating procedures; unlimited procedures with work orders on Premium"
@@ -45,7 +45,7 @@ const civdocs_vs_maintainx: ComparisonData = {
     {
       "dimension": "Daily plant prestarts and fault alerts",
       "civdocs": {
-        "value": "3-step phone prestart (~19 items across ~20 machine types), hour-meter check against last prestart, compulsory fault photo/note toggle, instant mechanic alert"
+        "value": "3-step phone prestart (~19 items across ~20 machine types), hour-meter check against last prestart, compulsory fault photo/note toggle, instant mechanic alert, prestart faults become maintenance records"
       },
       "competitor": {
         "value": "General inspection procedures and work order photo attachments; no civil machine-type prestart templates or hour-jump checks"
@@ -107,8 +107,8 @@ const civdocs_vs_maintainx: ComparisonData = {
       "bestFor": "Australian civil contractors, plant hire, earthmoving and quarries",
       "pricing": "Custom pricing in AUD based on business size, crew, fleet and modules",
       "strengths": [
-        "Built-in 0 hr timeline (250hr, 500hr, annual) for plant; kilometre timelines for trucks and utes; email reminders before due",
-        "Create Field Service Report PDFs inside CivDocs, upload PDFs/photos, or tick done; bulk CSV and Excel (.xlsx) import; service history export",
+        "Built-in 0 hr timeline with custom intervals (250, 500, 1,000 hr or any interval) for plant; km intervals for trucks and utes; email reminders before due",
+        "Create Field Service Report PDFs inside CivDocs, upload PDFs/photos, or tick done; bulk CSV and Excel (.xlsx) import; full service history PDF export",
         "3-step phone prestart (~19 items across ~20 machine types), hour-meter check against last prestart, compulsory fault photo/note toggle, instant mechanic alert"
       ],
       "limits": []
@@ -132,7 +132,7 @@ const civdocs_vs_maintainx: ComparisonData = {
     "sections": [
       {
         "h3": "Meter-based servicing is standard, not a top-tier add-on",
-        "body": "In civil construction and plant hire, servicing by engine hours (250 hr, 500 hr) and kilometres (trucks and utes) is the bare minimum. On MaintainX, meter-based maintenance requires upgrading to Premium at US$65 per user per month billed annually (US$75 monthly). With CivDocs, operators enter hours or kilometres on every daily prestart, CivDocs checks the reading against the last prestart, updates the machine's service timeline, flags overdue services with a red outline, and emails your mechanic before a service is due."
+        "body": "In civil construction and plant hire, servicing by engine hours (250, 500, 1,000 hour or any custom interval) and kilometres (trucks and utes) is the bare minimum. On MaintainX, meter-based maintenance requires upgrading to Premium at US$65 per user per month billed annually (US$75 monthly). With CivDocs, operators enter hours or kilometres on every daily prestart, CivDocs checks the reading against the last prestart, updates the machine's service timeline, flags overdue services with a red outline, and emails your mechanic before a service is due."
       },
       {
         "h3": "Maintenance costs sit right next to machine revenue",
@@ -213,6 +213,35 @@ const civdocs_vs_maintainx: ComparisonData = {
             "position": 3,
             "name": "CivDocs vs MaintainX",
             "item": "https://www.civdocs.com.au/compare/civdocs-vs-maintainx"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does MaintainX include meter-based servicing on its cheaper plans?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. On MaintainX's published pricing page (checked 30 December 2026), meter-based maintenance is only available starting on the Premium plan at US$65 per user per month billed annually (US$75 monthly), or Enterprise."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can CivDocs replace both a maintenance tracker and a docket app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs covers daily prestarts, mechanic fault alerts, planned service history timelines, PDF field service reports, breakdown repairs and expendables alongside logbooks, signed day dockets, timesheets, automatic EBA/CFMEU allowances, scheduling and Xero, MYOB or QuickBooks invoicing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import our existing service records when moving to CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can bulk import older service history from a CSV file or from the Plant and Equipment Register Excel (.xlsx) file, and upload existing service sheets, PDFs and photos per service."
+            }
           }
         ]
       }

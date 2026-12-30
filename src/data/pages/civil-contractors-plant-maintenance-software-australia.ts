@@ -4,7 +4,7 @@ export const civilContractorsPlantMaintenanceSoftwareAustralia: ContentPageData 
   "slug": "plant-maintenance-software-australia",
   "route": "/civil-contractors/plant-maintenance-software-australia",
   "title": "Plant Maintenance Software Australia for Civil Fleets | CivDocs",
-  "description": "Plant maintenance software for Australian civil contractors. Track machine service history, 250hr and 500hr service schedules, mechanic fault alerts, breakdown repairs, expendables and machine profit.",
+  "description": "Plant maintenance software for Australian civil contractors. Track machine service history, custom service intervals such as 250, 500 or 1,000 hours, mechanic fault alerts, breakdown repairs, expendables and machine profit.",
   "breadcrumb": [
     {
       "name": "CivDocs",
@@ -29,7 +29,7 @@ export const civilContractorsPlantMaintenanceSoftwareAustralia: ContentPageData 
     {
       "id": "planned-service-schedules-and-service-history",
       "h2": "Planned service schedules and service history",
-      "body": "CivDocs separates **Service history** (planned services on a schedule) from **Maintenance** (unscheduled breakdown repairs and expendables), so routine servicing never gets buried in repair invoices.\n\n- **Timeline by hours or kilometres:** Open any machine to see its service timeline starting from 0 hrs, with planned intervals such as 250 hr and 500 hr services, where the machine sits now (for example, Machine now 310 hrs), and a red outline on any overdue service. Trucks and light vehicles track by kilometres.\n- **Automatic service reminders:** Set your reminder lead time in **Plant > Plant Settings** (for example, 100 hours before a service is due). CivDocs emails your mechanic and everyone else on the reminder list before the machine goes overdue.\n- **Three ways to record a completed service:** Tick the service as done, upload an existing service sheet, PDF or photo with the date, hours and cost, or fill out a full **Field Service Report** right inside CivDocs.\n- **Built-in Field Service Report PDFs:** For workshops and mechanics doing servicing in-house, the CivDocs form captures the field service number, date, technician, service provider, invoice number, asset number, machine hours, service type (250hr, 500hr, annual, repair, inspection or other), work category, parts cost, labour cost, work performed, parts replaced, parts needing to be ordered, and technician signature. CivDocs turns it straight into a PDF attached to that machine's timeline.\n- **Import old records and export history:** Bulk import older service history from a CSV or from the Plant and Equipment Register Excel (.xlsx) file. Export a machine's service history when you need it, and share the machine's latest service and documents through the public Plant Pack link by SMS or email.",
+      "body": "CivDocs separates **Service history** (planned services on a schedule) from **Maintenance** (unscheduled breakdown repairs and expendables), so routine servicing never gets buried in repair invoices.\n\n- **Timeline by hours or kilometres:** Open any machine to see its service timeline starting from 0 hrs, with custom service intervals, such as 250, 500, 1,000 hour or any custom interval, where the machine sits now (for example, Machine now 310 hrs), and a red outline on any overdue service. Trucks and light vehicles track by kilometres.\n- **Automatic service reminders:** Set your reminder lead time in **Plant > Plant Settings** (for example, 100 hours before a service is due). CivDocs emails your mechanic and everyone else on the reminder list before the machine goes overdue.\n- **Three ways to record a completed service:** Tick the service as done, upload an existing service sheet, PDF or photo with the date, hours and cost, or fill out a full **Field Service Report** right inside CivDocs.\n- **Built-in Field Service Report PDFs:** For workshops and mechanics doing servicing in-house, the CivDocs form captures the field service number, date, technician, service provider, invoice number, asset number, machine hours, service type (250hr, 500hr, annual, repair, inspection or other), work category, parts cost, labour cost, work performed, parts replaced, parts needing to be ordered, and technician signature. CivDocs turns it straight into a PDF attached to that machine's timeline.\n- **Import old records and export history:** Bulk import older service history from a CSV or from the Plant and Equipment Register Excel (.xlsx) file. Export a machine's full service history as a PDF for audits and resale, and share the machine's latest service and documents through the public Plant Pack link by SMS or email.",
       "screenshot": {
         "src": "/images/pages/service-history-create-service-report-screen.webp",
         "alt": "CivDocs Create Service Report form showing the header and job info fields: field service number, date conducted, equipment owner, address, contact name, contact phone, prepared by and service provider",
@@ -46,7 +46,7 @@ export const civilContractorsPlantMaintenanceSoftwareAustralia: ContentPageData 
     {
       "id": "prestart-faults-straight-to-the-mechanic",
       "h2": "Prestart faults straight to the mechanic",
-      "body": "When an operator marks a fault on their 3-step phone prestart:\n\n- **Hour meter check:** CivDocs checks the hours entered against the last prestart and pops up a warning if the hours go backwards or jump way up.\n- **Compulsory photos and notes:** Turn on the toggle in **Plant > Plant Settings** so operators cannot submit a fault without a photo and a note explaining what is wrong.\n- **Instant mechanic alerts:** The mechanic is notified straight away, and the fault stays visible on the main **Dashboard** (under **Services due and open faults**) and on that machine's page until a mechanic or admin marks it fixed.\n\nPrestart faults and breakdown maintenance records are kept as separate tabs in CivDocs, so the mechanic clears the open fault once resolved and logs any parts, labour and invoice details under Maintenance."
+      "body": "When an operator marks a fault on their 3-step phone prestart:\n\n- **Hour meter check:** CivDocs checks the hours entered against the last prestart and pops up a warning if the hours go backwards or jump way up.\n- **Compulsory photos and notes:** Turn on the toggle in **Plant > Plant Settings** so operators cannot submit a fault without a photo and a note explaining what is wrong.\n- **Instant mechanic alerts:** The mechanic is notified straight away, and the fault stays visible on the main **Dashboard** (under **Services due and open faults**) and on that machine's page until a mechanic or admin marks it fixed.\n\nA prestart fault becomes a maintenance record on the machine's Maintenance tab, where the mechanic or admin records the parts, labour, cost and receipts, and it is closed off when fixed."
     },
     {
       "id": "see-what-each-machine-actually-makes-you",
@@ -61,7 +61,7 @@ export const civilContractorsPlantMaintenanceSoftwareAustralia: ContentPageData 
     },
     {
       "question": "Can I set up 250 hour and 500 hour service schedules with automatic reminders?",
-      "answer": "Yes. Each machine has a service history timeline starting at 0 hrs with planned intervals such as 250 hr and 500 hr services, current hours shown, and a red outline when overdue. In Plant > Plant Settings, set how many hours before a service is due (for example, 100 hours) to email your mechanic and anyone else on the list."
+      "answer": "Yes. Each machine has a service history timeline starting at 0 hrs with custom service intervals, such as 250, 500, 1,000 hour or any custom interval, current hours shown, and a red outline when overdue. In Plant > Plant Settings, set how many hours before a service is due (for example, 100 hours) to email your mechanic and anyone else on the list."
     },
     {
       "question": "Can I import my existing machine service records into CivDocs?",
@@ -146,6 +146,51 @@ export const civilContractorsPlantMaintenanceSoftwareAustralia: ContentPageData 
             "position": 3,
             "name": "Plant Maintenance Software Australia",
             "item": "https://www.civdocs.com.au/civil-contractors/plant-maintenance-software-australia"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does CivDocs track both planned service history and breakdown maintenance history?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs keeps them in two separate tabs on every machine, truck and light vehicle: Service history for planned hour or kilometre services (with a timeline and built-in Field Service Report PDFs), and Maintenance for unscheduled breakdown repairs and expendables such as fuel, cutting edges and ripper tines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I set up 250 hour and 500 hour service schedules with automatic reminders?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each machine has a service history timeline starting at 0 hrs with custom service intervals, such as 250, 500, 1,000 hour or any custom interval, current hours shown, and a red outline when overdue. In Plant > Plant Settings, set how many hours before a service is due (for example, 100 hours) to email your mechanic and anyone else on the list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import my existing machine service records into CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can bulk import older service history from a CSV file or from the Plant and Equipment Register Excel (.xlsx) workbook, or upload existing service sheets, PDFs and photos against individual services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs handle trucks, utes and attachments as well as heavy plant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Machines track servicing by engine hours, while trucks and light vehicles (utes and company cars) track by kilometres entered on prestarts. Attachments such as hammers, posi track mowers, GPS and UTS units have their own service, maintenance and calibration records."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does CivDocs plant maintenance software cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CivDocs pricing is custom based on your business size, crew, fleet and the modules you need. You can book a call for a price or start a 14 day free trial with no credit card required."
+            }
           }
         ]
       }

@@ -52,9 +52,9 @@ const COVERAGE = [
     href: '/features/plant-and-equipment',
     linkLabel: 'Plant and equipment',
     items: [
-      'Planned machine service history and 250 hr / 500 hr service schedules with automated email reminders by hours or kilometres',
-      'Built-in PDF Field Service Reports, bulk CSV and Excel (.xlsx) service history import, and service history export',
-      'Breakdown maintenance records, expendables (fuel, cutting edges, ripper tines) and per-machine Earnings and upkeep profit',
+      'Planned machine service history and custom service intervals (250, 500, 1,000 hours or any interval) with automated email reminders by hours or kilometres',
+      'Built-in PDF Field Service Reports, bulk CSV and Excel (.xlsx) service history import, and full service history PDF export for audits and resale',
+      'Prestart faults that become maintenance records, breakdown maintenance records, expendables (fuel, cutting edges, ripper tines) and per-machine Earnings and upkeep profit',
       'Scheduling for crew, machines and trucks, with an SMS to the crew when the schedule is released',
       'Job costs from the hours, plant and materials logged on site',
     ],

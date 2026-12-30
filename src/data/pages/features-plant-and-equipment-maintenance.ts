@@ -27,7 +27,7 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
     {
       "id": "maintenance-history-is-kept-separate-from-planned-service-history",
       "h2": "Maintenance history is kept separate from planned service history",
-      "body": "Planned 250 hr and 500 hr services live on the machine's [Service history](/features/plant-and-equipment/service-history) timeline. Unscheduled corrective work and operating consumables live on the **Maintenance** tab so you can tell at a glance whether a machine's costs came from routine servicing or recurring breakdowns."
+      "body": "Planned services, with custom intervals such as 250, 500, 1,000 hour or any custom interval, live on the machine's [Service history](/features/plant-and-equipment/service-history) timeline. Unscheduled corrective work and operating consumables live on the **Maintenance** tab so you can tell at a glance whether a machine's costs came from routine servicing or recurring breakdowns."
     },
     {
       "id": "what-goes-on-a-breakdown-repair-record",
@@ -52,9 +52,9 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
       "body": "Every breakdown repair, expendable and planned service cost feeds straight into the machine's **Earnings and upkeep** tab. Pick any timeframe, include finance repayments and a fuel burn rate if needed, and see exact profit or loss per machine, owned or hired in."
     },
     {
-      "id": "how-prestart-faults-relate-to-maintenance-records",
-      "h2": "How prestart faults relate to maintenance records",
-      "body": "When an operator reports a fault on a daily [prestart](/features/prestarts/fault-reporting), CivDocs notifies your mechanic straight away and keeps the open fault on the main **Dashboard** and on that machine's page until a mechanic or admin marks it fixed.\n\nPrestart faults are not automatically linked to maintenance records in CivDocs. Once the fault is repaired, the mechanic or admin marks the fault fixed on the dashboard and logs any parts, labour and supplier invoice details under **Maintenance**."
+      "id": "prestart-faults-become-maintenance-records",
+      "h2": "Prestart faults become maintenance records",
+      "body": "When an operator reports a fault on a daily [prestart](/features/prestarts/fault-reporting), CivDocs notifies your mechanic straight away and keeps the open fault on the main **Dashboard** and on that machine's page until it is fixed.\n\nAn operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed. The record sits under the machine's **Maintenance** tab, and its costs feed into **Earnings and upkeep**."
     },
     {
       "id": "trucks-light-vehicles-and-who-can-add-records",
@@ -65,7 +65,7 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
   "faqs": [
     {
       "question": "What is the difference between Service history and Maintenance in CivDocs?",
-      "answer": "Service history is for planned service schedules (such as 250 hr and 500 hr services on a timeline with built-in PDF Field Service Reports). Maintenance is for unscheduled breakdown repairs and expendables like fuel, cutting edges and ripper tines."
+      "answer": "Service history is for planned service schedules (with custom intervals, such as 250, 500, 1,000 hour or any custom interval, on a timeline with built-in PDF Field Service Reports). Maintenance is for unscheduled breakdown repairs and expendables like fuel, cutting edges and ripper tines."
     },
     {
       "question": "Can I attach workshop invoices and receipts to a breakdown repair?",
@@ -76,8 +76,8 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
       "answer": "Yes. Every planned service, breakdown repair and expendable cost feeds automatically into that machine's Earnings and upkeep report alongside its logged revenue, finance repayments and fuel burn rate."
     },
     {
-      "question": "Are prestart faults linked automatically to Maintenance records?",
-      "answer": "No. Prestart faults alert the mechanic immediately and stay visible on the main Dashboard and machine page until marked fixed. Breakdown repair costs and invoices are logged separately under the machine's Maintenance tab."
+      "question": "Do prestart faults become maintenance records?",
+      "answer": "Yes. An operator logs a fault on the prestart with a photo and note, the mechanic is alerted, the fault becomes a maintenance record with parts, labour, cost and receipts, and it is closed off when fixed."
     }
   ],
   "cta": {

@@ -4,7 +4,7 @@ export const featuresPlantAndEquipmentMachineServiceHistoryApp: ContentPageData 
   "slug": "machine-service-history-app",
   "route": "/features/plant-and-equipment/machine-service-history-app",
   "title": "Machine Service History App for Plant and Machinery | CivDocs",
-  "description": "Machine service history app for Australian civil and plant hire fleets. Capture hours on phone prestarts, log 250hr and 500hr services, create PDF field service reports and share records.",
+  "description": "Machine service history app for Australian civil and plant hire fleets. Capture hours on phone prestarts, log 250, 500, 1,000 hour or any custom service interval, create PDF field service reports and export full service history as a PDF.",
   "breadcrumb": [
     {
       "name": "CivDocs",
@@ -22,12 +22,12 @@ export const featuresPlantAndEquipmentMachineServiceHistoryApp: ContentPageData 
     }
   ],
   "h1": "Machine service history app for civil and plant hire fleets",
-  "topAnswer": "**Quick answer:** The CivDocs machine service history app keeps every machine's planned services, field service reports, breakdown repairs and prestart hours on your phone and desktop. Operators enter engine hours or kilometres during their daily prestart, mechanics log completed services and create PDF field service reports on site, and owners can export service history or share a machine's latest service by SMS or email.",
+  "topAnswer": "**Quick answer:** The CivDocs machine service history app keeps every machine's planned services, field service reports, breakdown repairs and prestart hours on your phone and desktop. Operators enter engine hours or kilometres during their daily prestart, mechanics log completed services and create PDF field service reports on site, and owners can export a machine's full service history as a PDF for audits or resale, or share a machine's latest service by SMS or email.",
   "sections": [
     {
       "id": "how-the-machine-service-history-app-works-on-site",
       "h2": "How the machine service history app works on site",
-      "body": "A service history app only stays up to date if the crew actually uses it. In CivDocs, nobody has to chase operators for hour meter readings at the end of the month.\n\n1. **Operator logs hours on the prestart:** On their phone, the operator picks the machine, enters the current engine hours (or odometer kilometres for trucks and utes), completes the checklist and signs off. CivDocs checks the hours against the last prestart and warns the operator if the number goes backwards or jumps too far.\n2. **Timeline updates automatically:** Open the machine's **Service history** tab to see its full timeline from 0 hrs, each planned interval (such as 250 hr and 500 hr), where the machine sits now, and a red outline if a service is overdue.\n3. **Mechanic gets an email before it is due:** In **Plant > Plant Settings**, set your lead time (such as 100 hours before due). CivDocs emails your mechanic and anyone else on the list before the interval is missed.\n4. **Mechanic records the service on the spot:** Both mechanics and admins can add records directly against the machine using a quick tick, an uploaded PDF or photo of an external mechanic's sheet, or a built-in **Field Service Report**."
+      "body": "A service history app only stays up to date if the crew actually uses it. In CivDocs, nobody has to chase operators for hour meter readings at the end of the month.\n\n1. **Operator logs hours on the prestart:** On their phone, the operator picks the machine, enters the current engine hours (or odometer kilometres for trucks and utes), completes the checklist and signs off. CivDocs checks the hours against the last prestart and warns the operator if the number goes backwards or jumps too far.\n2. **Timeline updates automatically:** Open the machine's **Service history** tab to see its full timeline from 0 hrs, each planned interval (250, 500, 1,000 hour or any custom interval you set), where the machine sits now, and a red outline if a service is overdue.\n3. **Mechanic gets an email before it is due:** In **Plant > Plant Settings**, set your lead time (such as 100 hours before due). CivDocs emails your mechanic and anyone else on the list before the interval is missed.\n4. **Mechanic records the service on the spot:** Both mechanics and admins can add records directly against the machine using a quick tick, an uploaded PDF or photo of an external mechanic's sheet, or a built-in **Field Service Report**."
     },
     {
       "id": "build-field-service-report-pdfs-inside-the-app",
@@ -49,7 +49,7 @@ export const featuresPlantAndEquipmentMachineServiceHistoryApp: ContentPageData 
     {
       "id": "import-past-history-export-records-and-share-plant-packs",
       "h2": "Import past history, export records and share plant packs",
-      "body": "- **Bulk import old records:** Bring in historical service records from a CSV or from the Plant and Equipment Register Excel (.xlsx) file, or upload past PDFs and photos one by one.\n- **Export service history:** Export a machine's service history when you need records for an audit or resale.\n- **Share by SMS or email:** Tap **Export data** on a machine to send a public CivDocs Plant Pack link showing its risk assessment, operator's manual, insurances and latest service report (which opens as a PDF if created in CivDocs).\n- **Sold machines stay on file:** Archiving a sold machine under **Plant > Plant Settings > Archived machines** keeps all of its prestarts, earnings and service records intact."
+      "body": "- **Bulk import old records:** Bring in historical service records from a CSV or from the Plant and Equipment Register Excel (.xlsx) file, or upload past PDFs and photos one by one.\n- **Export service history as a PDF:** Export a machine's full service history as a PDF, which is useful for audits and resale.\n- **Share by SMS or email:** Tap **Export data** on a machine to send a public CivDocs Plant Pack link showing its risk assessment, operator's manual, insurances and latest service report (which opens as a PDF if created in CivDocs).\n- **Sold machines stay on file:** Archiving a sold machine under **Plant > Plant Settings > Archived machines** keeps all of its prestarts, earnings and service records intact."
     }
   ],
   "faqs": [
@@ -136,6 +136,43 @@ export const featuresPlantAndEquipmentMachineServiceHistoryApp: ContentPageData 
             "position": 3,
             "name": "Machine Service History App",
             "item": "https://www.civdocs.com.au/features/plant-and-equipment/machine-service-history-app"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can mechanics log services and create reports on their phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both mechanics and admins can open a machine in CivDocs, upload a photo or PDF of an existing service sheet, tick a service off, or complete the built-in Field Service Report with technician sign-off, which saves as a PDF on the machine's timeline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does CivDocs know when a machine is approaching its next service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operators enter engine hours (or kilometres on trucks and utes) on every prestart. CivDocs checks the reading against the last prestart, updates the machine's service timeline, and emails your mechanic and office list when the machine reaches the reminder lead time you set in Plant Settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I share a machine's service history with a principal contractor or client?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Using Export data on the machine, you can send a public CivDocs Plant Pack link by SMS or email. It includes the machine's latest service (which can be viewed or downloaded as a PDF), risk assessment, operator's manual and insurances."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to a machine's service history if we sell it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you archive a machine in Plant > Plant Settings > Archived machines, CivDocs keeps all of its prestarts, earnings and service records, and you can restore the machine if needed."
+            }
           }
         ]
       }

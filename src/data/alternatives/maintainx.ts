@@ -26,7 +26,7 @@ export const maintainxAlternatives: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "**Quick answer:** If you are an Australian civil contractor or plant hire business looking for a MaintainX alternative without US-dollar per-user pricing or paying US$65 per user per month just to get meter-based servicing, **CivDocs** is our #1 pick. It combines daily phone prestarts, mechanic fault alerts, 250 hr and 500 hr service timelines, built-in PDF field service reports, breakdown repairs, expendables, machine profitability and full civil operations in one Australian platform."
+      "text": "**Quick answer:** If you are an Australian civil contractor or plant hire business looking for a MaintainX alternative without US-dollar per-user pricing or paying US$65 per user per month just to get meter-based servicing, **CivDocs** is our #1 pick. It combines daily phone prestarts, mechanic fault alerts, custom service intervals such as 250, 500 or 1,000 hours, built-in PDF field service reports, breakdown repairs, expendables, machine profitability and full civil operations in one Australian platform."
     },
     {
       "type": "p",
@@ -109,11 +109,11 @@ export const maintainxAlternatives: ListPageData = {
         {
           "type": "ul",
           "items": [
-            "**Service history by hours and km:** Every machine has a timeline from 0 hrs (250 hr, 500 hr, annual and more), overdue red outlines, and email reminders (such as 100 hours before due) sent to your mechanic and office team. Trucks and utes track by kilometres.",
+            "**Service history by hours and km:** Every machine has a timeline from 0 hrs with custom intervals (250, 500, 1,000 hour or any custom interval), overdue red outlines, and email reminders (such as 100 hours before due) sent to your mechanic and office team. Trucks and utes track by kilometres.",
             "**Built-in PDF Field Service Reports:** Mechanics and admins can tick a service off, upload an existing PDF or photo, or complete a full field service report (parts replaced, parts to order, parts/labour cost, technician signature) saved as a PDF on the timeline.",
             "**Breakdown repairs and expendables:** Separate **Maintenance** and **Expendables** tabs capture unscheduled repairs, invoices, fuel litres, cutting edges, ripper tines and custom categories, all feeding **Earnings and upkeep** per machine.",
-            "**Prestarts to mechanic:** 3-step phone prestarts with hour-meter checks, compulsory fault photos and notes, instant mechanic notifications and open-fault dashboard tracking until marked fixed.",
-            "**Import and export:** Bulk import older service records from CSV or the Plant and Equipment Register Excel (.xlsx) file, export service history, and share a public Plant Pack link by SMS or email.",
+            "**Prestarts to mechanic:** 3-step phone prestarts with hour-meter checks, compulsory fault photos and notes, instant mechanic notifications, prestart faults that become maintenance records, and open-fault dashboard tracking until marked fixed.",
+            "**Import and export:** Bulk import older service records from CSV or the Plant and Equipment Register Excel (.xlsx) file, export a machine's full service history as a PDF for audits and resale, and share a public Plant Pack link by SMS or email.",
             "**Full civil suite:** Dockets, supervisor sign-off, automatic EBA/CFMEU allowances, crew scheduling, job costing and draft invoices to Xero, MYOB or QuickBooks."
           ]
         },
@@ -252,6 +252,35 @@ export const maintainxAlternatives: ListPageData = {
             "position": 3,
             "name": "MaintainX Alternatives",
             "item": "https://www.civdocs.com.au/alternatives/maintainx"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do Australian civil contractors look for a MaintainX alternative?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MaintainX is priced per user in US dollars, gates meter-based servicing (engine hours and kilometres) behind its US$65 per user per month Premium plan, and does not cover Australian civil prestarts by machine type, plant hire dockets, EBA/CFMEU payroll allowances or Xero, MYOB or QuickBooks job invoicing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CivDocs include hour and kilometre service scheduling as standard?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs tracks planned service timelines by engine hours for heavy plant and by kilometres for trucks and light vehicles, with automated email reminders to your mechanic and office team before services fall due."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I move our old MaintainX or spreadsheet service history into CivDocs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CivDocs supports bulk importing older service history from a CSV file or from the Plant and Equipment Register Excel (.xlsx) workbook, and uploading PDFs or photos of past service sheets."
+            }
           }
         ]
       }
