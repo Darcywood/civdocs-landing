@@ -2,11 +2,13 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { comparisons, comparisonsBySlug } from '@/data/comparisons/index';
 import ComparisonPage from '@/components/compare/ComparisonPage';
-import { buildComparisonJsonLd } from '@/components/compare/ComparisonJsonLd';
+import { buildComparisonJsonLd, escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
 
 interface Props {
   params: Promise<{ slug: string }>;
 }
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return comparisons.map((c) => ({ slug: c.slug }));
@@ -44,7 +46,7 @@ export default async function ComparisonSlugPage({ params }: Props) {
   if (!data) notFound();
 
   const pageUrl = `https://www.civdocs.com.au/compare/${slug}`;
-  const jsonLd = buildComparisonJsonLd({ data, pageUrl });
+  const jsonLd = data.jsonLd ? escapeJsonLd(data.jsonLd) : buildComparisonJsonLd({ data, pageUrl });
 
   return (
     <>

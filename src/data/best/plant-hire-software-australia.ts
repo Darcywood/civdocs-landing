@@ -30,7 +30,7 @@ export const plantHireSoftwareAustralia: ListPageData = {
     },
     {
       "type": "p",
-      "text": "Looking for a narrower workflow? Jump straight to our specialist guides: [best plant hire docket app](/best/plant-hire-docket-app-australia), [best wet hire software](/best/wet-hire-software-australia), [best dry hire software](/best/dry-hire-software-australia) or [best plant hire invoicing software](/best/plant-hire-invoicing-software-australia)."
+      "text": "Looking for a narrower workflow? Jump straight to our specialist guides: [best plant hire docket app](/best/plant-hire-docket-app-australia), [best wet hire software](/best/wet-hire-software-australia), [best operated plant hire software](/best/operated-plant-hire-software-australia), [best dry hire software](/best/dry-hire-software-australia) or [best plant hire invoicing software](/best/plant-hire-invoicing-software-australia)."
     },
     {
       "type": "quote",
@@ -110,6 +110,34 @@ export const plantHireSoftwareAustralia: ListPageData = {
               "Built-in ERP finance / General Ledger",
               "Not published",
               "No free trial listed"
+            ],
+            [
+              "**Gary Software**",
+              "Operational ERP for crane and plant hire, manufacturing and distribution (AU/NZ)",
+              "Xero, MYOB, QuickBooks and Reckon",
+              "Tailored quote with fixed-price rollout",
+              "No free trial listed"
+            ],
+            [
+              "**MCS Rental Software**",
+              "International equipment rental software for plant, tool, access and crane hire",
+              "Integrates with accounting platforms via MCS connectors",
+              "Custom quote on enquiry",
+              "No free trial listed"
+            ],
+            [
+              "**Burgy**",
+              "Safety, compliance, plant maintenance and wet hire dockets for Australian crews",
+              "Xero",
+              "Not published (book a demo)",
+              "14 day free trial in metadata; site CTA is 30 minute demo"
+            ],
+            [
+              "**StayOnHire**",
+              "Heavy equipment dry hire and wet hire fleet and labour scheduling",
+              "Xero (native sync in Billing module)",
+              "Per-asset modular pricing published on site (from $50/mo)",
+              "14 day free trial, no card"
             ]
           ]
         }
@@ -252,6 +280,20 @@ export const plantHireSoftwareAustralia: ListPageData = {
           ]
         }
       ]
+    },
+    {
+      "heading": "Other plant hire software you may come across",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Gary Software:** An Australia and New Zealand operational ERP covering crane and plant hire alongside manufacturing and distribution, with visual dispatch, wet/dry rate cards, HRWL/VOC ticket expiry alerts and Xero, MYOB, QuickBooks and Reckon integration. Sold by tailored quote with no free trial listed. See [CivDocs vs Gary Software](/compare/civdocs-vs-gary-software) or [Gary Software alternatives](/alternatives/gary-software).",
+            "**MCS Rental Software:** An international equipment rental platform serving plant, tool, powered access, scaffolding and crane hire depots with hire contracts, transport, workshop maintenance and MyTimeTracker mobile timesheets. Custom quote on enquiry with no free trial listed. See [CivDocs vs MCS Rental Software](/compare/civdocs-vs-mcs-rental-software) or [MCS Rental Software alternatives](/alternatives/mcs-rental-software).",
+            "**Burgy:** An Australian safety, compliance and plant maintenance app for wet hire operators on Xero, covering 60-second phone prestarts, mobile wet hire dockets, read-only client links and service countdowns. Its own FAQ notes it doesn't track dry hire. See [CivDocs vs Burgy](/compare/civdocs-vs-burgy) or [Burgy alternatives](/alternatives/burgy).",
+            "**StayOnHire:** A Perth-built equipment rental platform for 20 to 2,000+ assets with modular per-asset Scheduling, Billing and Maintenance and Xero sync. Its own FAQ states it was primarily built for heavy equipment dry hire before expanding into wet hire labour. See [CivDocs vs StayOnHire](/compare/civdocs-vs-stayonhire) or [StayOnHire alternatives](/alternatives/stayonhire)."
+          ]
+        }
+      ]
     }
   ],
   "faqs": [
@@ -270,6 +312,10 @@ export const plantHireSoftwareAustralia: ListPageData = {
     {
       "question": "Can we try CivDocs before signing up?",
       "answer": "Yes. CivDocs comes with a 14 day free trial and no credit card required. Most fleets load their machines, client rates and crew in a day and test it on live jobs."
+    },
+    {
+      "question": "What is operated plant hire software?",
+      "answer": "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks."
     }
   ],
   "relatedHeading": "Related plant hire guides",
@@ -293,6 +339,18 @@ export const plantHireSoftwareAustralia: ListPageData = {
     {
       "label": "Best plant hire invoicing software in Australia",
       "href": "/best/plant-hire-invoicing-software-australia"
+    },
+    {
+      "label": "Best operated plant hire software in Australia",
+      "href": "/best/operated-plant-hire-software-australia"
+    },
+    {
+      "label": "Best crane hire software in Australia",
+      "href": "/best/crane-hire-software-australia"
+    },
+    {
+      "label": "Crane hire software",
+      "href": "/plant-hire/crane-hire-software"
     }
   ],
   "jsonLd": {
@@ -432,6 +490,14 @@ export const plantHireSoftwareAustralia: ListPageData = {
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. CivDocs comes with a 14 day free trial and no credit card required. Most fleets load their machines, client rates and crew in a day and test it on live jobs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is operated plant hire software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks."
             }
           }
         ]

@@ -14,6 +14,11 @@ const components: Components = {
   ),
   li: ({ children }) => <li className="leading-relaxed">{children}</li>,
   strong: ({ children }) => <strong className="font-semibold text-[#1E1E1E]">{children}</strong>,
+  h3: ({ children }) => (
+    <h3 className="text-xl sm:text-2xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mt-8 mb-3">
+      {children}
+    </h3>
+  ),
   a: ({ href, children }) => {
     const url = href ?? '#';
     const className = 'text-[#FF8C32] font-medium underline underline-offset-2 hover:text-[#e67d2a]';

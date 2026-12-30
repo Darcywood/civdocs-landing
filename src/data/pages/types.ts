@@ -50,12 +50,14 @@ export interface ContentPageData {
   breadcrumb: BreadcrumbItem[];
   h1: string;
   topAnswer: string;
-  audience: string;
-  proof: ContentProof;
+  audience?: string;
+  proof?: ContentProof;
   screenshot?: ContentScreenshot;
   sections: ContentSection[];
   faqs: ContentFaq[];
   cta: ContentCta;
   relatedLinks?: RelatedLink[];
   dateModified: string;
+  /** When present, used verbatim instead of the generated content-page JSON-LD. */
+  jsonLd?: Record<string, unknown>;
 }

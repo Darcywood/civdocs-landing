@@ -8,6 +8,11 @@ import { recordTimeAlternatives } from './record-time';
 import { kynectionAlternatives } from './kynection';
 import { equiprAlternatives } from './equipr';
 import { baseplanAlternatives } from './baseplan';
+import { garySoftwareAlternatives } from './gary-software';
+import { mcsRentalSoftwareAlternatives } from './mcs-rental-software';
+import { burgyAlternatives } from './burgy';
+import { stayonhireAlternatives } from './stayonhire';
+import { visualDispatchAlternatives } from './visual-dispatch';
 
 export { alternativesHub };
 
@@ -20,6 +25,11 @@ export const alternativesPages: ListPageData[] = [
   kynectionAlternatives,
   equiprAlternatives,
   baseplanAlternatives,
+  garySoftwareAlternatives,
+  mcsRentalSoftwareAlternatives,
+  burgyAlternatives,
+  stayonhireAlternatives,
+  visualDispatchAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

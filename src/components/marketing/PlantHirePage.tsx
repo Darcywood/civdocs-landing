@@ -84,6 +84,11 @@ const faqs = [
     answer:
       'Pricing is custom for each business, based on its size, crew, fleet and the modules it needs. Book a call or start a 14 day free trial.',
   },
+  {
+    question: 'What is operated plant hire software?',
+    answer:
+      "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks.",
+  },
 ];
 
 export default function PlantHirePage() {
@@ -133,7 +138,7 @@ export default function PlantHirePage() {
                   Plant hire software Australia, from the logbook to the invoice
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                  CivDocs is plant hire docket software for Australian plant hire companies. Operators log the day on their phone, the supervisor signs off on site or by SMS or email, and a branded day docket goes to the job&apos;s recipients. At the end of the month, those dockets become draft invoices in Xero, MYOB or QuickBooks. CivDocs also handles EBA and CFMEU allowances automatically, and signed-off hours go to payroll as a draft timesheet.
+                  CivDocs is plant hire software for Australian fleets running operated plant hire (wet hire) and dry hire, including mobile crane and Franna fleets. Operators log prestarts, machine hours, attachments, allowances and supervisor sign-off on their phone, and signed day dockets turn into draft invoices in Xero, MYOB or QuickBooks in minutes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
                   <Link
@@ -760,6 +765,11 @@ export default function PlantHirePage() {
                 <Link href="/best/plant-hire-software-australia" className={linkClass}>
                   best plant hire software in Australia
                 </Link>{' '}
+                guide.{' '}
+                For crane fleets, see the{' '}
+                <Link href="/best/crane-hire-software-australia" className={linkClass}>
+                  best crane hire software in Australia
+                </Link>{' '}
                 guide.
               </p>
             </FadeUp>
@@ -827,6 +837,13 @@ export default function PlantHirePage() {
                 { href: '/plant-hire/dry-hire', title: 'Dry hire', description: "Machines and attachments scheduled onto a job, with the dry hire charges added to the job's revenue automatically." },
                 { href: '/plant-hire/client-rates', title: 'Client rates', description: 'Different machine and labour charge-out rates, payment terms and fuel levy for each client.' },
                 { href: '/plant-hire/machine-profit', title: 'Machine profit', description: 'What each machine earned and cost, owned or hired in, with real profit per machine each month.' },
+                { href: '/plant-hire/operated-plant-hire-software', title: 'Operated plant hire software', description: 'Operated plant hire from scheduling and prestarts through to dockets, EBA allowances and invoicing.' },
+                { href: '/plant-hire/earthmoving-equipment-hire-software', title: 'Earthmoving equipment hire software', description: 'Attachment billing, plant combos, automatic float prompts, truck loads and machine profit for earthmoving fleets.' },
+                { href: '/plant-hire/scheduling-and-allocation', title: 'Plant hire scheduling and allocation', description: 'Drag-and-drop operator and machine pairing, clash warnings, SMS map pins and dry hire revenue.' },
+                { href: '/plant-hire/maintenance-and-servicing', title: 'Plant hire maintenance and servicing', description: 'Phone prestarts, mechanic fault alerts, hour and km service reminders and upkeep cost per machine.' },
+                { href: '/plant-hire/small-fleet-software', title: 'Plant hire software for small fleets', description: 'Day-one setup for Australian plant hire businesses running 1 to 20 machines.' },
+                { href: '/best/operated-plant-hire-software-australia', title: 'Best operated plant hire software in Australia', description: 'Buyer guide comparing CivDocs, EQUIPR, Gary Software, MCS Rental Software, Burgy and StayOnHire.' },
+                { href: '/plant-hire/crane-hire-software', title: 'Crane hire software', description: 'Scheduling, prestarts, signed day dockets, EBA allowances and invoicing for mobile crane and Franna fleets.' },
                 { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
                 { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, with supplier quotes turned into line items.' },
                 { href: '/features/plant-and-equipment/combos', title: 'Plant combos', description: 'A truck, trailer and machines sent out together, charged at one combo rate.' },

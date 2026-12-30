@@ -11,7 +11,7 @@ export const plantHireWetHireDockets: ContentPageData = {
     { name: "Wet hire dockets" },
   ],
   h1: "Wet hire software for Australian plant hire companies",
-  topAnswer: "CivDocs is wet hire software for Australian plant hire companies. Wet hire is when the machine goes out with an operator and the client pays for the hours worked. In CivDocs the operator does a prestart, logs machine hours, attachments, labour, travel and charges on their phone, and gets the supervisor to sign off on site or by SMS or email. They then create a branded PDF day docket, emailed automatically to the job's recipients, and those signed days are ready to invoice at the end of the month. CivDocs also handles EBA and CFMEU allowances automatically, so wet hire operators' allowances don't have to be worked out by hand at the end of the week.",
+  topAnswer: "CivDocs is wet hire and operated plant hire software for Australian plant hire companies. Wet hire (also called operated plant hire) is when the machine goes out with an operator and the client pays for the hours worked. In CivDocs the operator does a prestart, logs machine hours, attachments, labour, travel and charges on their phone, and gets the supervisor to sign off on site or by SMS or email. They then create a branded PDF day docket, emailed automatically to the job's recipients, and those signed days are ready to invoice at the end of the month. CivDocs also handles EBA and CFMEU allowances automatically, so wet hire operators' allowances don't have to be worked out by hand at the end of the week.",
   audience: "For Australian plant hire companies charging wet hire and hourly hire on clients' jobs.",
   proof: {
     text: "\"Makes it easy to keep track of where I've been working, and makes sure I never forget to invoice hours or attachments.\"",
@@ -111,6 +111,10 @@ export const plantHireWetHireDockets: ContentPageData = {
       question: "Does CivDocs handle EBA and CFMEU allowances automatically?",
       answer: "Yes. CivDocs handles EBA and CFMEU allowances automatically for wet hire operators, including site, meal and crib, and travel allowances. Once the supervisor signs off, the hours, overtime and allowances push into Xero, MYOB or QuickBooks payroll as a draft timesheet.",
     },
+    {
+      question: "What is operated plant hire software?",
+      answer: "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks.",
+    },
   ],
   cta: {
     h2: "Swap the paper docket book for wet hire software built around the docket",
@@ -132,6 +136,21 @@ export const plantHireWetHireDockets: ContentPageData = {
       href: '/best/plant-hire-software-australia',
       title: 'Best plant hire software in Australia',
       text: 'A multi-option guide to plant hire software used by Australian fleets.',
+    },
+    {
+      href: '/plant-hire/operated-plant-hire-software',
+      title: 'Operated plant hire software',
+      text: 'The full operated plant hire workflow, from scheduling and prestarts to dockets and invoicing.',
+    },
+    {
+      href: '/best/operated-plant-hire-software-australia',
+      title: 'Best operated plant hire software in Australia',
+      text: 'Buyer guide comparing operated plant hire software used by Australian fleets.',
+    },
+    {
+      href: '/plant-hire/crane-hire-dockets',
+      title: 'Crane hire dockets',
+      text: 'Digital crane day dockets with on-site or SMS supervisor sign-off.',
     },
   ],
 };

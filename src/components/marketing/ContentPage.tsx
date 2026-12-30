@@ -99,14 +99,30 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-4">
                 {data.h1}
               </h1>
-              <p className="text-base sm:text-lg text-[#1E1E1E] font-medium mb-3">{data.audience}</p>
-              <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-5">{data.topAnswer}</p>
-              <blockquote className="rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 px-5 py-4 text-gray-700 mb-6 shadow-sm">
-                <p className="leading-relaxed">{data.proof.text}</p>
-                {data.proof.attribution ? (
-                  <footer className="mt-1 text-sm text-gray-500">{data.proof.attribution}</footer>
-                ) : null}
-              </blockquote>
+              {data.audience ? (
+                <p className="text-base sm:text-lg text-[#1E1E1E] font-medium mb-3">{data.audience}</p>
+              ) : null}
+              {/\*\*|\[.+\]\(.+\)/.test(data.topAnswer) ? (
+                <div className="mb-5 [&_p]:text-base sm:[&_p]:text-lg [&_p]:mb-0">
+                  <ContentPageMarkdown content={data.topAnswer} />
+                </div>
+              ) : (
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-5">{data.topAnswer}</p>
+              )}
+              {data.proof?.text ? (
+                <blockquote className="rounded-2xl border border-orange-100 bg-gradient-to-br from-white to-orange-50/40 px-5 py-4 text-gray-700 mb-6 shadow-sm">
+                  {/\*\*|\[.+\]\(.+\)/.test(data.proof.text) ? (
+                    <div className="[&_p]:mb-0">
+                      <ContentPageMarkdown content={data.proof.text} />
+                    </div>
+                  ) : (
+                    <p className="leading-relaxed">{data.proof.text}</p>
+                  )}
+                  {data.proof.attribution ? (
+                    <footer className="mt-1 text-sm text-gray-500">{data.proof.attribution}</footer>
+                  ) : null}
+                </blockquote>
+              ) : null}
               <CtaButtons />
               <p className="mt-3 text-sm text-gray-500">14 day free trial, no credit card required. Set up in a day.</p>
               <p className="mt-2 text-sm text-gray-500">
