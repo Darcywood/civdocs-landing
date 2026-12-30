@@ -8,7 +8,7 @@ import { escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
 
 const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
 const HUB_DESCRIPTION =
-  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME, Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench, Plant Assessor, SafetyCulture, Baseplan, QuarryLink, MyTrucking, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac and Fleetio. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
+  'Compare CivDocs with Procore, Simpro, Varicon, Assignar, HammerTech, Record TIME, Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench, Plant Assessor, SafetyCulture, Baseplan, QuarryLink, MyTrucking, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Fleetio, MaintainX and ServiceSheet. Logbooks, dockets, payroll, invoicing, job costs and free trials side by side.';
 const HUB_URL = 'https://www.civdocs.com.au/compare';
 
 export const metadata: Metadata = {
@@ -115,6 +115,10 @@ const competitorBlurbs: Record<string, string> = {
     'Enterprise construction accounting ERP for large commercial contractors. See how CivDocs keeps Xero, MYOB or QuickBooks while tracking live civil project costs, prestarts, timesheets and dockets.',
   'civdocs-vs-fleetio':
     'Fleet maintenance software for inspections, work orders and service tracking. See how CivDocs links prestarts and servicing to dockets, EBA payroll, machine profit and invoicing.',
+  'civdocs-vs-maintainx':
+    'US workshop and facility CMMS priced per user. See how CivDocs covers hour and kilometre service timelines, civil prestarts, machine profit and Xero, MYOB or QuickBooks invoicing.',
+  'civdocs-vs-servicesheet':
+    'Australian QR hour and kilometre tracker. See how CivDocs adds full machine-type prestarts, field service reports, breakdown repairs and machine profit.',
 };
 
 const pricingRows = [
@@ -328,6 +332,20 @@ const pricingRows = [
     builtFor: 'Fleet maintenance, inspections and work orders',
     highlight: false,
   },
+  {
+    name: 'MaintainX',
+    trial: 'Free Basic plan',
+    pricing: 'Essential US$20/user/mo annual; Premium US$65/user/mo annual',
+    builtFor: 'US workshop and facility CMMS',
+    highlight: false,
+  },
+  {
+    name: 'ServiceSheet',
+    trial: 'Up to 10 assets free for 90 days',
+    pricing: 'First asset free; paid per active asset beyond the first',
+    builtFor: 'Australian QR hour, kilometre and service reminder tracking',
+    highlight: false,
+  },
 ];
 
 export default function ComparePage() {
@@ -359,7 +377,7 @@ export default function ComparePage() {
               the other product is built for.
             </p>
             <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4 max-w-3xl">
-              Twenty nine detailed comparisons between CivDocs and other software used by Australian civil
+              Thirty one detailed comparisons between CivDocs and other software used by Australian civil
               contractors and plant hire businesses. Each page puts the features side by side, from
               plant hire logbooks and day dockets to payroll, invoicing and job costs, so you can see
               which one fits how your business gets paid.
@@ -503,7 +521,7 @@ export default function ComparePage() {
               Cloudcon, Docketbook, Kynection, Neo Intelligence, Prestartr, EQUIPR, CivilPro, Workbench,
               Plant Assessor, SafetyCulture, Baseplan, QuarryLink, MyTrucking, Gary Software, MCS Rental
               Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac
-              Connect and Fleetio in December 2026 by
+              Connect, Fleetio, MaintainX and ServiceSheet in December 2026 by
               reviewing each competitor&apos;s public website and product or pricing pages, and by
               checking those points against CivDocs features that are live in the product. We did not
               run paid trials of the other products for these pages, and we have not published

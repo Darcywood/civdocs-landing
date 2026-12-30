@@ -48,12 +48,14 @@ const COVERAGE = [
     ],
   },
   {
-    title: 'Plant, scheduling and jobs',
+    title: 'Plant, maintenance and scheduling',
     href: '/features/plant-and-equipment',
     linkLabel: 'Plant and equipment',
     items: [
+      'Planned machine service history and 250 hr / 500 hr service schedules with automated email reminders by hours or kilometres',
+      'Built-in PDF Field Service Reports, bulk CSV and Excel (.xlsx) service history import, and service history export',
+      'Breakdown maintenance records, expendables (fuel, cutting edges, ripper tines) and per-machine Earnings and upkeep profit',
       'Scheduling for crew, machines and trucks, with an SMS to the crew when the schedule is released',
-      'Plant and equipment records, service reminders and faults',
       'Job costs from the hours, plant and materials logged on site',
     ],
   },
@@ -145,6 +147,18 @@ export default function PricingPage() {
               ))}
             </div>
             <p className="text-center text-gray-600 mt-8">
+              <a href="/features/plant-and-equipment/service-history" className="text-[#FF8C32] hover:underline">Machine service history</a>
+              {', '}
+              <a href="/features/plant-and-equipment/maintenance" className="text-[#FF8C32] hover:underline">Plant maintenance records</a>
+              {', '}
+              <a href="/features/plant-and-equipment/service-reminders" className="text-[#FF8C32] hover:underline">Service reminders</a>
+              {', '}
+              <a href="/features/prestarts/fault-reporting" className="text-[#FF8C32] hover:underline">Prestart fault reporting</a>
+              {' and '}
+              <a href="/civil-contractors/plant-maintenance-software-australia" className="text-[#FF8C32] hover:underline">Plant maintenance software Australia</a>
+              .
+            </p>
+            <p className="text-center text-gray-600 mt-4">
               CivDocs connects to{' '}
               <a href="/integrations/xero" className="text-[#FF8C32] hover:underline">Xero</a>,{' '}
               <a href="/integrations/myob" className="text-[#FF8C32] hover:underline">MYOB</a> and{' '}

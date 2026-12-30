@@ -4,11 +4,11 @@ export const alternativesHub: ListPageData = {
   "slug": "hub",
   "path": "/alternatives",
   "titleTag": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking and QuarryLink. Checked December 2026.",
+  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX and ServiceSheet. Checked December 2026.",
   "h1": "Civil construction and plant hire software alternatives in Australia",
   "pageType": "alternatives-hub",
   "datePublished": "2026-12-28",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-30",
   "breadcrumbs": [
     {
       "name": "Home",
@@ -22,7 +22,7 @@ export const alternativesHub: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all twenty one Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
+      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all twenty three Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
     },
     {
       "type": "p",
@@ -158,6 +158,16 @@ export const alternativesHub: ListPageData = {
               "**QuarryLink**",
               "[Best QuarryLink alternatives](/alternatives/quarrylink)",
               "[CivDocs vs QuarryLink](/compare/civdocs-vs-quarrylink)"
+            ],
+            [
+              "**MaintainX**",
+              "[MaintainX alternatives](/alternatives/maintainx)",
+              "[CivDocs vs MaintainX](/compare/civdocs-vs-maintainx)"
+            ],
+            [
+              "**ServiceSheet**",
+              "[ServiceSheet alternatives](/alternatives/servicesheet)",
+              "[CivDocs vs ServiceSheet](/compare/civdocs-vs-servicesheet)"
             ]
           ]
         }
@@ -265,7 +275,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#webpage",
         "url": "https://www.civdocs.com.au/alternatives",
         "name": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking and QuarryLink. Checked December 2026.",
+        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX and ServiceSheet. Checked December 2026.",
         "isPartOf": {
           "@id": "https://www.civdocs.com.au/#website"
         },
@@ -273,7 +283,7 @@ export const alternativesHub: ListPageData = {
           "@id": "https://www.civdocs.com.au/#organization"
         },
         "datePublished": "2026-12-28",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-30",
         "inLanguage": "en-AU"
       },
       {
@@ -299,7 +309,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#itemlist",
         "name": "Australian software alternatives guides",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "numberOfItems": 21,
+        "numberOfItems": 23,
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Cloudcon alternatives", "url": "https://www.civdocs.com.au/alternatives/cloudcon" },
           { "@type": "ListItem", "position": 2, "name": "Varicon alternatives", "url": "https://www.civdocs.com.au/alternatives/varicon" },
@@ -321,7 +331,9 @@ export const alternativesHub: ListPageData = {
           { "@type": "ListItem", "position": 18, "name": "Procore alternatives", "url": "https://www.civdocs.com.au/alternatives/procore" },
           { "@type": "ListItem", "position": 19, "name": "simPRO alternatives", "url": "https://www.civdocs.com.au/alternatives/simpro" },
           { "@type": "ListItem", "position": 20, "name": "MyTrucking alternatives", "url": "https://www.civdocs.com.au/alternatives/mytrucking" },
-          { "@type": "ListItem", "position": 21, "name": "QuarryLink alternatives", "url": "https://www.civdocs.com.au/alternatives/quarrylink" }
+          { "@type": "ListItem", "position": 21, "name": "QuarryLink alternatives", "url": "https://www.civdocs.com.au/alternatives/quarrylink" },
+          { "@type": "ListItem", "position": 22, "name": "MaintainX alternatives", "url": "https://www.civdocs.com.au/alternatives/maintainx" },
+          { "@type": "ListItem", "position": 23, "name": "ServiceSheet alternatives", "url": "https://www.civdocs.com.au/alternatives/servicesheet" }
         ]
       },
       {

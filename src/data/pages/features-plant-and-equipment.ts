@@ -168,6 +168,21 @@ export const featuresPlantAndEquipment: ContentPageData = {
       title: "Trucks and trailers",
       text: "Trucks, trailers and customer quarry trucks.",
     },
+    {
+      href: "/features/plant-and-equipment/machine-service-history-app",
+      title: "Machine service history app",
+      text: "Phone prestart hours, field service reports and shareable plant packs.",
+    },
+    {
+      href: "/civil-contractors/plant-maintenance-software-australia",
+      title: "Plant maintenance software Australia",
+      text: "Service history, maintenance, fault alerts and machine profit for civil fleets.",
+    },
+    {
+      href: "/best/plant-maintenance-and-service-history-software-australia",
+      title: "Best plant maintenance and service history software",
+      text: "Buyer guide comparing CivDocs, Cloudcon, ServiceSheet, MaintainX, Fleetio and Samurai CMMS.",
+    },
   ],
   dateModified: '2026-12-27',
 };

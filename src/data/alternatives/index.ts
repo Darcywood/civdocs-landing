@@ -21,6 +21,8 @@ import { procoreAlternatives } from './procore';
 import { simproAlternatives } from './simpro';
 import { mytruckingAlternatives } from './mytrucking';
 import { quarrylinkAlternatives } from './quarrylink';
+import { maintainxAlternatives } from './maintainx';
+import { servicesheetAlternatives } from './servicesheet';
 
 export { alternativesHub };
 
@@ -46,6 +48,8 @@ export const alternativesPages: ListPageData[] = [
   simproAlternatives,
   mytruckingAlternatives,
   quarrylinkAlternatives,
+  maintainxAlternatives,
+  servicesheetAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

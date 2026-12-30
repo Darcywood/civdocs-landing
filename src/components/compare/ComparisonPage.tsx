@@ -191,6 +191,8 @@ const alternativesByCompareSlug: Record<string, string> = {
   'civdocs-vs-point-of-rental': '/alternatives/point-of-rental',
   'civdocs-vs-hirehop': '/alternatives/hirehop',
   'civdocs-vs-jobpac': '/alternatives/jobpac',
+  'civdocs-vs-maintainx': '/alternatives/maintainx',
+  'civdocs-vs-servicesheet': '/alternatives/servicesheet',
 };
 
 export default function ComparisonPage({ data }: ComparisonPageProps) {
