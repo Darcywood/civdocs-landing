@@ -206,7 +206,7 @@ const civdocs_vs_maintainx: ComparisonData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Compare",
-            "item": "https://www.civdocs.com.au/alternatives"
+            "item": "https://www.civdocs.com.au/compare"
           },
           {
             "@type": "ListItem",

@@ -129,7 +129,7 @@ export const industriesEarthmovingEquipmentMaintenanceSoftware: ContentPageData 
             "@type": "ListItem",
             "position": 2,
             "name": "Earthmoving",
-            "item": "https://www.civdocs.com.au/industries/earthmoving/machine-hours"
+            "item": "https://www.civdocs.com.au/industries/earthmoving"
           },
           {
             "@type": "ListItem",
