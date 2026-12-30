@@ -25,6 +25,11 @@ import mcsRentalSoftware from './mcs-rental-software';
 import burgy from './burgy';
 import stayonhire from './stayonhire';
 import visualDispatch from './visual-dispatch';
+import nextminute from './nextminute';
+import pointOfRental from './point-of-rental';
+import hirehop from './hirehop';
+import jobpac from './jobpac';
+import fleetio from './fleetio';
 
 // CivDocs presented first in the hub; ordered by differentiation clarity / search volume
 export const comparisons: ComparisonData[] = [
@@ -52,6 +57,11 @@ export const comparisons: ComparisonData[] = [
   burgy,
   stayonhire,
   visualDispatch,
+  nextminute,
+  pointOfRental,
+  hirehop,
+  jobpac,
+  fleetio,
 ];
 
 export const comparisonsBySlug: Record<string, ComparisonData> = Object.fromEntries(
@@ -83,5 +93,10 @@ export {
   burgy,
   stayonhire,
   visualDispatch,
+  nextminute,
+  pointOfRental,
+  hirehop,
+  jobpac,
+  fleetio,
 };
 export type { ComparisonData };

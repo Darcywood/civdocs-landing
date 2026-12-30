@@ -13,6 +13,14 @@ import { mcsRentalSoftwareAlternatives } from './mcs-rental-software';
 import { burgyAlternatives } from './burgy';
 import { stayonhireAlternatives } from './stayonhire';
 import { visualDispatchAlternatives } from './visual-dispatch';
+import { nextminuteAlternatives } from './nextminute';
+import { pointOfRentalAlternatives } from './point-of-rental';
+import { hirehopAlternatives } from './hirehop';
+import { jobpacAlternatives } from './jobpac';
+import { procoreAlternatives } from './procore';
+import { simproAlternatives } from './simpro';
+import { mytruckingAlternatives } from './mytrucking';
+import { quarrylinkAlternatives } from './quarrylink';
 
 export { alternativesHub };
 
@@ -30,6 +38,14 @@ export const alternativesPages: ListPageData[] = [
   burgyAlternatives,
   stayonhireAlternatives,
   visualDispatchAlternatives,
+  nextminuteAlternatives,
+  pointOfRentalAlternatives,
+  hirehopAlternatives,
+  jobpacAlternatives,
+  procoreAlternatives,
+  simproAlternatives,
+  mytruckingAlternatives,
+  quarrylinkAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

@@ -114,6 +114,11 @@ export const featuresTruckTracking: ContentPageData = {
       title: 'Customer story',
       text: 'How Jovex Group tracks truck loads and invoices from them.',
     },
+    {
+      href: '/best/trucking-haulage-docket-software-australia',
+      title: 'Best trucking and haulage docket software in Australia',
+      text: 'Buyer guide comparing Australian trucking and haulage docket software, with CivDocs listed first.',
+    },
   ],
   dateModified: '2026-12-24',
 };

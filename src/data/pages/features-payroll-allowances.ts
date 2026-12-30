@@ -101,5 +101,10 @@ export const featuresPayrollAllowances: ContentPageData = {
       title: 'Free weekly timesheet template',
       text: 'A blank weekly timesheet with blank allowance fields for site, meal or travel.',
     },
+    {
+      href: '/best/civil-construction-timesheet-app-australia',
+      title: 'Best civil construction timesheet app in Australia',
+      text: 'Buyer guide comparing civil construction timesheet apps, with CivDocs listed first.',
+    },
   ],
 };

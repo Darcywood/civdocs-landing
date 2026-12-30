@@ -149,6 +149,11 @@ export const featuresPrestarts: ContentPageData = {
       title: 'Customer story',
       text: "How Bono's Excavations and Tableland Traffic Services use one system both crews picked up.",
     },
+    {
+      href: '/best/plant-prestart-app-australia',
+      title: 'Best plant prestart app in Australia',
+      text: 'Buyer guide comparing Australian plant prestart apps, with CivDocs listed first.',
+    },
   ],
   dateModified: '2026-12-24',
 };

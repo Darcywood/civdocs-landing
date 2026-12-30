@@ -132,6 +132,11 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
       title: "Customer story",
       text: "How Glade Civil tracks machine profitability, servicing and maintenance.",
     },
+    {
+      href: "/best/fleet-maintenance-software-civil-plant-australia",
+      title: "Best fleet maintenance software for civil plant in Australia",
+      text: "Buyer guide comparing fleet maintenance software for civil plant, with CivDocs listed first.",
+    },
   ],
   dateModified: "2026-12-27",
 };

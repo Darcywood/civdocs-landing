@@ -772,7 +772,11 @@ export default function PlantHirePage() {
                   best plant hire software in Australia
                 </Link>{' '}
                 guide.{' '}
-                For crane fleets, see the{' '}
+                For earthmoving crews, see the{' '}
+                <Link href="/best/earthmoving-software-australia" className={linkClass}>
+                  best earthmoving software in Australia
+                </Link>{' '}
+                guide. For crane fleets, see the{' '}
                 <Link href="/best/crane-hire-software-australia" className={linkClass}>
                   best crane hire software in Australia
                 </Link>{' '}

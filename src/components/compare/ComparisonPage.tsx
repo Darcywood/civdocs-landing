@@ -183,6 +183,14 @@ const alternativesByCompareSlug: Record<string, string> = {
   'civdocs-vs-burgy': '/alternatives/burgy',
   'civdocs-vs-stayonhire': '/alternatives/stayonhire',
   'civdocs-vs-visual-dispatch': '/alternatives/visual-dispatch',
+  'civdocs-vs-procore': '/alternatives/procore',
+  'civdocs-vs-simpro': '/alternatives/simpro',
+  'civdocs-vs-mytrucking': '/alternatives/mytrucking',
+  'civdocs-vs-quarrylink': '/alternatives/quarrylink',
+  'civdocs-vs-nextminute': '/alternatives/nextminute',
+  'civdocs-vs-point-of-rental': '/alternatives/point-of-rental',
+  'civdocs-vs-hirehop': '/alternatives/hirehop',
+  'civdocs-vs-jobpac': '/alternatives/jobpac',
 };
 
 export default function ComparisonPage({ data }: ComparisonPageProps) {
@@ -198,15 +206,10 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
     `We make CivDocs. We have noted where ${data.competitor} is the better fit, and we checked the facts on this page against public product docs as of December 2026.`;
   const checkedBy = data.checkedBy ?? 'Checked by Darcy Wood, Founder of CivDocs';
   const lastChecked = data.lastChecked ?? 'December 2026';
-  const howWeCompared = data.howWeCompared ?? {
-    heading: 'How we compared them',
-    body: `We compared CivDocs and ${data.competitor} in December 2026 by reviewing ${data.competitor}'s public website and product pages, and by checking those points against CivDocs features that are live in the product. We did not run a paid trial of ${data.competitor} for this page, and we have not published hands-on benchmarks.`,
-  };
-  const optionProfiles = data.optionProfiles ?? fallbackOptionProfiles(data);
-  const howToSwitch = data.howToSwitch ?? {
-    heading: `How to switch from ${data.competitor} to CivDocs`,
-    body: `Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your projects, machines and crew, then start with one live job. You can also book a call and we will go through it with you. Invoices and signed-off payroll hours push into Xero, MYOB or QuickBooks.`,
-  };
+  const howWeCompared = data.howWeCompared;
+  const optionProfiles =
+    data.optionProfiles ?? (data.howWeCompared ? fallbackOptionProfiles(data) : undefined);
+  const howToSwitch = data.howToSwitch;
   const proof =
     data.proof ??
     'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.';
@@ -235,10 +238,12 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
               </p>
             ) : null}
 
-            <Paragraphs
-              text={data.summary}
-              className="mb-6 max-w-3xl [&_p]:text-base sm:[&_p]:text-lg"
-            />
+            {data.summary ? (
+              <Paragraphs
+                text={data.summary}
+                className="mb-6 max-w-3xl [&_p]:text-base sm:[&_p]:text-lg"
+              />
+            ) : null}
 
             <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 max-w-3xl">
               {renderInlineLinks(proof)}
@@ -316,26 +321,30 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </div>
         </section>
 
-        <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="how-compared-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="how-compared-heading">{howWeCompared.heading}</span>
-            </SectionHeading>
-            <Paragraphs text={howWeCompared.body} />
-          </div>
-        </section>
-
-        <section className="py-12 sm:py-16" aria-labelledby="each-option-heading">
-          <div className="max-w-5xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="each-option-heading">{optionProfiles.heading ?? 'Each option'}</span>
-            </SectionHeading>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <OptionCard name="CivDocs" profile={optionProfiles.civdocs} />
-              <OptionCard name={data.competitor} profile={optionProfiles.competitor} />
+        {howWeCompared ? (
+          <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="how-compared-heading">
+            <div className="max-w-4xl mx-auto px-6 lg:px-8">
+              <SectionHeading>
+                <span id="how-compared-heading">{howWeCompared.heading}</span>
+              </SectionHeading>
+              <Paragraphs text={howWeCompared.body} />
             </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
+
+        {optionProfiles ? (
+          <section className="py-12 sm:py-16" aria-labelledby="each-option-heading">
+            <div className="max-w-5xl mx-auto px-6 lg:px-8">
+              <SectionHeading>
+                <span id="each-option-heading">{optionProfiles.heading ?? 'Each option'}</span>
+              </SectionHeading>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <OptionCard name="CivDocs" profile={optionProfiles.civdocs} />
+                <OptionCard name={data.competitor} profile={optionProfiles.competitor} />
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         <section className="bg-white border-y border-gray-100 py-12 sm:py-16" aria-labelledby="diff-thesis-heading">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -397,18 +406,20 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
           </section>
         ) : null}
 
-        <section className="py-12 sm:py-16" aria-labelledby="how-to-switch-heading">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <SectionHeading>
-              <span id="how-to-switch-heading">{howToSwitch.heading}</span>
-            </SectionHeading>
-            <Paragraphs text={howToSwitch.body} />
-            <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <TrialCta />
-              <BookCallCta />
+        {howToSwitch ? (
+          <section className="py-12 sm:py-16" aria-labelledby="how-to-switch-heading">
+            <div className="max-w-4xl mx-auto px-6 lg:px-8">
+              <SectionHeading>
+                <span id="how-to-switch-heading">{howToSwitch.heading}</span>
+              </SectionHeading>
+              <Paragraphs text={howToSwitch.body} />
+              <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                <TrialCta />
+                <BookCallCta />
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
 
         {data.whyCivdocsWins ? (
           <section className="bg-[#1E1E1E] py-12 sm:py-16" aria-labelledby="why-civdocs-heading">
