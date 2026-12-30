@@ -9,6 +9,10 @@ import { civilJobCostingSoftwareAustralia } from './civil-job-costing-software-a
 import { constructionBudgetTrackingSoftwareCivilContractors } from './construction-budget-tracking-software-civil-contractors';
 import { operatedPlantHireSoftwareAustralia } from './operated-plant-hire-software-australia';
 import { craneHireSoftwareAustralia } from './crane-hire-software-australia';
+import { civilInvoicingSoftwareAustralia } from './civil-invoicing-software-australia';
+import { constructionInvoicingSoftwareAustralia } from './construction-invoicing-software-australia';
+import { hourlyPlantHireInvoicingSoftware } from './hourly-plant-hire-invoicing-software';
+import { docketToInvoiceSoftwareAustralia } from './docket-to-invoice-software-australia';
 
 export const bestPages: ListPageData[] = [
   plantHireSoftwareAustralia,
@@ -21,6 +25,10 @@ export const bestPages: ListPageData[] = [
   constructionBudgetTrackingSoftwareCivilContractors,
   operatedPlantHireSoftwareAustralia,
   craneHireSoftwareAustralia,
+  civilInvoicingSoftwareAustralia,
+  constructionInvoicingSoftwareAustralia,
+  hourlyPlantHireInvoicingSoftware,
+  docketToInvoiceSoftwareAustralia,
 ];
 
 export const bestBySlug: Record<string, ListPageData> = Object.fromEntries(

@@ -95,6 +95,16 @@ export const integrationsXeroInvoicing: ContentPageData = {
       title: 'Customer story',
       text: 'How HLM Earthworks does end-of-month invoicing in 20 minutes.',
     },
+    {
+      href: '/integrations/myob/invoicing',
+      title: 'MYOB invoicing from dockets',
+      text: 'Push signed civil and plant hire dockets into MYOB draft invoices.',
+    },
+    {
+      href: '/integrations/quickbooks/invoicing',
+      title: 'QuickBooks invoicing from dockets',
+      text: 'Push signed construction and plant hire dockets into QuickBooks draft invoices with combined docket PDFs.',
+    },
   ],
   dateModified: '2026-12-24',
 };

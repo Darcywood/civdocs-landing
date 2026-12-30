@@ -119,6 +119,26 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       title: 'Crane hire invoicing',
       text: 'Date-range crane invoicing from signed dockets into Xero, MYOB or QuickBooks.',
     },
+    {
+      href: '/plant-hire/hourly-plant-hire-invoicing',
+      title: 'Hourly plant hire invoicing',
+      text: 'Hourly machine rates, client rate cards, attachments, combos and floats on the invoice.',
+    },
+    {
+      href: '/plant-hire/wet-hire-invoicing',
+      title: 'Wet hire invoicing',
+      text: 'Operated wet hire invoicing from signed day dockets and Master Day Dockets.',
+    },
+    {
+      href: '/plant-hire/dry-hire-invoicing',
+      title: 'Dry hire invoicing',
+      text: 'Dispatch-linked dry hire machine and attachment billing.',
+    },
+    {
+      href: '/plant-hire/earthmoving-invoicing-software',
+      title: 'Earthmoving invoicing software',
+      text: 'Machine hours, attachments, truck loads, materials and floats for earthmoving fleets.',
+    },
   ],
   dateModified: '2026-12-24',
 };

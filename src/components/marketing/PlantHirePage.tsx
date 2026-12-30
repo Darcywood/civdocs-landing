@@ -431,6 +431,12 @@ export default function PlantHirePage() {
                   See <Link href="/plant-hire/end-of-month-invoicing" className={linkClass}>end-of-month invoicing</Link>,{' '}
                   <Link href="/features/invoicing/dockets-attached" className={linkClass}>dockets attached to invoices</Link> and{' '}
                   <Link href="/integrations/xero/invoicing" className={linkClass}>Xero invoicing</Link>.
+                  {' '}
+                  For hourly, wet hire, dry hire and earthmoving billing, see{' '}
+                  <Link href="/plant-hire/hourly-plant-hire-invoicing" className={linkClass}>hourly plant hire invoicing</Link>,{' '}
+                  <Link href="/plant-hire/wet-hire-invoicing" className={linkClass}>wet hire invoicing</Link>,{' '}
+                  <Link href="/plant-hire/dry-hire-invoicing" className={linkClass}>dry hire invoicing</Link> and{' '}
+                  <Link href="/plant-hire/earthmoving-invoicing-software" className={linkClass}>earthmoving invoicing software</Link>.
                 </p>
               </FadeUp>
               <FadeUp delay={0.1} className="overflow-hidden rounded-2xl border border-gray-200 shadow-lg">

@@ -60,7 +60,7 @@ export const integrationsMyob: ContentPageData = {
     {
       id: "other-integrations",
       h2: "Other integrations",
-      body: "See [all CivDocs integrations](/integrations), [CivDocs and Xero](/integrations/xero) and [CivDocs and QuickBooks](/integrations/quickbooks).",
+      body: "See [all CivDocs integrations](/integrations), [CivDocs and Xero](/integrations/xero) and [CivDocs and QuickBooks](/integrations/quickbooks). For draft invoices built from signed dockets, see [MYOB invoicing from dockets](/integrations/myob/invoicing).",
     },
   ],
   faqs: [

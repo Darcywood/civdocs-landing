@@ -88,5 +88,22 @@ export const civilContractorsHourlyWorkInvoicing: ContentPageData = {
     h2: "Invoice hourly work straight from the project",
     body: "Start a 14 day free trial and invoice your next project's hourly work from CivDocs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/civil-contractors/invoicing-software',
+      title: 'Civil contractor invoicing software',
+      text: 'Hourly and day-rate invoicing from civil projects, including dayworks and variations.',
+    },
+    {
+      href: '/civil-contractors/dayworks-and-variations-invoicing',
+      title: 'Dayworks and variations invoicing',
+      text: 'Numbered variations, standing dayworks jobs and signed dayworks dockets.',
+    },
+    {
+      href: '/best/civil-invoicing-software-australia',
+      title: 'Best civil invoicing software in Australia',
+      text: 'Buyer guide comparing civil invoicing software used by Australian contractors.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

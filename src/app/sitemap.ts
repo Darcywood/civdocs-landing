@@ -169,6 +169,17 @@ const BATCH3_PLANT_HIRE_PATHS = new Set([
   '/plant-hire/crane-hire-invoicing',
 ]);
 
+const BATCH6_INVOICING_PATHS = new Set([
+  '/plant-hire/hourly-plant-hire-invoicing',
+  '/plant-hire/wet-hire-invoicing',
+  '/plant-hire/dry-hire-invoicing',
+  '/plant-hire/earthmoving-invoicing-software',
+  '/civil-contractors/invoicing-software',
+  '/civil-contractors/dayworks-and-variations-invoicing',
+  '/integrations/myob/invoicing',
+  '/integrations/quickbooks/invoicing',
+]);
+
 const STATIC_PATHS = [
   '/',
   '/civil-contractors',
@@ -239,8 +250,14 @@ const STATIC_PATHS = [
   '/plant-hire/crane-operator-timesheets-and-allowances',
   '/plant-hire/crane-scheduling-and-dispatch',
   '/plant-hire/crane-hire-invoicing',
+  '/plant-hire/hourly-plant-hire-invoicing',
+  '/plant-hire/wet-hire-invoicing',
+  '/plant-hire/dry-hire-invoicing',
+  '/plant-hire/earthmoving-invoicing-software',
   '/civil-contractors/project-budgets',
   '/civil-contractors/hourly-work-invoicing',
+  '/civil-contractors/invoicing-software',
+  '/civil-contractors/dayworks-and-variations-invoicing',
   '/industries/quarries/per-client-pricing',
   '/features/logbook/overtime-and-rate-types',
   '/features/logbook/admin-logbook-overview',
@@ -274,6 +291,8 @@ const STATIC_PATHS = [
   '/features/quarry/quarry-dockets',
   '/integrations/myob/payroll',
   '/integrations/quickbooks/payroll',
+  '/integrations/myob/invoicing',
+  '/integrations/quickbooks/invoicing',
   '/features/clients/client-onboarding',
   '/features/forms-and-safety/recurring-forms',
   '/features/timesheets-and-leave/leave-requests',
@@ -376,6 +395,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date('2026-12-29'),
       };
     }
+    if (BATCH6_INVOICING_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2026-12-30'),
+      };
+    }
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,
@@ -424,6 +449,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/best/construction-budget-tracking-software-civil-contractors`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/best/operated-plant-hire-software-australia`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/best/crane-hire-software-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/civil-invoicing-software-australia`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/best/construction-invoicing-software-australia`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/best/hourly-plant-hire-invoicing-software`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/best/docket-to-invoice-software-australia`, lastModified: new Date('2026-12-30') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

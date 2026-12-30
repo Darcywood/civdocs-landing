@@ -302,3 +302,17 @@ CivDocs is Australian operated plant hire (wet hire) and dry hire software built
 - [Terms of service](https://www.civdocs.com.au/terms): Terms for using CivDocs.
 - [Security](https://www.civdocs.com.au/security): How CivDocs protects customer data, including hosting on Vercel and Supabase with the database in Sydney, encryption, backups and service providers.
 - [Sitemap](https://www.civdocs.com.au/sitemap.xml): XML sitemap of public CivDocs pages.
+
+## Civil, Construction & Plant Hire Invoicing
+- [Best Civil Invoicing Software in Australia](https://www.civdocs.com.au/best/civil-invoicing-software-australia): Comparison of CivDocs, Varicon, Cloudcon, Assignar, Docketbook and NextMinute for Australian civil contractors.
+- [Best Construction Invoicing Software in Australia](https://www.civdocs.com.au/best/construction-invoicing-software-australia): Comparison of CivDocs, Varicon, Archdesk, Procore, NextMinute and Buildxact for Australian construction invoicing.
+- [Best Hourly Plant Hire Invoicing Software](https://www.civdocs.com.au/best/hourly-plant-hire-invoicing-software): Comparison of CivDocs, EQUIPR, Cloudcon, Docketbook, StayOnHire and HirePOS for hourly wet and dry plant hire billing.
+- [Best Docket to Invoice Software in Australia](https://www.civdocs.com.au/best/docket-to-invoice-software-australia): Comparison of CivDocs, Docketbook, Cloudcon, EQUIPR, Record TIME and Varicon for turning signed dockets into draft invoices.
+- [Hourly Plant Hire Invoicing](https://www.civdocs.com.au/plant-hire/hourly-plant-hire-invoicing): Prestart rate locking, client rate cards, attachment and combo rates, float fees, EBA allowance charge-backs and accounting draft sync.
+- [Wet Hire Invoicing Software](https://www.civdocs.com.au/plant-hire/wet-hire-invoicing): Operated wet hire invoicing from signed day dockets and Master Day Dockets with automatic EBA and CFMEU allowances.
+- [Dry Hire Invoicing Software](https://www.civdocs.com.au/plant-hire/dry-hire-invoicing): Dispatch-linked dry hire machine and attachment billing, client rate cards, float shifts and no double billing.
+- [Earthmoving Invoicing Software](https://www.civdocs.com.au/plant-hire/earthmoving-invoicing-software): Invoicing for Australian earthmoving and excavation fleets covering machine hours, attachments, combos, truck loads, materials and floats.
+- [Civil Contractor Invoicing Software](https://www.civdocs.com.au/civil-contractors/invoicing-software): Hourly and day-rate invoicing straight from civil projects, dayworks and variations, bill matching and Xero, MYOB or QuickBooks draft sync.
+- [Dayworks and Variations Invoicing](https://www.civdocs.com.au/civil-contractors/dayworks-and-variations-invoicing): Numbered variations (VO-001, VO-002), standing dayworks jobs, signed dayworks dockets and direct project invoicing.
+- [MYOB Invoicing from Dockets](https://www.civdocs.com.au/integrations/myob/invoicing): Push signed civil and plant hire dockets into MYOB draft invoices with date-range selection and no double billing.
+- [QuickBooks Invoicing from Dockets](https://www.civdocs.com.au/integrations/quickbooks/invoicing): Push signed construction and plant hire dockets into QuickBooks draft invoices with automatic combined docket PDFs.

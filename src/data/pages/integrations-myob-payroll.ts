@@ -94,5 +94,12 @@ export const integrationsMyobPayroll: ContentPageData = {
     h2: "Keep MYOB payroll and stop retyping site hours",
     body: "Start a 14 day free trial and send your first week of site hours to MYOB payroll. Or book a call and we'll walk you through the setup.",
   },
+  relatedLinks: [
+    {
+      href: "/integrations/myob/invoicing",
+      title: "MYOB invoicing from dockets",
+      text: "Push signed civil and plant hire dockets into MYOB draft invoices.",
+    },
+  ],
   dateModified: "2026-12-24",
 };
