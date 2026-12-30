@@ -8,6 +8,11 @@ import { recordTimeAlternatives } from './record-time';
 import { kynectionAlternatives } from './kynection';
 import { equiprAlternatives } from './equipr';
 import { baseplanAlternatives } from './baseplan';
+import { garySoftwareAlternatives } from './gary-software';
+import { mcsRentalSoftwareAlternatives } from './mcs-rental-software';
+import { burgyAlternatives } from './burgy';
+import { stayonhireAlternatives } from './stayonhire';
+import { visualDispatchAlternatives } from './visual-dispatch';
 import { nextminuteAlternatives } from './nextminute';
 import { pointOfRentalAlternatives } from './point-of-rental';
 import { hirehopAlternatives } from './hirehop';
@@ -28,6 +33,11 @@ export const alternativesPages: ListPageData[] = [
   kynectionAlternatives,
   equiprAlternatives,
   baseplanAlternatives,
+  garySoftwareAlternatives,
+  mcsRentalSoftwareAlternatives,
+  burgyAlternatives,
+  stayonhireAlternatives,
+  visualDispatchAlternatives,
   nextminuteAlternatives,
   pointOfRentalAlternatives,
   hirehopAlternatives,

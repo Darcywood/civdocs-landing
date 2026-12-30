@@ -103,14 +103,18 @@ function OptionCard({ name, profile }: { name: string; profile: OptionProfile })
         <span className="font-semibold text-[#1E1E1E]">Pricing: </span>
         {profile.pricing}
       </p>
-      <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Strengths</p>
-      <ul className="space-y-2 mb-4">
-        {profile.strengths.map((item) => (
-          <li key={item} className="text-sm text-gray-700 leading-relaxed">
-            {item}
-          </li>
-        ))}
-      </ul>
+      {profile.strengths.length > 0 ? (
+        <>
+          <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Strengths</p>
+          <ul className="space-y-2 mb-4">
+            {profile.strengths.map((item) => (
+              <li key={item} className="text-sm text-gray-700 leading-relaxed">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
       {profile.limits.length > 0 ? (
         <>
           <p className="text-sm font-semibold text-[#1E1E1E] mb-2">Limits</p>
@@ -125,6 +129,37 @@ function OptionCard({ name, profile }: { name: string; profile: OptionProfile })
       ) : null}
     </div>
   );
+}
+
+function fallbackOptionProfiles(data: ComparisonData): NonNullable<ComparisonData['optionProfiles']> {
+  const paragraphs = (data.whenCompetitorWins?.body ?? '').split(/\n\n+/).filter(Boolean);
+  return {
+    heading: 'Each option',
+    civdocs: {
+      bestFor:
+        paragraphs[0] ??
+        'Australian civil contractors and plant hire companies that want logbooks, dockets, payroll, invoicing and job costs in one system.',
+      pricing:
+        data.pricing?.body.split('\n\n').slice(-1)[0] ??
+        'Priced for each business, based on its size, crew, fleet and the modules it needs.',
+      strengths: data.whyCivdocsWins?.bullets ?? [
+        'Plant hire logbooks, day dockets, payroll, invoicing and job costs in one system.',
+      ],
+      limits: [],
+    },
+    competitor: {
+      bestFor: paragraphs[1] ?? `${data.competitor} is covered in the comparison table on this page.`,
+      pricing:
+        data.pricing?.body.split('\n\n')[0] ??
+        `See the comparison table for the ${data.competitor} pricing facts checked for this page.`,
+      strengths: [
+        `${data.competitor} facts on this page come from its public product pages, checked in December 2026.`,
+      ],
+      limits: [
+        `Where ${data.competitor}'s site did not mention a feature, the table says so. That does not mean ${data.competitor} cannot do it.`,
+      ],
+    },
+  };
 }
 
 const costTrackingCompareSlugs = new Set([
@@ -143,6 +178,11 @@ const alternativesByCompareSlug: Record<string, string> = {
   'civdocs-vs-kynection': '/alternatives/kynection',
   'civdocs-vs-equipr': '/alternatives/equipr',
   'civdocs-vs-baseplan': '/alternatives/baseplan',
+  'civdocs-vs-gary-software': '/alternatives/gary-software',
+  'civdocs-vs-mcs-rental-software': '/alternatives/mcs-rental-software',
+  'civdocs-vs-burgy': '/alternatives/burgy',
+  'civdocs-vs-stayonhire': '/alternatives/stayonhire',
+  'civdocs-vs-visual-dispatch': '/alternatives/visual-dispatch',
   'civdocs-vs-procore': '/alternatives/procore',
   'civdocs-vs-simpro': '/alternatives/simpro',
   'civdocs-vs-mytrucking': '/alternatives/mytrucking',
@@ -167,7 +207,8 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
   const checkedBy = data.checkedBy ?? 'Checked by Darcy Wood, Founder of CivDocs';
   const lastChecked = data.lastChecked ?? 'December 2026';
   const howWeCompared = data.howWeCompared;
-  const optionProfiles = data.optionProfiles;
+  const optionProfiles =
+    data.optionProfiles ?? (data.howWeCompared ? fallbackOptionProfiles(data) : undefined);
   const howToSwitch = data.howToSwitch;
   const proof =
     data.proof ??
@@ -434,6 +475,27 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
             </div>
           </div>
         </section>
+
+        {data.related && data.related.length > 0 ? (
+          <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
+            <div className="max-w-5xl mx-auto px-6 lg:px-8">
+              <h2 className="text-xl font-semibold text-gray-900 mb-6">
+                {data.relatedHeading ?? 'Related plant hire comparisons'}
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {data.related.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="block bg-white border border-gray-200 rounded-xl px-4 py-3 hover:border-[#FF8C32] hover:shadow-sm transition-all text-sm font-medium text-gray-700 hover:text-[#FF8C32]"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         <section className="bg-gray-50 border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-5xl mx-auto px-6 lg:px-8">

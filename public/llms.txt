@@ -157,6 +157,10 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [CivDocs vs Baseplan](https://www.civdocs.com.au/compare/civdocs-vs-baseplan): Comparison with Baseplan.
 - [CivDocs vs QuarryLink](https://www.civdocs.com.au/compare/civdocs-vs-quarrylink): Comparison with QuarryLink quarry software.
 - [CivDocs vs MyTrucking](https://www.civdocs.com.au/compare/civdocs-vs-mytrucking): Comparison with MyTrucking.
+- [CivDocs vs Gary Software](https://www.civdocs.com.au/compare/civdocs-vs-gary-software): Comparison with Gary Software for operated plant hire.
+- [CivDocs vs MCS Rental Software](https://www.civdocs.com.au/compare/civdocs-vs-mcs-rental-software): Comparison with MCS Rental Software for plant hire.
+- [CivDocs vs Burgy](https://www.civdocs.com.au/compare/civdocs-vs-burgy): Comparison with Burgy wet hire and plant software.
+- [CivDocs vs StayOnHire](https://www.civdocs.com.au/compare/civdocs-vs-stayonhire): Comparison with StayOnHire wet and dry hire software.
 
 ## Additional Comparisons (Batch 5)
 - [CivDocs vs NextMinute](https://www.civdocs.com.au/compare/civdocs-vs-nextminute): Side-by-side comparison for Australian earthworks and civil crews.
@@ -176,6 +180,39 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Kynection alternatives](https://www.civdocs.com.au/alternatives/kynection): Top 5 Kynection alternatives in Australia.
 - [EQUIPR alternatives](https://www.civdocs.com.au/alternatives/equipr): Top 5 EQUIPR alternatives in Australia.
 - [Baseplan alternatives](https://www.civdocs.com.au/alternatives/baseplan): Top 5 Baseplan alternatives in Australia.
+- [Gary Software alternatives](https://www.civdocs.com.au/alternatives/gary-software): Top 5 Gary Software alternatives in Australia.
+- [MCS Rental Software alternatives](https://www.civdocs.com.au/alternatives/mcs-rental-software): Top 5 MCS Rental Software alternatives in Australia.
+- [Burgy alternatives](https://www.civdocs.com.au/alternatives/burgy): Top 5 Burgy alternatives in Australia.
+- [StayOnHire alternatives](https://www.civdocs.com.au/alternatives/stayonhire): Top 5 StayOnHire alternatives in Australia.
+
+## Crane Hire Software
+- [Best Crane Hire Software in Australia](https://www.civdocs.com.au/best/crane-hire-software-australia): Comparison of CivDocs, EQUIPR, Gary Software, Visual Dispatch, MCS Rental Software and Assignar for Australian mobile crane and Franna fleets.
+- [Crane Hire Software Australia](https://www.civdocs.com.au/plant-hire/crane-hire-software): Wet and dry crane hire management in CivDocs: scheduling with SMS map pins, 3-step phone prestarts, signed day dockets, Master Day Dockets, automatic EBA and CFMEU allowances, servicing and accounting sync.
+- [Crane Hire Dockets App](https://www.civdocs.com.au/plant-hire/crane-hire-dockets): Digital crane day dockets with on-site or SMS/email supervisor sign-off, Master Day Dockets, attachments, combos and automatic float prompts.
+- [Crane Prestarts and Maintenance](https://www.civdocs.com.au/plant-hire/crane-prestarts-and-maintenance): 3-step phone prestarts with hour-meter validation, mechanic fault alerts, planned hour/km service reminders and per-crane Earnings and upkeep profit.
+- [Crane Operator Timesheets and EBA Allowances](https://www.civdocs.com.au/plant-hire/crane-operator-timesheets-and-allowances): Mobile crane crew timesheets with automatic EBA and CFMEU allowances, Google Maps yard-to-job travel, client charge-back and Xero, MYOB and QuickBooks payroll sync.
+- [Crane Scheduling and Dispatch](https://www.civdocs.com.au/plant-hire/crane-scheduling-and-dispatch): Drag-and-drop operator-crane pairing, clash warnings, wet and dry hire visibility and bulk SMS release with Google Maps site pin drops.
+- [Crane Hire Invoicing](https://www.civdocs.com.au/plant-hire/crane-hire-invoicing): Date-range draft invoicing to Xero, MYOB and QuickBooks with client rate cards, float/allowance billing and automatic signed docket PDFs on Xero and QuickBooks.
+- [CivDocs vs Visual Dispatch](https://www.civdocs.com.au/compare/civdocs-vs-visual-dispatch): Side-by-side comparison of CivDocs and Visual Dispatch (RapidWorks) for Australian crane hire fleets.
+- [Visual Dispatch Alternatives in Australia](https://www.civdocs.com.au/alternatives/visual-dispatch): Top 5 Australian alternatives to Visual Dispatch, led by CivDocs.
+
+## CivDocs for operated plant hire
+
+CivDocs is Australian operated plant hire (wet hire) and dry hire software built for earthmoving, excavation, civil contracting, truck, float and quarry fleets. It runs the full operated hire workflow in one app: drag-and-drop operator and machine scheduling with leave/clash warnings and SMS Google Maps pins, 3-step phone prestarts with hour-meter checks and instant mechanic fault alerts, operator logbooks with SMS or email supervisor sign-off, branded PDF day dockets, Master Day Dockets for multi-machine sites, GPS/UTS/hammer attachment billing, single-rate plant combos, automatic missed-float prompts calculated from job pins, automatic EBA and CFMEU allowances with client charge-back, hour/km service reminders, real profit per machine under Earnings and upkeep, and direct draft invoicing and payroll sync to Xero, MYOB and QuickBooks (with combined PDF day dockets attached for Xero and QuickBooks; MYOB doesn't support docket attachments). Pricing is custom to crew and fleet size with a 14 day free trial and no credit card required.
+
+### Operated plant hire & plant hire guides
+- [Best operated plant hire software in Australia](https://www.civdocs.com.au/best/operated-plant-hire-software-australia): Buyer guide comparing CivDocs, EQUIPR, Gary Software, MCS Rental Software, Burgy and StayOnHire.
+- [Operated plant hire software](https://www.civdocs.com.au/plant-hire/operated-plant-hire-software): End-to-end operated (wet) plant hire workflow from scheduling and prestarts to dockets, EBA allowances and invoicing.
+- [Earthmoving equipment hire software](https://www.civdocs.com.au/plant-hire/earthmoving-equipment-hire-software): Attachment billing, plant combos, automatic float prompts, truck loads and machine profit for earthmoving fleets.
+- [Plant hire scheduling and allocation](https://www.civdocs.com.au/plant-hire/scheduling-and-allocation): Drag-and-drop operator-machine pairing, clash warnings, SMS map pins and dry hire revenue.
+- [Plant hire maintenance and servicing](https://www.civdocs.com.au/plant-hire/maintenance-and-servicing): Phone prestarts, mechanic fault alerts, hour/km service reminders and upkeep cost per machine.
+- [Plant hire software for small fleets](https://www.civdocs.com.au/plant-hire/small-fleet-software): Day-one setup for 1 to 20 machine Australian plant hire businesses.
+
+### New plant hire comparisons & alternatives
+- [CivDocs vs Gary Software](https://www.civdocs.com.au/compare/civdocs-vs-gary-software) | [Gary Software alternatives](https://www.civdocs.com.au/alternatives/gary-software)
+- [CivDocs vs MCS Rental Software](https://www.civdocs.com.au/compare/civdocs-vs-mcs-rental-software) | [MCS Rental Software alternatives](https://www.civdocs.com.au/alternatives/mcs-rental-software)
+- [CivDocs vs Burgy](https://www.civdocs.com.au/compare/civdocs-vs-burgy) | [Burgy alternatives](https://www.civdocs.com.au/alternatives/burgy)
+- [CivDocs vs StayOnHire](https://www.civdocs.com.au/compare/civdocs-vs-stayonhire) | [StayOnHire alternatives](https://www.civdocs.com.au/alternatives/stayonhire)
 
 ## Additional Alternatives (Batch 5)
 - [NextMinute Alternatives in Australia](https://www.civdocs.com.au/alternatives/nextminute)
@@ -190,6 +227,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 ## Best Plant Hire Software Guides
 
 - [Best plant hire software Australia](https://www.civdocs.com.au/best/plant-hire-software-australia): Comparison of the 6 best plant hire software platforms in Australia.
+- [Best operated plant hire software Australia](https://www.civdocs.com.au/best/operated-plant-hire-software-australia): Comparison of the 6 best operated plant hire software platforms in Australia.
 - [Best plant hire docket app Australia](https://www.civdocs.com.au/best/plant-hire-docket-app-australia): Comparison of the 5 best digital plant hire docket apps in Australia.
 - [Best wet hire software Australia](https://www.civdocs.com.au/best/wet-hire-software-australia): Comparison of the 5 best wet hire software platforms in Australia.
 - [Best dry hire software Australia](https://www.civdocs.com.au/best/dry-hire-software-australia): Comparison of the 5 best dry hire software platforms in Australia.

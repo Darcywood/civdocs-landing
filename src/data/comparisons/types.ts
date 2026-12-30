@@ -86,6 +86,8 @@ export interface ComparisonData {
   };
   /** Optional table heading. Existing pages keep the default heading when omitted. */
   tableHeading?: string;
+  relatedHeading?: string;
+  related?: { label: string; href: string }[];
   heroCtas?: { label: string; href: string }[];
   /** When present, used verbatim instead of the generated comparison JSON-LD. */
   jsonLd?: Record<string, unknown>;

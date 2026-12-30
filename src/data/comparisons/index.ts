@@ -20,6 +20,11 @@ import safetyculture from './safetyculture';
 import baseplan from './baseplan';
 import quarrylink from './quarrylink';
 import mytrucking from './mytrucking';
+import garySoftware from './gary-software';
+import mcsRentalSoftware from './mcs-rental-software';
+import burgy from './burgy';
+import stayonhire from './stayonhire';
+import visualDispatch from './visual-dispatch';
 import nextminute from './nextminute';
 import pointOfRental from './point-of-rental';
 import hirehop from './hirehop';
@@ -47,6 +52,11 @@ export const comparisons: ComparisonData[] = [
   baseplan,
   quarrylink,
   mytrucking,
+  garySoftware,
+  mcsRentalSoftware,
+  burgy,
+  stayonhire,
+  visualDispatch,
   nextminute,
   pointOfRental,
   hirehop,
@@ -78,6 +88,11 @@ export {
   baseplan,
   quarrylink,
   mytrucking,
+  garySoftware,
+  mcsRentalSoftware,
+  burgy,
+  stayonhire,
+  visualDispatch,
   nextminute,
   pointOfRental,
   hirehop,

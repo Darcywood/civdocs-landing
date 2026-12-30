@@ -7,6 +7,8 @@ import { plantHireInvoicingSoftwareAustralia } from './plant-hire-invoicing-soft
 import { civilCostTrackingSoftwareAustralia } from './civil-cost-tracking-software-australia';
 import { civilJobCostingSoftwareAustralia } from './civil-job-costing-software-australia';
 import { constructionBudgetTrackingSoftwareCivilContractors } from './construction-budget-tracking-software-civil-contractors';
+import { operatedPlantHireSoftwareAustralia } from './operated-plant-hire-software-australia';
+import { craneHireSoftwareAustralia } from './crane-hire-software-australia';
 import { earthmovingSoftwareAustralia } from './earthmoving-software-australia';
 import { plantPrestartAppAustralia } from './plant-prestart-app-australia';
 import { civilConstructionTimesheetAppAustralia } from './civil-construction-timesheet-app-australia';
@@ -24,6 +26,8 @@ export const bestPages: ListPageData[] = [
   civilCostTrackingSoftwareAustralia,
   civilJobCostingSoftwareAustralia,
   constructionBudgetTrackingSoftwareCivilContractors,
+  operatedPlantHireSoftwareAustralia,
+  craneHireSoftwareAustralia,
   earthmovingSoftwareAustralia,
   plantPrestartAppAustralia,
   civilConstructionTimesheetAppAustralia,

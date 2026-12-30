@@ -148,6 +148,14 @@
             "@type": "Answer",
             "text": "Pricing is custom for each business, based on its size, crew, fleet and the modules it needs. Book a call or start a 14 day free trial."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What is operated plant hire software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Operated plant hire, also called wet hire, is when the machine goes out with an operator. CivDocs runs operated plant hire from the operator's phone: the prestart, machine hours, attachments, allowances and supervisor sign-off all flow into a branded day docket and a draft invoice in Xero, MYOB or QuickBooks."
+          }
         }
       ]
     }

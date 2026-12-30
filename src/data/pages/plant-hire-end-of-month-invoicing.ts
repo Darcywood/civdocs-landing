@@ -114,6 +114,11 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       title: 'Best plant hire software in Australia',
       text: 'A multi-option guide to plant hire software used by Australian fleets.',
     },
+    {
+      href: '/plant-hire/crane-hire-invoicing',
+      title: 'Crane hire invoicing',
+      text: 'Date-range crane invoicing from signed dockets into Xero, MYOB or QuickBooks.',
+    },
   ],
   dateModified: '2026-12-24',
 };

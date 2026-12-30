@@ -22,6 +22,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/plant-hire/operated-plant-hire-software" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Operated plant hire software
+                    </a>
+                  </li>
+                  <li>
                     <a href="/civil-contractors" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Civil Contractors
                     </a>
@@ -213,6 +218,11 @@ export default function Footer() {
                   <li>
                     <a href="/best/plant-hire-software-australia" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Best Plant Hire Software
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/best/operated-plant-hire-software-australia" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Best Operated Plant Hire Software
                     </a>
                   </li>
                   <li>
