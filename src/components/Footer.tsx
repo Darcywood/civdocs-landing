@@ -231,6 +231,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/best/civil-invoicing-software-australia" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Best Civil Invoicing Software
+                    </a>
+                  </li>
+                  <li>
                     <a href="/case-studies" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Case studies
                     </a>

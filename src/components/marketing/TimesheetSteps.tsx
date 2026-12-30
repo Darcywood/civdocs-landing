@@ -21,7 +21,7 @@ export default function TimesheetSteps() {
       image: "/John Smith/TS2.png",
       alt: "Step 2 - Add start, finish & breaks",
       title: "Add start, finish & breaks",
-      description: "Enter your start time, finish time and break — CivDocs calculates the hours for you."
+      description: "Enter your start time, finish time and break. CivDocs calculates the hours for you."
     },
     {
       image: "/John Smith/TS3.png",

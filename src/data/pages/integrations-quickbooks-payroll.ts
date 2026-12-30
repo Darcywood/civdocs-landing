@@ -94,5 +94,12 @@ export const integrationsQuickbooksPayroll: ContentPageData = {
     h2: "Keep QuickBooks payroll and stop retyping site hours",
     body: "Start a 14 day free trial and send your first week of site hours to QuickBooks payroll. Or book a call and we'll walk you through the setup.",
   },
+  relatedLinks: [
+    {
+      href: "/integrations/quickbooks/invoicing",
+      title: "QuickBooks invoicing from dockets",
+      text: "Push signed construction and plant hire dockets into QuickBooks draft invoices.",
+    },
+  ],
   dateModified: "2026-12-24",
 };

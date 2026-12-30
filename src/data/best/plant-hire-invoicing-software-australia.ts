@@ -245,6 +245,22 @@ export const plantHireInvoicingSoftwareAustralia: ListPageData = {
     {
       "label": "Best plant hire software in Australia",
       "href": "/best/plant-hire-software-australia"
+    },
+    {
+      "label": "Best hourly plant hire invoicing software",
+      "href": "/best/hourly-plant-hire-invoicing-software"
+    },
+    {
+      "label": "Best civil invoicing software in Australia",
+      "href": "/best/civil-invoicing-software-australia"
+    },
+    {
+      "label": "Best construction invoicing software in Australia",
+      "href": "/best/construction-invoicing-software-australia"
+    },
+    {
+      "label": "Best docket to invoice software in Australia",
+      "href": "/best/docket-to-invoice-software-australia"
     }
   ],
   "jsonLd": {

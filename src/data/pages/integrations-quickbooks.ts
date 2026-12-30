@@ -55,7 +55,7 @@ export const integrationsQuickbooks: ContentPageData = {
     {
       id: "other-integrations",
       h2: "Other integrations",
-      body: "See [all CivDocs integrations](/integrations), [CivDocs and Xero](/integrations/xero), [site hours into Xero payroll](/integrations/xero/payroll) and [CivDocs and MYOB](/integrations/myob).",
+      body: "See [all CivDocs integrations](/integrations), [CivDocs and Xero](/integrations/xero), [site hours into Xero payroll](/integrations/xero/payroll) and [CivDocs and MYOB](/integrations/myob). For draft invoices built from signed dockets, see [QuickBooks invoicing from dockets](/integrations/quickbooks/invoicing).",
     },
   ],
   faqs: [
@@ -88,5 +88,12 @@ export const integrationsQuickbooks: ContentPageData = {
     h2: "Keep QuickBooks and stop retyping site hours",
     body: "Start a 14 day free trial and send your crew's signed-off hours and invoices to QuickBooks. Or book a call and we'll walk you through the setup.",
   },
+  relatedLinks: [
+    {
+      href: "/integrations/quickbooks/invoicing",
+      title: "QuickBooks invoicing from dockets",
+      text: "Push signed construction and plant hire dockets into QuickBooks draft invoices with combined docket PDFs.",
+    },
+  ],
   dateModified: '2026-12-24',
 };

@@ -16,6 +16,10 @@ import { truckingHaulageDocketSoftwareAustralia } from './trucking-haulage-docke
 import { quarryDocketAndInvoicingSoftwareAustralia } from './quarry-docket-and-invoicing-software-australia';
 import { fleetMaintenanceSoftwareCivilPlantAustralia } from './fleet-maintenance-software-civil-plant-australia';
 import { civilSafetyFormsAndSwmsAppAustralia } from './civil-safety-forms-and-swms-app-australia';
+import { civilInvoicingSoftwareAustralia } from './civil-invoicing-software-australia';
+import { constructionInvoicingSoftwareAustralia } from './construction-invoicing-software-australia';
+import { hourlyPlantHireInvoicingSoftware } from './hourly-plant-hire-invoicing-software';
+import { docketToInvoiceSoftwareAustralia } from './docket-to-invoice-software-australia';
 
 export const bestPages: ListPageData[] = [
   plantHireSoftwareAustralia,
@@ -35,6 +39,10 @@ export const bestPages: ListPageData[] = [
   quarryDocketAndInvoicingSoftwareAustralia,
   fleetMaintenanceSoftwareCivilPlantAustralia,
   civilSafetyFormsAndSwmsAppAustralia,
+  civilInvoicingSoftwareAustralia,
+  constructionInvoicingSoftwareAustralia,
+  hourlyPlantHireInvoicingSoftware,
+  docketToInvoiceSoftwareAustralia,
 ];
 
 export const bestBySlug: Record<string, ListPageData> = Object.fromEntries(

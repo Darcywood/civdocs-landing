@@ -136,6 +136,36 @@ export const featuresInvoicing: ContentPageData = {
       title: "Invoicing hourly work from civil projects",
       text: "Civil contractors can invoice hourly and day-rate work straight from a project.",
     },
+    {
+      href: "/civil-contractors/invoicing-software",
+      title: "Civil contractor invoicing software",
+      text: "Invoice hourly and day-rate project work, dayworks and variations from civil projects.",
+    },
+    {
+      href: "/plant-hire/hourly-plant-hire-invoicing",
+      title: "Hourly plant hire invoicing",
+      text: "Invoice hourly plant hire jobs from signed day dockets, rate cards, attachments and floats.",
+    },
+    {
+      href: "/best/civil-invoicing-software-australia",
+      title: "Best civil invoicing software in Australia",
+      text: "Compare CivDocs with Varicon, Cloudcon, Assignar, Docketbook and NextMinute.",
+    },
+    {
+      href: "/best/docket-to-invoice-software-australia",
+      title: "Best docket to invoice software in Australia",
+      text: "Compare software that turns signed dockets into accounting draft invoices.",
+    },
+    {
+      href: "/integrations/myob/invoicing",
+      title: "MYOB invoicing from dockets",
+      text: "Push signed dockets into MYOB draft invoices.",
+    },
+    {
+      href: "/integrations/quickbooks/invoicing",
+      title: "QuickBooks invoicing from dockets",
+      text: "Push signed dockets into QuickBooks draft invoices with combined docket PDFs.",
+    },
   ],
   dateModified: '2026-12-24',
 };
