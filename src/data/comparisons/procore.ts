@@ -5,7 +5,7 @@ const procore: ComparisonData = {
   slug: 'civdocs-vs-procore',
   competitor: 'Procore',
   competitorShort: 'Procore',
-  titleTag: 'CivDocs vs Procore (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs Procore: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs Procore for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
   h1: 'CivDocs vs Procore: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -256,13 +256,6 @@ const procore: ComparisonData = {
     body:
       'Procore doesn\'t publish prices. Its pricing page says it charges an upfront annual fee by product and based on Annual Construction Volume, the total dollar value of construction work across your projects, and asks you to request a custom quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When Procore is the better pick',
-    body:
-      'Procore says it works with owners, head contractors, subcontractors and government, with unlimited users across everyone on a project. If your main job is coordinating documents and stakeholders across a large head contractor project, that\'s where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want to see every charge from site turn into an invoice without retyping, and know which machines are making money, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -323,7 +316,7 @@ const procore: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default procore;

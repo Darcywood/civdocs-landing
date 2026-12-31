@@ -210,7 +210,7 @@ export default function ListPage({ data }: { data: ListPageData }) {
             <Blocks blocks={data.intro} />
 
             <p className="text-sm text-gray-500 mt-6 mb-3">
-              Checked by Darcy Wood, Founder of CivDocs · Last checked December 2026
+              {`${data.checkedBy ?? 'Checked by Darcy Wood, Founder of CivDocs'} · Last checked ${data.lastChecked ?? 'December 2026'}`}
             </p>
             <TrademarkNotice className="mb-2 max-w-3xl" />
 
@@ -253,7 +253,7 @@ export default function ListPage({ data }: { data: ListPageData }) {
                     {item.question}
                   </summary>
                   <div className="px-5 py-4 border-t border-gray-100">
-                    <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{item.answer}</p>
+                    <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{renderInline(item.answer)}</p>
                   </div>
                 </details>
               ))}
@@ -282,10 +282,12 @@ export default function ListPage({ data }: { data: ListPageData }) {
 
         <section className="bg-white border-t border-gray-200 py-12 sm:py-16">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1E1E] mb-4">Ready to try CivDocs?</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1E1E] mb-4">
+              {data.closingHeading ?? 'Ready to try CivDocs?'}
+            </h2>
             <p className="text-gray-600 mb-8 text-sm sm:text-base">
-              Start a 14 day free trial today, no credit card required. Built for Australian civil
-              contractors and plant hire businesses.
+              {data.closingBody ??
+                'Start a 14 day free trial today, no credit card required. Built for Australian civil contractors and plant hire businesses.'}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/signup" className={trialButtonClass}>

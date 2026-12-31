@@ -5,7 +5,7 @@ const baseplan: ComparisonData = {
   slug: "civdocs-vs-baseplan",
   competitor: "Baseplan",
   competitorShort: "Baseplan",
-  titleTag: "CivDocs vs Baseplan (2026): Plant Hire Software Compared",
+  titleTag: "CivDocs vs Baseplan: Plant Hire Software Compared",
   metaDescription:
     "CivDocs vs Baseplan for Australian plant hire and civil businesses. Compare rental contracts, servicing, logbooks, day dockets, floats, attachments, payroll, invoicing and trials.",
   h1: "CivDocs vs Baseplan: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -191,13 +191,6 @@ const baseplan: ComparisonData = {
     body:
       "Baseplan doesn't publish prices on the page checked. It asks you to answer a few questions and book a guided tour.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When Baseplan is the better pick",
-    body:
-      "Baseplan describes itself as ERP software built for growing rental, dealership and service operations, and names customers such as Kennards Hire and Allcott Hire on its site. If you run a dry hire rental counter with contracts, parts and a workshop, Baseplan is built around that kind of rental business.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your machines go out with operators and get billed by the hour from dockets, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -221,11 +214,6 @@ const baseplan: ComparisonData = {
       question: "What is the main difference between CivDocs and Baseplan?",
       answer:
         "Baseplan is an equipment rental ERP built around rental contracts, service, parts and finance. CivDocs is built for operated plant hire and civil work, where operators log prestarts, hours, dockets, attachments and floats on site, and those feed invoicing and payroll in Xero, MYOB or QuickBooks.",
-    },
-    {
-      question: "Is CivDocs a good Baseplan alternative?",
-      answer:
-        "If you run operated plant hire, earthmoving, civil contracting or a quarry in Australia, yes. If you run a dry hire rental counter with contracts, parts and a workshop, Baseplan is built around that kind of rental business.",
     },
     {
       question: "Can I try CivDocs before paying?",
@@ -254,7 +242,7 @@ const baseplan: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default baseplan;

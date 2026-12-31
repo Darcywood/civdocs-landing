@@ -8,7 +8,7 @@ export const plantPrestartAppAustralia: ListPageData = {
   "h1": "Best plant prestart app in Australia for civil and earthmoving fleets",
   "pageType": "best-list",
   "datePublished": "2026-12-29",
-  "dateModified": "2026-12-29",
+  "dateModified": "2026-12-31",
   "breadcrumbs": [
     {
       "name": "Home",
@@ -122,7 +122,7 @@ export const plantPrestartAppAustralia: ListPageData = {
             "**Step 1 (Details):** Operator name and company auto-fill. They pick the machine and job and enter hours. If hours go backwards or jump way up compared to the last prestart, a pop-up asks them to confirm before overwriting.",
             "**Step 2 (Checklist):** ~19 standard items tailored per machine type, marked OK, N/A or Fault with photos or notes on any item. Multi-item plant combos bring up a prestart for every item in one tap.",
             "**Step 3 (Sign-off):** Name and saved signature auto-fill.",
-            "**Instant mechanic action & service reminders:** Any fault alerts the mechanic straight away and stays on the main dashboard and machine page until marked fixed. Prestart hours also trigger planned service reminder emails (e.g. 50 hours before due) and lock the machine's rate to the job or project."
+            "**Instant mechanic action & service reminders:** Any fault alerts the mechanic straight away, stays on the main dashboard and machine page until marked fixed, and turns into a maintenance record. CivDocs supports custom service intervals (such as 250, 500, 1,000 hours or your own schedule) with planned service reminder emails, full machine service history export as a PDF, and locks the machine's rate to the job or project."
           ]
         }
       ]
@@ -196,6 +196,18 @@ export const plantPrestartAppAustralia: ListPageData = {
     {
       "label": "See CivDocs Prestarts",
       "href": "/features/prestarts"
+    },
+    {
+      "label": "Best digital prestart checklist app in Australia",
+      "href": "/best/digital-prestart-checklist-app-australia"
+    },
+    {
+      "label": "Prestartr alternatives in Australia",
+      "href": "/alternatives/prestartr"
+    },
+    {
+      "label": "CivDocs vs Prestartr",
+      "href": "/compare/civdocs-vs-prestartr"
     }
   ],
   "jsonLd": {

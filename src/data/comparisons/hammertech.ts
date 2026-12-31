@@ -5,7 +5,7 @@ const hammertech: ComparisonData = {
   slug: 'civdocs-vs-hammertech',
   competitor: 'HammerTech',
   competitorShort: 'HammerTech',
-  titleTag: 'CivDocs vs HammerTech (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs HammerTech: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs HammerTech for Australian civil contractors and plant hire. Compare safety forms, prestarts, logbooks, day dockets, payroll, invoicing, job costs and trials.',
   h1: 'CivDocs vs HammerTech: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -219,13 +219,6 @@ const hammertech: ComparisonData = {
     body:
       'HammerTech doesn\'t publish prices. Its pricing page says pricing is based on annual construction volume, company size and operational complexity, and the level of onboarding and support required, with unlimited users.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When HammerTech is the better pick',
-    body:
-      'HammerTech describes itself as construction safety software and says it delivers most for teams managing and standardising safety across multiple active projects. Its pricing page says teams managing very small teams with minimal safety needs, or looking for a basic checklist, may need a simpler solution.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -281,7 +274,7 @@ const hammertech: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default hammertech;

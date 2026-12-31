@@ -5,7 +5,7 @@ const kynection: ComparisonData = {
   slug: "civdocs-vs-kynection",
   competitor: "Kynection",
   competitorShort: "Kynection",
-  titleTag: "CivDocs vs Kynection (2026): Civil Construction Software Compared",
+  titleTag: "CivDocs vs Kynection: Civil Construction Software Compared",
   metaDescription:
     "CivDocs vs Kynection for Australian civil contractors and plant hire. Compare scheduling, prestarts, dockets, floats, attachments, payroll, invoicing, job costs and trials.",
   h1: "CivDocs vs Kynection: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -201,13 +201,6 @@ const kynection: ComparisonData = {
     body:
       "Kynection doesn't publish a price list for civil construction on the pages checked. Its construction software pricing guide describes Kynection as a modular platform priced per user. It asks you to book a free demo.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When Kynection is the better pick",
-    body:
-      "Kynection's civil construction page is aimed at civil construction businesses managing projects, teams, compliance and subcontractors across multiple sites, and KIM is also sold to transport and other industries. If inductions, licences and competency matrices are the main job you need the software to do, that is where its civil construction page puts a lot of its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your money comes from machine hours, dockets, floats, loads and progress claims, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -264,7 +257,7 @@ const kynection: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default kynection;

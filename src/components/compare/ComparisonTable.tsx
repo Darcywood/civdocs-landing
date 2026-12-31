@@ -5,6 +5,27 @@ interface ComparisonTableProps {
   competitorName: string;
 }
 
+function renderInline(text: string) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) {
+      return (
+        <strong key={i} className="font-semibold text-[#1E1E1E]">
+          {bold[1]}
+        </strong>
+      );
+    }
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return part;
+    return (
+      <a key={i} href={match[2]} className="text-[#FF8C32] hover:underline">
+        {match[1]}
+      </a>
+    );
+  });
+}
+
 function CellContent({ value, note }: { value: string; note?: string }) {
   const isVerify = value.startsWith('{{VERIFY');
 
@@ -17,7 +38,7 @@ function CellContent({ value, note }: { value: string; note?: string }) {
   ) : value === '✗' ? (
     <span className="text-red-400 font-bold text-lg leading-none">✗</span>
   ) : (
-    <span className="font-medium text-gray-800">{value}</span>
+    <span className="font-medium text-gray-800">{renderInline(value)}</span>
   );
 
   return (

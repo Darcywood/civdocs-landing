@@ -5,7 +5,7 @@ const assignar: ComparisonData = {
   slug: 'civdocs-vs-assignar',
   competitor: 'Assignar',
   competitorShort: 'Assignar',
-  titleTag: 'CivDocs vs Assignar (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs Assignar: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs Assignar for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
   h1: 'CivDocs vs Assignar: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -226,13 +226,6 @@ const assignar: ComparisonData = {
     body:
       'Assignar doesn\'t publish prices. Its pricing page says pricing is tailored to your team\'s needs and asks you to book a demo for a custom quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When Assignar is the better pick',
-    body:
-      'Assignar\'s site is aimed at civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre. If that is the main job you need the software to do, that\'s where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -293,7 +286,7 @@ const assignar: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default assignar;

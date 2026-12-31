@@ -5,7 +5,7 @@ const plantAssessor: ComparisonData = {
   slug: "civdocs-vs-plant-assessor",
   competitor: "Plant Assessor",
   competitorShort: "Plant Assessor",
-  titleTag: "CivDocs vs Plant Assessor (2026): Prestart and Plant Software Compared",
+  titleTag: "CivDocs vs Plant Assessor: Prestart and Plant Software Compared",
   metaDescription:
     "CivDocs vs Ideagen Plant Assessor for Australian civil and plant hire businesses. Compare prestarts, machinery compliance, logbooks, dockets, servicing, invoicing and trials.",
   h1: "CivDocs vs Plant Assessor: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -191,13 +191,6 @@ const plantAssessor: ComparisonData = {
     body:
       "Ideagen Plant Assessor publishes per machine, per month pricing by machine type. Its pricing page lists a free level with digital prestarts, paid levels from $3 to $12 and $5 to $20 per machine per month depending on machine type, and one-off dealer assessments.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When Plant Assessor is the better pick",
-    body:
-      "Ideagen Plant Assessor describes itself as machinery safety and compliance software helping businesses operating or supplying machinery meet compliance, and lists construction companies, councils, utilities and machinery dealers and hirers among its users. If you mainly need machine-specific risk assessments from a large make-and-model database, or free digital prestarts on their free level, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, logbooks, timesheets, payroll, invoicing and job costs, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -254,7 +247,7 @@ const plantAssessor: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default plantAssessor;

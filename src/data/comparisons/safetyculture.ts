@@ -5,7 +5,7 @@ const safetyculture: ComparisonData = {
   slug: "civdocs-vs-safetyculture",
   competitor: "SafetyCulture",
   competitorShort: "SafetyCulture",
-  titleTag: "CivDocs vs SafetyCulture (2026): Prestart and Civil Software Compared",
+  titleTag: "CivDocs vs SafetyCulture: Prestart and Civil Software Compared",
   metaDescription:
     "CivDocs vs SafetyCulture (now Mitti) for Australian civil and plant hire businesses. Compare prestarts, inspections, forms, logbooks, dockets, payroll, invoicing and trials.",
   h1: "CivDocs vs SafetyCulture: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -191,13 +191,6 @@ const safetyculture: ComparisonData = {
     body:
       "The Mitti (by SafetyCulture) pricing page lists a Free plan for small teams of up to 10, a Premium plan charged per seat, custom Enterprise pricing, and location-based pricing for multi-site operations.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When SafetyCulture is the better pick",
-    body:
-      "SafetyCulture, now Mitti, describes itself as the operations system for every site, shift and standard, used by frontline teams across hospitality, construction, manufacturing and retail for inspections, training, assets and compliance. If you mainly need a general inspections and training app across mixed sites, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -254,7 +247,7 @@ const safetyculture: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default safetyculture;

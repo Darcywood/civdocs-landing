@@ -5,7 +5,7 @@ const neoIntelligence: ComparisonData = {
   slug: "civdocs-vs-neo-intelligence",
   competitor: "Neo Intelligence",
   competitorShort: "Neo Intelligence",
-  titleTag: "CivDocs vs Neo Intelligence (2026): Civil and Subcontractor Software Compared",
+  titleTag: "CivDocs vs Neo Intelligence: Civil and Subcontractor Software Compared",
   metaDescription:
     "CivDocs vs Neo Intelligence for Australian civil contractors and plant hire. Compare scheduling, timesheets, site diaries, payroll, logbooks, dockets, invoicing and trials.",
   h1: "CivDocs vs Neo Intelligence: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -207,13 +207,6 @@ const neoIntelligence: ComparisonData = {
     body:
       "Neo doesn't publish prices. Its FAQ says pricing is structured around packages that scale with your business, depending on workforce size and operational needs, and that a demo is the best way to find the right package.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When Neo Intelligence is the better pick",
-    body:
-      "Neo describes itself as subcontractor operations software for labour-intensive, field-based trades such as concrete placement, concrete pumping, formwork, steel fixing, civil construction and labour hire, focused on crew scheduling, labour accuracy, compliance and daily records. If crew scheduling and EBA payroll are the main job you need the software to do, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you bill for machines, dockets, loads and materials as well as labour, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -270,7 +263,7 @@ const neoIntelligence: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default neoIntelligence;

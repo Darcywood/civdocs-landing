@@ -5,7 +5,7 @@ const civilpro: ComparisonData = {
   slug: "civdocs-vs-civilpro",
   competitor: "CivilPro",
   competitorShort: "CivilPro",
-  titleTag: "CivDocs vs CivilPro (2026): Civil Construction Software Compared",
+  titleTag: "CivDocs vs CivilPro: Civil Construction Software Compared",
   metaDescription:
     "CivDocs vs CivilPro for Australian civil contractors. Compare lot QA, site diaries, progress claims, job costs, timesheets, dockets, payroll, invoicing and free trials.",
   h1: "CivDocs vs CivilPro: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -197,13 +197,6 @@ const civilpro: ComparisonData = {
     body:
       "CivilPro doesn't publish prices on the page checked, and says client and inspector seats are free.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When CivilPro is the better pick",
-    body:
-      "CivilPro describes itself as quality assurance software for civil construction, used by contractors, councils and asset owners across Australia and New Zealand. If you are mainly after Lot registers, ITPs and conformance reports, CivilPro is built for that. It says its payment and cost tools are the strongest fit for contractors running claims without an ERP or finance system, and for TMR-style measured works.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want site hours, dockets, plant and materials to turn into payroll, invoices and job costs without retyping, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -227,11 +220,6 @@ const civilpro: ComparisonData = {
       question: "What is the main difference between CivDocs and CivilPro?",
       answer:
         "CivilPro is built around Lot-based quality assurance for civil projects, with progress claims from conformed Lots. CivDocs runs the daily field and office side of civil, plant hire and quarry businesses: prestarts, logbooks, day dockets, timesheets, payroll, scheduling, site diaries, job costs, purchase orders and invoicing into Xero, MYOB or QuickBooks.",
-    },
-    {
-      question: "Is CivDocs a good CivilPro alternative?",
-      answer:
-        "It depends on what you need. If you're mainly after Lot registers, ITPs and conformance reports, CivilPro is built for that. If you want to run dockets, logbooks, timesheets, payroll, invoicing and job costs in one system, CivDocs is built for civil contractors, plant hire companies and quarries in Australia.",
     },
     {
       question: "Can I try CivDocs before paying?",
@@ -260,7 +248,7 @@ const civilpro: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default civilpro;

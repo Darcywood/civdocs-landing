@@ -5,7 +5,7 @@ const mytrucking: ComparisonData = {
   slug: "civdocs-vs-mytrucking",
   competitor: "MyTrucking",
   competitorShort: "MyTrucking",
-  titleTag: "CivDocs vs MyTrucking (2026): Trucking and Plant Hire Software Compared",
+  titleTag: "CivDocs vs MyTrucking: Trucking and Plant Hire Software Compared",
   metaDescription:
     "CivDocs vs MyTrucking for Australian haulage, tipper, plant hire and civil businesses. Compare truck loads, job dispatch, dockets, invoicing, payroll and free trials.",
   h1: "CivDocs vs MyTrucking: The Deeper Fit for Australian Haulage, Plant Hire and Civil Businesses",
@@ -191,13 +191,6 @@ const mytrucking: ComparisonData = {
     body:
       "MyTrucking publishes per vehicle pricing: the first 5 vehicles are $70 AUD per vehicle per month, every additional vehicle is $40 AUD, only vehicles used in the month are charged, and there's a minimum fee of $70 AUD per month, excluding GST. It says there are no contracts and no setup costs.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When MyTrucking is the better pick",
-    body:
-      "MyTrucking describes itself as transport management software built specifically for transport operators, and says any business that regularly transports products, such as cattle, produce, grain or retail goods, can use a transport management system. If your work is mainly moving those goods and you do not run plant hire or civil jobs alongside the trucks, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your trucks work alongside machines, floats and civil jobs, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -254,7 +247,7 @@ const mytrucking: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default mytrucking;

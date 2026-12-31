@@ -5,7 +5,7 @@ const docketbook: ComparisonData = {
   slug: "civdocs-vs-docketbook",
   competitor: "Docketbook",
   competitorShort: "Docketbook",
-  titleTag: "CivDocs vs Docketbook (2026): Plant Hire Docket Software Compared",
+  titleTag: "CivDocs vs Docketbook: Plant Hire Docket Software Compared",
   metaDescription:
     "CivDocs vs Docketbook for Australian plant hire, earthmoving and civil businesses. Compare digital dockets, logbooks, floats, attachments, payroll, invoicing and trials.",
   h1: "CivDocs vs Docketbook: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -221,13 +221,6 @@ const docketbook: ComparisonData = {
     body:
       "Docketbook's pricing page says you build your plan by selecting your docket volume and add-ons, with enterprise options available, and that all plans include a 7 day free trial. Xero and MYOB integrations are listed as an upgrade on the standard plan.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When Docketbook is the better pick",
-    body:
-      "Docketbook describes itself as a proof-of-work system for civil and commercial construction, transport and heavy industries, used across the supply chain by plant hire, labour hire, survey, bulk materials suppliers, dry hire providers and head contractors receiving dockets. If your main job is getting dockets signed, matched to orders and invoiced, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to carry floats, attachments, materials and loads, and to feed payroll, job costs and what each machine is making, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -289,7 +282,7 @@ const docketbook: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default docketbook;

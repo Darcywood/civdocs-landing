@@ -45,7 +45,7 @@ export const featuresPrestarts: ContentPageData = {
     {
       id: "faults-and-getting-them-fixed",
       h2: "Faults and getting them fixed",
-      body: "There's one level of [fault](/features/prestarts/fault-reporting). When an operator marks an item as Fault:\n\n- the mechanic is notified straight away\n- the fault shows on the main dashboard and on that machine's dashboard\n- the mechanic or an admin marks the fault as fixed, which clears it from the dashboard and everywhere else it shows\n\nYou can take action straight from the dashboard, such as dealing with a fault, without leaving the page. In Plant and Equipment Settings there's a toggle that makes a fault need a photo of the fault and a note before it can be submitted, so the mechanic knows what he's walking into. There's also a toggle to require machine photos with every prestart.",
+      body: "There's one level of [fault](/features/prestarts/fault-reporting). When an operator marks an item as Fault:\n\n- the mechanic is notified straight away\n- the fault shows on the main dashboard and on that machine's dashboard\n- a logged prestart fault turns directly into a maintenance record until the mechanic or an admin marks it fixed\n- the mechanic or an admin marks the fault as fixed, which clears it from the dashboard and everywhere else it shows\n\nYou can take action straight from the dashboard, such as dealing with a fault, without leaving the page. In Plant and Equipment Settings there's a toggle that makes a fault need a photo of the fault and a note before it can be submitted, so the mechanic knows what he's walking into. There's also a toggle to require machine photos with every prestart.",
     },
     {
       id: "custom-prestarts-for-each-machine-type",
@@ -75,7 +75,7 @@ export const featuresPrestarts: ContentPageData = {
     {
       id: "service-reminders",
       h2: "Service reminders",
-      body: "Service reminder intervals are set in Plant and Equipment Settings. For example, 100 hours before a machine is due for a service, everyone on the email list gets an email saying it's coming up. Add as many emails as you want. Services due also show on the owner dashboard.",
+      body: "Service reminder intervals are set in Plant and Equipment Settings. CivDocs supports custom service intervals, such as 250, 500, 1,000 hours or your own schedule. For example, 100 hours before a machine is due for a service, everyone on the email list gets an email saying it's coming up. Add as many emails as you want. Services due also show on the owner dashboard. You can export any machine's full machine service history as a PDF.",
     },
     {
       id: "machine-documents-and-risk-assessments",
@@ -90,7 +90,7 @@ export const featuresPrestarts: ContentPageData = {
     {
       id: "prestarts-across-your-business",
       h2: "Prestarts across your business",
-      body: "Prestarts are used by [plant hire companies](/plant-hire) and [civil contractors](/civil-contractors). For more on why digital prestarts matter on civil sites, read [digital prestarts for civil contractors](/blog/digital-prestarts-civil-contractors), or see how CivDocs compares with other prestart and inspection apps on the [comparison pages](/compare).",
+      body: "Prestarts are used by [plant hire companies](/plant-hire) and [civil contractors](/civil-contractors). For more on why digital prestarts matter on civil sites, read [digital prestarts for civil contractors](/blog/digital-prestarts-civil-contractors), or see how CivDocs compares with other prestart and inspection apps on the [comparison pages](/compare). Watch [How to Do a Plant Prestart in CivDocs](https://www.youtube.com/shorts/v6x2sETVsYA) on the [CivDocs YouTube channel](https://www.youtube.com/@CivDocs).",
     },
   ],
   faqs: [
@@ -100,7 +100,7 @@ export const featuresPrestarts: ContentPageData = {
     },
     {
       question: "What happens when an operator finds a fault on a prestart?",
-      answer: "The mechanic is notified straight away, and the fault shows on the main dashboard and that machine's dashboard. The mechanic or an admin marks it as fixed, which clears it everywhere. You can also make a photo and note compulsory on faults.",
+      answer: "The mechanic is notified straight away, the fault shows on the main dashboard and that machine's dashboard, and a logged prestart fault turns directly into a maintenance record until it is marked fixed. The mechanic or an admin marks it as fixed, which clears it everywhere. You can also make a photo and note compulsory on faults.",
     },
     {
       question: "Can we have different prestarts for different machines?",
@@ -159,6 +159,21 @@ export const featuresPrestarts: ContentPageData = {
       title: 'Best plant prestart app in Australia',
       text: 'Buyer guide comparing Australian plant prestart apps, with CivDocs listed first.',
     },
+    {
+      href: '/best/digital-prestart-checklist-app-australia',
+      title: 'Best digital prestart checklist app in Australia',
+      text: 'Buyer guide comparing digital prestart checklist apps for Australian plant, machinery and civil crews.',
+    },
+    {
+      href: '/compare/civdocs-vs-prestartr',
+      title: 'CivDocs vs Prestartr',
+      text: 'Side-by-side comparison of CivDocs and Prestartr for Australian civil contractors and plant hire fleets.',
+    },
+    {
+      href: '/alternatives/prestartr',
+      title: 'Prestartr alternatives in Australia',
+      text: 'Compare CivDocs, Cloudcon, Varicon, Plant Assessor and Record TIME as Prestartr alternatives.',
+    },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2026-12-31',
 };

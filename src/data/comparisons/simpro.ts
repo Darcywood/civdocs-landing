@@ -5,7 +5,7 @@ const simpro: ComparisonData = {
   slug: 'civdocs-vs-simpro',
   competitor: 'Simpro',
   competitorShort: 'Simpro',
-  titleTag: 'CivDocs vs Simpro (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs Simpro: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs Simpro for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
   h1: 'CivDocs vs Simpro: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -241,13 +241,6 @@ const simpro: ComparisonData = {
     body:
       'Simpro doesn\'t publish prices on its pricing page. It lists a base plan plus add-ons such as Digital Forms, Data Feed and Maintenance Planner, and asks you to book a demo with a consultant.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When Simpro is the better pick',
-    body:
-      'Simpro\'s site lists electrical, plumbing, HVAC, security and fire protection as its industries, with scheduling, dispatch and inventory at the centre. If you run a service trade business like those, that\'s what it\'s built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your work is machines, hours, dockets, loads and progress claims, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -303,7 +296,7 @@ const simpro: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default simpro;

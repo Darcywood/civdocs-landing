@@ -53,4 +53,8 @@ export interface ListPageData {
   related: ListRelatedLink[];
   jsonLd: Record<string, unknown>;
   screenshots: ListScreenshot[];
+  checkedBy?: string;
+  lastChecked?: string;
+  closingHeading?: string;
+  closingBody?: string;
 }

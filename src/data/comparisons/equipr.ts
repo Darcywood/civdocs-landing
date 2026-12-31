@@ -5,7 +5,7 @@ const equipr: ComparisonData = {
   slug: "civdocs-vs-equipr",
   competitor: "EQUIPR",
   competitorShort: "EQUIPR",
-  titleTag: "CivDocs vs EQUIPR (2026): Operated Plant Hire Software Compared",
+  titleTag: "CivDocs vs EQUIPR: Operated Plant Hire Software Compared",
   metaDescription:
     "CivDocs vs EQUIPR for Australian plant hire and civil businesses. Compare scheduling, mobile dockets, logbooks, floats, attachments, payroll, invoicing, machine profit and trials.",
   h1: "CivDocs vs EQUIPR: The Deeper Fit for Australian Civil and Plant Hire Businesses",
@@ -206,13 +206,6 @@ const equipr: ComparisonData = {
     body:
       "EQUIPR doesn't publish prices on the pages checked. It asks you to contact them for a free consultation.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When EQUIPR is the better pick",
-    body:
-      "EQUIPR says it is purpose-built for operated plant hire operations, and its Core product is for owners, operations managers and schedulers at mobile crane, earthmoving, concrete pumping, plant hire, road sweeping and civil businesses across Australia, New Zealand, the UK and Europe. If allocating machines and crews and getting dockets back from operators is the main job, that is where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -269,7 +262,7 @@ const equipr: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default equipr;

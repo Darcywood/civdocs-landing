@@ -5,7 +5,7 @@ const recordTime: ComparisonData = {
   slug: 'civdocs-vs-record-time',
   competitor: 'Record TIME',
   competitorShort: 'Record TIME',
-  titleTag: 'CivDocs vs Record TIME (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs Record TIME: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs Record TIME for Australian civil contractors and plant hire. Compare dockets, logbooks, floats, attachments, plant, payroll, invoicing, job costs and trials.',
   h1: 'CivDocs vs Record TIME: The Deeper Fit for Australian Civil and Plant Hire Businesses',
@@ -225,13 +225,6 @@ const recordTime: ComparisonData = {
     body:
       'Record TIME publishes modular pricing. Its pricing page lists Docketing at $25 a month, Scheduling at $25, Plant Management at $25 and Invoicing at $10, each plus a fee per extra seat, and Job Site Manager at $100 a month plus $100 per extra site. It notes further module fees may apply and prices are indicative of minimum cost.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When Record TIME is the better pick',
-    body:
-      'Record TIME\'s site says it\'s used from construction and civil to cleaning and trade, and lists cleaning, delivery and courier, and field teams alongside construction. If you mainly want a digital docket and forms app, that\'s what it\'s built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want dockets to turn into invoices, payroll and job costs without retyping, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -288,7 +281,7 @@ const recordTime: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default recordTime;
