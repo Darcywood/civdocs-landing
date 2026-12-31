@@ -17,11 +17,12 @@ export const featuresPlantAndEquipment: ContentPageData = {
     text: "Reece at Glade Civil says CivDocs means they can be certain they aren't missing float fees or attachments.",
   },
   screenshot: {
-    src: "/images/pages/features-plant-and-equipment.webp",
-    alt: "CivDocs Plant machines list showing current hours, next service and last prestart for each machine",
-    caption: "The CivDocs Plant screen, with machines, hours and service dates in one list.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-plant-machines.webp",
+    alt: "CivDocs Plant Machines list showing current hours, next service and last prestart for each machine",
+    caption: "CivDocs Plant Machines list showing current hours, next service and last prestart for each machine",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -39,11 +40,12 @@ export const featuresPlantAndEquipment: ContentPageData = {
       h2: "Each machine's page",
       body: "Each machine's page shows its prestart history, faults, service reminders and hours, plus service history and maintenance, which are kept separately. [Service history](/features/plant-and-equipment/service-history) is the timeline of planned services, and [maintenance](/features/plant-and-equipment/maintenance) is for breakdown repairs and expendables. When an engineer or client needs the machine's documents, they can be sent to anyone with a public link from the Machines tab in Forms. See [prestarts](/features/prestarts) for how faults and prestart history are captured.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs machine profile showing the machine photo, current hours, a service overdue alert, cross hire details, fuel levy method and rates",
-        caption: "A machine profile with hours, service tracking, cross hire details, fuel levy and rates.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-machine-profile.webp",
+        alt: "CivDocs machine profile for GRD-019 showing the photo, current hours, next service and rates",
+        caption: "CivDocs machine profile for GRD-019 showing the photo, current hours, next service and rates",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {
@@ -55,6 +57,14 @@ export const featuresPlantAndEquipment: ContentPageData = {
       id: "earnings-and-upkeep-real-profit-per-machine",
       h2: "Earnings and upkeep: real profit per machine",
       body: "Open a machine and go to Earnings and upkeep. Pick any time frame and see everything the machine has earned, pulled from what's logged in CivDocs.\n\n- Maintenance and servicing costs are taken off to show what it's cost you.\n- Add repayments if it's financed, or leave them off if you own it outright.\n- Set a fuel burn rate, for example 10 litres an hour over 100 hours shows as 1,000 litres. This gives a rough fuel cost and also drives fuel levies.\n- It works out exactly how much each machine has earned or lost you, owned or hired in.\n\nThe dashboard also shows real profit per machine and across the fleet each month. See the [owner dashboard](/features/dashboard).",
+      screenshot: {
+        src: "/images/device/m-prestart-checklist.webp",
+        alt: "CivDocs prestart checklist on a phone linked to the machine",
+        caption: "CivDocs prestart checklist on a phone linked to the machine",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "attachments",

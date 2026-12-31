@@ -19,11 +19,12 @@ export const featuresLogbookSupervisorSignOff: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-logbook-detail.webp",
-    alt: "CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment",
-    caption: "A logbook day after hours and attachments are in, with the signed docket ready to open.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-logbook-signoff.webp",
+    alt: "CivDocs supervisor sign-off on a phone, with options to sign on the phone or send by SMS or email",
+    caption: "CivDocs supervisor sign-off on a phone, with options to sign on the phone or send by SMS or email",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

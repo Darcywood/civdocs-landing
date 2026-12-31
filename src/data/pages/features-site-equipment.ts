@@ -34,7 +34,14 @@ export const featuresSiteEquipment: ContentPageData = {
       id: "toolkits",
       h2: "Toolkits",
       body: "- Create a toolkit, for example a container.\n- Put as many tools as you want inside it, to keep track of everything.\n- Assign people to a particular toolkit or tool.",
-      screenshot: batch3cScreenshots.plant,
+      screenshot: {
+        src: "/images/device/m-site-equipment-checkout.webp",
+        alt: "CivDocs Site Equipment on a phone showing gear checked out and check in buttons",
+        caption: "CivDocs Site Equipment on a phone showing gear checked out and check in buttons",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "checking-gear-in-and-out",

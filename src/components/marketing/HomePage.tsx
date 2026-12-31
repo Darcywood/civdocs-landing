@@ -23,7 +23,7 @@ export default function Home() {
 
   // Preload logbook carousel images
   useEffect(() => {
-    const images = ['/homepage/logbook-home.png', '/homepage/invoicehome.png'];
+    const images = ['/images/device/m-logbook-day.webp', '/images/device/d-invoice-builder.webp'];
     images.forEach((src) => {
       const img = new window.Image();
       img.src = src;
@@ -196,6 +196,25 @@ export default function Home() {
               </div>
             </div>
 
+            <div className="mt-10 flex flex-col items-center gap-8 lg:flex-row lg:items-end lg:justify-center">
+              <OptimizedImage
+                src="/images/device/m-logbook-day.webp"
+                alt="CivDocs logbook on a phone with the day's prestart done, hours logged and an attachment added"
+                width={940}
+                height={2000}
+                className="h-auto w-[min(100%,280px)] sm:w-[320px]"
+                sizes="(max-width: 640px) 280px, 320px"
+              />
+              <OptimizedImage
+                src="/images/device/d-invoice-builder.webp"
+                alt="CivDocs Create Invoice screen building an invoice from signed day dockets"
+                width={1600}
+                height={1064}
+                className="h-auto w-full max-w-3xl rounded-2xl shadow-md"
+                sizes="(max-width: 1024px) 100vw, 768px"
+              />
+            </div>
+
             <HeroViewModeCards />
           </div>
         </div>
@@ -353,12 +372,12 @@ export default function Home() {
                         }}
                       >
                         <OptimizedImage
-                          src="/homepage/logbook-home.png"
-                          alt="CivDocs daily logbook mobile screen showing machine hours and supervisor sign-off"
-                          width={600}
-                          height={1200}
-                          className="w-full max-w-[480px] mx-auto rounded-xl"
-                          sizes="(max-width: 768px) 90vw, 480px"
+                          src="/images/device/m-logbook-day.webp"
+                          alt="CivDocs logbook on a phone with the day's prestart done, hours logged and an attachment added"
+                          width={940}
+                          height={2000}
+                          className="w-full max-w-[320px] mx-auto"
+                          sizes="(max-width: 768px) 280px, 320px"
                           priority
                           quality={95}
                         />
@@ -378,10 +397,10 @@ export default function Home() {
                         }}
                       >
                         <OptimizedImage
-                          src="/homepage/invoicehome.png"
-                          alt="CivDocs generated invoice mobile screen showing automated invoice from approved logbook entries"
-                          width={600}
-                          height={1200}
+                          src="/images/device/d-invoice-builder.webp"
+                          alt="CivDocs Create Invoice screen building an invoice from signed day dockets"
+                          width={1600}
+                          height={1064}
                           className="w-full max-w-[480px] mx-auto rounded-xl"
                           sizes="(max-width: 768px) 90vw, 480px"
                           priority
@@ -406,12 +425,12 @@ export default function Home() {
                     }}
                   >
                     <OptimizedImage
-                      src="/homepage/logbook-home.png"
-                      alt="CivDocs daily logbook mobile screen showing machine hours and supervisor sign-off"
-                      width={600}
-                      height={1200}
-                      className="w-full max-w-[480px] mx-auto rounded-xl"
-                      sizes="480px"
+                      src="/images/device/m-logbook-day.webp"
+                      alt="CivDocs logbook on a phone with the day's prestart done, hours logged and an attachment added"
+                      width={940}
+                      height={2000}
+                      className="w-full max-w-[320px] mx-auto"
+                      sizes="320px"
                       quality={95}
                     />
                   </div>
@@ -435,10 +454,10 @@ export default function Home() {
                     }}
                   >
                     <OptimizedImage
-                      src="/homepage/invoicehome.png"
-                      alt="CivDocs generated invoice mobile screen showing automated invoice from approved logbook entries"
-                      width={600}
-                      height={1200}
+                      src="/images/device/d-invoice-builder.webp"
+                      alt="CivDocs Create Invoice screen building an invoice from signed day dockets"
+                      width={1600}
+                      height={1064}
                       className="w-full max-w-[480px] mx-auto rounded-xl"
                       sizes="480px"
                       quality={95}

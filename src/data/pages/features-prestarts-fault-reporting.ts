@@ -39,11 +39,12 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
       "h2": "Open-fault tracking from report to repair",
       "body": "- **Instant mechanic notification:** As soon as a fault is submitted, the mechanic is alerted immediately.\n- **Dashboard visibility:** Open faults appear in **Services due and open faults** on the main **Dashboard** and on the machine's own page, and you can act on them straight from the dashboard.\n- **Mechanic or admin sign-off:** Once fixed, the mechanic or an admin marks the fault as fixed, clearing it from the dashboard and machine view.\n- **Fault becomes a maintenance record:** The prestart fault becomes a maintenance record on the machine's [Maintenance](/features/plant-and-equipment/maintenance) tab, where the mechanic or admin records the parts, labour, cost and receipts, and it is closed off when fixed. Those costs feed straight into **Earnings and upkeep**.",
       "screenshot": {
-        "src": "/images/pages/features-dashboard-lower.webp",
-        "alt": "CivDocs dashboard showing services due for GRD-019 and Ute-01 TC, with Manage Fleet and overdue flags",
-        "caption": "Services due and overdue machines stay on the dashboard until they are dealt with.",
-        "width": 1440,
-        "height": 804
+        "src": "/images/device/m-faults-machine.webp",
+        "alt": "CivDocs machine faults on a phone showing an open fault on GRD-019 waiting for the mechanic",
+        "caption": "CivDocs machine faults on a phone showing an open fault on GRD-019 waiting for the mechanic",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
       }
     },
     {
@@ -72,11 +73,12 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
   },
   "dateModified": "2026-12-30",
   "screenshot": {
-    "src": "/images/pages/wave2-faults.webp",
-    "alt": "CivDocs prestart checklist with Tyre pressure marked Fault and the other items marked OK",
-    "caption": "A completed prestart with Tyre pressure marked Fault.",
-    "width": 1440,
-    "height": 804
+    "src": "/images/device/m-prestart-fault.webp",
+    "alt": "CivDocs prestart on a phone with tyre pressure marked Fault and a photo and note added",
+    "caption": "CivDocs prestart on a phone with tyre pressure marked Fault and a photo and note added",
+    "width": 940,
+    "height": 2000,
+    "device": "phone"
   },
   "relatedLinks": [
     {

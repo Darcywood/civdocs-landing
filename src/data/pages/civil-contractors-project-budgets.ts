@@ -45,11 +45,12 @@ export const civilContractorsProjectBudgets: ContentPageData = {
       h2: "Claims, invoices and budgets on one screen",
       body: "The dashboard also shows what's ready to claim and what's ready to invoice.\n\n- **Ready to claim:** progress claims across all your projects, showing work done but not yet claimed, per project, with a one-click Claim button. It also tracks the amount claimed, retention and variations.\n- **Ready to invoice:** every job that's been worked but isn't on an invoice yet, with the total, the number of jobs, and the age of the oldest unbilled work.\n- **Forecast to claim and revenue:** what you're on track to claim next month, plus a 1, 3 or 6 month revenue forecast.\n\nYou can take action straight from the dashboard, such as creating an invoice, without leaving the page. More on unbilled work is on [ready to claim and invoice](/features/dashboard/ready-to-claim-and-invoice), and hourly work on projects is covered in [invoicing hourly work from a project](/civil-contractors/hourly-work-invoicing).",
       screenshot: {
-        src: "/images/pages/features-dashboard.webp",
-        alt: "CivDocs owner dashboard showing ready to claim, ready to invoice, forecast to claim and jobs over budget",
-        caption: "The CivDocs dashboard month to date, with claims, invoices and job budgets on one screen.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-site-diary-day.webp",
+        alt: "CivDocs site diary on a phone where the day's plant, labour and materials are recorded against the project",
+        caption: "CivDocs site diary on a phone where the day's plant, labour and materials are recorded against the project",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

@@ -20,7 +20,14 @@ export const civilContractorsTimesheets: ContentPageData = {
     text: '"I don\'t have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it\'s stayed that way."',
     attribution: 'Jacko, Elev8 Earthworks',
   },
-  screenshot: wave2Screenshots.payroll,
+  screenshot: {
+    src: '/images/device/m-timesheet-entry.webp',
+    alt: 'CivDocs timesheet on a phone with a day logged against a project and scope',
+    caption: 'CivDocs timesheet on a phone with a day logged against a project and scope',
+    width: 940,
+    height: 2000,
+    device: 'phone',
+  },
   sections: [
     {
       id: 'hours-that-never-made-it-onto-the-right-job',
@@ -42,6 +49,14 @@ export const civilContractorsTimesheets: ContentPageData = {
       id: 'where-signed-off-hours-go',
       h2: 'Where signed-off hours go',
       body: '| Destination | What happens |\n|---|---|\n| Payroll | Once signed off, the hours go through to Xero, MYOB or QuickBooks as a draft timesheet. See [payroll sync](/features/payroll). |\n| Project costs | The hours show in the [site diary](/features/site-diary), where the supervisor can edit them, and go onto the labour cost code for that project and project scope. See [job cost tracking](/civil-contractors/job-cost-tracking). |\n\nFor leave requests, which sit next to timesheets in the sidebar, see [timesheets and leave](/features/timesheets-and-leave).',
+      screenshot: {
+        src: '/images/device/m-timesheet-week.webp',
+        alt: 'CivDocs weekly timesheet on a phone ready to submit for supervisor sign-off',
+        caption: 'CivDocs weekly timesheet on a phone ready to submit for supervisor sign-off',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'timesheets-for-civil-contractors',

@@ -19,11 +19,12 @@ export const featuresPrestartsCustomPrestartsByMachineType: ContentPageData = {
     attribution: "Cirsty, Bono's Excavations",
   },
   screenshot: {
-    src: "/images/pages/wave2-custom-prestarts.webp",
-    alt: "CivDocs Plant and equipment settings showing custom pre-start templates for Grader, Excavator and Trucks, plus machine photo and failed check toggles",
-    caption: "Custom pre-start templates for each machine type in Plant and equipment settings.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-prestart-templates.webp",
+    alt: "CivDocs Plant and equipment settings showing custom prestart templates for Grader, Excavator and Trucks",
+    caption: "CivDocs Plant and equipment settings showing custom prestart templates for Grader, Excavator and Trucks",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -36,11 +37,12 @@ export const featuresPrestartsCustomPrestartsByMachineType: ContentPageData = {
       h2: "Custom pre-start templates in Plant and equipment settings",
       body: "Custom prestart templates live in Plant and equipment settings, under Pre-starts. The screen lists each machine type with its template, marked Draft or Live, and has a New template for a machine type button. Only templates that are Live are in use.\n\n- Admins can edit the standard items or build their own custom prestart forms.\n- Different prestarts can be set up for different machine types.\n- There are about 20 machine types, like graders, excavators, rollers, loaders and dozers.\n\n| Example machine type | Prestart |\n|---|---|\n| Excavator | Its own custom prestart template, or the standard CivDocs prestart |\n| Roller | Its own custom prestart template, or the standard CivDocs prestart |\n| Loader | Its own custom prestart template, or the standard CivDocs prestart |\n| Dozer | Its own custom prestart template, or the standard CivDocs prestart |\n| Grader | Its own custom prestart template, or the standard CivDocs prestart |\n\nAny machine type without its own published template keeps the standard CivDocs prestart.",
       screenshot: {
-        src: "/images/pages/features-prestarts-detail.webp",
-        alt: "Completed CivDocs prestart checklist for Hire 140M showing inspection items marked OK, with Download and Share buttons",
-        caption: "A completed prestart checklist, with each item marked OK, N/A or Fault.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-prestart-checklist.webp",
+        alt: "CivDocs grader prestart checklist on a phone using the grader template",
+        caption: "CivDocs grader prestart checklist on a phone using the grader template",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

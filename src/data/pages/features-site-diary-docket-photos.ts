@@ -30,7 +30,14 @@ export const featuresSiteDiaryDocketPhotos: ContentPageData = {
       id: "adding-a-docket-photo",
       h2: "Adding a docket photo",
       body: "1. Select the project at the top of the [site diary](/features/site-diary).\n2. When a truck comes in, take a photo of the docket.\n3. Upload it in the site diary.\n4. Select the project scope and add the dockets to it.\n\nDockets are uploaded against the project and project scope in the same way prestarts and timesheets come in, so the supervisor brings everything together for the project costs. For how those costs add up, see [job cost tracking](/civil-contractors/job-cost-tracking).",
-      screenshot: batch3cScreenshots.siteDiary,
+      screenshot: {
+        src: "/images/device/d-site-diary-desktop.webp",
+        alt: "CivDocs Site Diary showing docket photos under Deliveries and hire",
+        caption: "CivDocs Site Diary showing docket photos under Deliveries and hire",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "who-can-add-dockets",

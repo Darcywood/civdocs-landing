@@ -18,11 +18,12 @@ export const integrationsMyob: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/integrations.webp",
-    alt: "CivDocs Integrations settings showing Xero connected, with Connection, Account Mappings, Payroll and Sync History tiles",
-    caption: "CivDocs Integrations settings, where accounting connections are managed.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-myob-settings.webp",
+    alt: "CivDocs MYOB setup screen showing the connection and mappings",
+    caption: "CivDocs MYOB setup screen showing the connection and mappings",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const integrationsMyob: ContentPageData = {
       h2: "Invoices into MYOB",
       body: "Invoices are built in CivDocs from what's on the job: logbook days, materials and charges, float fees, the lot. With MYOB connected, pick the contact from your accounting software's contact list, click Add line item, pick the date range and click Select all.\n\nClick Create invoice and it syncs to MYOB as a draft, so you can make changes there, then check it and send it from MYOB. Each line shows the docket number in the description.\n\nMYOB doesn't support attaching the day dockets to the invoice. Xero and QuickBooks do. See [day dockets attached to the invoice](/features/invoicing/dockets-attached). You can set your own invoice prefix and starting number for MYOB under Settings > Organisations > Invoice numbering.\n\nMore on the invoice builder in [construction invoicing from dockets](/features/invoicing) and [end-of-month invoicing for plant hire](/plant-hire/end-of-month-invoicing).",
       screenshot: {
-        src: "/images/pages/features-invoicing-builder.webp",
-        alt: "CivDocs Create Invoice screen showing master docket line items with machines, labour, attachments and a weekly total",
-        caption: "An invoice built in CivDocs, ready to land in the connected accounting software as a draft.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-invoice-builder.webp",
+        alt: "CivDocs invoice builder showing day docket lines before the invoice syncs to MYOB",
+        caption: "CivDocs invoice builder showing day docket lines before the invoice syncs to MYOB",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

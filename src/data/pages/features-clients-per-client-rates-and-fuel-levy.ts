@@ -19,17 +19,26 @@ export const featuresClientsPerClientRatesAndFuelLevy: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-clients.webp",
-    alt: "CivDocs Clients tab showing client cards for Bmd, Rate Test Client and Rollout with active jobs, hours and revenue",
-    caption: "Client cards on the Jobs page, with active jobs, hours and revenue for each client.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-client-rates.webp",
+    alt: "CivDocs client profile with that client's machine rates, labour rates and fuel levy method",
+    caption: "CivDocs client profile with that client's machine rates, labour rates and fuel levy method",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
       id: "one-machine-different-rates-for-different-clients",
       h2: "One machine, different rates for different clients",
       body: "Clients sit above jobs, like an umbrella. You don't have to attach a job to a client, but you can. Rates can't be set per job. They're set per client (see [clients](/features/clients)), and client rates always override the standard machine rates.\n\nFor example, a grader's normal rate is $160 an hour. You charge Client A $150 an hour and Client B $180 an hour. If the job selected is linked to Client B, CivDocs knows to charge that grader at $180 an hour instead of the normal $160.",
+      screenshot: {
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone where the job's client rate is applied to the day",
+        caption: "CivDocs logbook on a phone where the job's client rate is applied to the day",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "what-you-can-set-per-client",

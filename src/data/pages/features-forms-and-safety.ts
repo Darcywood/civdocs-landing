@@ -40,11 +40,12 @@ export const featuresFormsAndSafety: ContentPageData = {
       h2: "Machine documents sent to an engineer or client",
       body: "When an engineer or client asks for a machine's paperwork, go to Forms > Machines, tap Export data on the machine and enter their mobile or email. They get a public link with the machine's documents, such as its risk assessment.\n\nPrestarts can be started from the same tab. See [prestarts](/features/prestarts) for the 3-step checklist, [plant fault reporting](/features/prestarts/fault-reporting) and [custom prestarts by machine type](/features/prestarts/custom-prestarts-by-machine-type).",
       screenshot: {
-        src: "/images/pages/features-prestarts.webp",
-        alt: "CivDocs Forms Plant and Equipment screen listing completed prestarts for machines and a truck, with View pre-start and Share pre-start buttons",
-        caption: "Completed prestarts in CivDocs Forms, with the Machines tab alongside.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-forms-list.webp",
+        alt: "CivDocs Forms home on a phone showing the Plant and Equipment, WHS and Compliance tabs",
+        caption: "CivDocs Forms home on a phone showing the Plant and Equipment, WHS and Compliance tabs",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {
@@ -66,6 +67,14 @@ export const featuresFormsAndSafety: ContentPageData = {
       id: "risk-assessments",
       h2: "Risk assessments",
       body: "Each machine in the Machines tab shows its risk assessment. If you need one, the [free machine risk assessment generator](/free-tools/risk-assessment) on the CivDocs website builds a risk assessment for common machine types. You can also read about [plant risk assessments for civil contractors](/blog/plant-risk-assessment-civil-contractors-australia).",
+      screenshot: {
+        src: "/images/device/d-machine-compliance.webp",
+        alt: "CivDocs Forms Machines tab listing each machine's risk assessment, service history and documents",
+        caption: "CivDocs Forms Machines tab listing each machine's risk assessment, service history and documents",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "forms-for-civil-contractors-and-plant-hire-companies",

@@ -35,11 +35,12 @@ export const featuresSchedulingClashWarnings: ContentPageData = {
       h2: "The two clash warnings built into CivDocs Scheduling",
       body: "| Clash type | What CivDocs does when you drag someone onto a job |\n|---|---|\n| Approved leave clash | Warns you immediately if the person has approved leave in [My Leave](/features/timesheets-and-leave/leave-requests) on that date, blocking accidental rostering |\n| Double-booking clash | Warns you if the person is already scheduled on another job that day, and gives you the option to move them or split their day between the two jobs |\n| Controlled SMS release | Nothing goes out to crews while you shuffle the board. Crew only get their SMS with job pin, start time and site contact once you click **Release** or **Release all** |",
       screenshot: {
-        src: "/images/pages/wave2-leave.webp",
-        alt: "CivDocs approved leave records feeding directly into Scheduling clash warnings",
-        caption: "Leave approved in My Leave automatically triggers a clash warning on the Scheduling board.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-leave-request.webp",
+        alt: "CivDocs My Leave on a phone where a crew member requests leave that scheduling checks for clashes",
+        caption: "CivDocs My Leave on a phone where a crew member requests leave that scheduling checks for clashes",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

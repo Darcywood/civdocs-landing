@@ -39,6 +39,46 @@ function ScreenshotCard({
   screenshot: PageScreenshot;
   priority?: boolean;
 }) {
+  const caption = screenshot.caption ? (
+    <figcaption className="mt-3 text-center text-sm text-gray-500">{screenshot.caption}</figcaption>
+  ) : null;
+
+  if (screenshot.device === 'phone') {
+    return (
+      <figure className="mt-8 flex flex-col items-center">
+        <Image
+          src={screenshot.src}
+          alt={screenshot.alt}
+          width={screenshot.width}
+          height={screenshot.height}
+          priority={priority}
+          loading={priority ? undefined : 'lazy'}
+          className="h-auto w-[min(100%,280px)] sm:w-[320px]"
+          sizes="(max-width: 640px) 280px, 320px"
+        />
+        {caption}
+      </figure>
+    );
+  }
+
+  if (screenshot.device === 'desktop') {
+    return (
+      <figure className="mt-8">
+        <Image
+          src={screenshot.src}
+          alt={screenshot.alt}
+          width={screenshot.width}
+          height={screenshot.height}
+          priority={priority}
+          loading={priority ? undefined : 'lazy'}
+          className="h-auto w-full rounded-2xl shadow-md"
+          sizes="(max-width: 1024px) 100vw, 1024px"
+        />
+        {caption}
+      </figure>
+    );
+  }
+
   return (
     <figure className="mt-8">
       <div className="overflow-hidden rounded-2xl border border-orange-100 bg-white shadow-md">

@@ -292,15 +292,25 @@ export default function PlantHirePage() {
                   <Link href="/features/logbook/day-dockets" className={linkClass}>day dockets</Link>.
                 </p>
               </FadeUp>
-              <FadeUp delay={0.1} className="overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
+              <FadeUp delay={0.1} className="flex flex-col items-center gap-8">
                 <OptimizedImage
-                  src="/images/pages/features-logbook-detail.webp"
-                  alt="CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment"
-                  width={1440}
-                  height={804}
-                  className="w-full h-auto"
-                  sizes="(max-width: 768px) 90vw, 560px"
+                  src="/images/device/m-logbook-day.webp"
+                  alt="CivDocs plant hire logbook on a phone showing a completed prestart, hours logged and the supervisor sign-off button"
+                  width={940}
+                  height={2000}
+                  className="h-auto w-[min(100%,280px)] sm:w-[320px]"
+                  sizes="(max-width: 640px) 280px, 320px"
                 />
+                <div className="w-full overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
+                  <OptimizedImage
+                    src="/images/pages/features-logbook-detail.webp"
+                    alt="CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment"
+                    width={1440}
+                    height={804}
+                    className="w-full h-auto"
+                    sizes="(max-width: 768px) 90vw, 560px"
+                  />
+                </div>
               </FadeUp>
             </div>
           </div>
@@ -442,13 +452,13 @@ export default function PlantHirePage() {
                   <Link href="/plant-hire/earthmoving-invoicing-software" className={linkClass}>earthmoving invoicing software</Link>.
                 </p>
               </FadeUp>
-              <FadeUp delay={0.1} className="overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
+              <FadeUp delay={0.1}>
                 <OptimizedImage
-                  src="/images/pages/wave2-jobs.webp"
-                  alt="CivDocs Plant Hire Jobs list showing machines, hours, revenue, Open Job and Create Invoice"
-                  width={1440}
-                  height={804}
-                  className="w-full h-auto"
+                  src="/images/device/d-jobs-list.webp"
+                  alt="CivDocs Plant Hire Jobs list showing each job's machines, hours, revenue and Create Invoice button"
+                  width={1600}
+                  height={1064}
+                  className="h-auto w-full rounded-2xl shadow-md"
                   sizes="(max-width: 768px) 90vw, 560px"
                 />
               </FadeUp>

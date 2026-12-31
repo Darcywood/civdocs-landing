@@ -19,11 +19,12 @@ export const featuresInvoicingDocketsAttached: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-invoicing-builder.webp",
-    alt: "CivDocs Create Invoice screen showing master docket line items with machines, labour, attachments and a weekly total",
-    caption: "Invoice lines built from signed dockets, each showing its docket number.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-invoice-builder.webp",
+    alt: "CivDocs Create Invoice screen with master docket lines for machines, labour and attachments",
+    caption: "CivDocs Create Invoice screen with master docket lines for machines, labour and attachments",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

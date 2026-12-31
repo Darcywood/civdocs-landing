@@ -18,11 +18,12 @@ export const featuresSiteDocsMachineControlFiles: ContentPageData = {
     text: "Works on any machine control tablet that opens a web browser, saving you from driving out USB sticks or going through Trimble Siteworks just to move files.",
   },
   screenshot: {
-    src: "/images/pages/wave2-site-docs.webp",
-    alt: "CivDocs Site Docs job folder storing plans, survey files and machine control files",
-    caption: "Upload machine control files into Site Docs from the office so operators can pull them straight from the cab.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-machine-control-files.webp",
+    alt: "CivDocs Site Docs job folder with machine control files uploaded for the machines",
+    caption: "CivDocs Site Docs job folder with machine control files uploaded for the machines",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresSiteDocsMachineControlFiles: ContentPageData = {
       h2: "Browser compatibility, version control and everything else in Site Docs",
       body: "| Capability | How it works in CivDocs Site Docs |\n|---|---|\n| Tablet support | Works on any machine control tablet that can open a web browser |\n| No extra transfer step | Saves going through Trimble Siteworks or similar just to get design files into the machine |\n| Version history | Previous versions are kept automatically, and each new upload becomes V2, V3 and so on |\n| Job types | Works on both plant hire jobs and civil projects |\n| Other job files alongside | Keep plans (with deep zoom viewer), TGS and TMP traffic plans, Dial Before You Dig, permits and [CSV-to-KML survey files](/features/site-docs/csv-to-kml-survey-files) in the same folder |",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs plant and machine detail view used alongside Site Docs on site",
-        caption: "Keep machine documents, plans and machine control files inside the same app your operators already use every morning.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-site-docs-list.webp",
+        alt: "CivDocs Site Docs on a phone where an operator can download machine control files",
+        caption: "CivDocs Site Docs on a phone where an operator can download machine control files",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

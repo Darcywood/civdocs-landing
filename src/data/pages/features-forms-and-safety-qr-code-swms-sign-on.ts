@@ -20,11 +20,12 @@ export const featuresFormsAndSafetyQrCodeSwmsSignOn: ContentPageData = {
     attribution: "Ryan, Campbell Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-forms-swms.webp",
-    alt: "CivDocs Forms WHS tab listing SWMS documents with Upload SWMS and Create SWMS buttons",
-    caption: "SWMS kept in CivDocs Forms, ready to view, edit or fill.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-swms-qr.webp",
+    alt: "CivDocs SWMS QR code on a phone for the crew to scan and sign on",
+    caption: "CivDocs SWMS QR code on a phone for the crew to scan and sign on",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

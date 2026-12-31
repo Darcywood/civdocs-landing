@@ -17,17 +17,26 @@ export const integrations: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/integrations.webp",
-    alt: "CivDocs Integrations screen with Xero connected and options to sync invoices and timesheets",
-    caption: "CivDocs Integrations, showing a connected accounting organisation and sync options.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-integrations.webp",
+    alt: "CivDocs Integrations screen showing Xero, MYOB and QuickBooks connection options",
+    caption: "CivDocs Integrations screen showing Xero, MYOB and QuickBooks connection options",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
       id: "what-connects-to-civdocs",
       h2: "What connects to CivDocs",
       body: "CivDocs connects to:\n\n| Integration | What it does with CivDocs |\n|---|---|\n| Xero | Invoicing and payroll |\n| QuickBooks AU | Payroll, plus machine invoice items |\n| MYOB | Invoicing and payroll |\n| Stripe, Twilio SMS, Google Maps | Also listed as connected services |\n\nThe rest of this page covers what actually moves between CivDocs and your accounting software.",
+      screenshot: {
+        src: "/images/device/d-invoice-builder.webp",
+        alt: "CivDocs Create Invoice screen building an invoice that syncs to accounting software as a draft",
+        caption: "CivDocs Create Invoice screen building an invoice that syncs to accounting software as a draft",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "invoicing",
@@ -38,6 +47,14 @@ export const integrations: ContentPageData = {
       id: "payroll",
       h2: "Payroll",
       body: "Whatever hours get put into CivDocs can be pushed into Xero, MYOB or QuickBooks payroll, and all three are live. Hours come from the plant hire logbook or civil contractor timesheets. Once the supervisor or admin signs off, they push into payroll and land as a draft timesheet for the office to check. CivDocs writes once. If the admin changes it in Xero after that, Xero's version stays.\n\n- **Xero:** press Connect to Xero, then set up payroll.\n- **QuickBooks:** uses an API key from the QuickBooks payroll side (Employment Hero).\n- **Employee mapping and pay rates:** map each CivDocs employee to their payroll employee and pick their pay rates, including overtime.\n- **Overtime:** set daily or weekly rules with sliders for time and a half and double time.\n\nApproved leave isn't pushed into Xero, MYOB or QuickBooks as a leave request. See [payroll sync from site hours](/features/payroll).",
+      screenshot: {
+        src: "/images/device/m-timesheet-week.webp",
+        alt: "CivDocs weekly timesheet on a phone, the source of hours sent to payroll",
+        caption: "CivDocs weekly timesheet on a phone, the source of hours sent to payroll",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "clients",

@@ -18,11 +18,12 @@ export const plantHireMachineProfit: ContentPageData = {
     attribution: "Riley, RMF Concreting",
   },
   screenshot: {
-    src: "/images/pages/wave2-machine-profitability.webp",
-    alt: "CivDocs Earnings and upkeep for Kenworth 909 showing total revenue, total costs, net profit, repayments, servicing, maintenance and fuel",
-    caption: "Earnings and upkeep for one machine, with revenue, costs and net profit for the time frame.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-machine-earnings.webp",
+    alt: "CivDocs Earnings and upkeep for a plant hire machine showing revenue, maintenance, repayments and net profit",
+    caption: "CivDocs Earnings and upkeep for a plant hire machine showing revenue, maintenance, repayments and net profit",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -45,11 +46,12 @@ export const plantHireMachineProfit: ContentPageData = {
       h2: "The fleet on the dashboard",
       body: "The dashboard is the owner's morning check, and it runs month to date, with all figures ex GST. For plant hire, the plant hire view is focused on machine utilisation.\n\n- **Machine utilisation and profit:** utilisation per machine and across the fleet, compared with last month.\n- **Machine utilisation targets:** set a customisable target for how many hours you want each machine to work. CivDocs works out how many hours the machine actually worked against that target.\n- **Real profit per machine:** the actual profit or loss for every machine and the whole fleet each month.\n- **Machine hours to allocate:** hours logged against a machine that haven't been assigned to a job yet.\n\nSee the [CivDocs dashboard](/features/dashboard) for everything else on the screen.",
       screenshot: {
-        src: "/images/pages/features-dashboard-lower.webp",
-        alt: "CivDocs dashboard budget overspend panel with per job bars, plus fleet and crew utilisation, services due and open faults",
-        caption: "Budget overspend by job, with fleet and crew utilisation, services due and open faults.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs plant hire logbook on a phone logging the hours a machine earns from",
+        caption: "CivDocs plant hire logbook on a phone logging the hours a machine earns from",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

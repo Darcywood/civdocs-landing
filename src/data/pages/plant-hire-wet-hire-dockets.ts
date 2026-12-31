@@ -18,11 +18,12 @@ export const plantHireWetHireDockets: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-logbook-detail.webp",
-    alt: "CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment",
-    caption: "A wet hire day in the CivDocs logbook, with prestart, hours and attachments ready for the docket.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-logbook-day.webp",
+    alt: "CivDocs wet hire logbook on a phone with the prestart done, machine hours and an attachment",
+    caption: "CivDocs wet hire logbook on a phone with the prestart done, machine hours and an attachment",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

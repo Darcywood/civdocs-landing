@@ -18,11 +18,12 @@ export const featuresLogbook: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-logbook.webp",
-    alt: "CivDocs logbook screen showing a completed prestart, hours logged, a UTS attachment and master docket actions",
-    caption: "The CivDocs logbook on a phone or computer, with prestart, hours and attachments for the day.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-logbook-day.webp",
+    alt: "CivDocs logbook on a phone with a completed prestart, 9.5 hours logged and a UTS attachment added",
+    caption: "CivDocs logbook on a phone with a completed prestart, 9.5 hours logged and a UTS attachment added",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

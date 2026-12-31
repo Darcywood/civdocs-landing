@@ -18,11 +18,12 @@ export const featuresPlantAndEquipmentTrucksAndTrailers: ContentPageData = {
     text: "Keep company trucks, trailers and customer quarry trucks organised in one tab, linked straight into Truck Tracking load counts and Earnings and upkeep.",
   },
   screenshot: {
-    src: "/images/pages/wave2-quarry-trucks.webp",
-    alt: "CivDocs Plant > Trucks view showing company trucks, trailers and customer quarry trucks",
-    caption: "Manage company trucks, dog trailers and customer quarry trucks from Plant > Trucks.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-trucks-list.webp",
+    alt: "CivDocs Plant Trucks register showing tippers, trailers and customer quarry trucks",
+    caption: "CivDocs Plant Trucks register showing tippers, trailers and customer quarry trucks",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresPlantAndEquipmentTrucksAndTrailers: ContentPageData = {
       h2: "Rates, rego, documents and earnings just like Machines",
       body: "For your own trucks and trailers, the Trucks tab works the same way as [Plant > Machines](/features/plant-and-equipment):\n\n- Store rego, serial or VIN details, risk assessments, operator manuals, insurances and service records in one place so rego and services stop slipping.\n- Set charge-out rates per truck (including overtime, night shift and client-specific overrides).\n- Keep planned services in [service history](/features/plant-and-equipment/service-history), which trucks show on a timeline by kilometres, and breakdown repairs and expendables in [maintenance](/features/plant-and-equipment/maintenance).\n- Review **Earnings and upkeep** over any time frame to compare logged truck revenue against servicing, maintenance, finance repayments and fuel burn.\n- Set each company truck's capacity in cubic metres so [Truck Tracking](/features/truck-tracking) calculates every load automatically instead of working loads out by hand from a docket book.",
       screenshot: {
-        src: "/images/pages/wave2-machine-profitability.webp",
-        alt: "CivDocs Earnings and upkeep report comparing fleet revenue against maintenance and repayments",
-        caption: "Company trucks get the same Earnings and upkeep tracking as yellow plant.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-truck-earnings.webp",
+        alt: "CivDocs Earnings and upkeep for a truck showing revenue, servicing, repayments and net profit",
+        caption: "CivDocs Earnings and upkeep for a truck showing revenue, servicing, repayments and net profit",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

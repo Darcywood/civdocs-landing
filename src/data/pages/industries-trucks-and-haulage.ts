@@ -34,11 +34,12 @@ export const industriesTrucksAndHaulage: ContentPageData = {
       h2: "What a tipper and haulage business gets with CivDocs",
       body: "CivDocs covers both the haulage side and the civil plant side in one account, so you don't need separate apps for your tippers and your excavators.\n\n| Area | What it does | More detail |\n|---|---|---|\n| Load tracking | Count loads by number plate in tonnes or cubic metres, attach time-stamped docket photos and export PDF or CSV at knock-off | [Truck load tracking by number plate](/industries/trucks-and-haulage/load-tracking) |\n| Truck earnings | Track every truck's revenue, service and maintenance costs, repayments and fuel burn in one view | [What each truck earns and costs](/industries/trucks-and-haulage/truck-earnings) |\n| Float shifts | Price floats with flat rates, distance thresholds and waiting time using Google Maps job-pin distances, and catch missed floats automatically | [Float shifts charged properly](/industries/trucks-and-haulage/float-shifts) |\n| Fleet register | Store company trucks with cubic metre capacities, dog trailers and customer quarry trucks by rego | [Trucks, trailers and quarry trucks](/features/plant-and-equipment/trucks-and-trailers) |\n| Prestarts and faults | Daily truck prestarts with fault alerts sent straight to the mechanic and shown on the dashboard until fixed | [Prestarts and fault reporting](/features/prestarts) |\n| Day dockets and invoicing | Pull loads, machine hours and float shifts into the master day docket and push draft invoices into Xero, MYOB or QuickBooks | [Day dockets and invoicing](/features/invoicing) |",
       screenshot: {
-        src: "/images/pages/wave2-float-fees.webp",
-        alt: "CivDocs Float Fees setup showing flat rates, distance thresholds and waiting time charges",
-        caption: "Set flat rates, per-kilometre distance thresholds and waiting time under Plant > Float Fees.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-trucks-list.webp",
+        alt: "CivDocs Plant Trucks register showing company trucks, trailers and customer quarry trucks",
+        caption: "CivDocs Plant Trucks register showing company trucks, trailers and customer quarry trucks",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

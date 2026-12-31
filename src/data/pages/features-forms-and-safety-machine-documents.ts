@@ -19,11 +19,12 @@ export const featuresFormsAndSafetyMachineDocuments: ContentPageData = {
     attribution: "Reece, Glade Civil",
   },
   screenshot: {
-    src: "/images/pages/features-prestarts.webp",
-    alt: "CivDocs Forms Plant and Equipment tab listing completed prestarts for machines and a truck, with View pre-start and Share pre-start",
-    caption: "Forms Plant and Equipment, with Machines and Pre starts completed tabs.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-machine-compliance.webp",
+    alt: "CivDocs Forms Machines tab listing each machine with its risk assessment, service history and documents",
+    caption: "CivDocs Forms Machines tab listing each machine with its risk assessment, service history and documents",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -41,11 +42,12 @@ export const featuresFormsAndSafetyMachineDocuments: ContentPageData = {
       h2: "Sending a machine's documents to an engineer or client",
       body: "1. Go to Forms > Machines.\n2. Tap Export data on the machine.\n3. Enter their mobile or email. They get a public link with the machine's documents.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment.webp",
-        alt: "CivDocs Plant Machines tab listing machines with photos, current hours, next service and last pre-start",
-        caption: "Plant machines with photos, current hours and last pre-start.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-machine-documents.webp",
+        alt: "CivDocs machine documents on a phone showing the risk assessment, service history, manual and insurance",
+        caption: "CivDocs machine documents on a phone showing the risk assessment, service history, manual and insurance",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

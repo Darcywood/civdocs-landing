@@ -18,11 +18,12 @@ export const featuresInvoicing: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-invoicing.webp",
-    alt: "CivDocs Ready to invoice panel listing plant hire jobs with earned, invoiced and owed amounts",
-    caption: "Ready to invoice on the CivDocs dashboard, with each job's earned and owed amounts.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-invoice-builder.webp",
+    alt: "CivDocs Create Invoice screen with day docket lines, rates and a total before syncing",
+    caption: "CivDocs Create Invoice screen with day docket lines, rates and a total before syncing",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

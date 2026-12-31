@@ -46,11 +46,12 @@ export const featuresFormsAndSafetySwms: ContentPageData = {
       h2: "SWMS sign-on by QR code",
       body: "To get the crew to sign a SWMS on site:\n\n1. Open the SWMS in Forms.\n2. Generate the QR code.\n3. The crew scan it and sign. Everyone who scans it gets the form through a public link.\n4. Once everyone's signed, the supervisor downloads the sign-off record for that SWMS for the day.\n\nWhether people must sign before starting on site is the company's call.",
       screenshot: {
-        src: "/images/pages/wave2-forms-swms.webp",
-        alt: "CivDocs Forms WHS tab listing SWMS documents, with View, Edit and Fill actions on a scanned Word SWMS",
-        caption: "SWMS in CivDocs Forms, ready to view, edit or fill in before the crew signs.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-swms-sign.webp",
+        alt: "CivDocs SWMS open on a phone for the crew to read and sign",
+        caption: "CivDocs SWMS open on a phone for the crew to read and sign",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

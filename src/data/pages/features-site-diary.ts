@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const featuresSiteDiary: ContentPageData = {
   slug: 'site-diary',
@@ -20,7 +19,14 @@ export const featuresSiteDiary: ContentPageData = {
     text: '"CivDocs saves us around 30 hours of admin every week, I can spend that time on site instead of stuck behind a desk."',
     attribution: 'Ryan, Campbell Earthmoving',
   },
-  screenshot: wave2Screenshots.siteDiary,
+  screenshot: {
+    src: '/images/device/m-site-diary-day.webp',
+    alt: 'CivDocs site diary on a phone with the day\'s notes, photos, plant and labour',
+    caption: 'CivDocs site diary on a phone with the day\'s notes, photos, plant and labour',
+    width: 940,
+    height: 2000,
+    device: 'phone',
+  },
   sections: [
     {
       id: 'the-paper-diary-and-the-photos-lost-in-phones',
@@ -31,7 +37,14 @@ export const featuresSiteDiary: ContentPageData = {
       id: 'what-goes-in-the-site-diary',
       h2: 'What goes in the site diary',
       body: "| Item | How it works |\n|---|---|\n| Dockets | A truck comes in, you take a photo of the docket and upload it. Select the project scope and add the dockets to it. See [docket photos](/features/site-diary/docket-photos). |\n| Checklist tasks | Admins and supervisors create tasks in Scheduling. They pop up in that employee's logbook to check off, and photos can be added to them. |\n| Notes and photos | What happened on site, to look back on later. Notes and photos can be tied to a project scope, to the job, or just to the site diary itself. See [daily checklist tasks, notes and site photos](/features/site-diary/daily-tasks-notes-photos). |\n| Plant and machines | Each machine has a day rate or an hourly rate. When it's added, you choose whether to use the hourly or the day rate. |\n| Labour hours | Timesheet hours, which get added to the project's cost. |\n| Materials | Materials used on site that day. |\n| Forms | Admins and supervisors can see which forms were completed on site that day. Forms aren't started from inside the site diary. |",
-      screenshot: wave2Screenshots.siteDiary,
+      screenshot: {
+        src: '/images/device/d-site-diary-desktop.webp',
+        alt: 'CivDocs Site Diary desktop view showing a project day with notes, photos, plant and labour',
+        caption: 'CivDocs Site Diary desktop view showing a project day with notes, photos, plant and labour',
+        width: 1600,
+        height: 1064,
+        device: 'desktop',
+      },
     },
     {
       id: 'plant-and-machines-in-the-diary',

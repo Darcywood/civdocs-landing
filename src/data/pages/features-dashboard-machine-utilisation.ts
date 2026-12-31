@@ -19,11 +19,12 @@ export const featuresDashboardMachineUtilisation: ContentPageData = {
     attribution: "Ryan, Campbell Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-dashboard-lower.webp",
-    alt: "CivDocs dashboard showing budget overspend by job, a Machine utilisation card at 3 percent of days, employee utilisation, services due and open faults",
-    caption: "Fleet and crew on the dashboard, with the Machine utilisation card compared with last month.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-machine-utilisation.webp",
+    alt: "CivDocs dashboard machine utilisation per machine compared with targets",
+    caption: "CivDocs dashboard machine utilisation per machine compared with targets",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

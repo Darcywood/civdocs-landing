@@ -19,11 +19,12 @@ export const featuresEmployeesAndOnboardingTicketsAndLicences: ContentPageData =
     attribution: "Jacko, Elev8 Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-prestarts.webp",
-    alt: "CivDocs Forms screen listing completed prestarts for machines and a truck, with View pre-start and Share pre-start",
-    caption: "Completed prestarts listed under Forms, one of the records kept against each worker.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-employee-tickets.webp",
+    alt: "CivDocs employee page showing tickets and licences with expiry dates and reminders",
+    caption: "CivDocs employee page showing tickets and licences with expiry dates and reminders",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -36,11 +37,12 @@ export const featuresEmployeesAndOnboardingTicketsAndLicences: ContentPageData =
       h2: "Tracking tickets and licences, step by step",
       body: "1. Go to Settings > Employees and open the employee.\n2. Add their tickets and licences with expiry dates, or have them add their own.\n3. Set up who gets the expiry reminders.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs machine detail for GRD-019 showing current hours, next service due at 2,000 hours, fuel levy method and rates",
-        caption: "A machine record with hours and the next service due, used for reminder-style tracking.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-onboarding-form.webp",
+        alt: "CivDocs onboarding on a phone where a new starter uploads tickets",
+        caption: "CivDocs onboarding on a phone where a new starter uploads tickets",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

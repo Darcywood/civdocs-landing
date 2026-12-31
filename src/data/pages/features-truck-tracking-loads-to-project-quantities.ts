@@ -35,7 +35,14 @@ export const featuresTruckTrackingLoadsToProjectQuantities: ContentPageData = {
       id: "worked-example-rock-coming-onto-a-project",
       h2: "Worked example: rock coming onto a project",
       body: "| Event | Quantity still to come in |\n|---|---|\n| Rock ordered for the project scope | 1,000 tonne |\n| A 30 tonne load comes in | 970 tonne |\n| The next loads come in | Each load comes off automatically |\n\nNo supervisor has to do it by hand. Supervisors see progress as quantities still to be done, but no dollar figures. Admins see everything, including progress and all the dollar figures, and employees see no progress and no dollar figures.",
-      screenshot: batch3cScreenshots.siteDiary,
+      screenshot: {
+        src: "/images/device/d-project-quantities.webp",
+        alt: "CivDocs project scope showing loads taken off the quantity still to come in",
+        caption: "CivDocs project scope showing loads taken off the quantity still to come in",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "where-the-loads-land-on-civil-projects-and-plant-hire-jobs",

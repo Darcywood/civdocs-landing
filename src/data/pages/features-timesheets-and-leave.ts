@@ -20,12 +20,27 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
     text: '"CivDocs saves us around 30 hours of admin every week, I can spend that time on site instead of stuck behind a desk."',
     attribution: 'Ryan, Campbell Earthmoving',
   },
-  screenshot: wave2Screenshots.payroll,
+  screenshot: {
+    src: '/images/device/m-timesheet-week.webp',
+    alt: 'CivDocs weekly timesheet on a phone with each day\'s hours and the weekly total',
+    caption: 'CivDocs weekly timesheet on a phone with each day\'s hours and the weekly total',
+    width: 940,
+    height: 2000,
+    device: 'phone',
+  },
   sections: [
     {
       id: 'timesheets-and-leave-in-one-place',
       h2: 'Timesheets and leave in one place',
       body: 'In the civil contractor view, the Timesheets menu holds My Leave, My Shifts, Approved Timesheets and Approved Leave. Timesheets are for civil contractor view mode. Plant hire view mode uses the [logbook](/features/logbook) instead.',
+      screenshot: {
+        src: '/images/device/m-leave-request.webp',
+        alt: 'CivDocs My Leave on a phone with an annual leave request filled in',
+        caption: 'CivDocs My Leave on a phone with an annual leave request filled in',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'logging-hours',

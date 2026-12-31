@@ -51,11 +51,12 @@ export const featuresLogbookAdminLogbookOverview: ContentPageData = {
       h2: "Syncing hours to payroll",
       body: "When employees do their logbooks, the hours sync through to payroll automatically once the supervisor signs off. If anything goes wrong, the admin can scroll to the bottom on that employee and click the sync button, which pushes all the hours through. This works for Xero, QuickBooks and MYOB. See [payroll](/features/payroll) for how hours reach payroll.",
       screenshot: {
-        src: "/images/pages/features-payroll.webp",
-        alt: "CivDocs weekly timesheet for Darcy Wood showing 41.5 hours, hours by project, day by day entries and Sync to Xero",
-        caption: "A weekly timesheet with hours by project and Sync to Xero at the bottom.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs operator logbook on a phone as the admin sees it when checking a day",
+        caption: "CivDocs operator logbook on a phone as the admin sees it when checking a day",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

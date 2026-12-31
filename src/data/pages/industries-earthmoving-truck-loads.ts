@@ -51,11 +51,12 @@ export const industriesEarthmovingTruckLoads: ContentPageData = {
       h2: "End of day export",
       body: "The export lists each truck's number plate as a header, with all its loads and the total tonnes underneath. Everything is time stamped. Download it or share it straight from the PDF viewer, ready to send to management.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment.webp",
-        alt: "CivDocs Plant screen with Machines, Combos, Trucks, Light Vehicles, Attachments, Float Fees and Site Equipment tabs",
-        caption: "Plant and equipment, including the Trucks tab for saved trucks.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-truck-loads-export.webp",
+        alt: "CivDocs end of day loads export on a phone with each truck's loads and tonnes",
+        caption: "CivDocs end of day loads export on a phone with each truck's loads and tonnes",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

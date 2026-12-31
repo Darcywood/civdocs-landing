@@ -18,11 +18,12 @@ export const featuresTimesheetsAndLeaveLeaveRequests: ContentPageData = {
     text: "Approved leave flows straight onto the employee's CivDocs timesheet and blocks them out in Scheduling so nobody accidentally rosters someone who is away.",
   },
   screenshot: {
-    src: "/images/pages/wave2-leave.webp",
-    alt: "CivDocs My Leave screen showing calendar leave requests and approval status",
-    caption: "Crew members pick dates on the calendar pop-up under My Leave and attach medical certificates for sick leave.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-leave-request.webp",
+    alt: "CivDocs My Leave on a phone with a leave request and dates selected",
+    caption: "CivDocs My Leave on a phone with a leave request and dates selected",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

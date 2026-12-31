@@ -19,11 +19,12 @@ export const integrationsXeroInvoicing: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-invoicing-builder.webp",
-    alt: "CivDocs Create Invoice screen showing master docket line items with machines, labour, attachments and a weekly total",
-    caption: "An invoice built from signed dockets, ready to land in Xero as a draft.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-invoice-builder.webp",
+    alt: "CivDocs Create Invoice screen with day docket lines ready to sync to Xero",
+    caption: "CivDocs Create Invoice screen with day docket lines ready to sync to Xero",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

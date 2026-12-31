@@ -19,11 +19,12 @@ export const industriesEarthmovingSiteDiary: ContentPageData = {
     attribution: "Cirsty, Bono's Excavations",
   },
   screenshot: {
-    src: "/images/pages/wave2-site-diary.webp",
-    alt: "CivDocs Site Diary for Palm Beach Carpark Test Job on Thursday 24 December, with notes, Materials in, Subbie, Add load and Add docket, and plant and labour empty for the day",
-    caption: "Site Diary for a selected project, with notes, load and docket buttons, and plant and labour for the day.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-site-diary-day.webp",
+    alt: "CivDocs earthworks site diary on a phone with notes, photos, plant and labour hours",
+    caption: "CivDocs earthworks site diary on a phone with notes, photos, plant and labour hours",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -46,11 +47,12 @@ export const industriesEarthmovingSiteDiary: ContentPageData = {
       h2: "Plant, prestarts and timesheets in the diary",
       body: "Each machine has a day rate or an hourly rate set up. When it's added to the site diary, you choose whether to use the hourly or the day rate. When an operator does their prestart, it grabs their name and the machine, so the machine shows up in the site diary already filled in with the operator's name and hours. The supervisor or admin just selects which costs they want and can change any hours if needed. See [machine hours from prestarts](/industries/earthmoving/machine-hours).\n\nWhen an employee does their timesheet and selects the project and project scope, it pops up in the site diary. The supervisor can edit the hours if they want, and the hours go onto the labour cost code for that project and project scope. Crew hours are covered on [civil contractor timesheets](/civil-contractors/timesheets).",
       screenshot: {
-        src: "/images/pages/wave2-timesheets.webp",
-        alt: "CivDocs Timesheets list showing crew members, weekly hours and the Timesheets menu with My Leave, My Shifts, Approve timesheets and Approve leave",
-        caption: "The Timesheets menu in civil contractor view, with each person's week of hours.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-site-diary-desktop.webp",
+        alt: "CivDocs Site Diary desktop view of an earthworks project day",
+        caption: "CivDocs Site Diary desktop view of an earthworks project day",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

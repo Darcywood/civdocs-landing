@@ -19,7 +19,14 @@ export const featuresSiteEquipmentCheckInCheckOut: ContentPageData = {
     text: "\"Perfect for tracking UTS/GPS and float movements.\"",
     attribution: "Reece, Glade Civil",
   },
-  screenshot: batch3cScreenshots.siteDiary,
+  screenshot: {
+    src: "/images/device/m-site-equipment-checkout.webp",
+    alt: "CivDocs Site Equipment on a phone showing gear checked out, ready to check back in",
+    caption: "CivDocs Site Equipment on a phone showing gear checked out, ready to check back in",
+    width: 940,
+    height: 2000,
+    device: "phone",
+  },
   sections: [
     {
       id: "nobody-knew-where-anything-was",

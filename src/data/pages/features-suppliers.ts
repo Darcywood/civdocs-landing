@@ -17,11 +17,12 @@ export const featuresSuppliers: ContentPageData = {
     text: "Every supplier's ABN, materials and supplies sit in one editable directory under Accounts > Companies, ready for jobs and Purchase Orders.",
   },
   screenshot: {
-    src: "/images/pages/wave2-clients.webp",
-    alt: "CivDocs Companies directory organising company profiles, contacts and job links",
-    caption: "Access both Suppliers and Clients under the three-dots menu > Accounts > Companies.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-suppliers.webp",
+    alt: "CivDocs Accounts Companies Suppliers list showing supplier names, ABNs and materials supplied",
+    caption: "CivDocs Accounts Companies Suppliers list showing supplier names, ABNs and materials supplied",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

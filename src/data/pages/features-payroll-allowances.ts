@@ -46,11 +46,12 @@ export const featuresPayrollAllowances: ContentPageData = {
       h2: "The allowance list",
       body: "| Allowance | How it works |\n|---|---|\n| Long-distance travel | Distance threshold from the yard and a rate per km, with the distance worked out automatically |\n| Yard fuel | Employees enter fuel taken from the yard. Company fuel can come out of pay, or fuel they paid for can be reimbursed |\n| Meal, trip, site and others | Generic allowances already set up |\n| Custom allowances | Make your own, for example an asbestos allowance |\n| From Xero | Allowances are also pulled in from Xero |",
       screenshot: {
-        src: "/images/pages/features-logbook.webp",
-        alt: "CivDocs logbook for Darcy Wood showing a completed prestart, 9 hours 30 minutes logged, a UTS attachment and a Sync to Xero button",
-        caption: "The plant hire logbook, where crew log hours and claim allowances with the day.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone where travel hours are logged for the day",
+        caption: "CivDocs logbook on a phone where travel hours are logged for the day",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

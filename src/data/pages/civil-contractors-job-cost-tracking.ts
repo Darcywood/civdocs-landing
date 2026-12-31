@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const civilContractorsJobCostTracking: ContentPageData = {
   slug: 'job-cost-tracking',
@@ -21,7 +20,14 @@ export const civilContractorsJobCostTracking: ContentPageData = {
     text: '"Being able to track costs between the earthworks and concrete sides of a project, so I can see exactly where we\'re making money."',
     attribution: 'Riley, RMF Concreting',
   },
-  screenshot: wave2Screenshots.siteDiary,
+  screenshot: {
+    src: '/images/device/d-project-costs.webp',
+    alt: 'CivDocs project cost tracking showing labour, plant and materials costs by project scope',
+    caption: 'CivDocs project cost tracking showing labour, plant and materials costs by project scope',
+    width: 1600,
+    height: 1064,
+    device: 'desktop',
+  },
   sections: [
     {
       id: 'why-job-costs-only-showed-up-at-the-end-of-the-month',
@@ -37,6 +43,14 @@ export const civilContractorsJobCostTracking: ContentPageData = {
       id: 'project-scopes-and-cost-codes',
       h2: 'Project scopes and cost codes',
       body: 'A project scope is a measurable piece of work, like 300 m of subsoil drain or 2,500 t of rock. Each scope has cost codes for labour, plant and materials, and the budget sits inside those cost codes, so budget against actual compares like with like.\n\nCivDocs comes with common cost codes, for example 3100-L, 3100-P and 3100-M for rock install labour, plant and materials, and you can add your own to match how you track costs. This page covers how the costs get onto each scope. For the owner\'s view across all projects, see the [owner dashboard](/features/dashboard), which shows each project as on target, running hot or over budget.',
+      screenshot: {
+        src: '/images/device/d-project-scopes.webp',
+        alt: 'CivDocs project scopes and cost codes set up for a civil project',
+        caption: 'CivDocs project scopes and cost codes set up for a civil project',
+        width: 1600,
+        height: 1064,
+        device: 'desktop',
+      },
     },
     {
       id: 'the-site-diary-is-where-the-supervisor-checks-the-costs',
@@ -47,7 +61,14 @@ export const civilContractorsJobCostTracking: ContentPageData = {
       id: 'truck-loads-come-off-the-quantity-still-to-come-in',
       h2: 'Truck loads come off the quantity still to come in',
       body: 'On civil projects, each truck load lands on the project scope as a cost, especially when the docket is attached. It also comes off the quantity still to come in, automatically. If 1,000 tonne of rock is ordered and a 30 tonne load comes in, 970 tonne is left, with no supervisor working it out by hand.',
-      screenshot: wave2Screenshots.quarryTrucks,
+      screenshot: {
+        src: '/images/device/m-site-diary-day.webp',
+        alt: 'CivDocs site diary on a phone where the supervisor checks the day\'s costs',
+        caption: 'CivDocs site diary on a phone where the supervisor checks the day\'s costs',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'who-sees-the-dollar-figures',

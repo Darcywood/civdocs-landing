@@ -45,6 +45,14 @@ export const featuresPurchaseOrders: ContentPageData = {
       id: "when-the-supplier-invoice-arrives",
       h2: "When the supplier invoice arrives",
       body: "1. Upload or drop in the supplier's invoice.\n2. CivDocs matches it against the PO. Check any differences before approving it.\n\nSupplier invoices that nobody could match to a job are matched against the PO instead.",
+      screenshot: {
+        src: "/images/device/d-po-invoice-match.webp",
+        alt: "CivDocs purchase order with the supplier invoice matched against it",
+        caption: "CivDocs purchase order with the supplier invoice matched against it",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "purchase-orders-and-xero",

@@ -46,7 +46,14 @@ export const featuresTruckTracking: ContentPageData = {
       id: 'end-of-day-export',
       h2: 'End of day export',
       body: "At the end of the day, click Export data and export as a PDF or CSV. Each truck's number plate is a header, with all its loads and the total tonnes underneath, and everything is time stamped. Download it or share it straight from the PDF viewer, ready to send to management.",
-      screenshot: wave2Screenshots.quarryTrucks,
+      screenshot: {
+        src: '/images/device/m-truck-loads-export.webp',
+        alt: 'CivDocs end of day truck loads export on a phone with each plate\'s loads and total tonnes',
+        caption: 'CivDocs end of day truck loads export on a phone with each plate\'s loads and total tonnes',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'checking-quarry-invoices-against-site-dockets',

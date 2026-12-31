@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const featuresSiteDocsCsvToKmlSurveyFiles: ContentPageData = {
   slug: 'csv-to-kml-survey-files',
@@ -21,7 +20,14 @@ export const featuresSiteDocsCsvToKmlSurveyFiles: ContentPageData = {
     text: '"I don\'t have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it\'s stayed that way."',
     attribution: 'Jacko, Elev8 Earthworks',
   },
-  screenshot: wave2Screenshots.siteDocs,
+  screenshot: {
+    src: '/images/device/d-survey-kml.webp',
+    alt: 'CivDocs survey CSV to KML screen listing control points with a datum option',
+    caption: 'CivDocs survey CSV to KML screen listing control points with a datum option',
+    width: 1600,
+    height: 1064,
+    device: 'desktop',
+  },
   sections: [
     {
       id: 'finding-the-right-control-points-on-site',
@@ -32,7 +38,14 @@ export const featuresSiteDocsCsvToKmlSurveyFiles: ContentPageData = {
       id: 'how-to-make-a-kml-from-a-survey-csv',
       h2: 'How to make a KML from a survey CSV',
       body: "1. Open [Site Docs](/features/site-docs) for the job.\n2. Upload a CSV of the job's points.\n3. Select the zone and the datum and geoid: GDA94 or GDA2020 with AUSGeoid. This works for Australia only.\n4. CivDocs creates the KML.\n5. Open the KML on a map in the CivDocs app to see where everything is.",
-      screenshot: wave2Screenshots.siteDocs,
+      screenshot: {
+        src: '/images/device/m-site-docs-list.webp',
+        alt: 'CivDocs Site Docs on a phone showing survey files and control points for a job',
+        caption: 'CivDocs Site Docs on a phone showing survey files and control points for a job',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'datum-and-geoid-options',

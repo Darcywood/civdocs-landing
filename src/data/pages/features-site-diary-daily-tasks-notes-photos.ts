@@ -18,11 +18,12 @@ export const featuresSiteDiaryDailyTasksNotesPhotos: ContentPageData = {
     text: "Search back through any previous day's tasks, notes and site photos inside the job or project, and click Export Data whenever you need a record.",
   },
   screenshot: {
-    src: "/images/pages/wave2-site-diary.webp",
-    alt: "CivDocs Site Diary showing daily notes, photos, checklist tasks, plant and dockets",
-    caption: "Pick the job or project at the top and log daily notes, photos, dockets and tasks in one place.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-site-diary-day.webp",
+    alt: "CivDocs site diary on a phone with daily notes, site photos and checklist tasks",
+    caption: "CivDocs site diary on a phone with daily notes, site photos and checklist tasks",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresSiteDiaryDailyTasksNotesPhotos: ContentPageData = {
       h2: "How daily tasks, notes, photos and permissions work",
       body: "| Element | How it works in Site Diary |\n|---|---|\n| Notes and photos | Log what happened on site and attach photos directly to a project scope, to the job or to the site diary itself |\n| Checklist tasks | Admins and supervisors create tasks in [Scheduling](/features/scheduling). They pop up in that employee's logbook to check off, with photos attached as proof |\n| Dockets, plant and labour | Day dockets, prestart-linked machines (hourly or day rate), timesheet labour hours and materials all sit in the same daily record |\n| Completed forms visibility | Admins and supervisors can see which safety or custom forms were completed on site that day (forms are started under Forms, not inside the diary) |\n| Search and export | Search back through previous days to inspect people's tasks and photos, or click **Export Data** inside the job or project |",
       screenshot: {
-        src: "/images/pages/wave2-scheduling.webp",
-        alt: "CivDocs Scheduling board where supervisors hover over a crew member to assign daily tasks",
-        caption: "Create tasks in Scheduling by hovering over an employee; they appear in that worker's logbook and feed back into the Site Diary.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-site-diary-desktop.webp",
+        alt: "CivDocs Site Diary desktop view of a project day with notes, photos and tasks",
+        caption: "CivDocs Site Diary desktop view of a project day with notes, photos and tasks",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

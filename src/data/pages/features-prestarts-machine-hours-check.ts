@@ -19,11 +19,12 @@ export const featuresPrestartsMachineHoursCheck: ContentPageData = {
     attribution: "Jacko, Elev8 Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-plant-and-equipment.webp",
-    alt: "CivDocs Plant Machines tab listing machines with current hours, next service and last pre-start",
-    caption: "Plant machines with current hours, next service and last pre-start.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-prestart-step1.webp",
+    alt: "CivDocs prestart step 1 on a phone where machine hours are checked against the last prestart",
+    caption: "CivDocs prestart step 1 on a phone where machine hours are checked against the last prestart",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -41,11 +42,12 @@ export const featuresPrestartsMachineHoursCheck: ContentPageData = {
       h2: "The check against the last prestart",
       body: "Hours are checked against the last prestart for that machine. If they go backwards or jump way up, a pop-up asks if they're sure they want to overwrite it. Then the operator taps Next to go to step 2.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs machine page for GRD-019 showing current hours of 2,850 and next service due at 2,000 hrs",
-        caption: "A machine record with current hours and next service due.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-machine-profile.webp",
+        alt: "CivDocs machine page for GRD-019 showing current hours and next service due",
+        caption: "CivDocs machine page for GRD-019 showing current hours and next service due",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

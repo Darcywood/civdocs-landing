@@ -18,11 +18,12 @@ export const industriesTrucksAndHaulageTruckEarnings: ContentPageData = {
     text: "Every truck's revenue, service costs, finance repayments and fuel burn sit in one Earnings and upkeep tab, for both owned and hired-in trucks.",
   },
   screenshot: {
-    src: "/images/pages/wave2-machine-profitability.webp",
-    alt: "CivDocs Earnings and upkeep view showing revenue, maintenance costs, repayments and profit",
-    caption: "Pick any date range to see revenue against maintenance, repayments and fuel cost.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-truck-earnings.webp",
+    alt: "CivDocs Earnings and upkeep for a truck showing revenue, servicing, repayments and net profit",
+    caption: "CivDocs Earnings and upkeep for a truck showing revenue, servicing, repayments and net profit",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
