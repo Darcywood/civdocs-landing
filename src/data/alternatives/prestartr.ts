@@ -306,7 +306,7 @@ export const prestartrAlternatives: ListPageData = {
             name: "Why do Australian contractors look for a Prestartr alternative?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Prestartr uses tiered per-user, per-month pricing across Lite, Pro and Admin roles and requires booking a demo to get started. Contractors running civil crews and plant hire fleets often want one system that connects prestarts directly to maintenance records, machine profitability, automatic EBA and CFMEU allowances and accounting draft invoices, with a 14 day free trial to test on real jobs first."
+              text: "Prestartr uses tiered per-user, per-month pricing across Lite, Pro and Admin roles (prestartr.com/pricing) and requires booking a demo to get started. Contractors running civil crews and plant hire fleets often want one system that connects prestarts directly to maintenance records, machine profitability, automatic EBA and CFMEU allowances and accounting draft invoices, with a 14 day free trial to test on real jobs first."
             }
           },
           {
@@ -323,6 +323,14 @@ export const prestartrAlternatives: ListPageData = {
             acceptedAnswer: {
               "@type": "Answer",
               text: "Yes. CivDocs tracks custom service intervals and breakdown repairs with parts and costs, and lets you export a machine's complete service history as a PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Does CivDocs handle both civil projects and wet or dry plant hire?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. CivDocs runs civil projects (master scopes, P/M/L/S cost codes, budget vs actual, AI bill matching, variations and dayworks) alongside wet hire, dry hire and crane hire jobs in the same system."
             }
           },
           {

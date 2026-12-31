@@ -12,11 +12,9 @@ const quarrylink: ComparisonData = {
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nQuarryLink is Australian quarry management software. Its site covers quotes with customer-specific pricing, jobs, a dispatch board for your own fleet and subcontracted hauliers, weighbridge readings, digital dockets and proof of delivery, a driver app with pre-start checks, and invoicing from completed dockets. It connects to Xero, MYOB Business and MYOB Greentree, is priced per docket, and offers a free QuarryLink Week trial after a discovery call and demo.",
   quickAnswer:
-    "CivDocs suits Australian businesses that run a quarry alongside trucks, plant hire or civil work and want it all in one system. QuarryLink suits quarries that mainly need quotes, dispatch, weighbridge dockets and invoicing.",
+    "CivDocs suits Australian businesses that run a quarry alongside trucks, plant hire or civil work and want it all in one system. QuarryLink is built around quarry quotes, dispatch, weighbridge dockets and invoicing.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where QuarryLink is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {
@@ -208,7 +206,7 @@ const quarrylink: ComparisonData = {
   howToSwitch: {
     heading: "How to switch from QuarryLink to CivDocs",
     body:
-      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your quarry clients, trucks and material prices, then start with one live quarry docket run and keep QuarryLink running until monthly invoicing is coming through CivDocs. If you need a direct weighbridge hardware connection, check that before you switch, because the CivDocs docs do not mention one. You can also book a call and we will go through it with you. CivDocs does not claim an automatic import from QuarryLink.",
+      "Start a 14 day free trial with no credit card. CivDocs is set up in a day. Add your quarry clients, trucks and material prices, then start with one live quarry docket run and keep QuarryLink running until monthly invoicing is coming through CivDocs. You can also book a call and we will go through it with you. CivDocs does not claim an automatic import from QuarryLink.",
   },
   faq: [
     {

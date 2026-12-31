@@ -12,11 +12,9 @@ const simpro: ComparisonData = {
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nSimpro is field service management software. Its site lists industries like electrical, plumbing, HVAC, security and fire protection, and covers quoting, scheduling, dispatch, inventory, invoicing and job costing, with its Simpro Lightning AI features. It connects with Xero, MYOB and QuickBooks, and instead of a self-serve trial it offers a guided demo with a consultant.',
   quickAnswer:
-    'CivDocs suits Australian civil contractors and plant hire businesses whose work is machines, hours, dockets, loads and progress claims. Simpro suits service trade businesses such as electrical, plumbing, HVAC, security and fire protection.',
+    'CivDocs suits Australian civil contractors and plant hire businesses whose work is machines, hours, dockets, loads and progress claims. Simpro is built around service trade businesses such as electrical, plumbing, HVAC, security and fire protection.',
   proof:
     'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
-  disclosure:
-    'We make CivDocs. We have noted where Simpro is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
   checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
   lastChecked: 'December 2026',
   howWeCompared: {

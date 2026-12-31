@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Getting Started Guides | CivDocs';
 const DESCRIPTION =
@@ -15,11 +16,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: 'Set up CivDocs for civil contracting or plant hire with step-by-step guides.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { FreeToolPageView } from '@/components/free-tools/FreeToolPages';
 import MachineUtilisationCalculator from '@/components/free-tools/MachineUtilisationCalculator';
 import { machineUtilisationCalculator } from '@/data/free-tools/calculators';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const page = machineUtilisationCalculator;
 const PAGE_URL = `https://www.civdocs.com.au${page.path}`;
@@ -17,6 +18,8 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

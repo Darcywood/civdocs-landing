@@ -4,6 +4,7 @@ import Link from 'next/link'
 import MarketingJsonLd from '@/components/marketing/MarketingJsonLd'
 import StartTrialForm from '@/app/start-trial/_components/StartTrialForm'
 import WebsiteSignupBeacon from './_components/WebsiteSignupBeacon'
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 export const metadata: Metadata = {
   title: 'Start your free trial | CivDocs',
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 }
 

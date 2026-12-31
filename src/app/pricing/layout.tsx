@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'CivDocs Pricing: Civil Contractor and Plant Hire Software';
 const DESCRIPTION =
@@ -16,11 +17,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: DESCRIPTION,
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

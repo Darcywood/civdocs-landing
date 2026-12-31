@@ -206,7 +206,7 @@ export default function ComparisonPage({ data }: ComparisonPageProps) {
   ];
   const disclosure =
     data.disclosure ??
-    `We make CivDocs. We have noted where ${data.competitor} is the better fit, and we checked the facts on this page against public product docs as of December 2026.`;
+    `We make CivDocs. We checked the facts on this page against public product docs as of December 2026.`;
   const checkedBy = data.checkedBy ?? 'Checked by Darcy Wood, Founder of CivDocs';
   const lastChecked = data.lastChecked ?? 'December 2026';
   const howWeCompared = data.howWeCompared;

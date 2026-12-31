@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import TrademarkNotice from '@/components/legal/TrademarkNotice';
 import { comparisons } from '@/data/comparisons/index';
 import { escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const HUB_TITLE = 'CivDocs vs Competitors (2026): Civil and Plant Hire Software Compared';
 const HUB_DESCRIPTION =
@@ -22,11 +23,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: HUB_TITLE,
     description: HUB_DESCRIPTION,
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

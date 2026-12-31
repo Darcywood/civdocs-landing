@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { HubPageView } from '@/components/free-tools/FreeToolPages';
 import { templatesHub } from '@/data/free-tools/hubs';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const page = templatesHub;
 const PAGE_URL = `https://www.civdocs.com.au${page.path}`;
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

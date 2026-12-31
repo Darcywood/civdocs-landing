@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Switching Between Civil Contractor and Plant Hire Views | CivDocs';
 const DESCRIPTION =
@@ -16,11 +17,15 @@ export const metadata: Metadata = {
     type: 'article',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Switching Between Views | CivDocs',
     description: 'Switch CivDocs between civil contractor and plant hire modes.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

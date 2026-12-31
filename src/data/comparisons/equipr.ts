@@ -12,11 +12,9 @@ const equipr: ComparisonData = {
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nEQUIPR is software for operated plant hire. Its site covers drag-and-drop allocations and scheduling, mobile dockets and timesheets with signatures and geolocation stamps, invoicing from completed dockets, licence and induction tracking, fleet servicing through EQUIPR Guardian, and reports on utilisation and job profitability. It integrates with Xero, MYOB, QuickBooks and other accounting software via API, and asks you to book a free consultation.",
   quickAnswer:
-    "CivDocs suits Australian plant hire, earthmoving, civil and quarry businesses that want every attachment, float, load and material charged and invoiced without retyping. EQUIPR suits operated plant hire teams that mainly need allocations, mobile dockets, compliance and invoicing from completed dockets.",
+    "CivDocs suits Australian plant hire, earthmoving, civil and quarry businesses that want every attachment, float, load and material charged and invoiced without retyping. EQUIPR is built around operated plant hire allocations, mobile dockets, compliance and invoicing from completed dockets.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where EQUIPR is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {

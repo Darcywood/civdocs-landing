@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Privacy Policy | CivDocs';
 const DESCRIPTION =
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

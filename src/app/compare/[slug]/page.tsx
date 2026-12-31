@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { comparisons, comparisonsBySlug } from '@/data/comparisons/index';
 import ComparisonPage from '@/components/compare/ComparisonPage';
 import { buildComparisonJsonLd, escapeJsonLd } from '@/components/compare/ComparisonJsonLd';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -31,11 +32,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       siteName: 'CivDocs',
       locale: 'en_AU',
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title: data.titleTag,
       description: data.metaDescription,
+      images: [DEFAULT_TWITTER_IMAGE],
     },
   };
 }

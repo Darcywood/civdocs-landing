@@ -12,11 +12,9 @@ const neoIntelligence: ComparisonData = {
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nNeo Intelligence is Australian subcontractor operations software. Its site covers project scheduling, crew management, equipment management, digital timesheets, EBA and award interpretation, payroll integration, site diaries and site forms, used from an Admin Console in the office and a Field App on site. It lists civil construction among the subcontractors it serves, and pricing is in packages based on workforce size and needs, worked out through a demo.",
   quickAnswer:
-    "CivDocs suits Australian civil and plant hire businesses that bill for machines, dockets, loads and materials as well as labour. Neo Intelligence suits subcontractors that mainly need crew scheduling, timesheets, EBA payroll and site diaries.",
+    "CivDocs suits Australian civil and plant hire businesses that bill for machines, dockets, loads and materials as well as labour. Neo Intelligence is built around crew scheduling, timesheets, EBA payroll and site diaries for subcontractors.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where Neo Intelligence is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {

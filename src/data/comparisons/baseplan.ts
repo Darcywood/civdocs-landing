@@ -12,11 +12,9 @@ const baseplan: ComparisonData = {
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nBaseplan is equipment rental ERP software. Its site covers rental management with quoting, contracts and fleet tracking, service and repair, parts, CRM, financials, manufacturing, and a transport module for transport requests, drivers and fleet tracking. It's aimed at rental, dealership and service operations, including heavy equipment, construction, aerial and access, pump and power, and scaffolding, and asks you to book a demo.",
   quickAnswer:
-    "CivDocs suits Australian operated plant hire, earthmoving, civil contracting and quarry businesses that bill machines by the hour from dockets. Baseplan suits rental, dealership and service operations built around contracts, service, parts and finance.",
+    "CivDocs suits Australian operated plant hire, earthmoving, civil contracting and quarry businesses that bill machines by the hour from dockets. Baseplan is built around rental, dealership and service operations covering contracts, service, parts and finance.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where Baseplan is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {

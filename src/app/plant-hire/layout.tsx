@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Plant Hire Software Australia: Docket Software from Logbook to Invoice | CivDocs';
 const DESCRIPTION =
@@ -15,11 +16,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Plant Hire Software Australia | CivDocs',
     description: 'Plant hire logbooks, digital day dockets and invoicing from dockets. Built for Australian plant hire companies.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

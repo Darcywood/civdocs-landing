@@ -353,6 +353,22 @@ export const digitalPrestartChecklistAppAustralia: ListPageData = {
               "@type": "Answer",
               text: "Not with CivDocs. Prestarts, fault reports, breakdown repairs, custom service intervals and full PDF service history exports all sit on the same machine record."
             }
+          },
+          {
+            "@type": "Question",
+            name: "Can operators complete prestarts for a combo or multiple machines in one day?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. CivDocs supports combos with a prestart for every item, and lets operators switch machines or add a second job during the day without losing their logbook hours."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Does CivDocs have free prestart checklist templates we can view first?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. You can check our free plant prestart checklist, excavator prestart checklist, dozer prestart checklist, loader prestart checklist and tipper prestart checklist templates, or jump straight into a 14 day free trial."
+            }
           }
         ]
       }

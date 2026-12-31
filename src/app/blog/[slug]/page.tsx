@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import { BlogMarkdown } from '@/components/blog/BlogMarkdown';
 import { getAllSlugs, getPostBySlug, stripMarkdownTitle } from '@/lib/blog';
 import { FOUNDER_HEADSHOT, FOUNDER_ID, FOUNDER_LINKS, FOUNDER_PAGE_URL } from '@/lib/founder';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const SITE = 'https://www.civdocs.com.au';
 
@@ -36,11 +37,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: 'CivDocs',
       type: 'article',
       locale: 'en_AU',
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title: post.title,
       description: post.description,
+      images: [DEFAULT_TWITTER_IMAGE],
     },
     robots: { index: true, follow: true },
   };

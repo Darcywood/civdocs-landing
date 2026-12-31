@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 export const metadata: Metadata = {
   title: 'Book a Quick CivDocs Fit Check',
@@ -13,11 +14,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Book a Quick CivDocs Fit Check',
     description: 'Book a 15-minute chat to see if CivDocs fits your business.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

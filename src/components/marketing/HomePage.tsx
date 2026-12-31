@@ -45,6 +45,7 @@ export default function Home() {
       "width": 1000,
       "height": 400,
     },
+    "image": "https://www.civdocs.com.au/og/homepage.png",
     "sameAs": [
       ...CIVDOCS_SAME_AS,
       "https://www.youtube.com/@CivDocs",
@@ -84,6 +85,7 @@ export default function Home() {
     "description": "All-in-one civil construction software: digital pre-starts, timesheets, plant hire logbooks, cost tracking, and AI-powered insights. Start free trial.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": ["Web", "iOS", "Android"],
+    "image": "https://www.civdocs.com.au/og/homepage.png",
     "offers": {
       "@type": "Offer",
       "price": "0",

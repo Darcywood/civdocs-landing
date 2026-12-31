@@ -189,6 +189,14 @@ const varicon: ComparisonData = {
           },
           {
             "@type": "Question",
+            name: "Which is better if we run both civil projects and plant hire?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "CivDocs is built for businesses running both civil projects and wet hire, dry hire or crane hire fleets. You can manage project budgets alongside hourly hire dockets, attachments, float fees, machine profitability and maintenance in one system."
+            }
+          },
+          {
+            "@type": "Question",
             name: "Does CivDocs handle EBA and CFMEU allowances automatically?",
             acceptedAnswer: {
               "@type": "Answer",

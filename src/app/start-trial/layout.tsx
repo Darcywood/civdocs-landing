@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 export const metadata: Metadata = {
   title: 'Start Your Free Trial | CivDocs',
@@ -14,11 +15,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Start Your Free Trial | CivDocs',
     description: '14 days free, no credit card required. Built for civil contractors.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

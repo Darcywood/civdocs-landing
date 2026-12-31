@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import BuildPageContent from './_components/BuildPageContent';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const PAGE_URL = 'https://www.civdocs.com.au/free-tools/risk-assessment/build';
 
@@ -17,6 +18,8 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     type: 'website',
     siteName: 'CivDocs',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

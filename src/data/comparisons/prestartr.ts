@@ -211,6 +211,14 @@ const prestartr: ComparisonData = {
           },
           {
             "@type": "Question",
+            name: "Does CivDocs support crane hire as well as earthmoving fleets?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. CivDocs supports mobile, Franna and all-terrain crane fleets alongside excavators, graders, dozers, loaders, rollers, tippers and combos for prestarts, operator dockets, maintenance, scheduling, EBA allowances and invoicing."
+            }
+          },
+          {
+            "@type": "Question",
             name: "How does CivDocs pricing compare to Prestartr?",
             acceptedAnswer: {
               "@type": "Answer",
