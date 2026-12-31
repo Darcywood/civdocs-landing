@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Free Capability Statement Generator | CivDocs';
 const DESCRIPTION =
@@ -15,11 +16,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: 'Free capability statement generator for Australian civil contractors and plant hire.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

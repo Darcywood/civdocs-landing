@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { FOUNDER_HEADSHOT, FOUNDER_ID, FOUNDER_LINKS, founderGraph } from '@/lib/founder';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const SITE = 'https://www.civdocs.com.au';
 
@@ -20,12 +21,16 @@ export const metadata: Metadata = {
     siteName: 'CivDocs',
     type: 'profile',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'About | CivDocs — Civil Construction Management Software',
     description:
       'Purpose-built civil construction management software for Australian contractors — learn about CivDocs and why it exists.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
   robots: { index: true, follow: true },
 };

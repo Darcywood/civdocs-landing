@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "CivDocs",
     images: [
       {
-        url: "/og/homepage.png",
+        url: "https://www.civdocs.com.au/og/homepage.png",
         width: 1200,
         height: 627,
         alt: "CivDocs homepage on desktop and phone",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "CivDocs - Construction Management Software for Civil",
     description: "Pre-starts, timesheets, plant logbooks, and real-time cost tracking — all in one system.",
-    images: ["/og/homepage.png"],
+    images: ["https://www.civdocs.com.au/og/homepage.png"],
   },
 };
 

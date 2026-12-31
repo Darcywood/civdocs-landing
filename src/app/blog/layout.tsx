@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const SITE = 'https://www.civdocs.com.au';
 const TITLE = 'Blog | CivDocs: Civil construction and plant hire';
@@ -17,6 +18,8 @@ export const metadata: Metadata = {
     siteName: 'CivDocs',
     type: 'website',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
 };

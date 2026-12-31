@@ -5,18 +5,16 @@ const safetyculture: ComparisonData = {
   slug: "civdocs-vs-safetyculture",
   competitor: "SafetyCulture",
   competitorShort: "SafetyCulture",
-  titleTag: "CivDocs vs SafetyCulture (2026): Prestart and Civil Software Compared",
+  titleTag: "CivDocs vs SafetyCulture: Prestart and Civil Software Compared",
   metaDescription:
     "CivDocs vs SafetyCulture (now Mitti) for Australian civil and plant hire businesses. Compare prestarts, inspections, forms, logbooks, dockets, payroll, invoicing and trials.",
   h1: "CivDocs vs SafetyCulture: The Deeper Fit for Australian Civil and Plant Hire Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nSafetyCulture, now called Mitti (by SafetyCulture), is a workplace operations app for frontline teams. Its site covers inspections, issue reporting, task management, training, asset maintenance, contractor management, document management, sign on and analytics, across industries from hospitality and construction to manufacturing and retail. It has a free plan for small teams and paid per-seat plans.",
   quickAnswer:
-    "CivDocs suits Australian civil contractors, plant hire companies and quarries that want prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs in one system. SafetyCulture, now called Mitti, suits frontline teams across many industries that mainly need inspections, training and compliance.",
+    "CivDocs suits Australian civil contractors, plant hire companies and quarries that want prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs in one system. SafetyCulture, now called Mitti, is built around inspections, training and compliance for frontline teams across many industries.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where SafetyCulture is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {
@@ -191,13 +189,6 @@ const safetyculture: ComparisonData = {
     body:
       "The Mitti (by SafetyCulture) pricing page lists a Free plan for small teams of up to 10, a Premium plan charged per seat, custom Enterprise pricing, and location-based pricing for multi-site operations.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When SafetyCulture is the better pick",
-    body:
-      "SafetyCulture, now Mitti, describes itself as the operations system for every site, shift and standard, used by frontline teams across hospitality, construction, manufacturing and retail for inspections, training, assets and compliance. If you mainly need a general inspections and training app across mixed sites, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -254,7 +245,7 @@ const safetyculture: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default safetyculture;

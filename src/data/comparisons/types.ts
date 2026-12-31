@@ -101,6 +101,8 @@ export interface ComparisonData {
     bullets: string[];
   };
   faq: FaqItem[];
+  closingHeading?: string;
+  closingBody?: string;
   /** ISO date strings for schema */
   datePublished: string;
   dateModified: string;

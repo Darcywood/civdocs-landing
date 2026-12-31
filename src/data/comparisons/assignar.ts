@@ -5,18 +5,16 @@ const assignar: ComparisonData = {
   slug: 'civdocs-vs-assignar',
   competitor: 'Assignar',
   competitorShort: 'Assignar',
-  titleTag: 'CivDocs vs Assignar (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs Assignar: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs Assignar for Australian civil contractors and plant hire. Compare logbooks, day dockets, floats, attachments, payroll, invoicing, job costs and free trials.',
   h1: 'CivDocs vs Assignar: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nAssignar is operations software for civil contractors. Its site covers scheduling crews and equipment, tracking time and work, digital forms, reporting and integrations, and equipment allocation, prestarts and defects, utilisation and hire rates. It syncs field data to accounting systems, pricing is tailored with a custom quote after a demo, and it offers a test drive booked through a demo.',
   quickAnswer:
-    'CivDocs suits Australian civil and plant hire businesses that want every attachment, float, load and material charged and invoiced without retyping. Assignar suits civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre.',
+    'CivDocs suits Australian civil and plant hire businesses that want every attachment, float, load and material charged and invoiced without retyping. Assignar is built around civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre.',
   proof:
     'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
-  disclosure:
-    'We make CivDocs. We have noted where Assignar is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
   checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
   lastChecked: 'December 2026',
   howWeCompared: {
@@ -226,13 +224,6 @@ const assignar: ComparisonData = {
     body:
       'Assignar doesn\'t publish prices. Its pricing page says pricing is tailored to your team\'s needs and asks you to book a demo for a custom quote.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When Assignar is the better pick',
-    body:
-      'Assignar\'s site is aimed at civil contractors managing crews, equipment, compliance and project performance, with scheduling and field capture at the centre. If that is the main job you need the software to do, that\'s where its site puts its focus.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want every attachment, float, load and material charged and invoiced without retyping, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -293,7 +284,7 @@ const assignar: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default assignar;

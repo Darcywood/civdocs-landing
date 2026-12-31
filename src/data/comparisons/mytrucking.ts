@@ -5,18 +5,16 @@ const mytrucking: ComparisonData = {
   slug: "civdocs-vs-mytrucking",
   competitor: "MyTrucking",
   competitorShort: "MyTrucking",
-  titleTag: "CivDocs vs MyTrucking (2026): Trucking and Plant Hire Software Compared",
+  titleTag: "CivDocs vs MyTrucking: Trucking and Plant Hire Software Compared",
   metaDescription:
     "CivDocs vs MyTrucking for Australian haulage, tipper, plant hire and civil businesses. Compare truck loads, job dispatch, dockets, invoicing, payroll and free trials.",
   h1: "CivDocs vs MyTrucking: The Deeper Fit for Australian Haulage, Plant Hire and Civil Businesses",
   summary:
     "If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It's built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it's set up in a day.\n\nMyTrucking is transport management software built for Australian transport operators. Its site covers managing jobs without diaries and spreadsheets, keeping drivers and dispatchers connected with live updates, and invoicing integrated with Xero and MYOB. Pricing is per vehicle used each month, with no contracts and no setup costs.",
   quickAnswer:
-    "CivDocs suits Australian tipper, haulage, plant hire and civil businesses whose trucks work alongside machines, floats and civil jobs. MyTrucking suits transport operators that mainly need job management, driver updates and invoicing for moving goods.",
+    "CivDocs suits Australian tipper, haulage, plant hire and civil businesses whose trucks work alongside machines, floats and civil jobs. MyTrucking is built around job management, driver updates and invoicing for transport operators moving goods.",
   proof:
     "Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.",
-  disclosure:
-    "We make CivDocs. We have noted where MyTrucking is the better fit, and we checked the facts on this page against public product docs as of December 2026.",
   checkedBy: "Checked by Darcy Wood, Founder of CivDocs",
   lastChecked: "December 2026",
   howWeCompared: {
@@ -191,13 +189,6 @@ const mytrucking: ComparisonData = {
     body:
       "MyTrucking publishes per vehicle pricing: the first 5 vehicles are $70 AUD per vehicle per month, every additional vehicle is $40 AUD, only vehicles used in the month are charged, and there's a minimum fee of $70 AUD per month, excluding GST. It says there are no contracts and no setup costs.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we'll go through it with you.",
   },
-  whenCompetitorWins: {
-    heading: "When MyTrucking is the better pick",
-    body:
-      "MyTrucking describes itself as transport management software built specifically for transport operators, and says any business that regularly transports products, such as cattle, produce, grain or retail goods, can use a transport management system. If your work is mainly moving those goods and you do not run plant hire or civil jobs alongside the trucks, that is what it is built around.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If your trucks work alongside machines, floats and civil jobs, it is the better fit.",
-    quote: "CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)",
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -254,7 +245,7 @@ const mytrucking: ComparisonData = {
     },
   ],
   datePublished: '2026-12-24',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default mytrucking;

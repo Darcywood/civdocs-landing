@@ -155,7 +155,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Compare CivDocs](https://www.civdocs.com.au/compare): CivDocs compared with other civil, plant hire and construction software.
 - [CivDocs vs Procore](https://www.civdocs.com.au/compare/civdocs-vs-procore): Comparison for Australian civil and plant hire businesses.
 - [CivDocs vs Simpro](https://www.civdocs.com.au/compare/civdocs-vs-simpro): Comparison with Simpro field service software.
-- [CivDocs vs Varicon](https://www.civdocs.com.au/compare/civdocs-vs-varicon): Comparison with Varicon civil software.
+- [CivDocs vs Varicon](https://www.civdocs.com.au/compare/civdocs-vs-varicon): Comparison with Varicon for Australian civil contractors and plant hire fleets.
 - [CivDocs vs Assignar](https://www.civdocs.com.au/compare/civdocs-vs-assignar): Comparison with Assignar for civil contractors.
 - [CivDocs vs HammerTech](https://www.civdocs.com.au/compare/civdocs-vs-hammertech): Comparison with HammerTech construction safety software.
 - [CivDocs vs Record TIME](https://www.civdocs.com.au/compare/civdocs-vs-record-time): Comparison with Record TIME forms and dockets.
@@ -163,7 +163,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [CivDocs vs Docketbook](https://www.civdocs.com.au/compare/civdocs-vs-docketbook): Comparison with Docketbook dockets and purchase-to-pay.
 - [CivDocs vs Kynection](https://www.civdocs.com.au/compare/civdocs-vs-kynection): Comparison with Kynection KIM.
 - [CivDocs vs Neo Intelligence](https://www.civdocs.com.au/compare/civdocs-vs-neo-intelligence): Comparison with Neo Intelligence subcontractor software.
-- [CivDocs vs Prestartr](https://www.civdocs.com.au/compare/civdocs-vs-prestartr): Comparison with Prestartr.
+- [CivDocs vs Prestartr](https://www.civdocs.com.au/compare/civdocs-vs-prestartr): Comparison with Prestartr for Australian civil contractors and plant hire fleets.
 - [CivDocs vs EQUIPR](https://www.civdocs.com.au/compare/civdocs-vs-equipr): Comparison with EQUIPR.
 - [CivDocs vs CivilPro](https://www.civdocs.com.au/compare/civdocs-vs-civilpro): Comparison with CivilPro.
 - [CivDocs vs Workbench](https://www.civdocs.com.au/compare/civdocs-vs-workbench): Comparison with Workbench.
@@ -199,6 +199,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [MCS Rental Software alternatives](https://www.civdocs.com.au/alternatives/mcs-rental-software): Top 5 MCS Rental Software alternatives in Australia.
 - [Burgy alternatives](https://www.civdocs.com.au/alternatives/burgy): Top 5 Burgy alternatives in Australia.
 - [StayOnHire alternatives](https://www.civdocs.com.au/alternatives/stayonhire): Top 5 StayOnHire alternatives in Australia.
+- [Prestartr alternatives](https://www.civdocs.com.au/alternatives/prestartr): Top 5 Prestartr alternatives in Australia.
 
 ## Crane Hire Software
 - [Best Crane Hire Software in Australia](https://www.civdocs.com.au/best/crane-hire-software-australia): Comparison of CivDocs, EQUIPR, Gary Software, Visual Dispatch, MCS Rental Software and Assignar for Australian mobile crane and Franna fleets.
@@ -257,6 +258,7 @@ CivDocs is Australian operated plant hire (wet hire) and dry hire software built
 ## Additional Buyer Guides (Batch 5)
 - [Best Earthmoving Software in Australia](https://www.civdocs.com.au/best/earthmoving-software-australia)
 - [Best Plant Prestart App in Australia](https://www.civdocs.com.au/best/plant-prestart-app-australia)
+- [Best Digital Prestart Checklist App in Australia](https://www.civdocs.com.au/best/digital-prestart-checklist-app-australia): Buyer guide comparing CivDocs, Prestartr, Plant Assessor, Prestart App, SafetyCulture and Record TIME.
 - [Best Civil Construction Timesheet App in Australia](https://www.civdocs.com.au/best/civil-construction-timesheet-app-australia)
 - [Best Trucking and Haulage Docket Software in Australia](https://www.civdocs.com.au/best/trucking-haulage-docket-software-australia)
 - [Best Quarry Docket and Invoicing Software in Australia](https://www.civdocs.com.au/best/quarry-docket-and-invoicing-software-australia)

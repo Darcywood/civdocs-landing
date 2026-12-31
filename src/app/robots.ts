@@ -29,12 +29,14 @@ const CRAWLERS = [
   'OAI-SearchBot',
   'ChatGPT-User',
   'ClaudeBot',
-  'Claude-Web',
+  'Claude-SearchBot',
+  'Claude-User',
   'anthropic-ai',
   'PerplexityBot',
   'Applebot',
   'Applebot-Extended',
   'Google-Extended',
+  'GoogleOther',
   'CCBot',
 ];
 

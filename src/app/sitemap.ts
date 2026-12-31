@@ -416,6 +416,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date('2026-12-30'),
       };
     }
+    if (path === '/features/prestarts') {
+      return {
+        url,
+        lastModified: new Date('2026-12-31'),
+      };
+    }
     if (CONTENT_PAGE_PATHS.has(path)) {
       return {
         url,
@@ -440,7 +446,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const alternativesAndBestEntries: MetadataRoute.Sitemap = [
-    { url: `${SITE}/alternatives`, lastModified: new Date('2026-12-28') },
+    { url: `${SITE}/alternatives`, lastModified: new Date('2026-12-31') },
     { url: `${SITE}/alternatives/cloudcon`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/varicon`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/assignar`, lastModified: new Date('2026-12-28') },
@@ -473,7 +479,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/alternatives/mytrucking`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/alternatives/quarrylink`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/best/earthmoving-software-australia`, lastModified: new Date('2026-12-29') },
-    { url: `${SITE}/best/plant-prestart-app-australia`, lastModified: new Date('2026-12-29') },
+    { url: `${SITE}/best/plant-prestart-app-australia`, lastModified: new Date('2026-12-31') },
+    { url: `${SITE}/best/digital-prestart-checklist-app-australia`, lastModified: new Date('2026-12-31') },
+    { url: `${SITE}/alternatives/prestartr`, lastModified: new Date('2026-12-31') },
     { url: `${SITE}/best/civil-construction-timesheet-app-australia`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/best/trucking-haulage-docket-software-australia`, lastModified: new Date('2026-12-29') },
     { url: `${SITE}/best/quarry-docket-and-invoicing-software-australia`, lastModified: new Date('2026-12-29') },

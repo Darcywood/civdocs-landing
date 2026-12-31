@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import MarketingJsonLd from '@/components/marketing/MarketingJsonLd';
 import CsvToKmlPageContent from './_components/CsvToKmlPageContent';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const PAGE_URL = 'https://www.civdocs.com.au/free-tools/csv-to-kml';
 const TITLE = 'Free CSV to KML Converter for Surveyors | CivDocs';
@@ -20,6 +21,8 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

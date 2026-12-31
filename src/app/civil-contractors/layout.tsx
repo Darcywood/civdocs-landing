@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Civil Contractor Software Australia: Job Costing, Timesheets and Prestarts | CivDocs';
 const DESCRIPTION =
@@ -16,11 +17,15 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Civil Contractor Software Australia | CivDocs',
     description: 'Track machine hours, EBA payroll, prestarts and real-time job costs. Built for Australian civil contractors.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

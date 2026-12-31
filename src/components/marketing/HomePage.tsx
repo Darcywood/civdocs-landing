@@ -37,7 +37,7 @@ export default function Home() {
     "@id": "https://www.civdocs.com.au/#organization",
     "name": "CivDocs",
     "url": "https://www.civdocs.com.au",
-    "description": "CivDocs is an Australian construction management software company serving civil construction contractors.",
+    "description": "CivDocs is Australian civil construction and plant hire management software covering digital prestarts, machine maintenance and service history, day dockets, timesheets, automatic EBA and CFMEU allowances, job costing, crane hire and draft invoicing to Xero, MYOB and QuickBooks.",
     "industry": "Construction",
     "logo": {
       "@type": "ImageObject",
@@ -45,7 +45,15 @@ export default function Home() {
       "width": 1000,
       "height": 400,
     },
-    "sameAs": CIVDOCS_SAME_AS,
+    "image": "https://www.civdocs.com.au/og/homepage.png",
+    "sameAs": [
+      ...CIVDOCS_SAME_AS,
+      "https://www.youtube.com/@CivDocs",
+      "https://www.g2.com/products/civdocs/reviews",
+      "https://www.capterra.com.au/software/1089090/CivDocs",
+      "https://www.getapp.com.au/software/2163816/civdocs",
+      "https://www.softwareadvice.com/product/541267-CivDocs/",
+    ],
     "foundingDate": "2025",
     "founder": {
       "@type": "Person",
@@ -77,6 +85,7 @@ export default function Home() {
     "description": "All-in-one civil construction software: digital pre-starts, timesheets, plant hire logbooks, cost tracking, and AI-powered insights. Start free trial.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": ["Web", "iOS", "Android"],
+    "image": "https://www.civdocs.com.au/og/homepage.png",
     "offers": {
       "@type": "Offer",
       "price": "0",

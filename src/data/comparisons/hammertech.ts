@@ -5,18 +5,16 @@ const hammertech: ComparisonData = {
   slug: 'civdocs-vs-hammertech',
   competitor: 'HammerTech',
   competitorShort: 'HammerTech',
-  titleTag: 'CivDocs vs HammerTech (2026): Civil and Plant Hire Software Compared',
+  titleTag: 'CivDocs vs HammerTech: Civil and Plant Hire Software Compared',
   metaDescription:
     'CivDocs vs HammerTech for Australian civil contractors and plant hire. Compare safety forms, prestarts, logbooks, day dockets, payroll, invoicing, job costs and trials.',
   h1: 'CivDocs vs HammerTech: The Deeper Fit for Australian Civil and Plant Hire Businesses',
   summary:
     'If you run a civil contracting, earthmoving, plant hire or quarry business, CivDocs is built for the way you actually get paid. It\'s built around the things that get missed on paper: the hammer hours nobody wrote down, the float nobody logged, the topsoil scribbled on the back of a docket, and the end of month spent adding up docket books and retyping them into Xero.\n\nCivDocs covers the plant hire logbook, master day dockets, attachments, float fees, combos, per-client rates, truck loads, quarry dockets, prestarts, timesheets, scheduling, site diaries, progress claims, project costs and purchase orders. Everything the crew logs on site lands on the job ready to invoice, and invoices and payroll hours push straight into Xero, MYOB or QuickBooks. You can start a 14 day free trial today with no credit card, and it\'s set up in a day.\n\nHammerTech is construction safety software. Its site lists subcontractor management, worker inductions, SWMS, risk assessments, permits, inspections, site observations and incident reporting, with unlimited users and no per-seat fees. It connects with construction software like Procore, and pricing is tailored to the scale and complexity of your operations.',
   quickAnswer:
-    'CivDocs suits Australian civil and plant hire businesses that want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs. HammerTech suits teams managing and standardising construction safety across multiple active projects.',
+    'CivDocs suits Australian civil and plant hire businesses that want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs. HammerTech is built around managing and standardising construction safety across multiple active projects.',
   proof:
     'Ryan at Campbell Earthmoving says CivDocs saves them around 30 hours of admin every week. Harry at HLM Earthworks says end of month invoicing takes 20 minutes, not half a day.',
-  disclosure:
-    'We make CivDocs. We have noted where HammerTech is the better fit, and we checked the facts on this page against public product docs as of December 2026.',
   checkedBy: 'Checked by Darcy Wood, Founder of CivDocs',
   lastChecked: 'December 2026',
   howWeCompared: {
@@ -219,13 +217,6 @@ const hammertech: ComparisonData = {
     body:
       'HammerTech doesn\'t publish prices. Its pricing page says pricing is based on annual construction volume, company size and operational complexity, and the level of onboarding and support required, with unlimited users.\n\nCivDocs is priced for each business, based on its size, crew, fleet and the modules it needs. You can start a 14 day free trial with no credit card and be set up in a day, or book a call and we\'ll go through it with you.',
   },
-  whenCompetitorWins: {
-    heading: 'When HammerTech is the better pick',
-    body:
-      'HammerTech describes itself as construction safety software and says it delivers most for teams managing and standardising safety across multiple active projects. Its pricing page says teams managing very small teams with minimal safety needs, or looking for a basic checklist, may need a simpler solution.\n\nCivDocs is built for Australian civil contractors running their own projects, plant hire companies doing wet hire across clients\' jobs, and the earthmoving, excavation, grader hire, concreting, piling, truck, float and quarry businesses around them. If you want one system for prestarts, SWMS, logbooks, timesheets, payroll, invoicing and job costs, it\'s the better fit.',
-    quote: 'CivDocs saves us around 30 hours of admin every week (Ryan, Campbell Earthmoving)',
-    bullets: [],
-  },
   whyCivdocsWins: {
     heading: 'Why civil and plant hire businesses choose CivDocs',
     body: '',
@@ -262,7 +253,7 @@ const hammertech: ComparisonData = {
     {
       question: 'Does CivDocs do inductions or incident reporting?',
       answer:
-        'CivDocs covers employee onboarding, which collects tickets and signed documents, and keeps tickets and licences with expiry reminders. Site inductions and incident reporting aren\'t listed in the CivDocs feature docs. HammerTech lists worker inductions and incident reporting as part of its safety platform.',
+        'CivDocs covers employee onboarding, which collects tickets and signed documents, and keeps tickets and licences with expiry reminders. Site inductions and incident reporting aren\'t listed in the CivDocs feature docs.',
     },
     {
       question: 'Can I try CivDocs before paying?',
@@ -281,7 +272,7 @@ const hammertech: ComparisonData = {
     },
   ],
   datePublished: '2026-06-27',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-31',
 };
 
 export default hammertech;

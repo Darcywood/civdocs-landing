@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
 
 const TITLE = 'Free Tools for Civil Contractors | CivDocs';
 const DESCRIPTION =
@@ -16,11 +17,15 @@ export const metadata: Metadata = {
     url: 'https://www.civdocs.com.au/free-tools',
     siteName: 'CivDocs',
     locale: 'en_AU',
+  
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: 'Free utilities for Australian civil contractors and plant hire. Each tool opens on its own page.',
+  
+    images: [DEFAULT_TWITTER_IMAGE],
   },
 };
 

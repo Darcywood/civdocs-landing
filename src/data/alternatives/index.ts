@@ -23,6 +23,7 @@ import { mytruckingAlternatives } from './mytrucking';
 import { quarrylinkAlternatives } from './quarrylink';
 import { maintainxAlternatives } from './maintainx';
 import { servicesheetAlternatives } from './servicesheet';
+import { prestartrAlternatives } from './prestartr';
 
 export { alternativesHub };
 
@@ -50,6 +51,7 @@ export const alternativesPages: ListPageData[] = [
   quarrylinkAlternatives,
   maintainxAlternatives,
   servicesheetAlternatives,
+  prestartrAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(
