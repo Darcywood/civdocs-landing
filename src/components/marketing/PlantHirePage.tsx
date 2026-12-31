@@ -7,6 +7,7 @@ import OptimizedImage from '@/components/OptimizedImage';
 import HeroStackedTestimonials from '@/components/marketing/HeroStackedTestimonials';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import PageVideos from '@/components/marketing/PageVideos';
 
 function FadeUp({ children, delay = 0, className = '' }: { children: React.ReactNode; delay?: number; className?: string }) {
   return (
@@ -182,6 +183,8 @@ export default function PlantHirePage() {
             </div>
           </div>
         </section>
+
+        <PageVideos path="/plant-hire" />
 
         <section className="relative z-10 bg-[#FFFEFB] pb-16 sm:pb-20">
           <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">

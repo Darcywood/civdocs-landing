@@ -5,6 +5,7 @@ import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
 import TrademarkNotice from '@/components/legal/TrademarkNotice';
 import ContentPageJsonLd from '@/components/marketing/ContentPageJsonLd';
 import ContentPageMarkdown from '@/components/marketing/ContentPageMarkdown';
+import PageVideos from '@/components/marketing/PageVideos';
 import type { ContentPageData, PageScreenshot } from '@/data/pages/types';
 import { contentPageNotices } from '@/lib/legalNotices';
 
@@ -140,6 +141,8 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
             ) : null}
           </div>
         </section>
+
+        <PageVideos path={data.route} />
 
         {data.sections.map((section, index) => (
           <section

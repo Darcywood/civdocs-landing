@@ -7,6 +7,7 @@ import { BlogMarkdown } from '@/components/blog/BlogMarkdown';
 import { getAllSlugs, getPostBySlug, stripMarkdownTitle } from '@/lib/blog';
 import { FOUNDER_HEADSHOT, FOUNDER_ID, FOUNDER_LINKS, FOUNDER_PAGE_URL } from '@/lib/founder';
 import { DEFAULT_OG_IMAGE, DEFAULT_TWITTER_IMAGE } from '@/lib/defaultSocialImage';
+import PageVideos from '@/components/marketing/PageVideos';
 
 const SITE = 'https://www.civdocs.com.au';
 
@@ -134,6 +135,7 @@ export default async function BlogPostPage({ params }: Props) {
             <BlogMarkdown content={body} />
           </div>
         </article>
+        <PageVideos path={`/blog/${slug}`} />
       </div>
       <Footer />
     </div>
