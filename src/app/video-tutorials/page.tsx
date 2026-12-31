@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import OptimizedImage from '@/components/OptimizedImage';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import PageVideos from '@/components/marketing/PageVideos';
 
 export default function VideoTutorialsPage() {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
@@ -53,6 +54,8 @@ export default function VideoTutorialsPage() {
           </div>
         </div>
       </section>
+
+      <PageVideos path="/video-tutorials" heading="CivDocs YouTube tutorials" />
 
       {/* Videos Section */}
       <section className="py-16 bg-[#FFFEFB] w-full">
@@ -598,7 +601,7 @@ export default function VideoTutorialsPage() {
                       Safari supports it, but for best compatibility, the video should be converted to MP4 format.
                     </p>
                     <p className="text-xs text-white/50 text-center max-w-md">
-                      If you're using Chrome/Firefox/Edge, please try Safari or convert the video to MP4 format.
+                      If you&apos;re using Chrome/Firefox/Edge, please try Safari or convert the video to MP4 format.
                     </p>
                     <button
                       onClick={() => {

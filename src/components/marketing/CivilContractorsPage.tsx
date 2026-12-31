@@ -8,6 +8,7 @@ import PrestartSteps from '@/components/marketing/PrestartSteps';
 import TimesheetSteps from '@/components/marketing/TimesheetSteps';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import PageVideos from '@/components/marketing/PageVideos';
 
 export default function CivilContractorsPage() {
   const [isCostVideoModalOpen, setIsCostVideoModalOpen] = useState(false);
@@ -53,7 +54,7 @@ export default function CivilContractorsPage() {
         <div className="max-w-4xl mx-auto px-6 lg:px-8">
           <div className="text-left">
             <h2 className="text-3xl sm:text-4xl font-medium text-[#1E1E1E] leading-tight tracking-tight mb-10 max-w-3xl">
-              It's the end of the month, and you're left scratching your head.
+              It&apos;s the end of the month, and you&apos;re left scratching your head.
             </h2>
 
             <div className="space-y-5 text-lg font-normal text-neutral-700 leading-relaxed">
@@ -72,12 +73,12 @@ export default function CivilContractorsPage() {
                 </li>
               </ul>
               <p className="text-xl mb-8">
-                But the numbers don't line up.
+                But the numbers don&apos;t line up.
               </p>
               <ul className="space-y-2 mb-8">
                 <li className="flex items-start gap-2">
                   <span className="text-[#FF8C32] mt-0.5 flex-shrink-0">•</span>
-                  <span>Labour's higher than planned.</span>
+                  <span>Labour&apos;s higher than planned.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#FF8C32] mt-0.5 flex-shrink-0">•</span>
@@ -85,11 +86,11 @@ export default function CivilContractorsPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#FF8C32] mt-0.5 flex-shrink-0">•</span>
-                  <span>Attachments didn't get charged.</span>
+                  <span>Attachments didn&apos;t get charged.</span>
                 </li>
               </ul>
               <p className="text-xl mb-8">
-                You're jumping between timesheets, logbooks, and spreadsheets trying to work out what actually happened.
+                You&apos;re jumping between timesheets, logbooks, and spreadsheets trying to work out what actually happened.
               </p>
               
               <div className="mt-4 mb-8">
@@ -110,7 +111,7 @@ export default function CivilContractorsPage() {
               </div>
               
               <p className="text-xl">
-                You don't know, and that's the problem.
+                You don&apos;t know, and that&apos;s the problem.
               </p>
             </div>
 
@@ -267,7 +268,7 @@ export default function CivilContractorsPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#FF8C32] mt-0.5 flex-shrink-0">•</span>
-                  <span>Timesheets feed labour hours directly into labour cost codes as they're approved.</span>
+                  <span>Timesheets feed labour hours directly into labour cost codes as they&apos;re approved.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#FF8C32] mt-0.5 flex-shrink-0">•</span>
@@ -366,6 +367,8 @@ export default function CivilContractorsPage() {
         </div>
       </section>
 
+      <PageVideos path="/civil-contractors" />
+
       {/* 2. How Cost Tracking Works Section */}
       <section className="py-24 lg:py-32 bg-[#FFFEFB]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -382,19 +385,19 @@ export default function CivilContractorsPage() {
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  <span className="text-gray-700 text-lg"><span className="font-semibold">Timesheets</span> post to the scope's <span className="font-semibold">Labour</span> cost code</span>
+                  <span className="text-gray-700 text-lg"><span className="font-semibold">Timesheets</span> post to the scope&apos;s <span className="font-semibold">Labour</span> cost code</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  <span className="text-gray-700 text-lg"><span className="font-semibold">Pre-starts</span> post machine <span className="font-semibold">day rates</span> to the scope's <span className="font-semibold">Plant</span> cost code</span>
+                  <span className="text-gray-700 text-lg"><span className="font-semibold">Pre-starts</span> post machine <span className="font-semibold">day rates</span> to the scope&apos;s <span className="font-semibold">Plant</span> cost code</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  <span className="text-gray-700 text-lg"><span className="font-semibold">Materials</span> added by supervisors post to the scope's <span className="font-semibold">Material</span> cost code</span>
+                  <span className="text-gray-700 text-lg"><span className="font-semibold">Materials</span> added by supervisors post to the scope&apos;s <span className="font-semibold">Material</span> cost code</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -428,7 +431,7 @@ export default function CivilContractorsPage() {
                 Labour Costing
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Labour cost is calculated from timesheets. Each employee has an hourly rate, and when they select a <span className="font-semibold">project + scope</span> when filling their timesheet out, CivDocs automatically posts that cost into the scope's <span className="font-semibold">Labour cost code</span>.
+                Labour cost is calculated from timesheets. Each employee has an hourly rate, and when they select a <span className="font-semibold">project + scope</span> when filling their timesheet out, CivDocs automatically posts that cost into the scope&apos;s <span className="font-semibold">Labour cost code</span>.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -474,7 +477,7 @@ export default function CivilContractorsPage() {
                 Plant & Equipment Costs
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Pre-starts post machinery <span className="font-semibold">day rates</span> into project scopes. When an operator completes a pre-start and selects the <span className="font-semibold">project + scope</span>, CivDocs posts that day rate into the scope's <span className="font-semibold">Plant cost code</span>. If multiple machines work the same scope, you'll see multiple pre-starts, and multiple plant cost entries.
+                Pre-starts post machinery <span className="font-semibold">day rates</span> into project scopes. When an operator completes a pre-start and selects the <span className="font-semibold">project + scope</span>, CivDocs posts that day rate into the scope&apos;s <span className="font-semibold">Plant cost code</span>. If multiple machines work the same scope, you&apos;ll see multiple pre-starts, and multiple plant cost entries.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -520,7 +523,7 @@ export default function CivilContractorsPage() {
                 Materials Costing
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Supervisors add materials used on site through the dashboard. Your materials library stores the unit and rate (and you can create materials on the fly). When materials are added to a <span className="font-semibold">scope</span>, CivDocs posts the cost into that scope's <span className="font-semibold">Material cost code</span> and updates actuals instantly.
+                Supervisors add materials used on site through the dashboard. Your materials library stores the unit and rate (and you can create materials on the fly). When materials are added to a <span className="font-semibold">scope</span>, CivDocs posts the cost into that scope&apos;s <span className="font-semibold">Material cost code</span> and updates actuals instantly.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -658,7 +661,7 @@ export default function CivilContractorsPage() {
                 Cost Codes
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Your organisation has a library of cost codes. CivDocs comes with common defaults (for example: <span className="font-semibold">3100-L</span> is all rock install Labour, <span className="font-semibold">3100-P</span> is all rock install Plant, <span className="font-semibold">3100-M</span> is all rock install Material), and you're encouraged to create your own to match how your business wants to track costs. When you build a scope, you choose which codes that scope will use, then CivDocs posts costs automatically into them.
+                Your organisation has a library of cost codes. CivDocs comes with common defaults (for example: <span className="font-semibold">3100-L</span> is all rock install Labour, <span className="font-semibold">3100-P</span> is all rock install Plant, <span className="font-semibold">3100-M</span> is all rock install Material), and you&apos;re encouraged to create your own to match how your business wants to track costs. When you build a scope, you choose which codes that scope will use, then CivDocs posts costs automatically into them.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -1241,7 +1244,7 @@ export default function CivilContractorsPage() {
                 Weekly PDFs built for payroll
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Every submitted timesheet generates a clean PDF for that employee's week, ready to send straight to payroll or keep on file.
+                Every submitted timesheet generates a clean PDF for that employee&apos;s week, ready to send straight to payroll or keep on file.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -1311,7 +1314,7 @@ export default function CivilContractorsPage() {
                   <svg className="w-6 h-6 text-[#FF8C32] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  <span className="text-gray-700 text-lg">Approved leave is stored with the employee's timesheet history</span>
+                  <span className="text-gray-700 text-lg">Approved leave is stored with the employee&apos;s timesheet history</span>
                 </li>
               </ul>
             </div>

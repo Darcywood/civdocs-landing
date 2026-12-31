@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import TrademarkNotice from '@/components/legal/TrademarkNotice';
+import PageVideos from '@/components/marketing/PageVideos';
 import type { ListBlock, ListPageData, ListScreenshot } from '@/data/list-pages/types';
 
 const trialButtonClass =
@@ -217,6 +218,8 @@ export default function ListPage({ data }: { data: ListPageData }) {
             {firstShot ? <ScreenshotFigure screenshot={firstShot} priority /> : null}
           </div>
         </section>
+
+        <PageVideos path={data.path} />
 
         {data.sections.map((section, index) => (
           <section
