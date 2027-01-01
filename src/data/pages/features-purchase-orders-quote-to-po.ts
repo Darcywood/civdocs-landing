@@ -18,11 +18,12 @@ export const featuresPurchaseOrdersQuoteToPo: ContentPageData = {
     text: "Drop in a supplier PDF quote to populate PO line items automatically, assign costs to a project, machine or the business, and match the invoice when it lands.",
   },
   screenshot: {
-    src: "/images/pages/features-invoicing-builder.webp",
-    alt: "CivDocs line-item builder showing structured job and cost items ready to push to Xero",
-    caption: "Upload a supplier's PDF quote to populate PO line items automatically instead of typing them by hand.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-purchase-order-from-quote.webp",
+    alt: "CivDocs purchase order with line items transcribed from a supplier PDF quote",
+    caption: "CivDocs purchase order with line items transcribed from a supplier PDF quote",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresPurchaseOrdersQuoteToPo: ContentPageData = {
       h2: "How PDF quote-to-PO works from quote upload to invoice match",
       body: "| Step | What happens in CivDocs |\n|---|---|\n| 1. Choose what the PO is for | Assign the PO to a **job or project cost** (suppliers and subbies), a **specific machine** (such as a new bucket or repair parts) or a **general business purchase** (such as uniforms and PPE) |\n| 2. Upload the supplier PDF quote | Drop in the supplier's PDF quote and CivDocs transcribes the line items into the PO automatically for you to check |\n| 3. Apply approval limits | Any PO over your company's set dollar limit routes to an approver before it goes out |\n| 4. Push to Xero | Send the approved PO and push it straight into [Xero](/integrations/xero/purchase-orders) |\n| 5. Match the incoming invoice | When the supplier's invoice arrives, CivDocs matches it against the PO so you can check any differences before approving payment |",
       screenshot: {
-        src: "/images/pages/wave2-jobs.webp",
-        alt: "CivDocs jobs and cost tracking view receiving purchase order costs",
-        caption: "Every PO lands cleanly against the right project cost, machine or general business expense.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-purchase-orders-list.webp",
+        alt: "CivDocs Purchase Orders list showing POs assigned to project costs, machines or the business",
+        caption: "CivDocs Purchase Orders list showing POs assigned to project costs, machines or the business",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

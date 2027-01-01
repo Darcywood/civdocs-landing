@@ -43,11 +43,12 @@ export const featuresFormsAndSafetyQrCodeSwmsSignOn: ContentPageData = {
       h2: "What the sign-off record gives you",
       body: "Once everyone's signed, the supervisor downloads the sign-off record for that SWMS for the day. That gives the supervisor a record of the sign-on for that day.\n\n| Step | Who | What happens |\n|---|---|---|\n| Generate the QR code | Supervisor or admin | A QR code is generated for the form |\n| Scan and sign | Crew on site | Everyone scans it, gets the form through a public link and signs |\n| Download the record | Supervisor | Downloads the sign-off record for that SWMS for the day |",
       screenshot: {
-        src: "/images/pages/wave2-forms-swms.webp",
-        alt: "CivDocs Forms WHS SWMS list with uploaded and created SWMS, including View, Edit and Fill actions",
-        caption: "The SWMS list in Forms, with View, Edit and Fill on each form.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-forms-swms.webp",
+        alt: "CivDocs Forms WHS tab listing SWMS documents that can have a QR code generated",
+        caption: "CivDocs Forms WHS tab listing SWMS documents that can have a QR code generated",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

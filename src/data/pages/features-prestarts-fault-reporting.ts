@@ -27,7 +27,15 @@ export const featuresPrestartsFaultReporting: ContentPageData = {
     {
       "id": "how-a-fault-is-reported-on-a-3-step-prestart",
       "h2": "How a fault is reported on a 3-step prestart",
-      "body": "1. **Step 1 (Details):** Operator and company name auto-fill. Operator picks the machine and job and enters engine hours (or kilometres on trucks and utes). CivDocs checks the reading against the last prestart and pops up a warning if it goes backwards or jumps unexpectedly.\n2. **Step 2 (Checklist):** About 19 checklist items (customisable across ~20 machine types) are marked **OK**, **N/A** or **Fault**, with photos and notes.\n3. **Step 3 (Sign off):** Name and saved signature auto-fill. Once submitted, the prestart opens as a PDF and saves in the Logbook, Forms and on the machine's page."
+      "body": "1. **Step 1 (Details):** Operator and company name auto-fill. Operator picks the machine and job and enters engine hours (or kilometres on trucks and utes). CivDocs checks the reading against the last prestart and pops up a warning if it goes backwards or jumps unexpectedly.\n2. **Step 2 (Checklist):** About 19 checklist items (customisable across ~20 machine types) are marked **OK**, **N/A** or **Fault**, with photos and notes.\n3. **Step 3 (Sign off):** Name and saved signature auto-fill. Once submitted, the prestart opens as a PDF and saves in the Logbook, Forms and on the machine's page.",
+      "screenshot": {
+        "src": "/images/device/d-dashboard-fleet.webp",
+        "alt": "CivDocs dashboard fleet section showing active faults and services due",
+        "caption": "CivDocs dashboard fleet section showing active faults and services due",
+        "width": 1600,
+        "height": 1064,
+        "device": "desktop"
+      },
     },
     {
       "id": "make-fault-photos-and-notes-compulsory",

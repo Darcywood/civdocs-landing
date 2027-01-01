@@ -30,6 +30,14 @@ export const integrationsMyob: ContentPageData = {
       id: "what-civdocs-does-with-myob",
       h2: "What CivDocs does with MYOB",
       body: "CivDocs connects to MYOB for invoicing and payroll. Here's how that compares with Xero and QuickBooks.\n\n| | Xero | MYOB | QuickBooks |\n|---|---|---|---|\n| Invoices from CivDocs land as a draft | Yes | Yes | Yes |\n| Day dockets attached to the invoice | Yes | No, MYOB doesn't support it | Yes |\n| Signed-off hours land in payroll as a draft timesheet | Yes | Yes | Yes |\n| Clients sync, and client onboarding creates the client | Yes | Yes | Yes |\n| Manual payroll sync button in the logbook overview | Yes | Yes | Yes |\n| Client's PO number pushed into the PO field | Yes | Only confirmed for Xero | Only confirmed for Xero |",
+      screenshot: {
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone that feeds the invoice synced to MYOB",
+        caption: "CivDocs signed day docket on a phone that feeds the invoice synced to MYOB",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "invoices-into-myob",

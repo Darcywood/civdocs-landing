@@ -18,11 +18,12 @@ export const integrationsXeroPurchaseOrders: ContentPageData = {
     text: "Confirmed Xero purchase order sync: raise POs from supplier PDF quotes with approval limits in CivDocs and push straight into Xero.",
   },
   screenshot: {
-    src: "/images/pages/integrations-xero.webp",
-    alt: "CivDocs Xero integration settings connecting purchase orders, invoices and payroll",
-    caption: "Connect CivDocs to Xero so approved purchase orders push straight into your accounting file.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-purchase-orders-list.webp",
+    alt: "CivDocs Purchase Orders list showing POs that push into Xero",
+    caption: "CivDocs Purchase Orders list showing POs that push into Xero",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const integrationsXeroPurchaseOrders: ContentPageData = {
       h2: "How CivDocs Purchase Orders work with Xero",
       body: "| Step | What happens between CivDocs and Xero |\n|---|---|\n| Assign the cost | Tag each PO to a **project cost** (suppliers and subbies), a **machine** (such as a new bucket) or a **general business purchase** (uniforms, PPE) |\n| Quote-to-PO transcription | Upload the supplier's PDF quote and CivDocs transcribes it into PO line items automatically for you to check |\n| Approval threshold | POs above your set dollar limit go to an approver before they are sent |\n| Push into Xero | Once approved and sent, the purchase order pushes straight into **Xero** |\n| Invoice matching | When the supplier's invoice arrives, drop it into CivDocs to match it against the PO and catch any differences before approving |\n| Suppliers note | Suppliers are added in CivDocs under **Accounts > Companies > Suppliers** (manual entry, CSV import or scanning a quote); suppliers do not sync from Xero |",
       screenshot: {
-        src: "/images/pages/features-invoicing.webp",
-        alt: "CivDocs accounting and invoicing screen synced with Xero",
-        caption: "Keep invoicing, payroll, new employees and purchase orders connected to the same Xero account.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-purchase-order-from-quote.webp",
+        alt: "CivDocs purchase order with line items filled in from a supplier PDF quote",
+        caption: "CivDocs purchase order with line items filled in from a supplier PDF quote",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

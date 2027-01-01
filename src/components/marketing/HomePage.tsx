@@ -180,18 +180,15 @@ export default function Home() {
 
             {/* Dashboard Preview */}
             <div className="mt-12 sm:mt-16 flex items-center justify-center">
-              <div className="w-full max-w-[230px] sm:max-w-[270px] md:max-w-[310px]">
+              <div className="w-full max-w-[280px] sm:max-w-[320px]">
                 <OptimizedImage 
-                  src="/homepage/dashboard1.png" 
-                  alt="CivDocs Dashboard Preview" 
-                  width={400}
-                  height={800}
-                  className="w-full h-auto drop-shadow-lg md:drop-shadow-2xl"
-                  style={{ 
-                    transform: 'translateZ(0)',
-                    backfaceVisibility: 'hidden',
-                    willChange: 'transform'
-                  }}
+                  src="/images/device/m-dashboard-home.webp" 
+                  alt="CivDocs mobile dashboard in an iPhone frame showing active faults, timesheets waiting for approval and services due soon" 
+                  width={940}
+                  height={2000}
+                  className="h-auto w-full"
+                  sizes="(max-width: 640px) 280px, 320px"
+                  priority
                 />
               </div>
             </div>

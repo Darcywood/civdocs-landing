@@ -19,11 +19,12 @@ export const featuresDashboardReadyToClaimAndInvoice: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-dashboard.webp",
-    alt: "CivDocs dashboard showing Ready to claim and Ready to invoice cards, with forecast to claim and jobs over budget",
-    caption: "Ready to claim and ready to invoice on the owner's dashboard.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-dashboard-owner.webp",
+    alt: "CivDocs dashboard showing Ready to claim and Ready to invoice cards side by side",
+    caption: "CivDocs dashboard showing Ready to claim and Ready to invoice cards side by side",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,6 +36,14 @@ export const featuresDashboardReadyToClaimAndInvoice: ContentPageData = {
       id: "ready-to-claim-and-ready-to-invoice-side-by-side",
       h2: "Ready to claim and ready to invoice side by side",
       body: "| Dashboard card | What it shows | Who it's for |\n|---|---|---|\n| Ready to claim | Progress claims across all your projects. Work done but not yet claimed, per project, with a one-click Claim button. It also tracks the amount claimed, retention and variations | Civil contractors claiming on projects |\n| Ready to invoice | Every job that's been worked but isn't on an invoice yet. The total, the number of jobs, and the age of the oldest unbilled work | Plant hire and hourly work |\n| Forecast to claim and revenue | What you're on track to claim next month, plus a 1, 3 or 6 month revenue forecast based on what's been earned so far, and the top jobs this month | Both |\n\nThe dashboard runs month to date, with all figures ex GST.",
+      screenshot: {
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone, ready to be invoiced",
+        caption: "CivDocs signed day docket on a phone, ready to be invoiced",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "ready-to-invoice-every-job-worked-but-not-invoiced",

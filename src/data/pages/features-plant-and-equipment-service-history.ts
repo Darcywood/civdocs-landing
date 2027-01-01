@@ -27,7 +27,15 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
     {
       "id": "service-history-and-maintenance-history-are-kept-separate",
       "h2": "Service history and maintenance history are kept separate",
-      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules with custom intervals (such as 250, 500, 1,000 hour or any custom interval, plus annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit."
+      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules with custom intervals (such as 250, 500, 1,000 hour or any custom interval, plus annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit.",
+      "screenshot": {
+        "src": "/images/device/m-dashboard-home.webp",
+        "alt": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "caption": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
+      },
     },
     {
       "id": "the-planned-service-schedule-timeline",

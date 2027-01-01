@@ -43,11 +43,12 @@ export const integrationsXero: ContentPageData = {
       h2: "Payroll hours into Xero",
       body: "To connect, press Connect to Xero, then set up payroll.\n\n- **Employee mapping:** once connected you see your full list of payroll employees. Map each CivDocs employee to their Xero employee.\n- **Pay rates:** pick from the dropdown what each person gets paid in Xero, including overtime, and it's saved.\n- **Overtime:** sliders for time and a half and double time, daily or weekly. For example, daily normal time to 8 hours, time and a half from 8 to 10 and double time after 10, or weekly time and a half over 38 hours and double time over 40.\n\nHours come from the plant hire logbook or civil contractor timesheets. Once the supervisor or admin signs off, they push into Xero and land as a draft timesheet for the office to check. CivDocs writes once. If the admin changes it in Xero after that, Xero's version stays.\n\nIf anything goes wrong with the automatic sync, an admin can open the employee's logbook in the logbook overview, scroll to the bottom and click the sync button, which pushes all the hours through. See [payroll sync from site hours](/features/payroll).\n\nMore on [site hours into Xero payroll](/integrations/xero/payroll).",
       screenshot: {
-        src: "/images/pages/features-payroll.webp",
-        alt: "CivDocs weekly timesheet showing hours by project and a Sync to Xero button",
-        caption: "A weekly timesheet with a Sync to Xero button for payroll hours.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone that is attached to the Xero invoice",
+        caption: "CivDocs signed day docket on a phone that is attached to the Xero invoice",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

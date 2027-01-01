@@ -58,6 +58,14 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       id: "a-month-of-master-dockets-in-one-invoice",
       h2: "A month of master dockets in one invoice",
       body: "On big hourly hire sites using [master day dockets](/features/logbook/master-day-dockets), all the machines' rates go under that job, ready to invoice at the end of the month. Select the master dockets, for example Master Docket 5 or every master docket for the whole month, and click Create invoice.",
+      screenshot: {
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone that feeds the end of month invoice",
+        caption: "CivDocs signed day docket on a phone that feeds the end of month invoice",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "where-the-charges-come-from",

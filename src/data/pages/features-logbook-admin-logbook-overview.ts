@@ -19,11 +19,12 @@ export const featuresLogbookAdminLogbookOverview: ContentPageData = {
     attribution: "Ryan, Campbell Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-logbook.webp",
-    alt: "CivDocs logbook titled Darcy Wood's Logbook, with a signed master docket, 9 hrs 30 min logged, Add Chargeable and Sync to Xero",
-    caption: "An employee's logbook with the day's hours, signed docket and Sync to Xero.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-logbook-admin.webp",
+    alt: "CivDocs admin logbook overview showing an employee's week, hours and days flagged for attention",
+    caption: "CivDocs admin logbook overview showing an employee's week, hours and days flagged for attention",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

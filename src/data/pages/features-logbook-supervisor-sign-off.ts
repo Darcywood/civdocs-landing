@@ -37,11 +37,12 @@ export const featuresLogbookSupervisorSignOff: ContentPageData = {
       h2: "How supervisor sign-off works",
       body: "1. The operator does the prestart, logs hours, and adds any attachments and materials and charges.\n2. A purple Supervisor sign-off button pops up.\n3. If the supervisor is on site, the operator hands him the phone to sign off on everything.\n4. If he's off site, the operator sends the sign-off to him by SMS or email.\n5. After sign-off, the operator taps Create day docket, checks the preview, and the branded PDF is emailed to the job's day docket recipients.\n\nThe full day is covered on the [digital plant hire logbook](/features/logbook) page, and the docket itself on [branded day dockets](/features/logbook/day-dockets).",
       screenshot: {
-        src: "/images/pages/features-logbook.webp",
-        alt: "CivDocs logbook with one day expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket, a UTS attachment and a Sync to Xero button",
-        caption: "The logbook overview, where admins can review a day and sync hours.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone showing the supervisor's signature",
+        caption: "CivDocs signed day docket on a phone showing the supervisor's signature",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

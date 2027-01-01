@@ -31,6 +31,14 @@ export const integrationsXeroInvoicing: ContentPageData = {
       id: "what-retyping-dockets-into-xero-cost",
       h2: "What retyping dockets into Xero cost",
       body: "Plant hire invoicing used to mean days at the end of the month adding up paper dockets, retyping every line into Xero, charges getting missed, and clients disputing invoices because the dockets weren't attached.\n\nHarry at HLM Earthworks says end of month invoicing now takes 20 minutes, not half a day.",
+      screenshot: {
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone, attached to the invoice in Xero",
+        caption: "CivDocs signed day docket on a phone, attached to the invoice in Xero",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "building-the-xero-invoice-in-civdocs",

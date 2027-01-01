@@ -30,6 +30,14 @@ export const plantHireMachineProfit: ContentPageData = {
       id: "a-spreadsheet-once-a-year-or-gut-feel",
       h2: "A spreadsheet once a year, or gut feel",
       body: "Owners didn't really know if a machine was making money. It was a spreadsheet the accountant did once a year, gut feel, or no idea until the finance payments started hurting.\n\nCivDocs works it out from what's logged on the jobs, so the answer is there for any time frame you pick.",
+      screenshot: {
+        src: "/images/device/m-dashboard-home.webp",
+        alt: "CivDocs mobile dashboard in an iPhone frame showing fleet activity",
+        caption: "CivDocs mobile dashboard in an iPhone frame showing fleet activity",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "earnings-and-upkeep-on-each-machine",

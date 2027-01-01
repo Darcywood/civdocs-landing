@@ -18,11 +18,12 @@ export const featuresDashboard: ContentPageData = {
     attribution: "Riley, RMF Concreting",
   },
   screenshot: {
-    src: "/images/pages/features-dashboard.webp",
+    src: "/images/device/d-dashboard-owner.webp",
     alt: "CivDocs owner dashboard showing ready to claim, ready to invoice, forecast to claim and jobs over budget",
-    caption: "The CivDocs dashboard month to date, with claims, invoices and job budgets on one screen.",
-    width: 1440,
-    height: 804,
+    caption: "CivDocs owner dashboard showing ready to claim, ready to invoice, forecast to claim and jobs over budget",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -50,11 +51,12 @@ export const featuresDashboard: ContentPageData = {
       h2: "Jobs: budget tracking",
       body: "Every project is shown as on target, running hot (spend ahead of progress) or over budget. Each one has two bars, budget spent against work complete, so you can rein in spending before it gets out of hand. The dashboard also shows totals across all jobs for over budget, running hot and not yet claimed.\n\nFor more on tracking costs on civil projects, see [civil contractors](/civil-contractors) and [civil contractor job cost tracking](/blog/civil-contractor-job-cost-tracking).",
       screenshot: {
-        src: "/images/pages/features-dashboard-lower.webp",
-        alt: "CivDocs dashboard budget overspend panel with per job bars, plus fleet and crew utilisation, services due and open faults",
-        caption: "Budget overspend by job, with fleet and crew utilisation, services due and open faults.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-dashboard-budgets.webp",
+        alt: "CivDocs dashboard budget tracking with budget spent against work complete for each project",
+        caption: "CivDocs dashboard budget tracking with budget spent against work complete for each project",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {
@@ -66,6 +68,14 @@ export const featuresDashboard: ContentPageData = {
       id: "acting-from-the-dashboard",
       h2: "Acting from the dashboard",
       body: "You can take action straight from the dashboard, such as approving leave, creating an invoice or dealing with a fault, without leaving the page. Float shifts can also be added from the main dashboard with Add float shift.\n\nCards on the dashboard can't be rearranged or hidden.",
+      screenshot: {
+        src: "/images/device/m-dashboard-home.webp",
+        alt: "CivDocs mobile dashboard in an iPhone frame showing faults, approvals and services due",
+        caption: "CivDocs mobile dashboard in an iPhone frame showing faults, approvals and services due",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "why-it-matters",

@@ -18,11 +18,12 @@ export const featuresFormsAndSafety: ContentPageData = {
     attribution: "Ryan, Campbell Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-forms-swms.webp",
-    alt: "CivDocs Forms WHS tab listing SWMS documents with Upload SWMS and Create SWMS buttons",
-    caption: "SWMS kept in CivDocs Forms, ready to view, edit or fill.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-forms-swms.webp",
+    alt: "CivDocs Forms WHS tab listing SWMS documents with upload and create buttons",
+    caption: "CivDocs Forms WHS tab listing SWMS documents with upload and create buttons",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

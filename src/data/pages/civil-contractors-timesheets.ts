@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const civilContractorsTimesheets: ContentPageData = {
   slug: 'timesheets',
@@ -43,7 +42,14 @@ export const civilContractorsTimesheets: ContentPageData = {
       id: 'submitting-the-week-and-supervisor-sign-off',
       h2: 'Submitting the week and supervisor sign-off',
       body: "Timesheets are submitted as a full week.\n\n1. The employee taps Submit for approval and picks any admin or supervisor to send it to.\n2. It pops up on that person's dashboard as a sign-off request.\n3. They tap View PDF, check it, and sign off. They can also reject it and send it back with notes to be fixed.\n\nSupervisor sign-off is on by default in Settings > Organisations, so hours need a supervisor's sign-off before they go to payroll. Turn it off to send hours to payroll straight away. Clients can't sign off timesheets.",
-      screenshot: wave2Screenshots.timesheets,
+      screenshot: {
+        src: '/images/device/d-timesheets-list.webp',
+        alt: 'CivDocs Timesheets list showing crew members, weekly hours and sign-off status',
+        caption: 'CivDocs Timesheets list showing crew members, weekly hours and sign-off status',
+        width: 1600,
+        height: 1064,
+        device: 'desktop',
+      },
     },
     {
       id: 'where-signed-off-hours-go',

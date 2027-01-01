@@ -18,11 +18,12 @@ export const featuresEmployeesAndOnboarding: ContentPageData = {
     attribution: "Cirsty, Bono's Excavations",
   },
   screenshot: {
-    src: "/images/pages/wave2-timesheets.webp",
-    alt: "CivDocs Timesheets list showing crew members with Employee, Supervisor and Admin roles, weekly hours and the Timesheets menu",
-    caption: "Crew listed in CivDocs with their roles, ready for hours, leave and payroll.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-employees-list.webp",
+    alt: "CivDocs Settings Employees list showing employees, roles and status",
+    caption: "CivDocs Settings Employees list showing employees, roles and status",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

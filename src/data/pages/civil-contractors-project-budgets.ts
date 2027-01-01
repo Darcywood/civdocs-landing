@@ -18,11 +18,12 @@ export const civilContractorsProjectBudgets: ContentPageData = {
     attribution: "Riley, RMF Concreting",
   },
   screenshot: {
-    src: "/images/pages/features-dashboard-lower.webp",
-    alt: "CivDocs dashboard budget overspend panel with per job bars, plus fleet and crew utilisation, services due and open faults",
-    caption: "Budget overspend by job, with fleet and crew utilisation, services due and open faults.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-dashboard-budgets.webp",
+    alt: "CivDocs dashboard showing each project as on target, running hot or over budget",
+    caption: "CivDocs dashboard showing each project as on target, running hot or over budget",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

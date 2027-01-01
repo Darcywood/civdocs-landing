@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const featuresTimesheetsAndLeave: ContentPageData = {
   slug: 'timesheets-and-leave',
@@ -56,7 +55,14 @@ export const featuresTimesheetsAndLeave: ContentPageData = {
       id: 'requesting-leave',
       h2: 'Requesting leave',
       body: '- Request time off from a calendar pop-up in My Leave.\n- Pick the type of leave: annual, sick or whatever it is.\n- For sick leave, a medical certificate can be attached.\n- Once applied for, the admin is notified automatically.\n\nMore on [leave requests and approvals](/features/timesheets-and-leave/leave-requests).',
-      screenshot: wave2Screenshots.leave,
+      screenshot: {
+        src: '/images/device/d-timesheets-list.webp',
+        alt: 'CivDocs Timesheets list showing crew members, weekly hours and approval status',
+        caption: 'CivDocs Timesheets list showing crew members, weekly hours and approval status',
+        width: 1600,
+        height: 1064,
+        device: 'desktop',
+      },
     },
     {
       id: 'approving-leave',

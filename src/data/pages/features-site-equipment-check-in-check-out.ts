@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { batch3cScreenshots } from '@/data/pages/batch3c-screenshots';
 
 export const featuresSiteEquipmentCheckInCheckOut: ContentPageData = {
   slug: "check-in-check-out",
@@ -42,7 +41,14 @@ export const featuresSiteEquipmentCheckInCheckOut: ContentPageData = {
       id: "what-the-audit-history-records",
       h2: "What the audit history records",
       body: "| Recorded on every move | Why it helps |\n|---|---|\n| Who had it | See exactly who had something last |\n| When | See when it went out and came back |\n| Which job | See which job it went to |\n\nThat history is what saves money on buying new tools and equipment.",
-      screenshot: batch3cScreenshots.plant,
+      screenshot: {
+        src: "/images/device/d-site-equipment-history.webp",
+        alt: "CivDocs site equipment audit history showing check out and check in entries",
+        caption: "CivDocs site equipment audit history showing check out and check in entries",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "toolkits-and-assigning-people",

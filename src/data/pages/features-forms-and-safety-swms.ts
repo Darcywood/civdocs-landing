@@ -19,11 +19,12 @@ export const featuresFormsAndSafetySwms: ContentPageData = {
     attribution: "Jacko, Elev8 Earthworks",
   },
   screenshot: {
-    src: "/images/pages/wave2-forms-swms.webp",
-    alt: "CivDocs Forms screen listing SWMS documents with upload and create buttons",
-    caption: "SWMS kept in CivDocs Forms.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-forms-swms.webp",
+    alt: "CivDocs Forms WHS tab listing SWMS documents with View, Edit and Fill actions",
+    caption: "CivDocs Forms WHS tab listing SWMS documents with View, Edit and Fill actions",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {

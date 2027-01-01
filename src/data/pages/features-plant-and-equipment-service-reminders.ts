@@ -27,7 +27,15 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     {
       "id": "stop-missing-services-because-nobody-tracked-the-hours",
       "h2": "Stop missing services because nobody tracked the hours",
-      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr, 500 hr or 1,000 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far)."
+      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr, 500 hr or 1,000 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far).",
+      "screenshot": {
+        "src": "/images/device/m-dashboard-home.webp",
+        "alt": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "caption": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
+      },
     },
     {
       "id": "machine-service-schedules-and-email-reminders",

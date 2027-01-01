@@ -37,11 +37,12 @@ export const featuresDashboardMachineUtilisation: ContentPageData = {
       h2: "Utilisation targets for each machine",
       body: "Set a customisable target for how many hours you want each machine to work. CivDocs works out how many hours the machine actually worked against that target.\n\n| What you see | What it means |\n|---|---|\n| Utilisation per machine | How much each machine worked |\n| Utilisation across the fleet | The fleet as a whole |\n| Compared with last month | Whether utilisation is up or down on last month |\n| Target hours | The hours you want each machine to work, set by you |\n| Hours actually worked | Worked out by CivDocs against that target |",
       screenshot: {
-        src: "/images/pages/features-dashboard.webp",
-        alt: "CivDocs owner dashboard for December 2026 with a Targets button, ready to claim, ready to invoice and jobs over budget",
-        caption: "The owner dashboard, with the Targets button used to set utilisation hours.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-dashboard-home.webp",
+        alt: "CivDocs mobile dashboard in an iPhone frame showing fleet activity and services due",
+        caption: "CivDocs mobile dashboard in an iPhone frame showing fleet activity and services due",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

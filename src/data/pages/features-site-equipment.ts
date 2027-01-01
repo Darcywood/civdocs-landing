@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { batch3cScreenshots } from '@/data/pages/batch3c-screenshots';
 
 export const featuresSiteEquipment: ContentPageData = {
   slug: "site-equipment",
@@ -18,7 +17,14 @@ export const featuresSiteEquipment: ContentPageData = {
     text: "\"I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way.\"",
     attribution: "Jacko, Elev8 Earthworks",
   },
-  screenshot: batch3cScreenshots.siteDiary,
+  screenshot: {
+    src: "/images/device/d-site-equipment-register.webp",
+    alt: "CivDocs Site Equipment register listing tools and site gear with status and holder",
+    caption: "CivDocs Site Equipment register listing tools and site gear with status and holder",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
+  },
   sections: [
     {
       id: "gear-that-went-missing-without-anyone-noticing",

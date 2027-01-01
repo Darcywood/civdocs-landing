@@ -63,11 +63,12 @@ export const featuresInvoicing: ContentPageData = {
       h2: "Syncing to your accounting software",
       body: "Click Create invoice and it syncs to Xero, MYOB or QuickBooks as a draft, so you can make changes there before it goes to the client. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each. MYOB doesn't support attaching the dockets. More on [day dockets attached to the invoice](/features/invoicing/dockets-attached).\n\nYou can also set your own invoice numbering for Xero, QuickBooks and MYOB, with your own prefix and starting number, under Settings > Organisations > Invoice numbering. See [CivDocs integrations](/integrations) and [CivDocs and Xero](/integrations/xero) for more on what syncs.",
       screenshot: {
-        src: "/images/pages/features-invoicing-builder.webp",
-        alt: "CivDocs invoice builder showing master docket lines, rates and a weekly total before the invoice is synced",
-        caption: "Invoice lines built from signed dockets, ready to sync as a draft.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone, the source of the invoice lines",
+        caption: "CivDocs signed day docket on a phone, the source of the invoice lines",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

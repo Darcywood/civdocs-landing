@@ -41,11 +41,12 @@ export const featuresInvoicingCivilProjects: ContentPageData = {
       h2: "How it works",
       body: "1. Create the project (or open its settings) and turn on invoicing.\n2. Create day dockets on the project as usual.\n3. Go to Projects and click Create invoice at the top. It shows all the machine and plant hours, materials and charges ready to invoice.\n4. Pick the date range and click Select all.\n5. Click Create invoice. It syncs to your accounting software as a draft.\n\nIt works the same as plant hire [invoicing](/features/invoicing): date range, Select all, dockets attached, and a draft in Xero, MYOB or QuickBooks.",
       screenshot: {
-        src: "/images/pages/features-invoicing-builder.webp",
-        alt: "CivDocs Create Invoice screen with master docket line items, day totals and Add Line Item",
-        caption: "The invoice builder, with docket line items ready to add.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs project day docket on a phone with labour and machine hours",
+        caption: "CivDocs project day docket on a phone with labour and machine hours",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

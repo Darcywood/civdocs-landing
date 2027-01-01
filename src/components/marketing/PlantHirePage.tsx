@@ -301,16 +301,14 @@ export default function PlantHirePage() {
                   className="h-auto w-[min(100%,280px)] sm:w-[320px]"
                   sizes="(max-width: 640px) 280px, 320px"
                 />
-                <div className="w-full overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
-                  <OptimizedImage
-                    src="/images/pages/features-logbook-detail.webp"
-                    alt="CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment"
-                    width={1440}
-                    height={804}
-                    className="w-full h-auto"
-                    sizes="(max-width: 768px) 90vw, 560px"
-                  />
-                </div>
+                <OptimizedImage
+                  src="/images/device/m-day-docket-preview.webp"
+                  alt="CivDocs branded day docket preview on a phone with machine hours, labour and the supervisor's signature"
+                  width={940}
+                  height={2000}
+                  className="h-auto w-[min(100%,280px)] sm:w-[320px]"
+                  sizes="(max-width: 640px) 280px, 320px"
+                />
               </FadeUp>
             </div>
           </div>
