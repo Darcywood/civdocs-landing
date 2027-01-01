@@ -786,6 +786,11 @@ export default function PlantHirePage() {
                   best plant hire software in Australia
                 </Link>{' '}
                 guide.{' '}
+                Looking for a HireYard alternative? See the{' '}
+                <Link href="/alternatives/hireyard" className={linkClass}>
+                  HireYard alternative
+                </Link>{' '}
+                page.{' '}
                 For earthmoving crews, see the{' '}
                 <Link href="/best/earthmoving-software-australia" className={linkClass}>
                   best earthmoving software in Australia

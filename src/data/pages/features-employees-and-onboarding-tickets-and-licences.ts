@@ -87,5 +87,22 @@ export const featuresEmployeesAndOnboardingTicketsAndLicences: ContentPageData =
     h2: "Know before a ticket runs out",
     body: "Start a 14 day free trial and add your crew's tickets. Or book a call and we'll set up expiry reminders with you.",
   },
+  relatedLinks: [
+    {
+      href: "/features/employees-and-onboarding",
+      title: "Employees and onboarding",
+      text: "Every employee in one place, with tickets, licences and onboarding.",
+    },
+    {
+      href: "/features/employees-and-onboarding/employee-onboarding",
+      title: "Employee onboarding",
+      text: "Request tickets during onboarding so they are on file from day one.",
+    },
+    {
+      href: "/best/construction-licence-and-ticket-tracking-software-australia",
+      title: "Best construction licence and ticket tracking software Australia",
+      text: "Compare construction licence and ticket tracking software in Australia.",
+    },
+  ],
   dateModified: "2026-12-24",
 };

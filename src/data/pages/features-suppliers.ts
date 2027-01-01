@@ -92,6 +92,11 @@ export const featuresSuppliers: ContentPageData = {
       title: "Materials and charges",
       text: "Track materials and charges on plant hire jobs and civil projects.",
     },
+    {
+      href: "/best/construction-purchase-order-software-australia",
+      title: "Best construction purchase order software Australia",
+      text: "Compare purchase order software for Australian civil contractors.",
+    },
   ],
   dateModified: "2026-12-26",
 };

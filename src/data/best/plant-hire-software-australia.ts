@@ -349,6 +349,10 @@ export const plantHireSoftwareAustralia: ListPageData = {
       "href": "/best/crane-hire-software-australia"
     },
     {
+      "label": "HireYard alternative for Australian plant hire",
+      "href": "/alternatives/hireyard"
+    },
+    {
       "label": "Crane hire software",
       "href": "/plant-hire/crane-hire-software"
     }

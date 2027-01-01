@@ -97,5 +97,23 @@ export const industriesEarthmoving: ContentPageData = {
     h2: "Get your loads, machine hours and site diary off paper",
     body: "Start a 14 day free trial and see how CivDocs works for your earthmoving jobs. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/industries/earthmoving/truck-loads',
+      title: 'Truck load tracking for earthmoving',
+    },
+    {
+      href: '/industries/earthmoving/machine-hours',
+      title: 'Excavator and machine hour tracking',
+    },
+    {
+      href: '/industries/earthmoving/site-diary',
+      title: 'Digital site diary for earthworks crews',
+    },
+    {
+      href: '/industries/concreting',
+      title: 'Concrete contractor software',
+    },
+  ],
   dateModified: '2027-01-01',
 };

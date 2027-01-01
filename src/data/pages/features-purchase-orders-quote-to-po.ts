@@ -93,6 +93,11 @@ export const featuresPurchaseOrdersQuoteToPo: ContentPageData = {
       title: "Machine profitability",
       text: "Link machine POs straight to the machine's upkeep costs.",
     },
+    {
+      href: "/best/construction-purchase-order-software-australia",
+      title: "Best construction purchase order software Australia",
+      text: "Compare purchase order software for Australian civil contractors.",
+    },
   ],
   dateModified: "2026-12-26",
 };

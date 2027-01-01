@@ -145,6 +145,7 @@ export const rmfConcretingEarthworks: CaseStudyData = {
     { href: '/free-tools/risk-assessment', title: 'Risk assessment tool' },
     { href: '/blog/civil-contractor-job-cost-tracking', title: 'Civil contractor job cost tracking guide' },
     { href: '/civil-contractors', title: 'Civil contractor software' },
+    { href: '/industries/concreting', title: 'Concrete contractor software' },
     { href: '/best/civil-cost-tracking-software-australia', title: 'Best civil cost tracking software' },
   ],
   jsonLd: {

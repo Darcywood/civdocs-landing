@@ -62,4 +62,6 @@ export interface ContentPageData {
   dateModified: string;
   /** When present, used verbatim instead of the generated content-page JSON-LD. */
   jsonLd?: Record<string, unknown>;
+  /** When present, used as the Pricing section body instead of the default copy. */
+  pricingBody?: string;
 }

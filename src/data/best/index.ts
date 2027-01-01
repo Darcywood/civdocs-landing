@@ -22,6 +22,8 @@ import { hourlyPlantHireInvoicingSoftware } from './hourly-plant-hire-invoicing-
 import { docketToInvoiceSoftwareAustralia } from './docket-to-invoice-software-australia';
 import { plantMaintenanceAndServiceHistorySoftwareAustralia } from './plant-maintenance-and-service-history-software-australia';
 import { digitalPrestartChecklistAppAustralia } from './digital-prestart-checklist-app-australia';
+import { constructionPurchaseOrderSoftwareAustralia } from './construction-purchase-order-software-australia';
+import { constructionLicenceAndTicketTrackingSoftwareAustralia } from './construction-licence-and-ticket-tracking-software-australia';
 
 export const bestPages: ListPageData[] = [
   plantHireSoftwareAustralia,
@@ -47,6 +49,8 @@ export const bestPages: ListPageData[] = [
   docketToInvoiceSoftwareAustralia,
   plantMaintenanceAndServiceHistorySoftwareAustralia,
   digitalPrestartChecklistAppAustralia,
+  constructionPurchaseOrderSoftwareAustralia,
+  constructionLicenceAndTicketTrackingSoftwareAustralia,
 ];
 
 export const bestBySlug: Record<string, ListPageData> = Object.fromEntries(

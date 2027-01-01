@@ -153,6 +153,11 @@ export const civilContractorsJobCostTracking: ContentPageData = {
       title: 'Best civil cost tracking software',
       text: 'A multi-option shortlist of civil cost tracking software in Australia.',
     },
+    {
+      href: '/best/construction-purchase-order-software-australia',
+      title: 'Best construction purchase order software Australia',
+      text: 'Compare purchase order software for Australian civil contractors.',
+    },
   ],
   dateModified: '2026-12-24',
 };

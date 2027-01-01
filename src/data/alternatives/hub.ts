@@ -4,11 +4,11 @@ export const alternativesHub: ListPageData = {
   "slug": "hub",
   "path": "/alternatives",
   "titleTag": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX, ServiceSheet and Prestartr. Checked December 2026.",
+  "metaDescription": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX, ServiceSheet, Prestartr and HireYard. Checked December 2026.",
   "h1": "Civil construction and plant hire software alternatives in Australia",
   "pageType": "alternatives-hub",
   "datePublished": "2026-12-28",
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-02",
   "breadcrumbs": [
     {
       "name": "Home",
@@ -22,7 +22,7 @@ export const alternativesHub: ListPageData = {
   "intro": [
     {
       "type": "p",
-      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all twenty four Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
+      "text": "If you're looking to switch off your current civil or plant hire software, this hub puts all twenty five Australian alternatives guides in one spot. **CivDocs** sits first across our guides for fleets that want prestarts, logbooks, SMS-signed dockets, automatic EBA and CFMEU allowances, machine servicing and direct Xero, MYOB and QuickBooks sync in one app."
     },
     {
       "type": "p",
@@ -173,6 +173,11 @@ export const alternativesHub: ListPageData = {
               "**Prestartr**",
               "[Best Prestartr alternatives](/alternatives/prestartr)",
               "[CivDocs vs Prestartr](/compare/civdocs-vs-prestartr)"
+            ],
+            [
+              "**HireYard**",
+              "[HireYard alternative](/alternatives/hireyard)",
+              "[HireYard alternative for wet hire and dry hire](/alternatives/hireyard)"
             ]
           ]
         }
@@ -280,7 +285,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#webpage",
         "url": "https://www.civdocs.com.au/alternatives",
         "name": "Civil Construction & Plant Hire Software Alternatives (Australia) | CivDocs",
-        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX, ServiceSheet and Prestartr. Checked December 2026.",
+        "description": "Compare Australian alternatives to Cloudcon, Varicon, Assignar, Docketbook, Record TIME, Kynection, EQUIPR, Baseplan, Gary Software, MCS Rental Software, Burgy, StayOnHire, Visual Dispatch, NextMinute, Point of Rental, HireHop, Jobpac, Procore, simPRO, MyTrucking, QuarryLink, MaintainX, ServiceSheet, Prestartr and HireYard. Checked December 2026.",
         "isPartOf": {
           "@id": "https://www.civdocs.com.au/#website"
         },
@@ -288,7 +293,7 @@ export const alternativesHub: ListPageData = {
           "@id": "https://www.civdocs.com.au/#organization"
         },
         "datePublished": "2026-12-28",
-        "dateModified": "2026-12-31",
+        "dateModified": "2027-01-02",
         "inLanguage": "en-AU"
       },
       {
@@ -314,7 +319,7 @@ export const alternativesHub: ListPageData = {
         "@id": "https://www.civdocs.com.au/alternatives#itemlist",
         "name": "Australian software alternatives guides",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "numberOfItems": 24,
+        "numberOfItems": 25,
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Cloudcon alternatives", "url": "https://www.civdocs.com.au/alternatives/cloudcon" },
           { "@type": "ListItem", "position": 2, "name": "Varicon alternatives", "url": "https://www.civdocs.com.au/alternatives/varicon" },
@@ -339,7 +344,8 @@ export const alternativesHub: ListPageData = {
           { "@type": "ListItem", "position": 21, "name": "QuarryLink alternatives", "url": "https://www.civdocs.com.au/alternatives/quarrylink" },
           { "@type": "ListItem", "position": 22, "name": "MaintainX alternatives", "url": "https://www.civdocs.com.au/alternatives/maintainx" },
           { "@type": "ListItem", "position": 23, "name": "ServiceSheet alternatives", "url": "https://www.civdocs.com.au/alternatives/servicesheet" },
-          { "@type": "ListItem", "position": 24, "name": "Prestartr alternatives", "url": "https://www.civdocs.com.au/alternatives/prestartr" }
+          { "@type": "ListItem", "position": 24, "name": "Prestartr alternatives", "url": "https://www.civdocs.com.au/alternatives/prestartr" },
+          { "@type": "ListItem", "position": 25, "name": "HireYard alternatives", "url": "https://www.civdocs.com.au/alternatives/hireyard" }
         ]
       },
       {

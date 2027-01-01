@@ -198,6 +198,10 @@ const stayonhire: ComparisonData = {
       "href": "/alternatives/stayonhire"
     },
     {
+      "label": "HireYard alternative for Australian plant hire",
+      "href": "/alternatives/hireyard"
+    },
+    {
       "label": "Best dry hire software in Australia",
       "href": "/best/dry-hire-software-australia"
     },

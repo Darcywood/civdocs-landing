@@ -267,7 +267,8 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
                 Pricing
               </h2>
               <p className="text-lg text-gray-700 leading-relaxed mb-10">
-                CivDocs pricing is custom for each business. It depends on crew and fleet size, and the modules you need. Start a free trial or book a call to talk through what fits. There are no public pricing tiers on this page.
+                {data.pricingBody ??
+                  'CivDocs pricing is custom for each business. It depends on crew and fleet size, and the modules you need. Start a free trial or book a call to talk through what fits. There are no public pricing tiers on this page.'}
               </p>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1E1E1E] leading-tight tracking-tight mb-6">
                 {data.cta.h2}

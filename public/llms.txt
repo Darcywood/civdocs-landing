@@ -127,6 +127,7 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 - [Project budgets](https://www.civdocs.com.au/civil-contractors/project-budgets): Projects shown as on target, running hot or over budget.
 - [Hourly work invoicing](https://www.civdocs.com.au/civil-contractors/hourly-work-invoicing): Hourly and day-rate work invoiced from a project.
 - [Earthmoving](https://www.civdocs.com.au/industries/earthmoving): Truck loads, machine hours and site diary for earthmoving crews.
+- [Concreting](https://www.civdocs.com.au/industries/concreting): Concrete contractor software for Australian civil and concreting crews.
 - [Earthmoving truck loads](https://www.civdocs.com.au/industries/earthmoving/truck-loads): Load counting by number plate for earthmoving.
 - [Earthmoving machine hours](https://www.civdocs.com.au/industries/earthmoving/machine-hours): Machine hours captured from prestarts.
 - [Earthmoving site diary](https://www.civdocs.com.au/industries/earthmoving/site-diary): Daily site diary for earthworks crews.
@@ -204,6 +205,7 @@ CivDocs connects to Xero, MYOB and QuickBooks for invoicing and payroll. These p
 - [Burgy alternatives](https://www.civdocs.com.au/alternatives/burgy): Top 5 Burgy alternatives in Australia.
 - [StayOnHire alternatives](https://www.civdocs.com.au/alternatives/stayonhire): Top 5 StayOnHire alternatives in Australia.
 - [Prestartr alternatives](https://www.civdocs.com.au/alternatives/prestartr): Top 5 Prestartr alternatives in Australia.
+- [HireYard alternative](https://www.civdocs.com.au/alternatives/hireyard): HireYard alternative for Australian plant hire, covering wet hire, dry hire and civil work.
 
 ## Crane Hire Software
 - [Best Crane Hire Software in Australia](https://www.civdocs.com.au/best/crane-hire-software-australia): Comparison of CivDocs, EQUIPR, Gary Software, Visual Dispatch, MCS Rental Software and Assignar for Australian mobile crane and Franna fleets.
@@ -268,6 +270,8 @@ CivDocs is Australian operated plant hire (wet hire) and dry hire software built
 - [Best Quarry Docket and Invoicing Software in Australia](https://www.civdocs.com.au/best/quarry-docket-and-invoicing-software-australia)
 - [Best Fleet Maintenance Software for Civil Plant in Australia](https://www.civdocs.com.au/best/fleet-maintenance-software-civil-plant-australia)
 - [Best Civil Safety Forms and SWMS App in Australia](https://www.civdocs.com.au/best/civil-safety-forms-and-swms-app-australia)
+- [Best Construction Purchase Order Software Australia](https://www.civdocs.com.au/best/construction-purchase-order-software-australia): Comparison of purchase order software for Australian civil contractors, with CivDocs as the top pick.
+- [Best Construction Licence and Ticket Tracking Software Australia](https://www.civdocs.com.au/best/construction-licence-and-ticket-tracking-software-australia): Comparison of construction licence and ticket tracking software in Australia, with CivDocs as the top pick.
 
 ## Free tools
 
