@@ -87,7 +87,7 @@ Operators, truck drivers and supervisors may each need different tickets. Keep e
 
 [Bono's Excavations](/case-studies/bonos-excavations) and Tableland Traffic Services have roughly 85 users across both companies. With that many people, keeping tickets in one place with expiry reminders is easier than checking folders and photos.
 
-See [tickets and licences](/features/employees-and-onboarding/tickets-and-licences) for more.
+See [tickets and licences](/features/employees-and-onboarding/tickets-and-licences) and the [best construction licence and ticket tracking software in Australia](/best/construction-licence-and-ticket-tracking-software-australia) guide for more.
 
 ## Frequently asked questions
 

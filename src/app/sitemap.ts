@@ -55,6 +55,7 @@ const CONTENT_PAGE_PATHS = new Set([
   '/features/dashboard/ready-to-claim-and-invoice',
   '/features/scheduling',
   '/industries/earthmoving',
+  '/industries/concreting',
   '/industries/earthmoving/truck-loads',
   '/industries/earthmoving/machine-hours',
   '/industries/earthmoving/site-diary',
@@ -163,6 +164,10 @@ const PLANT_HIRE_UPDATED_PATHS = new Set([
   '/plant-hire/dry-hire',
 ]);
 
+const BATCH9_DAILY_PATHS = new Set([
+  '/industries/concreting',
+]);
+
 const BATCH8_DOCKET_PATHS = new Set([
   '/features/logbook/custom-day-dockets',
   '/features/logbook/electronic-day-dockets',
@@ -261,6 +266,7 @@ const STATIC_PATHS = [
   '/features/dashboard/ready-to-claim-and-invoice',
   '/features/scheduling',
   '/industries/earthmoving',
+  '/industries/concreting',
   '/industries/earthmoving/truck-loads',
   '/industries/earthmoving/machine-hours',
   '/industries/earthmoving/site-diary',
@@ -420,6 +426,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => {
     const url = `${SITE}${path === '/' ? '' : path}`;
+    if (BATCH9_DAILY_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2027-01-02'),
+      };
+    }
     if (BATCH8_DOCKET_PATHS.has(path)) {
       return {
         url,
@@ -474,7 +486,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const alternativesAndBestEntries: MetadataRoute.Sitemap = [
-    { url: `${SITE}/alternatives`, lastModified: new Date('2026-12-31') },
+    { url: `${SITE}/alternatives`, lastModified: new Date('2027-01-02') },
     { url: `${SITE}/alternatives/cloudcon`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/varicon`, lastModified: new Date('2026-12-28') },
     { url: `${SITE}/alternatives/assignar`, lastModified: new Date('2026-12-28') },
@@ -522,6 +534,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/alternatives/maintainx`, lastModified: new Date('2026-12-30') },
     { url: `${SITE}/alternatives/servicesheet`, lastModified: new Date('2026-12-30') },
     { url: `${SITE}/best/plant-maintenance-and-service-history-software-australia`, lastModified: new Date('2026-12-30') },
+    { url: `${SITE}/alternatives/hireyard`, lastModified: new Date('2027-01-02') },
+    { url: `${SITE}/best/construction-purchase-order-software-australia`, lastModified: new Date('2027-01-02') },
+    { url: `${SITE}/best/construction-licence-and-ticket-tracking-software-australia`, lastModified: new Date('2027-01-02') },
   ];
 
   const compareEntries: MetadataRoute.Sitemap = [

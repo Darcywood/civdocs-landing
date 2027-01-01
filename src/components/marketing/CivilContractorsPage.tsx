@@ -1434,6 +1434,7 @@ export default function CivilContractorsPage() {
               { href: '/civil-contractors/dayworks-and-variations-invoicing', title: 'Dayworks and variations invoicing', description: 'Numbered variations, standing dayworks jobs and signed dayworks dockets invoiced from the project.' },
               { href: '/best/civil-invoicing-software-australia', title: 'Best civil invoicing software in Australia', description: 'Buyer guide comparing CivDocs, Varicon, Cloudcon, Assignar, Docketbook and NextMinute.' },
               { href: '/industries/earthmoving', title: 'Earthmoving and excavation', description: 'Loads by number plate, machine hours from prestarts, and the site diary for earthworks crews.' },
+              { href: '/industries/concreting', title: 'Concrete contractor software', description: 'Scheduling, site records, materials, payroll and invoicing for Australian concreting crews.' },
               { href: '/features/site-equipment', title: 'Site equipment', description: 'Tools, small site gear and test and tag items checked in and out, with a full audit history.' },
               { href: '/features/purchase-orders', title: 'Purchase orders', description: 'POs against a project cost, a machine or the business, approved over a set amount and pushed into Xero.' },
               { href: '/features/truck-tracking/loads-to-project-quantities', title: 'Loads to project quantities', description: 'Truck loads on a project scope, taken off the quantity still to come in automatically.' },

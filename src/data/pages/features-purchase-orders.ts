@@ -119,6 +119,11 @@ export const featuresPurchaseOrders: ContentPageData = {
       title: "Suppliers and companies directory",
       text: "Store supplier ABNs, materials and supplies under Accounts > Companies.",
     },
+    {
+      href: "/best/construction-purchase-order-software-australia",
+      title: "Best construction purchase order software Australia",
+      text: "Compare purchase order software for Australian civil contractors.",
+    },
   ],
   dateModified: '2026-12-24',
 };

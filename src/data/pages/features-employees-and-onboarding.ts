@@ -101,6 +101,11 @@ export const featuresEmployeesAndOnboarding: ContentPageData = {
       title: "Digital employee onboarding into Xero",
       text: "Two-part onboarding that gets new starters into the app, then creates the approved employee in CivDocs and Xero.",
     },
+    {
+      href: "/best/construction-licence-and-ticket-tracking-software-australia",
+      title: "Best construction licence and ticket tracking software Australia",
+      text: "Compare construction licence and ticket tracking software in Australia.",
+    },
   ],
   dateModified: "2026-12-24",
 };

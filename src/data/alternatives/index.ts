@@ -24,6 +24,7 @@ import { quarrylinkAlternatives } from './quarrylink';
 import { maintainxAlternatives } from './maintainx';
 import { servicesheetAlternatives } from './servicesheet';
 import { prestartrAlternatives } from './prestartr';
+import { hireyardAlternatives } from './hireyard';
 
 export { alternativesHub };
 
@@ -52,6 +53,7 @@ export const alternativesPages: ListPageData[] = [
   maintainxAlternatives,
   servicesheetAlternatives,
   prestartrAlternatives,
+  hireyardAlternatives,
 ];
 
 export const alternativesBySlug: Record<string, ListPageData> = Object.fromEntries(

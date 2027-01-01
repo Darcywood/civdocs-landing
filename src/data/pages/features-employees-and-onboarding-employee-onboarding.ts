@@ -92,6 +92,11 @@ export const featuresEmployeesAndOnboardingEmployeeOnboarding: ContentPageData =
       title: "Prestarts",
       text: "Get new starters completing prestarts on their phone from morning one.",
     },
+    {
+      href: "/best/construction-licence-and-ticket-tracking-software-australia",
+      title: "Best construction licence and ticket tracking software Australia",
+      text: "Compare construction licence and ticket tracking software in Australia.",
+    },
   ],
   dateModified: "2026-12-26",
 };

@@ -114,6 +114,13 @@ function Blocks({ blocks }: { blocks: ListBlock[] }) {
             </p>
           );
         }
+        if (block.type === 'h3') {
+          return (
+            <h3 key={i} className="text-lg sm:text-xl font-semibold text-[#1E1E1E] leading-tight tracking-tight pt-2">
+              {renderInline(block.text)}
+            </h3>
+          );
+        }
         if (block.type === 'ul') {
           return (
             <ul key={i} className="space-y-3">

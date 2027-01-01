@@ -196,6 +196,10 @@ export const civilSafetyFormsAndSwmsAppAustralia: ListPageData = {
     {
       "label": "See CivDocs Forms & Safety",
       "href": "/features/forms-and-safety"
+    },
+    {
+      "label": "Best construction licence and ticket tracking software Australia",
+      "href": "/best/construction-licence-and-ticket-tracking-software-australia"
     }
   ],
   "jsonLd": {
