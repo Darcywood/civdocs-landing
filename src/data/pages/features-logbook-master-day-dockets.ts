@@ -52,7 +52,7 @@ export const featuresLogbookMasterDayDockets: ContentPageData = {
     {
       id: "how-a-master-day-docket-is-made",
       h2: "How a master day docket is made",
-      body: "**1. Operators: prestart and log hours.** On a job with master dockets turned on, each operator just does their prestart and logs their hours. They don't have to worry about a supervisor signature.\n\n**2. Admin: create the master day docket.** At the end of the day, when the admin goes to create the master day docket, every machine that's been prestarted and every hour logged is sitting there ready to add in. The admin has full control to make any adjustments, and can add attachments, materials and charges, float fees, and anything else they need. It creates one big docket with everything that happened on site that day, including what materials moved. There's no limit on how many machines go on it.\n\n**Truck tracking loads go in automatically.** If a load in Truck Tracking has a material selected, its cost is applied to that day's master docket automatically, for example cut and fill loads.\n\n**3. Sign-off.** The admin either signs it off themselves or sends it to the supervisor for approval. Once signed off, it's emailed automatically to the job's day docket recipients.\n\n**4. Invoicing.** All the machines' rates go under that job, ready to invoice at the end of the month. Select the master dockets, for example Master Docket 5 or every master docket for the whole month, and click Create invoice.",
+      body: "**1. Operators: prestart and log hours.** On a job with master dockets turned on, each operator just does their prestart and logs their hours. They don't have to worry about a supervisor signature.\n\n**2. Admin: create the master day docket.** At the end of the day, when the admin goes to create the master day docket, every machine that's been prestarted and every hour logged is sitting there ready to add in. The admin has full control to make any adjustments, and can add attachments, materials and charges, float fees, and anything else they need. It creates one big docket with everything that happened on site that day, including what materials moved. There's no limit on how many machines go on it.\n\n**Truck tracking loads go in automatically.** If a load in Truck Tracking has a material selected, its cost is applied to that day's master docket automatically, for example cut and fill loads.\n\n**3. Sign-off.** The admin either signs it off themselves or sends it to the supervisor for approval. Once signed off, it's emailed automatically to the job's day docket recipients.\n\n**4. Invoicing.** All the machines' rates go under that job, ready to invoice at the end of the month. Select the master dockets, for example Master Docket 5 or every master docket for the whole month, and click Create invoice.\n\nLike normal day dockets, master day dockets are branded with your logo and company colours once you upload your logo in Settings > Organisations. See [custom day dockets](/features/logbook/custom-day-dockets).",
     },
     {
       id: "invoicing-a-month-of-master-dockets",
@@ -85,10 +85,14 @@ export const featuresLogbookMasterDayDockets: ContentPageData = {
       question: "How do we invoice master day dockets at the end of the month?",
       answer: "All the machines' rates go under that job, ready to invoice at the end of the month. Select the master dockets, for example every master docket for the whole month, and click Create invoice.",
     },
+    {
+      question: "Are master day dockets branded with our logo?",
+      answer: "Yes. Upload your logo in Settings > Organisations and your dockets are branded with your logo and company colours. If you trade under more than one name, you can assign a different logo and company name to each client.",
+    },
   ],
   cta: {
     h2: "One docket for the whole site, every day",
     body: "Start a 14 day free trial and create a master day docket for your busiest hourly hire site. Or book a call and we'll walk you through it.",
   },
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-01',
 };

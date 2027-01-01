@@ -43,7 +43,7 @@ export const featuresInvoicingDocketsAttached: ContentPageData = {
     {
       id: "how-dockets-get-attached",
       h2: "How dockets get attached",
-      body: "1. Build the invoice from the job: click Create invoice, pick the client contact, click Add line item, pick the date range and click Select all.\n2. Each line shows the docket number in the description.\n3. Click Create invoice. It syncs to Xero, MYOB or QuickBooks as a draft.\n4. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each.\n5. Check it and send it from your accounting software.\n\nSee [construction invoicing from dockets](/features/invoicing) for the full invoice builder.",
+      body: "1. Build the invoice from the job: click Create invoice, pick the client contact, click Add line item, pick the date range and click Select all.\n2. Each line shows the docket number in the description.\n3. Click Create invoice. It syncs to Xero, MYOB or QuickBooks as a draft.\n4. For Xero and QuickBooks, the day dockets are attached to the invoice, combined into PDFs of about 10 dockets each. The attached dockets are the same branded PDFs, with your logo and company colours, that were emailed to the job's recipients.\n5. Check it and send it from your accounting software.\n\nSee [construction invoicing from dockets](/features/invoicing) for the full invoice builder.",
       screenshot: {
         src: "/images/device/d-day-dockets-list.webp",
         alt: "CivDocs Day Dockets list showing the signed dockets that get attached to the invoice",
@@ -94,5 +94,5 @@ export const featuresInvoicingDocketsAttached: ContentPageData = {
     h2: "Send invoices with the dockets attached",
     body: "Start a 14 day free trial and send your next invoice to Xero or QuickBooks with the day dockets attached. Or book a call and we'll walk you through it.",
   },
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-01',
 };

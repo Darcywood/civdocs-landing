@@ -226,7 +226,13 @@ export default function ContentPage({ data }: { data: ContentPageData }) {
                       <span className="mt-1 text-[#FF8C32] text-sm font-medium shrink-0 group-open:hidden">Show</span>
                       <span className="mt-1 text-[#FF8C32] text-sm font-medium shrink-0 hidden group-open:inline">Hide</span>
                     </summary>
-                    <p className="text-gray-700 leading-relaxed mt-3">{item.answer}</p>
+                    {/\*\*|\[.+\]\(.+\)/.test(item.answer) ? (
+                      <div className="mt-3 [&_p]:mb-0 [&_p]:text-gray-700">
+                        <ContentPageMarkdown content={item.answer} />
+                      </div>
+                    ) : (
+                      <p className="text-gray-700 leading-relaxed mt-3">{item.answer}</p>
+                    )}
                   </details>
                 ))}
               </div>

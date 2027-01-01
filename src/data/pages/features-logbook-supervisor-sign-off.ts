@@ -35,7 +35,7 @@ export const featuresLogbookSupervisorSignOff: ContentPageData = {
     {
       id: "how-supervisor-sign-off-works",
       h2: "How supervisor sign-off works",
-      body: "1. The operator does the prestart, logs hours, and adds any attachments and materials and charges.\n2. A purple Supervisor sign-off button pops up.\n3. If the supervisor is on site, the operator hands him the phone to sign off on everything.\n4. If he's off site, the operator sends the sign-off to him by SMS or email.\n5. After sign-off, the operator taps Create day docket, checks the preview, and the branded PDF is emailed to the job's day docket recipients.\n\nThe full day is covered on the [digital plant hire logbook](/features/logbook) page, and the docket itself on [branded day dockets](/features/logbook/day-dockets).",
+      body: "1. The operator does the prestart, logs hours, and adds any attachments and materials and charges.\n2. A purple Supervisor sign-off button pops up.\n3. If the supervisor is on site, the operator hands him the phone to sign off on everything.\n4. If he's off site, the operator sends the sign-off to him by SMS or email.\n5. After sign-off, the operator taps Create day docket, checks the preview, and the branded PDF, with your logo and company colours, is emailed to the job's day docket recipients. See [custom day dockets](/features/logbook/custom-day-dockets).\n\nThe full day is covered on the [digital plant hire logbook](/features/logbook) page, and the docket itself on [branded day dockets](/features/logbook/day-dockets).",
       screenshot: {
         src: "/images/device/m-day-docket-preview.webp",
         alt: "CivDocs signed day docket on a phone showing the supervisor's signature",
@@ -96,5 +96,5 @@ export const featuresLogbookSupervisorSignOff: ContentPageData = {
     h2: "Get dockets signed off without chasing paper",
     body: "Start a 14 day free trial and send your next supervisor sign-off from the operator's phone. Or book a call and we'll walk you through it.",
   },
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-01',
 };

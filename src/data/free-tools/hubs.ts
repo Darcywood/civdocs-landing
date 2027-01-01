@@ -13,6 +13,7 @@ export const templatesHub: HubPage = {
   ],
   cards: [
     { href: '/free-tools/templates/plant-hire-day-docket', title: 'Plant hire day docket', text: 'One machine, one job, one day. Wet hire or dry hire, with machine hours, operator hours, attachments and sign-off.', cta: 'Get the template' },
+    { href: '/plant-hire/day-docket-books', title: 'Day docket books and templates', text: 'Day docket books and templates compared with branded digital day dockets.', cta: 'Read more' },
     { href: '/free-tools/templates/plant-prestart-checklist', title: 'Plant prestart checklist', text: '23 checks marked OK, N/A or Fault, with a faults section and sign-off.', cta: 'Get the template' },
     { href: '/free-tools/templates/daily-site-diary', title: 'Daily site diary', text: 'Weather, work done, plant, labour, truck loads, delays and daily tasks for one job, one day.', cta: 'Get the template' },
     { href: '/free-tools/templates/weekly-timesheet', title: 'Weekly timesheet', text: 'Monday to Sunday hours with blank allowance fields and sign-off.', cta: 'Get the template' },
