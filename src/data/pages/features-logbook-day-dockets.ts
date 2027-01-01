@@ -12,7 +12,7 @@ export const featuresLogbookDayDockets: ContentPageData = {
     { name: "Day dockets" },
   ],
   h1: "Branded PDF day dockets, emailed to the right people on each job",
-  topAnswer: "CivDocs day dockets are branded PDF dockets created from the plant hire logbook or as master day dockets. Each docket is emailed automatically to the people listed as day docket recipients on that job, so supervisors, engineers and office staff get a copy without anyone chasing paper.",
+  topAnswer: "CivDocs day dockets are customisable, branded PDF dockets created from the plant hire logbook or as master day dockets. Each docket is emailed automatically to the people listed as day docket recipients on that job, so supervisors, engineers and office staff get a copy without anyone chasing paper.",
   audience: "For Australian plant hire companies and civil contractors that send day dockets to clients and site staff.",
   screenshot: {
     src: "/images/device/m-day-docket-preview.webp",
@@ -47,8 +47,8 @@ export const featuresLogbookDayDockets: ContentPageData = {
     },
     {
       id: "branded-with-your-logo-and-colours",
-      h2: "Branded with your logo and colours",
-      body: "Upload your logo in Settings > Organisations (scroll to the bottom). Dockets are then branded with your logo and company colours.\n\nIf you trade under more than one name, add another logo and company name in the same place and assign it to a client. Documents for that client use that logo and name, so each trading name sends out its own branded dockets.",
+      h2: "Custom day dockets, branded with your logo and colours",
+      body: "Upload your logo in Settings > Organisations (scroll to the bottom). Dockets are then branded with your logo and company colours.\n\nIf you trade under more than one name, add another logo and company name in the same place and assign it to a client. Documents for that client use that logo and name, so each trading name sends out its own branded dockets.\n\nYou can also set up your own [materials and charges](/features/jobs/materials-and-charges) and [rate types](/features/logbook/overtime-and-rate-types), and they go onto the docket for the supervisor to sign. More on [custom day dockets](/features/logbook/custom-day-dockets).",
     },
     {
       id: "master-day-dockets-for-big-hourly-hire-sites",
@@ -91,6 +91,10 @@ export const featuresLogbookDayDockets: ContentPageData = {
       answer: "Yes. Upload your logo in Settings > Organisations and dockets are branded with your logo and company colours. If you trade under more than one name, you can assign a different logo and company name to each client.",
     },
     {
+      question: "Are CivDocs day dockets customisable?",
+      answer: "Yes. Upload your logo in Settings > Organisations and dockets carry your logo and company colours, and each client can have its own trading name and logo. You also set up your own materials, charges and rate types, which go onto the docket. See [custom day dockets](/features/logbook/custom-day-dockets).",
+    },
+    {
       question: "What happens if a day docket is wrong?",
       answer: "Clear the day and void the day docket, then make the changes and create it again. The new docket is emailed to the recipients automatically, and the email explains that the old docket has been voided and this is the new one for that day.",
     },
@@ -128,6 +132,18 @@ export const featuresLogbookDayDockets: ContentPageData = {
       title: 'Best plant hire docket app in Australia',
       text: 'Comparing plant hire software? See digital docket apps used by Australian fleets.',
     },
+    {
+      href: '/features/logbook/custom-day-dockets',
+      title: 'Custom day dockets with your logo',
+    },
+    {
+      href: '/features/logbook/electronic-day-dockets',
+      title: 'Electronic day docket app',
+    },
+    {
+      href: '/plant-hire/day-docket-books',
+      title: 'Day docket books and templates',
+    },
   ],
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-01',
 };

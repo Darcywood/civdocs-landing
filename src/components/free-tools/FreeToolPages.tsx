@@ -8,6 +8,7 @@ import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import LegalDisclaimer from '@/components/legal/LegalDisclaimer';
+import ContentPageMarkdown from '@/components/marketing/ContentPageMarkdown';
 import type { FreeToolPage, HubPage, LinkCard } from '@/data/free-tools/types';
 
 const SITE = 'https://www.civdocs.com.au';
@@ -352,7 +353,11 @@ export function FreeToolPageView({ page, children }: { page: FreeToolPage; child
         ) : null}
 
         <Section title={page.feature.heading}>
-          <p className="leading-relaxed text-gray-700">{page.feature.text}</p>
+          {/\*\*|\[.+\]\(.+\)|\n\n/.test(page.feature.text) ? (
+            <ContentPageMarkdown content={page.feature.text} />
+          ) : (
+            <p className="leading-relaxed text-gray-700">{page.feature.text}</p>
+          )}
           <p className="mt-4">
             <a href={page.feature.href} className="font-semibold text-[#C25E10] underline-offset-2 hover:underline">
               {page.feature.linkText}

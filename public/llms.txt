@@ -42,6 +42,8 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 
 - [Logbook](https://www.civdocs.com.au/features/logbook): Digital plant hire logbook for wet hire and hourly hire jobs.
 - [Day dockets](https://www.civdocs.com.au/features/logbook/day-dockets): Branded PDF day dockets emailed to each job's recipients.
+- [Custom day dockets](https://www.civdocs.com.au/features/logbook/custom-day-dockets): Customisable day dockets branded with your uploaded logo and company colours, with a different trading name and logo per client, and your own materials, charges and rate types.
+- [Electronic day dockets](https://www.civdocs.com.au/features/logbook/electronic-day-dockets): Electronic day docket app for Australian plant hire and civil businesses, from the phone logbook and SMS sign-off to a branded PDF emailed to each job and synced to invoicing.
 - [Supervisor sign-off](https://www.civdocs.com.au/features/logbook/supervisor-sign-off): Sign off logbook days on site, or by SMS or email.
 - [Master day dockets](https://www.civdocs.com.au/features/logbook/master-day-dockets): One master docket for hourly hire sites with many machines.
 - [Overtime and rate types](https://www.civdocs.com.au/features/logbook/overtime-and-rate-types): Custom charge rates such as overtime, night shift and inclement weather.
@@ -113,6 +115,8 @@ Company: CivDocs Pty Ltd, ABN 16 691 993 049
 
 - [Plant hire software](https://www.civdocs.com.au/plant-hire): Plant hire and docket software for Australian plant hire companies, from the operator logbook and supervisor sign-off to branded day dockets and draft invoices in Xero, MYOB or QuickBooks. Handles EBA and CFMEU allowances automatically.
 - [Wet hire software](https://www.civdocs.com.au/plant-hire/wet-hire-dockets): Wet hire day dockets from the operator logbook, signed off on site or by SMS or email, with automatic EBA and CFMEU allowances for operators.
+- [Day docket books and templates](https://www.civdocs.com.au/plant-hire/day-docket-books): Day docket books and templates compared with branded digital day dockets, with a free plant hire day docket template.
+- [Earthmoving dockets](https://www.civdocs.com.au/plant-hire/earthmoving-dockets): Digital earthmoving day dockets for excavators, dozers and loaders, with attachments, floats, supervisor sign-off and your logo.
 - [End of month invoicing](https://www.civdocs.com.au/plant-hire/end-of-month-invoicing): Plant hire invoicing from a date range into Xero, MYOB or QuickBooks.
 - [Dry hire software](https://www.civdocs.com.au/plant-hire/dry-hire): Dry hire machines and attachments scheduled onto a job, with charges added to the job's revenue automatically, and automatic EBA and CFMEU allowances in payroll.
 - [Client rates](https://www.civdocs.com.au/plant-hire/client-rates): Different charge-out rates and fuel levy for each client.

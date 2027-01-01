@@ -850,6 +850,8 @@ export default function PlantHirePage() {
                 { href: '/integrations', title: 'Integrations', description: 'How CivDocs connects to Xero, MYOB and QuickBooks.' },
                 { href: '/integrations/xero', title: 'Xero', description: 'Invoices with dockets attached, payroll hours, clients and purchase orders in Xero.' },
                 { href: '/plant-hire/wet-hire-dockets', title: 'Wet hire dockets', description: "Wet hire day dockets made from the operator's logbook, signed off and emailed to the job's recipients." },
+                { href: '/plant-hire/day-docket-books', title: 'Day docket books and templates', description: 'Day docket books and templates compared with branded digital day dockets, with a free plant hire day docket template.' },
+                { href: '/plant-hire/earthmoving-dockets', title: 'Earthmoving dockets', description: 'Digital earthmoving day dockets for excavators, dozers and loaders, with attachments, floats, supervisor sign-off and your logo.' },
                 { href: '/plant-hire/end-of-month-invoicing', title: 'End-of-month invoicing', description: 'Pick the month\'s dates, select all, and send the invoice to Xero, MYOB or QuickBooks as a draft.' },
                 { href: '/features/jobs', title: 'Jobs', description: "Every plant hire job's revenue, hours worked and what's ready to invoice." },
                 { href: '/features/clients', title: 'Clients', description: 'Clients above their jobs, with rates, payment terms and fuel levy for each client.' },

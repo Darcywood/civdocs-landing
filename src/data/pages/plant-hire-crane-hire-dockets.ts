@@ -40,7 +40,7 @@ export const plantHireCraneHireDockets: ContentPageData = {
     {
       "id": "how-civdocs-crane-hire-dockets-work",
       "h2": "How CivDocs crane hire dockets work",
-      "body": "### 1. Operators log hours, attachments and floats on their phone\n\nAt the end of the lift, the operator opens their CivDocs logbook, confirms start and finish hours for the crane, adds any attachments or plant combos used on the shift, and responds to automatic float prompts when transport or mobilisation applies. Photos and job notes attach straight to the docket.\n\n### 2. Sign on site or send an SMS sign-off link\n\nHand the phone to the supervisor on site for an instant signature, or tap to send a sign-off link by SMS or email when the supervisor is already off site. As soon as it is signed, CivDocs emails a clean, branded PDF day docket to the job's recipient list automatically.\n\n### 3. Combine multi-crane sites with Master Day Dockets\n\nRunning a slewing crane, a Franna and a counterweight truck on the same job? Instead of chasing three separate signatures, operators log their hours as normal and admin opens one **Master Day Docket** at the end of the day. Every machine, hour, attachment, float and load on that site sits in one place for review and a single supervisor sign-off.\n\n### 4. Straight from signed docket to invoice\n\nEvery approved docket lands in your invoicing queue already matched to the client, job and rate card. When you push draft invoices to Xero or QuickBooks, CivDocs bundles the signed docket PDFs and attaches them automatically (MYOB does not support docket PDF attachments).",
+      "body": "### 1. Operators log hours, attachments and floats on their phone\n\nAt the end of the lift, the operator opens their CivDocs logbook, confirms start and finish hours for the crane, adds any attachments or plant combos used on the shift, and responds to automatic float prompts when transport or mobilisation applies. Photos and job notes attach straight to the docket.\n\n### 2. Sign on site or send an SMS sign-off link\n\nHand the phone to the supervisor on site for an instant signature, or tap to send a sign-off link by SMS or email when the supervisor is already off site. As soon as it is signed, CivDocs emails a clean, branded PDF day docket, with your logo and company colours, to the job's recipient list automatically. Upload your logo in Settings > Organisations. See [custom day dockets](/features/logbook/custom-day-dockets).\n\n### 3. Combine multi-crane sites with Master Day Dockets\n\nRunning a slewing crane, a Franna and a counterweight truck on the same job? Instead of chasing three separate signatures, operators log their hours as normal and admin opens one **Master Day Docket** at the end of the day. Every machine, hour, attachment, float and load on that site sits in one place for review and a single supervisor sign-off.\n\n### 4. Straight from signed docket to invoice\n\nEvery approved docket lands in your invoicing queue already matched to the client, job and rate card. When you push draft invoices to Xero or QuickBooks, CivDocs bundles the signed docket PDFs and attaches them automatically (MYOB does not support docket PDF attachments).",
       "screenshot": {
         "src": "/images/pages/features-logbook-detail.webp",
         "alt": "CivDocs daily logbook with a completed prestart, signed master docket and a UTS attachment",
@@ -66,6 +66,10 @@ export const plantHireCraneHireDockets: ContentPageData = {
     {
       "question": "Do signed crane dockets attach to our accounting invoices?",
       "answer": "Yes for Xero and QuickBooks, where CivDocs attaches the combined PDF of signed dockets automatically to the draft invoice. MYOB does not support docket PDF attachments, so CivDocs sends the draft invoice lines to MYOB without PDF attachments."
+    },
+    {
+      "question": "Can our crane dockets have our company logo on them?",
+      "answer": "Yes. Upload your logo in Settings > Organisations and crane day dockets are branded with your logo and company colours. If you trade under more than one name, you can assign a different logo and company name to each client."
     }
   ],
   "cta": {
@@ -94,7 +98,7 @@ export const plantHireCraneHireDockets: ContentPageData = {
       "title": "Best crane hire software in Australia"
     }
   ],
-  "dateModified": "2026-12-29",
+  "dateModified": "2027-01-01",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [
@@ -127,7 +131,7 @@ export const plantHireCraneHireDockets: ContentPageData = {
         "description": "Mobile crane hire dockets app for Australian fleets with on-site or SMS supervisor sign-off, Master Day Dockets, attachment and float capture, and accounting sync.",
         "inLanguage": "en-AU",
         "datePublished": "2026-12-29",
-        "dateModified": "2026-12-29",
+        "dateModified": "2027-01-01",
         "isPartOf": {
           "@id": "https://www.civdocs.com.au/#organization"
         }
@@ -207,6 +211,14 @@ export const plantHireCraneHireDockets: ContentPageData = {
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes for Xero and QuickBooks, where CivDocs attaches the combined PDF of signed dockets automatically to the draft invoice. MYOB does not support docket PDF attachments, so CivDocs sends the draft invoice lines to MYOB without PDF attachments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can our crane dockets have our company logo on them?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Upload your logo in Settings > Organisations and crane day dockets are branded with your logo and company colours. If you trade under more than one name, you can assign a different logo and company name to each client."
             }
           }
         ]

@@ -97,6 +97,8 @@ The supervisor reviews the entry and approves it digitally. Once approved, the e
 
 Every entry is stored digitally and accessible from anywhere. When a client questions an invoice, you pull up the timestamped, supervisor-approved entry and the conversation ends quickly.
 
+Upload your logo in Settings > Organisations and each day docket is branded with your logo and company colours. See [custom day dockets](/features/logbook/custom-day-dockets).
+
 ---
 
 ## Automatic Daily Docket Emails to the Supervisor, Engineer and Your Office
@@ -151,6 +153,9 @@ Because CivDocs sends approved docket summaries to the site supervisor and engin
 
 **Can CivDocs generate a plant hire invoice from logbook entries?**
 Yes. Approved logbook entries in CivDocs flow directly into plant hire billing. Hours, overtime, and attachments are captured with rates applied, and invoices can be generated and pushed to Xero automatically, without manual data entry.
+
+**Can a digital plant hire docket have our company logo on it?**
+Yes. In CivDocs you upload your logo in Settings > Organisations, and day dockets are branded with your logo and company colours.
 
 If you still use paper, you can download our free [plant hire day docket template](/free-tools/templates/plant-hire-day-docket) as a PDF or Excel file.
 

@@ -66,7 +66,7 @@ export const dayDocketTemplate: FreeToolPage = {
   },
   feature: {
     heading: 'Day dockets in CivDocs',
-    text: 'In CivDocs the operator fills in the day docket on their phone. Machine hours and operator labour hours are kept separate, attachments, float shifts and materials can be added, and the supervisor can sign off by SMS. Approved dockets go into invoicing, so the hours on the docket are the hours on the invoice.',
+    text: 'In CivDocs the operator fills in the day docket on their phone. Machine hours and operator labour hours are kept separate, attachments, float shifts and materials can be added, and the supervisor can sign off by SMS. Approved dockets go into invoicing, so the hours on the docket are the hours on the invoice.\n\nIn CivDocs you upload your logo once in Settings > Organisations, and every day docket goes out branded with your logo and company colours. See [custom day dockets](/features/logbook/custom-day-dockets).',
     href: '/features/logbook/day-dockets',
     linkText: 'See how CivDocs day dockets work',
     extraLinks: [
@@ -100,13 +100,14 @@ export const dayDocketTemplate: FreeToolPage = {
     },
     {
       question: 'Can I put my own company name on it?',
-      answer: 'Yes. Write or type your company name in the space at the top. In the Excel file you can also add your logo.',
+      answer: 'Yes. Write or type your company name in the space at the top. In the Excel file you can also add your logo. If you want every docket branded automatically, CivDocs puts your uploaded logo and company colours on each digital day docket.',
     },
   ],
   related: [
     { href: '/free-tools/templates', title: 'All free templates', text: 'Prestart checklist, daily site diary and weekly timesheet.' },
     { href: '/free-tools/calculators/wet-and-dry-plant-hire-rate', title: 'Wet and dry plant hire rate calculator', text: 'Work out an hourly and daily rate from your own costs.' },
     { href: '/blog/what-is-plant-hire-docket-australia-2026', title: 'What is a plant hire docket?', text: 'What goes on a docket and why it matters for billing.' },
+    { href: '/plant-hire/day-docket-books', title: 'Day docket books and templates', text: 'Day docket books and templates compared with branded digital day dockets.' },
   ],
   cta: {
     heading: 'Stop chasing paper dockets',

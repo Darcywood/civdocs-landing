@@ -73,7 +73,7 @@ export function buildContentPageJsonLd(data: ContentPageData): string {
         name: item.question,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: item.answer,
+          text: item.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'),
         },
       })),
     },

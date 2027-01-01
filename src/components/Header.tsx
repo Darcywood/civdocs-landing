@@ -134,6 +134,10 @@ export default function Header() {
                           <h3 className="text-base font-semibold text-[#111827]">Day dockets</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Branded PDF day dockets emailed to each job&apos;s recipients</p>
                         </a>
+                        <a href="/features/logbook/custom-day-dockets" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+                          <h3 className="text-base font-semibold text-[#111827]">Custom day dockets</h3>
+                          <p className="mt-1 text-sm font-normal text-[#6B7280]">Day dockets branded with your logo and company colours</p>
+                        </a>
                         <a href="/features/invoicing" className="block rounded-xl bg-white border border-gray-200 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
                           <h3 className="text-base font-semibold text-[#111827]">Invoicing</h3>
                           <p className="mt-1 text-sm font-normal text-[#6B7280]">Invoices built from signed day dockets</p>
@@ -541,6 +545,14 @@ export default function Header() {
                         >
                           <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Day dockets</h3>
                           <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Branded PDF day dockets emailed to each job&apos;s recipients</p>
+                        </a>
+                        <a
+                          href="/features/logbook/custom-day-dockets"
+                          onClick={closeMobileMenu}
+                          className="block rounded-2xl bg-white border border-gray-200 p-5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-in-out"
+                        >
+                          <h3 className="text-[16px] font-semibold text-[#111827] leading-[1.25] tracking-[-0.01em]">Custom day dockets</h3>
+                          <p className="mt-[4px] text-[14px] font-normal text-[#6B7280] leading-snug">Day dockets branded with your logo and company colours</p>
                         </a>
                         <a
                           href="/features/invoicing"

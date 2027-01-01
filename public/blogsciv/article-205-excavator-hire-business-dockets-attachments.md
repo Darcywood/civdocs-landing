@@ -16,7 +16,7 @@ Excavators often swap attachments during the day, and those attachment hours are
 
 ## Wet hire dockets in CivDocs
 
-On wet hire jobs, the operator does the prestart, logs hours and work completed in the logbook, adds attachments, labour, travel, the client's docket and materials and charges, then gets the supervisor to sign off. The branded PDF day docket is created from what's logged.
+On wet hire jobs, the operator does the prestart, logs hours and work completed in the logbook, adds attachments, labour, travel, the client's docket and materials and charges, then gets the supervisor to sign off. The branded PDF day docket, with your logo and company colours, is created from what's logged. See [earthmoving dockets](/plant-hire/earthmoving-dockets).
 
 The supervisor can sign on the phone, or by SMS or email if he's off site.
 

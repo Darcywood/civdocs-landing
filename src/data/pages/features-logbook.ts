@@ -120,6 +120,21 @@ export const featuresLogbook: ContentPageData = {
   },
   relatedLinks: [
     {
+      href: "/features/logbook/day-dockets",
+      title: "Day dockets",
+      text: "Branded PDF day dockets emailed automatically to each job's own recipient list.",
+    },
+    {
+      href: "/features/logbook/custom-day-dockets",
+      title: "Custom day dockets",
+      text: "Customisable day dockets branded with your uploaded logo and company colours.",
+    },
+    {
+      href: "/features/logbook/electronic-day-dockets",
+      title: "Electronic day dockets",
+      text: "Electronic day docket app from the phone logbook and SMS sign-off to a branded PDF.",
+    },
+    {
       href: "/features/logbook/overtime-and-rate-types",
       title: "Overtime and rate types",
       text: "Custom rates such as overtime, triple time, night shifts and inclement weather, so each day is charged correctly.",
@@ -130,5 +145,5 @@ export const featuresLogbook: ContentPageData = {
       text: "Admins can open any employee's logbook, fix wrong hours and spot days with no data or no sign-off.",
     },
   ],
-  dateModified: '2026-12-28',
+  dateModified: '2027-01-01',
 };

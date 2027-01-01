@@ -9,6 +9,8 @@ const SITE =
 const CONTENT_PAGE_PATHS = new Set([
   '/features/logbook',
   '/features/logbook/day-dockets',
+  '/features/logbook/custom-day-dockets',
+  '/features/logbook/electronic-day-dockets',
   '/features/invoicing',
   '/features/prestarts',
   '/features/plant-and-equipment',
@@ -17,6 +19,8 @@ const CONTENT_PAGE_PATHS = new Set([
   '/integrations',
   '/integrations/xero',
   '/plant-hire/wet-hire-dockets',
+  '/plant-hire/day-docket-books',
+  '/plant-hire/earthmoving-dockets',
   '/plant-hire/end-of-month-invoicing',
   '/features/logbook/supervisor-sign-off',
   '/features/logbook/master-day-dockets',
@@ -159,6 +163,20 @@ const PLANT_HIRE_UPDATED_PATHS = new Set([
   '/plant-hire/dry-hire',
 ]);
 
+const BATCH8_DOCKET_PATHS = new Set([
+  '/features/logbook/custom-day-dockets',
+  '/features/logbook/electronic-day-dockets',
+  '/plant-hire/day-docket-books',
+  '/plant-hire/earthmoving-dockets',
+  '/features/logbook/day-dockets',
+  '/features/logbook/master-day-dockets',
+  '/features/logbook/supervisor-sign-off',
+  '/plant-hire/crane-hire-dockets',
+  '/features/invoicing/dockets-attached',
+  '/features/logbook',
+  '/industries/earthmoving',
+]);
+
 const BATCH3_PLANT_HIRE_PATHS = new Set([
   '/plant-hire/operated-plant-hire-software',
   '/plant-hire/earthmoving-equipment-hire-software',
@@ -197,6 +215,8 @@ const STATIC_PATHS = [
   '/plant-hire',
   '/features/logbook',
   '/features/logbook/day-dockets',
+  '/features/logbook/custom-day-dockets',
+  '/features/logbook/electronic-day-dockets',
   '/features/invoicing',
   '/features/prestarts',
   '/features/plant-and-equipment',
@@ -205,6 +225,8 @@ const STATIC_PATHS = [
   '/integrations',
   '/integrations/xero',
   '/plant-hire/wet-hire-dockets',
+  '/plant-hire/day-docket-books',
+  '/plant-hire/earthmoving-dockets',
   '/plant-hire/end-of-month-invoicing',
   '/features/logbook/supervisor-sign-off',
   '/features/logbook/master-day-dockets',
@@ -398,6 +420,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => {
     const url = `${SITE}${path === '/' ? '' : path}`;
+    if (BATCH8_DOCKET_PATHS.has(path)) {
+      return {
+        url,
+        lastModified: new Date('2027-01-01'),
+      };
+    }
     if (PLANT_HIRE_UPDATED_PATHS.has(path)) {
       return {
         url,
