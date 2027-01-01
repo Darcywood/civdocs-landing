@@ -35,7 +35,14 @@ export const featuresSiteEquipmentTestAndTagRegister: ContentPageData = {
       id: "warnings-before-items-are-due",
       h2: "Warnings before items are due",
       body: "| Setting | How it works |\n|---|---|\n| When to warn | Set a custom date for when you want to be warned before something's due. |\n| Who gets warned | Warnings go by email to whoever is set up to receive them. |\n| How many people | Add as many emails as you want. |",
-      screenshot: batch3cScreenshots.plantDetail,
+      screenshot: {
+        src: "/images/device/m-site-equipment-checkout.webp",
+        alt: "CivDocs Site Equipment on a phone showing tagged gear and its status",
+        caption: "CivDocs Site Equipment on a phone showing tagged gear and its status",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "updating-the-register-by-csv",

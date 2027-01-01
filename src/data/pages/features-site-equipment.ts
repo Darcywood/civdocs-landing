@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { batch3cScreenshots } from '@/data/pages/batch3c-screenshots';
 
 export const featuresSiteEquipment: ContentPageData = {
   slug: "site-equipment",
@@ -18,7 +17,14 @@ export const featuresSiteEquipment: ContentPageData = {
     text: "\"I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way.\"",
     attribution: "Jacko, Elev8 Earthworks",
   },
-  screenshot: batch3cScreenshots.siteDiary,
+  screenshot: {
+    src: "/images/device/d-site-equipment-register.webp",
+    alt: "CivDocs Site Equipment register listing tools and site gear with status and holder",
+    caption: "CivDocs Site Equipment register listing tools and site gear with status and holder",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
+  },
   sections: [
     {
       id: "gear-that-went-missing-without-anyone-noticing",
@@ -34,7 +40,14 @@ export const featuresSiteEquipment: ContentPageData = {
       id: "toolkits",
       h2: "Toolkits",
       body: "- Create a toolkit, for example a container.\n- Put as many tools as you want inside it, to keep track of everything.\n- Assign people to a particular toolkit or tool.",
-      screenshot: batch3cScreenshots.plant,
+      screenshot: {
+        src: "/images/device/m-site-equipment-checkout.webp",
+        alt: "CivDocs Site Equipment on a phone showing gear checked out and check in buttons",
+        caption: "CivDocs Site Equipment on a phone showing gear checked out and check in buttons",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "checking-gear-in-and-out",

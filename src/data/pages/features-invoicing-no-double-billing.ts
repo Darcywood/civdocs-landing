@@ -30,6 +30,14 @@ export const featuresInvoicingNoDoubleBilling: ContentPageData = {
       id: "missed-charges-on-one-side-billed-twice-on-the-other",
       h2: "Missed charges on one side, billed twice on the other",
       body: "End-of-month invoicing used to mean days adding up paper dockets and retyping every line into Xero. Charges got missed. With dockets and charges spread across jobs, it was also easy to lose track of what had already been invoiced.\n\nCivDocs builds the invoice from what's logged on the job, and keeps track of what's been invoiced. See [construction invoicing](/features/invoicing) for how the invoice is built.",
+      screenshot: {
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook day on a phone that flows through to the job for invoicing",
+        caption: "CivDocs logbook day on a phone that flows through to the job for invoicing",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "how-civdocs-stops-double-billing",
@@ -46,11 +54,12 @@ export const featuresInvoicingNoDoubleBilling: ContentPageData = {
       h2: "Ready to invoice on the dashboard",
       body: "Ready to invoice on the [dashboard](/features/dashboard) shows every job that's been worked but isn't on an invoice yet. It shows the total, the number of jobs, and the age of the oldest unbilled work, so an invoice never gets missed. You can create an invoice straight from the dashboard. See [ready to claim and ready to invoice](/features/dashboard/ready-to-claim-and-invoice).",
       screenshot: {
-        src: "/images/pages/features-invoicing.webp",
-        alt: "CivDocs Ready to invoice panel listing jobs with earned, invoiced and owed amounts",
-        caption: "Ready to invoice on the CivDocs dashboard, with each job's earned and owed amounts.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-job-detail.webp",
+        alt: "CivDocs job page showing invoiced days marked as invoiced and what is left to invoice",
+        caption: "CivDocs job page showing invoiced days marked as invoiced and what is left to invoice",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

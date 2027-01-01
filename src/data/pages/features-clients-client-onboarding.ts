@@ -18,17 +18,26 @@ export const featuresClientsClientOnboarding: ContentPageData = {
     text: "Clients fill in their own ABN, accounts contact and billing details by SMS or email, while signed trade agreement PDFs return straight to CivDocs and every admin's inbox.",
   },
   screenshot: {
-    src: "/images/pages/wave2-clients.webp",
-    alt: "CivDocs Clients list showing client profiles, active jobs and billing setup",
-    caption: "Every new client's onboarding answers and signed trade agreement pack sit on their client profile.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-client-onboarding.webp",
+    alt: "CivDocs client onboarding form setup with questions and a trade agreement pack",
+    caption: "CivDocs client onboarding form setup with questions and a trade agreement pack",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
       id: "chasing-abns-and-accounts",
       h2: "Why new client setup turns into a week of chasing",
       body: "When a new job starts at short notice, the office usually only has the site supervisor's mobile number. Nobody on site knows who sits in the client's accounts department, ABNs and billing emails get chased back and forth, the office ends up retyping every new client into Xero by hand, and trade agreements never get signed before the machines roll onto site.",
+      screenshot: {
+        src: "/images/device/m-onboarding-form.webp",
+        alt: "CivDocs client onboarding form opened on a phone from the SMS or email link",
+        caption: "CivDocs client onboarding form opened on a phone from the SMS or email link",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "onboarding-and-trade-agreements",

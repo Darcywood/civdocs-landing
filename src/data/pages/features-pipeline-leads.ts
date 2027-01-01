@@ -17,11 +17,12 @@ export const featuresPipelineLeads: ContentPageData = {
     text: "Track every enquiry from website form to Won across six drag-and-drop stages, with tender due dates, assigned email reminders and one-click conversion into a quote.",
   },
   screenshot: {
-    src: "/images/pages/features-dashboard.webp",
-    alt: "CivDocs civil contractor dashboard showing active pipeline and operational overview",
-    caption: "Pipeline > Leads lives in the civil contractor sidebar so enquiries stay beside your live jobs.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-pipeline-leads.webp",
+    alt: "CivDocs Pipeline Leads board with lead cards across New, Contacted, Site visit, Pricing submitted, Won and Lost",
+    caption: "CivDocs Pipeline Leads board with lead cards across New, Contacted, Site visit, Pricing submitted, Won and Lost",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -34,11 +35,12 @@ export const featuresPipelineLeads: ContentPageData = {
       h2: "What CivDocs Pipeline > Leads gives your estimating team",
       body: "Open **Pipeline > Leads** from the sidebar menu in civil contractor view mode.\n\n| Feature | How it works in CivDocs |\n|---|---|\n| Lead details | Record job name, client, source, contact name, site address, estimated value, tender due date, current stage and assigned owner |\n| Website enquiry form connection | Copy a small code snippet from CivDocs onto your website's enquiry form so new website enquiries drop straight into Pipeline > Leads automatically |\n| Six-stage drag-and-drop board | Columns for **New**, **Contacted**, **Site visit**, **Pricing submitted**, **Won** and **Lost**. Drag each lead card across as it progresses |\n| Custom follow-up reminders | Set a reminder date and time on any lead; CivDocs emails the assigned person so no follow-up gets forgotten |\n| Turn a lead into a quote | Move a lead straight into a quote with client, site address, estimated value and contact details carried across automatically. Once the quote is accepted, the lead moves to **Won** |",
       screenshot: {
-        src: "/images/pages/features-dashboard-lower.webp",
-        alt: "CivDocs operational metrics view supporting civil contractors from enquiry to delivery",
-        caption: "Keep estimated values, tender due dates and follow-ups visible without paying for a separate CRM.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-pipeline-lead-detail.webp",
+        alt: "CivDocs lead detail showing the client, estimated value, tender due date, stage and follow-up reminder",
+        caption: "CivDocs lead detail showing the client, estimated value, tender due date, stage and follow-up reminder",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

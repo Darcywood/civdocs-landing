@@ -32,18 +32,27 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
     {
       "id": "what-goes-on-a-breakdown-repair-record",
       "h2": "What goes on a breakdown repair record",
-      "body": "Open a machine, go to **Maintenance**, and click **Add record** to log failed components, tyres, electrical work, hydraulics or injector replacements:\n\n- **Description:** plain description of the repair (for example, Injectors replaced).\n- **Date and machine hours:** when the repair happened and the machine's hours at the time.\n- **Service provider and service person:** external workshop (for example, Hartwigs) or your own mechanic (service person is optional).\n- **Invoice number:** match the repair directly to your supplier invoice.\n- **Costs:** **Parts cost**, **Labour cost** and **Other** (all optional; use Other when an invoice total has no parts/labour split).\n- **Invoice or receipt:** attach the supplier invoice or receipt photo."
+      "body": "Open a machine, go to **Maintenance**, and click **Add record** to log failed components, tyres, electrical work, hydraulics or injector replacements:\n\n- **Description:** plain description of the repair (for example, Injectors replaced).\n- **Date and machine hours:** when the repair happened and the machine's hours at the time.\n- **Service provider and service person:** external workshop (for example, Hartwigs) or your own mechanic (service person is optional).\n- **Invoice number:** match the repair directly to your supplier invoice.\n- **Costs:** **Parts cost**, **Labour cost** and **Other** (all optional; use Other when an invoice total has no parts/labour split).\n- **Invoice or receipt:** attach the supplier invoice or receipt photo.",
+      "screenshot": {
+        "src": "/images/device/m-prestart-fault.webp",
+        "alt": "CivDocs prestart on a phone with a fault flagged, which leads to a breakdown repair record",
+        "caption": "CivDocs prestart on a phone with a fault flagged, which leads to a breakdown repair record",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
+      },
     },
     {
       "id": "expendables-fuel-wear-parts-and-consumables",
       "h2": "Expendables: fuel, wear parts and consumables",
       "body": "Open the **Expendables** tab inside **Maintenance** and click **Add expense** to track ongoing wear and operating costs per machine:\n\n- **Built-in categories:** Fuel, Cutting edges, Ripper tines, Cleaning products and Other.\n- **Custom categories:** Add your own categories for the wear parts your fleet goes through.\n- **Details captured:** category, date, cost, litres (optional, for fuel), description (optional) and receipt photo (optional).",
       "screenshot": {
-        "src": "/images/pages/maintenance-expendables-add-expense.webp",
-        "alt": "CivDocs Add expense form on the Expendables tab, with categories Fuel, Cutting edges, Ripper tines, Cleaning products and Other, plus date, cost, litres, description and receipt photo",
-        "caption": "Adding an expendable expense, with its category, cost and receipt.",
-        "width": 1440,
-        "height": 900
+        "src": "/images/device/d-expendables.webp",
+        "alt": "CivDocs Add expense form on the Expendables tab with cutting edges selected",
+        "caption": "CivDocs Add expense form on the Expendables tab with cutting edges selected",
+        "width": 1600,
+        "height": 1064,
+        "device": "desktop"
       }
     },
     {
@@ -86,11 +95,12 @@ export const featuresPlantAndEquipmentMaintenance: ContentPageData = {
   },
   "dateModified": "2026-12-30",
   "screenshot": {
-    "src": "/images/pages/maintenance-breakdown-repairs.webp",
-    "alt": "CivDocs Maintenance screen for a machine with Maintenance and Expendables tabs and an Add record button, beside the Add maintenance record form with description, date, machine hours, service provider, service person, invoice number, parts, labour and other costs, and an invoice or receipt attachment",
-    "caption": "Breakdown repairs for a machine, and the Add maintenance record form.",
-    "width": 1440,
-    "height": 900
+    "src": "/images/device/d-maintenance.webp",
+    "alt": "CivDocs Maintenance tab showing breakdown repair records for a machine",
+    "caption": "CivDocs Maintenance tab showing breakdown repair records for a machine",
+    "width": 1600,
+    "height": 1064,
+    "device": "desktop"
   },
   "relatedLinks": [
     {

@@ -18,11 +18,12 @@ export const plantHireClientRates: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-clients.webp",
-    alt: "CivDocs Clients tab showing client cards with active jobs, total hours, last activity and revenue",
-    caption: "The Clients tab shows active jobs, hours and revenue for each client.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-client-rates.webp",
+    alt: "CivDocs client profile showing that client's machine and labour charge-out rates",
+    caption: "CivDocs client profile showing that client's machine and labour charge-out rates",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -40,11 +41,12 @@ export const plantHireClientRates: ContentPageData = {
       h2: "Payment terms and fuel levy for each client",
       body: "Also set per client:\n\n- **Payment terms.**\n- **Fuel levy:** charge a percentage on top of particular machines (10%, 11%, whatever you want). Or charge against a budgeted fuel rate, for example budgeted at $2 a litre with an actual cost of $2.30. CivDocs works off what the machine burns per hour, works out the variance, and charges the client accordingly.\n\nThe fuel burn rate is set on the machine. For example, 10 litres an hour over 100 hours shows as 1,000 litres.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs machine detail for GRD-019 showing hours, next service due, fuel levy method and hourly, daily and dry hire rates",
-        caption: "A machine record with hours, service due, fuel levy method and rates.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone where the day is charged at the client's agreed rate",
+        caption: "CivDocs logbook on a phone where the day is charged at the client's agreed rate",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

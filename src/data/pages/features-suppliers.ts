@@ -17,11 +17,12 @@ export const featuresSuppliers: ContentPageData = {
     text: "Every supplier's ABN, materials and supplies sit in one editable directory under Accounts > Companies, ready for jobs and Purchase Orders.",
   },
   screenshot: {
-    src: "/images/pages/wave2-clients.webp",
-    alt: "CivDocs Companies directory organising company profiles, contacts and job links",
-    caption: "Access both Suppliers and Clients under the three-dots menu > Accounts > Companies.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-suppliers.webp",
+    alt: "CivDocs Accounts Companies Suppliers list showing supplier names, ABNs and materials supplied",
+    caption: "CivDocs Accounts Companies Suppliers list showing supplier names, ABNs and materials supplied",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -34,11 +35,12 @@ export const featuresSuppliers: ContentPageData = {
       h2: "What CivDocs Accounts > Companies > Suppliers handles",
       body: "Open the three dots on the left-hand menu and go to **Accounts > Companies**, where you will see two clean lists: **Suppliers** and **Clients**.\n\n| Capability | How it works in CivDocs |\n|---|---|\n| Supplier profile | Store each supplier's name and ABN; every supplier record is editable anytime |\n| Materials and supplies | Record the materials and supplies you buy from each supplier so they can be added straight to a job |\n| Used on Purchase Orders | Pick saved suppliers directly when raising [Purchase Orders](/features/purchase-orders) or turning a [PDF quote into a PO](/features/purchase-orders/quote-to-po) |\n| Fast bulk entry | Add suppliers one by one, import a CSV of suppliers, or scan a quote to pull the supplier straight in |\n| Accounting sync note | Suppliers are managed directly in CivDocs and do not sync from Xero, MYOB or QuickBooks |",
       screenshot: {
-        src: "/images/pages/wave2-jobs.webp",
-        alt: "CivDocs Jobs view where supplier materials and purchase orders attach to active work",
-        caption: "Materials and supplies saved against a supplier can be added straight onto a job.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-purchase-order-from-quote.webp",
+        alt: "CivDocs purchase order with a saved supplier selected",
+        caption: "CivDocs purchase order with a saved supplier selected",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

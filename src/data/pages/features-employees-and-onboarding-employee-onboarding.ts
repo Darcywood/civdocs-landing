@@ -18,11 +18,12 @@ export const featuresEmployeesAndOnboardingEmployeeOnboarding: ContentPageData =
     text: "Two-part onboarding gets new starters onto their prestart immediately, collects TFNs, tickets and signed documents, and creates the approved employee in CivDocs and Xero.",
   },
   screenshot: {
-    src: "/images/pages/features-payroll.webp",
-    alt: "CivDocs employee and payroll setup connected to Xero",
-    caption: "Approve a new starter's onboarding pack once and create them in both CivDocs and Xero without retyping.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-onboarding-form.webp",
+    alt: "CivDocs new starter onboarding on a phone, part one for getting onto site",
+    caption: "CivDocs new starter onboarding on a phone, part one for getting onto site",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {

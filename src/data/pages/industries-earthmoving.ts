@@ -18,17 +18,26 @@ export const industriesEarthmoving: ContentPageData = {
     attribution: "Ryan, Campbell Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-site-diary.webp",
-    alt: "CivDocs Site Diary for Palm Beach Carpark Test Job on Thursday 24 December, with notes, Materials in, Subbie, Add load and Add docket, and plant and labour empty for the day",
-    caption: "Site Diary for a selected project, with notes, load and docket buttons, and plant and labour for the day.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-site-diary-day.webp",
+    alt: "CivDocs site diary on a phone with an earthworks day's notes, photos, plant and labour",
+    caption: "CivDocs site diary on a phone with an earthworks day's notes, photos, plant and labour",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
       id: "paper-load-books-lost-photos-and-machine-hours-nobody-wrote-down",
       h2: "Paper load books, lost photos and machine hours nobody wrote down",
       body: "Before digital records, earthworks crews counted loads by hand in a book. Loads got missed, the book got left in the back of the truck, and the numbers got forgotten. Supervisors tried to keep a paper diary and took photos on their phones, and the photos got lost straight away, so nobody really knew what was happening on site each day.\n\nCivDocs puts those records on the crew's phones, against the project they belong to. What gets logged on site is what the office sees.",
+      screenshot: {
+        src: "/images/device/d-project-costs.webp",
+        alt: "CivDocs project cost tracking showing site data rolled up by project scope",
+        caption: "CivDocs project cost tracking showing site data rolled up by project scope",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "what-an-earthmoving-contractor-gets-with-civdocs",

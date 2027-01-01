@@ -19,11 +19,12 @@ export const featuresPlantAndEquipmentFloatFees: ContentPageData = {
     attribution: "Reece, Glade Civil",
   },
   screenshot: {
-    src: "/images/pages/wave2-float-fees.webp",
-    alt: "CivDocs Plant Float Fees screen listing 1-8T Flatbed and Grader Float charges with flat rates and a 40 km threshold",
-    caption: "Float shift charges set up with a flat rate, distance threshold and per extra kilometre rate.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-float-fees.webp",
+    alt: "CivDocs Plant Float Fees screen listing float charges with flat rates, distance thresholds and waiting time",
+    caption: "CivDocs Plant Float Fees screen listing float charges with flat rates, distance thresholds and waiting time",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -41,11 +42,12 @@ export const featuresPlantAndEquipmentFloatFees: ContentPageData = {
       h2: "CivDocs catches floats when a machine moves",
       body: "CivDocs flags when a machine moves between jobs. When the operator logs their hours, it pops up: this machine's moved from this job to this job, do you want to add a float?\n\nFloats can also be added from the main dashboard with Add float shift, and operators can add them too. Float shifts are also added from the attachments section of the [logbook](/features/logbook).",
       screenshot: {
-        src: "/images/pages/features-dashboard.webp",
-        alt: "CivDocs dashboard Upcoming card showing a float booking for 1-8T Flatbed, with Ready to claim and Ready to invoice below",
-        caption: "Upcoming float bookings show on the owner dashboard for the next 14 days.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone where a float shift is added from the attachments section",
+        caption: "CivDocs logbook on a phone where a float shift is added from the attachments section",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

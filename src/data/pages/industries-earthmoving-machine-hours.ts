@@ -19,11 +19,12 @@ export const industriesEarthmovingMachineHours: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/features-prestarts.webp",
-    alt: "CivDocs Forms screen listing completed prestarts for machines and a truck, with View pre-start and Share pre-start",
-    caption: "Completed prestarts listed under Forms, ready to view or share.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-prestart-step1.webp",
+    alt: "CivDocs prestart on a phone with excavator machine hours entered",
+    caption: "CivDocs prestart on a phone with excavator machine hours entered",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -41,11 +42,12 @@ export const industriesEarthmovingMachineHours: ContentPageData = {
       h2: "From the prestart to the site diary",
       body: "When an operator does their prestart, it grabs their name and the machine, so the machine shows up in the [site diary](/features/site-diary) already filled in with the operator's name and hours. The supervisor or admin just selects which costs they want and can change any hours if needed.\n\nOn civil contractor projects, when an employee does a prestart and selects the project and project scope, it comes up in the site diary for the supervisor. The hours are assigned to the project automatically, and the site diary just flags it for the supervisor.",
       screenshot: {
-        src: "/images/pages/wave2-site-diary.webp",
-        alt: "CivDocs Site Diary for Palm Beach Carpark Test Job on Thursday 24 December, with notes, Materials in, Subbie, Add load and Add docket, and plant and labour empty for the day",
-        caption: "Site Diary for a selected project, with notes, load and docket buttons, and plant and labour for the day.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-site-diary-day.webp",
+        alt: "CivDocs site diary on a phone showing the day's plant, operators and machine hours",
+        caption: "CivDocs site diary on a phone showing the day's plant, operators and machine hours",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {
@@ -57,6 +59,14 @@ export const industriesEarthmovingMachineHours: ContentPageData = {
       id: "hours-servicing-and-faults-on-each-machine",
       h2: "Hours, servicing and faults on each machine",
       body: "Each machine's page in [plant and equipment](/features/plant-and-equipment) shows its prestart history, faults, service reminders and hours. Service reminder intervals can be set, for example 100 hours before a machine is due for a service, and everyone on the email list gets an email saying it's coming up. A fault raised on a prestart notifies the mechanic straight away and shows on the dashboard. See [plant service reminders](/features/plant-and-equipment/service-reminders).\n\nAdmins can also set up [custom prestarts by machine type](/features/prestarts/custom-prestarts-by-machine-type), with different prestarts for about 20 machine types, like excavators, rollers, loaders and dozers.",
+      screenshot: {
+        src: "/images/device/d-machine-profile.webp",
+        alt: "CivDocs machine page showing current hours, next service and faults",
+        caption: "CivDocs machine page showing current hours, next service and faults",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "changing-machines-during-the-day",

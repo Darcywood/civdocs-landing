@@ -18,11 +18,12 @@ export const featuresPlantAndEquipmentLightVehicles: ContentPageData = {
     text: "Every ute prestart captures the odometer reading, alerts the mechanic immediately on faults and triggers kilometre service reminders before a vehicle goes overdue.",
   },
   screenshot: {
-    src: "/images/pages/features-plant-and-equipment.webp",
-    alt: "CivDocs Plant and Equipment register showing fleet tabs including Light Vehicles",
-    caption: "Light Vehicles sits right alongside Machines, Trucks, Combos and Attachments under Plant.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-light-vehicles.webp",
+    alt: "CivDocs Plant Light Vehicles register showing utes, assigned drivers, odometer and next service",
+    caption: "CivDocs Plant Light Vehicles register showing utes, assigned drivers, odometer and next service",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresPlantAndEquipmentLightVehicles: ContentPageData = {
       h2: "What Plant > Light Vehicles tracks for every ute and car",
       body: "| Feature | How it works in CivDocs |\n|---|---|\n| Assigned driver | Assign each company car or ute to the person who drives it |\n| Digital prestarts with odometer | Drivers pick their vehicle, enter the odometer reading, work through the checklist and sign off |\n| Fault alerts | Any fault marked on a prestart works just like a machine fault: it alerts the mechanic and stays visible on the dashboard until fixed |\n| Kilometre service intervals | Set service intervals by kilometres so both the admin and the mechanic get a reminder when a service is due |\n| Documents and history | Upload each vehicle's risk assessment and keep its service history in one place. Light vehicles have [service history](/features/plant-and-equipment/service-history) and [maintenance](/features/plant-and-equipment/maintenance) as well |\n| Weekly recurring enforcement | Pair with [recurring forms](/features/forms-and-safety) so a weekly ute prestart blocks the driver's timesheet until completed |",
       screenshot: {
-        src: "/images/pages/wave2-faults.webp",
-        alt: "CivDocs dashboard fault reporting showing active faults awaiting mechanic sign-off",
-        caption: "Light vehicle faults alert the mechanic and stay on the dashboard until fixed, the same as machine faults.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-ute-prestart.webp",
+        alt: "CivDocs ute prestart on a phone with the odometer reading entered",
+        caption: "CivDocs ute prestart on a phone with the odometer reading entered",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

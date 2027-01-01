@@ -18,11 +18,12 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/wave2-jobs.webp",
-    alt: "CivDocs plant hire jobs overview on the Active tab, showing job cards with machines, attachments, hours, revenue, Open job and Create invoice",
-    caption: "The jobs overview, with revenue, hours and a Create invoice button for each job.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-invoice-builder.webp",
+    alt: "CivDocs Create Invoice screen with a month of day dockets selected for a job",
+    caption: "CivDocs Create Invoice screen with a month of day dockets selected for a job",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       h2: "End-of-month invoicing for a job, step by step",
       body: "Invoicing starts from Side menu > Jobs. Click Create invoice on the job in the jobs list, or open the job and click Create invoice. The dashboard also shows everything that's ready to invoice, and you can invoice from there.\n\n1. Go to Jobs and click Create invoice on the job.\n2. Pick the client contact from your accounting software's contact list (Xero, MYOB or QuickBooks connected).\n3. Click Add line item. It pulls up everything on the job that can be invoiced: logbook days, materials and charges, float fees, the lot.\n4. Filter by month and pick the date range, for example the 1st to the 30th.\n5. Click Select all.\n6. Turn on Combine line items or PO if you need them.\n7. Click Create invoice. It lands in Xero, MYOB or QuickBooks as a draft, with dockets attached for Xero and QuickBooks.\n8. Check it and send it from your accounting software.\n\nEach line shows the docket number in the description. Tax is shown at the bottom, and you can leave that to your accounting software.",
       screenshot: {
-        src: "/images/pages/features-invoicing-builder.webp",
-        alt: "CivDocs Create Invoice screen showing master docket line items with machines, labour, attachments and a weekly total",
-        caption: "Invoice lines pulled from signed dockets for the chosen dates.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-jobs-list.webp",
+        alt: "CivDocs Plant Hire Jobs list showing jobs with Create Invoice",
+        caption: "CivDocs Plant Hire Jobs list showing jobs with Create Invoice",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {
@@ -56,6 +58,14 @@ export const plantHireEndOfMonthInvoicing: ContentPageData = {
       id: "a-month-of-master-dockets-in-one-invoice",
       h2: "A month of master dockets in one invoice",
       body: "On big hourly hire sites using [master day dockets](/features/logbook/master-day-dockets), all the machines' rates go under that job, ready to invoice at the end of the month. Select the master dockets, for example Master Docket 5 or every master docket for the whole month, and click Create invoice.",
+      screenshot: {
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs signed day docket on a phone that feeds the end of month invoice",
+        caption: "CivDocs signed day docket on a phone that feeds the end of month invoice",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "where-the-charges-come-from",

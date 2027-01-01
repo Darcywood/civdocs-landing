@@ -9,6 +9,8 @@ export interface PageScreenshot {
   caption?: string;
   width: number;
   height: number;
+  /** Phone mockups skip the ContentPage browser-window frame. Desktop device shots already include a browser window. */
+  device?: 'phone' | 'desktop';
 }
 
 export interface ContentSection {

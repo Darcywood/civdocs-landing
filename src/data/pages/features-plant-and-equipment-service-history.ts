@@ -27,7 +27,15 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
     {
       "id": "service-history-and-maintenance-history-are-kept-separate",
       "h2": "Service history and maintenance history are kept separate",
-      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules with custom intervals (such as 250, 500, 1,000 hour or any custom interval, plus annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit."
+      "body": "In CivDocs, **Service history** and **Maintenance** live on two separate tabs on every machine's page so planned servicing never gets buried in breakdown invoices:\n\n- **Service history** covers planned service schedules with custom intervals (such as 250, 500, 1,000 hour or any custom interval, plus annual services) and completed field service reports on an hour or kilometre timeline.\n- **Maintenance** covers unscheduled breakdown repairs (failed components, tyres, electrical work, injectors) and expendables (fuel, cutting edges, ripper tines, cleaning products and custom categories).\n\nBoth tabs sit together on the machine's page and flow into **Earnings and upkeep** so you see true machine profit.",
+      "screenshot": {
+        "src": "/images/device/m-dashboard-home.webp",
+        "alt": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "caption": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
+      },
     },
     {
       "id": "the-planned-service-schedule-timeline",
@@ -44,11 +52,12 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
       "h2": "Create a Field Service Report PDF inside CivDocs",
       "body": "If your own mechanic or workshop services your fleet, you do not need separate paper books or PDF tools. **Create Service Report** captures:\n\n- **Header and job info:** field service # / service ID, date conducted, equipment owner, address, contact name, contact phone, prepared by (technician), service provider and invoice number.\n- **Machine and cost details:** asset number, machine hours at service, service type (250hr, 500hr, annual, repair, inspection or other), work category (maintenance, repair or inspection), item description, parts cost, labour cost and service cost (leave blank to auto-total parts and labour).\n- **Work performed:** detailed description of the service work completed.\n- **Defects and parts:** devices or parts replaced, and devices or parts needing to be ordered.\n- **Completion and sign-off:** work completed confirmation, technician name and technician signature.\n\nOnce saved, CivDocs turns the form into a **field service report PDF** that can be opened straight from the timeline via **View service history**.",
       "screenshot": {
-        "src": "/images/pages/service-history-create-service-report-screen.webp",
-        "alt": "CivDocs Create Service Report form showing the header and job info fields: field service number, date conducted, equipment owner, address, contact name, contact phone, prepared by and service provider",
-        "caption": "The Create Service Report form, for businesses that service their own machines.",
-        "width": 1440,
-        "height": 900
+        "src": "/images/device/d-service-report.webp",
+        "alt": "CivDocs Create Service Report form with service number, date and machine hours",
+        "caption": "CivDocs Create Service Report form with service number, date and machine hours",
+        "width": 1600,
+        "height": 1064,
+        "device": "desktop"
       }
     },
     {
@@ -99,11 +108,12 @@ export const featuresPlantAndEquipmentServiceHistory: ContentPageData = {
   },
   "dateModified": "2026-12-30",
   "screenshot": {
-    "src": "/images/pages/service-history-timeline-and-options.webp",
-    "alt": "CivDocs service history timeline for a machine, showing 0 hrs, an overdue 250 hr service outlined in red, the machine now at 310 hrs and the 500 hr service, beside the Add Service Record choice of Upload File / Photo or Create Service Report",
-    "caption": "The service history timeline, and the ways to record a service: upload a file or photo, or create a service report in CivDocs.",
-    "width": 1440,
-    "height": 900
+    "src": "/images/device/d-service-history.webp",
+    "alt": "CivDocs service history timeline for a machine showing planned services by hours and an overdue service",
+    "caption": "CivDocs service history timeline for a machine showing planned services by hours and an overdue service",
+    "width": 1600,
+    "height": 1064,
+    "device": "desktop"
   },
   "relatedLinks": [
     {

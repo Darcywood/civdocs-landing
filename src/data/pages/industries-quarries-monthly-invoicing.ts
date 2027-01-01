@@ -21,7 +21,14 @@ export const industriesQuarriesMonthlyInvoicing: ContentPageData = {
     text: '"End of month invoicing takes 20 minutes, not half a day."',
     attribution: 'Harry, HLM Earthworks',
   },
-  screenshot: wave2Screenshots.quarryTrucks,
+  screenshot: {
+    src: '/images/device/d-quarry-monthly-invoicing.webp',
+    alt: 'CivDocs quarry monthly invoicing showing each client\'s dockets, tonnes and totals',
+    caption: 'CivDocs quarry monthly invoicing showing each client\'s dockets, tonnes and totals',
+    width: 1600,
+    height: 1064,
+    device: 'desktop',
+  },
   sections: [
     {
       id: 'hours-in-a-spreadsheet-at-the-end-of-the-month',

@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { batch3cScreenshots } from '@/data/pages/batch3c-screenshots';
 
 export const featuresPlantAndEquipmentCombos: ContentPageData = {
   slug: "combos",
@@ -19,7 +18,14 @@ export const featuresPlantAndEquipmentCombos: ContentPageData = {
     text: "\"Makes it easy to keep track of where I've been working, and makes sure I never forget to invoice hours or attachments.\"",
     attribution: "Morgan, Fogarty Earthmoving",
   },
-  screenshot: batch3cScreenshots.plant,
+  screenshot: {
+    src: "/images/device/d-combos.webp",
+    alt: "CivDocs Plant Combos list showing combos, their items and combo rates",
+    caption: "CivDocs Plant Combos list showing combos, their items and combo rates",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
+  },
   sections: [
     {
       id: "what-goes-wrong-without-combos",
@@ -40,7 +46,14 @@ export const featuresPlantAndEquipmentCombos: ContentPageData = {
       id: "using-a-combo-on-the-day",
       h2: "Using a combo on the day",
       body: "The operator taps Add prestart. If the organisation has combos set up, they can choose Combination.\n\n- **Pre-made combo:** the operator picks it, and a prestart pops up for each item in the combo (for example 3 prestarts). All of them are required.\n- **Create own combo:** the operator builds their own. This flags to the organisation's admins that someone's created their own combo, and the admin puts a rate in for that job.\n\nStep by step for the operator:\n\n1. Tap Add prestart.\n2. Choose Combination.\n3. Pick the pre-made combo and complete each prestart that pops up, or create your own combo.\n\nSee [prestarts](/features/prestarts) for how prestarts work on each machine.",
-      screenshot: batch3cScreenshots.prestartDetail,
+      screenshot: {
+        src: "/images/device/m-logbook-combo.webp",
+        alt: "CivDocs logbook on a phone with a combo of truck, trailer and excavator selected for the day",
+        caption: "CivDocs logbook on a phone with a combo of truck, trailer and excavator selected for the day",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "rating-an-operator-made-combo",

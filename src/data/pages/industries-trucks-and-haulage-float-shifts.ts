@@ -18,11 +18,12 @@ export const industriesTrucksAndHaulageFloatShifts: ContentPageData = {
     text: "Logging a float takes 10 seconds in CivDocs, creates its own receipt, shows on the day's docket and flags missed moves automatically when a machine changes jobs.",
   },
   screenshot: {
-    src: "/images/pages/wave2-float-fees.webp",
-    alt: "CivDocs Float Fees configuration showing flat rate, distance threshold and waiting time",
-    caption: "Create as many float shift charges as you need under Plant > Float Fees.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-float-fees.webp",
+    alt: "CivDocs Float Fees setup showing flat rates, distance thresholds and waiting time",
+    caption: "CivDocs Float Fees setup showing flat rates, distance thresholds and waiting time",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const industriesTrucksAndHaulageFloatShifts: ContentPageData = {
       h2: "Flat rates, distance thresholds, Google Maps pins and waiting time",
       body: "Under **Plant > Float Fees**, you can create as many float shift charges as your fleet needs.\n\n| Component | How CivDocs handles it |\n|---|---|\n| Flat rate | Set the base flat rate for the float shift |\n| Distance threshold | Add a distance threshold and per-kilometre rate (for example, over 40 km, every extra kilometre is charged at $10/km) |\n| Driving distance lookup | A Google Maps distance lookup calculates the driving distance between the two job pins automatically so floats are priced on the fly |\n| Waiting time | The operator enters waiting time in minutes or hours straight on the float shift |\n| Scope | Tracks what you charge the client (not the external float company's supplier cost) |",
       screenshot: {
-        src: "/images/pages/features-logbook-day-dockets.webp",
-        alt: "CivDocs day docket showing logged shifts and charges ready for invoicing",
-        caption: "Every logged float shows on that day's docket, creates its own receipt and lands on the job.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone where a float shift is added to the day",
+        caption: "CivDocs logbook on a phone where a float shift is added to the day",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

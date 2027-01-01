@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const featuresSiteDocs: ContentPageData = {
   slug: 'site-docs',
@@ -20,7 +19,14 @@ export const featuresSiteDocs: ContentPageData = {
     text: '"I don\'t have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it\'s stayed that way."',
     attribution: 'Jacko, Elev8 Earthworks',
   },
-  screenshot: wave2Screenshots.siteDocs,
+  screenshot: {
+    src: '/images/device/d-site-docs.webp',
+    alt: 'CivDocs Site Docs listing jobs with documents, survey files and control point counts',
+    caption: 'CivDocs Site Docs listing jobs with documents, survey files and control point counts',
+    width: 1600,
+    height: 1064,
+    device: 'desktop',
+  },
   sections: [
     {
       id: 'plans-in-the-back-of-the-ute',
@@ -36,7 +42,14 @@ export const featuresSiteDocs: ContentPageData = {
       id: 'plan-viewer',
       h2: 'Plan viewer',
       body: "There's a viewer for plans like drainage and pavement makeups. You can zoom in really far, so plans are a lot easier to read on site. See [plan viewer and versions](/features/site-docs/plan-viewer-and-versions).",
-      screenshot: wave2Screenshots.siteDocs,
+      screenshot: {
+        src: '/images/device/m-site-docs-list.webp',
+        alt: 'CivDocs Site Docs on a phone showing job documents available on site',
+        caption: 'CivDocs Site Docs on a phone showing job documents available on site',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'versions',

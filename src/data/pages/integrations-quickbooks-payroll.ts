@@ -30,6 +30,14 @@ export const integrationsQuickbooksPayroll: ContentPageData = {
       id: "connecting-quickbooks-payroll",
       h2: "Connecting QuickBooks payroll",
       body: "QuickBooks payroll is live. To connect payroll, CivDocs uses an API key from the QuickBooks payroll side (Employment Hero) to sync CivDocs payroll with QuickBooks payroll.\n\nOnce connected, map each CivDocs employee to their payroll employee, and pick from the dropdown what each person gets paid, including overtime. See [CivDocs and QuickBooks](/integrations/quickbooks) for payroll, invoicing and clients together.",
+      screenshot: {
+        src: "/images/device/m-timesheet-week.webp",
+        alt: "CivDocs weekly timesheet on a phone with the hours that sync to QuickBooks payroll",
+        caption: "CivDocs weekly timesheet on a phone with the hours that sync to QuickBooks payroll",
+        width: 940,
+        height: 2000,
+        device: "phone",
+      },
     },
     {
       id: "where-the-hours-come-from",
@@ -51,11 +59,12 @@ export const integrationsQuickbooksPayroll: ContentPageData = {
       h2: "If the sync to QuickBooks payroll goes wrong",
       body: "If anything goes wrong with the automatic sync, an admin can open the employee's logbook in the logbook overview, scroll to the bottom and click the sync button, which pushes all the hours through. This works for Xero, QuickBooks and MYOB.\n\nApproved leave isn't pushed into payroll as a leave request.",
       screenshot: {
-        src: "/images/pages/features-logbook.webp",
-        alt: "CivDocs logbook for Darcy Wood showing hours logged, a signed master docket, attachments and a Sync to Xero button at the bottom",
-        caption: "The logbook with the payroll sync button at the bottom of the week.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-payroll-weekly.webp",
+        alt: "CivDocs weekly timesheet showing signed-off hours ready to sync to QuickBooks payroll",
+        caption: "CivDocs weekly timesheet showing signed-off hours ready to sync to QuickBooks payroll",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

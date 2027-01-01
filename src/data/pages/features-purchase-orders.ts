@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { batch3cScreenshots } from '@/data/pages/batch3c-screenshots';
 
 export const featuresPurchaseOrders: ContentPageData = {
   slug: "purchase-orders",
@@ -18,7 +17,14 @@ export const featuresPurchaseOrders: ContentPageData = {
     text: "\"Being able to track costs between the earthworks and concrete sides of a project, so I can see exactly where we're making money.\"",
     attribution: "Riley, RMF Concreting",
   },
-  screenshot: batch3cScreenshots.invoicingBuilder,
+  screenshot: {
+    src: "/images/device/d-purchase-orders-list.webp",
+    alt: "CivDocs Purchase Orders list showing POs for projects, machines and the business with their status",
+    caption: "CivDocs Purchase Orders list showing POs for projects, machines and the business with their status",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
+  },
   sections: [
     {
       id: "the-carbon-copy-po-book",
@@ -34,7 +40,14 @@ export const featuresPurchaseOrders: ContentPageData = {
       id: "raising-a-po-from-a-supplier-quote",
       h2: "Raising a PO from a supplier quote",
       body: "1. Create a new PO.\n2. Choose what it's for: a project cost, a machine, or a general business purchase.\n3. Upload the supplier's PDF quote. The line items fill in automatically. Check them.\n4. If it's over the approval limit, it goes to the approver first.\n5. Send the PO. It pushes into Xero.\n\nCivDocs fills in the line items from the uploaded PDF quote automatically. More on [turning a supplier PDF quote into PO line items](/features/purchase-orders/quote-to-po). Saved suppliers live under Accounts > Companies, see [suppliers and companies directory](/features/suppliers).",
-      screenshot: batch3cScreenshots.integrationsXero,
+      screenshot: {
+        src: "/images/device/d-purchase-order-from-quote.webp",
+        alt: "CivDocs new purchase order with line items filled in from an uploaded supplier PDF quote",
+        caption: "CivDocs new purchase order with line items filled in from an uploaded supplier PDF quote",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "approvals",
@@ -45,6 +58,14 @@ export const featuresPurchaseOrders: ContentPageData = {
       id: "when-the-supplier-invoice-arrives",
       h2: "When the supplier invoice arrives",
       body: "1. Upload or drop in the supplier's invoice.\n2. CivDocs matches it against the PO. Check any differences before approving it.\n\nSupplier invoices that nobody could match to a job are matched against the PO instead.",
+      screenshot: {
+        src: "/images/device/d-po-invoice-match.webp",
+        alt: "CivDocs purchase order with the supplier invoice matched against it",
+        caption: "CivDocs purchase order with the supplier invoice matched against it",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "purchase-orders-and-xero",

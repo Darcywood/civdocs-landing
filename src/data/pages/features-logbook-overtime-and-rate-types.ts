@@ -36,11 +36,12 @@ export const featuresLogbookOvertimeAndRateTypes: ContentPageData = {
       h2: "Rate types you can set up",
       body: "Custom rates can be set up so the day is charged correctly. The Notion logbook doc names these:\n\n| Rate type | Where it's set up |\n|---|---|\n| Normal | Standard rate on the machine, or the client's own rate if the job is linked to a client |\n| Overtime (time and a half, double time) | Machine rates, and labour charge-out rates on each employee |\n| Triple time | Custom rates in the logbook |\n| Night shift | Machine rates, and custom rates in the logbook |\n| Inclement weather | Machine rates, labour charge-out rates, and custom rates in the logbook |\n\nEach machine can have up to about 6 rates. Each employee's labour charge-out rates are set per type of pay, for example normal, overtime (time and a half, double time) and inclement weather.",
       screenshot: {
-        src: "/images/pages/features-plant-and-equipment-detail.webp",
-        alt: "CivDocs machine page for GRD-019 showing current hours, fuel levy method, and hourly, daily and dry hire rates",
-        caption: "A machine record with hourly, daily and dry hire rates at the bottom of the page.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-machine-profile.webp",
+        alt: "CivDocs machine page for GRD-019 showing its hourly, daily and other charge rates",
+        caption: "CivDocs machine page for GRD-019 showing its hourly, daily and other charge rates",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

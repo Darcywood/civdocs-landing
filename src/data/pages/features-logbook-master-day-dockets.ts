@@ -36,11 +36,12 @@ export const featuresLogbookMasterDayDockets: ContentPageData = {
       h2: "Normal day docket or master day docket",
       body: "Master day dockets are an extension of the normal [day docket](/features/logbook/day-dockets). The difference is who puts the docket together.\n\n| | Normal day docket | Master day docket |\n|---|---|---|\n| Who creates it | Each operator, from their own logbook | The admin or supervisor, one for the whole site |\n| Supervisor signature | Each operator gets sign-off on the phone, or by SMS or email | Operators don't need a supervisor signature each. The admin signs off or sends it to the supervisor |\n| Machines on it | The operator's machine for that day | Every machine prestarted on the job that day, with no limit |\n| Turned on | Default for plant hire logbook jobs | Per job, in the job setup, by an admin only |\n| Best for | Wet hire jobs where each operator's day is signed off | Hourly hire jobs with lots of machines on one site |",
       screenshot: {
-        src: "/images/pages/features-logbook-detail.webp",
-        alt: "CivDocs daily logbook with Sunday 22 November expanded, showing 9 hours 30 minutes logged, a completed prestart, a signed master docket and a UTS attachment",
-        caption: "The logbook on a master docket job, with the master docket created for the day.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs operator logbook on a phone with the prestart done and hours logged for a master day docket site",
+        caption: "CivDocs operator logbook on a phone with the prestart done and hours logged for a master day docket site",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

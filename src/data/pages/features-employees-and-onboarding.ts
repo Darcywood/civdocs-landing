@@ -18,11 +18,12 @@ export const featuresEmployeesAndOnboarding: ContentPageData = {
     attribution: "Cirsty, Bono's Excavations",
   },
   screenshot: {
-    src: "/images/pages/wave2-timesheets.webp",
-    alt: "CivDocs Timesheets list showing crew members with Employee, Supervisor and Admin roles, weekly hours and the Timesheets menu",
-    caption: "Crew listed in CivDocs with their roles, ready for hours, leave and payroll.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-employees-list.webp",
+    alt: "CivDocs Settings Employees list showing employees, roles and status",
+    caption: "CivDocs Settings Employees list showing employees, roles and status",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -40,11 +41,12 @@ export const featuresEmployeesAndOnboarding: ContentPageData = {
       h2: "Onboarding new starters",
       body: "There's a default onboarding template, and you can create your own custom templates, with as many questions as you want. Add documents for them to read, and documents for them to sign, and request particular tickets for them to upload. It collects their tax file number, emergency contact and everything else needed to set up a new employee in Xero.\n\n**Part one** gets them into the app straight away, so they can do their prestart on site. **Part two** stays on their dashboard until they finish the rest of the company onboarding. Usually they do it at home that night, because they won't have their TFN and other details on site.\n\nEmployee onboarding works with Xero now. QuickBooks and MYOB are coming. More on [digital employee onboarding into Xero](/features/employees-and-onboarding/employee-onboarding).",
       screenshot: {
-        src: "/images/pages/wave2-leave.webp",
-        alt: "CivDocs Approve leave screen with no pending requests and reviewed annual and sick leave for Darcy Wood, each with View PDF",
-        caption: "Leave requests reviewed in CivDocs, with approved leave kept on the employee record.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-onboarding-form.webp",
+        alt: "CivDocs new starter onboarding on a phone with contact details and tickets",
+        caption: "CivDocs new starter onboarding on a phone with contact details and tickets",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

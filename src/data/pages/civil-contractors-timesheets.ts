@@ -1,5 +1,4 @@
 import type { ContentPageData } from '@/data/pages/types';
-import { wave2Screenshots } from '@/data/pages/wave2-screenshots';
 
 export const civilContractorsTimesheets: ContentPageData = {
   slug: 'timesheets',
@@ -20,7 +19,14 @@ export const civilContractorsTimesheets: ContentPageData = {
     text: '"I don\'t have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it\'s stayed that way."',
     attribution: 'Jacko, Elev8 Earthworks',
   },
-  screenshot: wave2Screenshots.payroll,
+  screenshot: {
+    src: '/images/device/m-timesheet-entry.webp',
+    alt: 'CivDocs timesheet on a phone with a day logged against a project and scope',
+    caption: 'CivDocs timesheet on a phone with a day logged against a project and scope',
+    width: 940,
+    height: 2000,
+    device: 'phone',
+  },
   sections: [
     {
       id: 'hours-that-never-made-it-onto-the-right-job',
@@ -36,12 +42,27 @@ export const civilContractorsTimesheets: ContentPageData = {
       id: 'submitting-the-week-and-supervisor-sign-off',
       h2: 'Submitting the week and supervisor sign-off',
       body: "Timesheets are submitted as a full week.\n\n1. The employee taps Submit for approval and picks any admin or supervisor to send it to.\n2. It pops up on that person's dashboard as a sign-off request.\n3. They tap View PDF, check it, and sign off. They can also reject it and send it back with notes to be fixed.\n\nSupervisor sign-off is on by default in Settings > Organisations, so hours need a supervisor's sign-off before they go to payroll. Turn it off to send hours to payroll straight away. Clients can't sign off timesheets.",
-      screenshot: wave2Screenshots.timesheets,
+      screenshot: {
+        src: '/images/device/d-timesheets-list.webp',
+        alt: 'CivDocs Timesheets list showing crew members, weekly hours and sign-off status',
+        caption: 'CivDocs Timesheets list showing crew members, weekly hours and sign-off status',
+        width: 1600,
+        height: 1064,
+        device: 'desktop',
+      },
     },
     {
       id: 'where-signed-off-hours-go',
       h2: 'Where signed-off hours go',
       body: '| Destination | What happens |\n|---|---|\n| Payroll | Once signed off, the hours go through to Xero, MYOB or QuickBooks as a draft timesheet. See [payroll sync](/features/payroll). |\n| Project costs | The hours show in the [site diary](/features/site-diary), where the supervisor can edit them, and go onto the labour cost code for that project and project scope. See [job cost tracking](/civil-contractors/job-cost-tracking). |\n\nFor leave requests, which sit next to timesheets in the sidebar, see [timesheets and leave](/features/timesheets-and-leave).',
+      screenshot: {
+        src: '/images/device/m-timesheet-week.webp',
+        alt: 'CivDocs weekly timesheet on a phone ready to submit for supervisor sign-off',
+        caption: 'CivDocs weekly timesheet on a phone ready to submit for supervisor sign-off',
+        width: 940,
+        height: 2000,
+        device: 'phone',
+      },
     },
     {
       id: 'timesheets-for-civil-contractors',

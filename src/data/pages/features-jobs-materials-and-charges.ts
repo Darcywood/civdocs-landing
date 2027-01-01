@@ -19,11 +19,12 @@ export const featuresJobsMaterialsAndCharges: ContentPageData = {
     attribution: "Harry, HLM Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-logbook-detail.webp",
-    alt: "CivDocs daily logbook day expanded with Add Chargeable next to Edit Attachment, a UTS attachment and 9 hrs 30 min logged",
-    caption: "A logbook day with Add Chargeable next to the attachment controls.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-logbook-materials.webp",
+    alt: "CivDocs logbook on a phone adding a topsoil charge with the delivery docket photo attached",
+    caption: "CivDocs logbook on a phone adding a topsoil charge with the delivery docket photo attached",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -36,11 +37,12 @@ export const featuresJobsMaterialsAndCharges: ContentPageData = {
       h2: "What counts as a material or charge",
       body: "Anything that's a material or a charge, fully customisable. Charge per tonne, per item, per load, however you want, and give it a dollar value. Items are set up in Settings.\n\n| Example from the logbook | How it's charged |\n|---|---|\n| A load of topsoil | $200 a load |\n| A kerb crew laying 30 metres of kerb | $100 a metre ($3,000) |\n| Pretty much anything else you want to charge | Give it a dollar value |",
       screenshot: {
-        src: "/images/pages/wave2-site-diary.webp",
-        alt: "CivDocs Site Diary for Palm Beach Carpark Test Job on Thursday 24 December, with notes, Materials in, Subbie, Add load and Add docket",
-        caption: "Site Diary with a Materials in button, plus load and docket actions for the day.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-materials-settings.webp",
+        alt: "CivDocs materials and charges settings listing items, units and charge rates",
+        caption: "CivDocs materials and charges settings listing items, units and charge rates",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {
@@ -57,6 +59,14 @@ export const featuresJobsMaterialsAndCharges: ContentPageData = {
       id: "where-materials-and-charges-show-up-after-the-day",
       h2: "Where materials and charges show up after the day",
       body: "Inside a job, everything logged on it through the logbook and site diary is listed, including materials and charges, next to machine hours, attachments, labour hours, fuel levy and allowances paid.\n\nWhen you invoice, Add line item pulls up everything on the job that can be invoiced, including logbook days, materials and charges and float fees. See [construction invoicing](/features/invoicing) and [avoiding double billing](/features/invoicing/no-double-billing).",
+      screenshot: {
+        src: "/images/device/d-job-detail.webp",
+        alt: "CivDocs job page showing materials and charges alongside machine and labour hours",
+        caption: "CivDocs job page showing materials and charges alongside machine and labour hours",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "materials-and-charges-on-civil-projects",

@@ -41,11 +41,12 @@ export const featuresQuarryQuarryDockets: ContentPageData = {
       h2: "The fields on the quarry docket screen",
       body: "| Field on screen | What the operator enters |\n|---|---|\n| Load time | The time of the load |\n| Truck rego | The rego of the truck picking up |\n| Customer | The client the load is going to |\n| Tonnes | The exact tonnes, typed in or taken off the weighbridge |\n| Signatures | Driver sign-off, and customer sign-off if they sign too |",
       screenshot: {
-        src: "/images/pages/wave2-quarry-trucks.webp",
-        alt: "CivDocs Add truck form on Quarry trucks showing load time, truck rego, customer and Card or Account payment",
-        caption: "The Add truck form, with load time, truck rego and customer fields for a quarry load.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/d-quarry-dockets-list.webp",
+        alt: "CivDocs quarry dockets list showing sent dockets with regos, clients and tonnes",
+        caption: "CivDocs quarry dockets list showing sent dockets with regos, clients and tonnes",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
       },
     },
     {

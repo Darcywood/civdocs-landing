@@ -19,7 +19,14 @@ export const featuresSiteDocsPlanViewerAndVersions: ContentPageData = {
     text: "\"I don't have time to figure out complicated systems between jobs. CivDocs is the one that stuck, dead simple, and it's stayed that way.\"",
     attribution: "Jacko, Elev8 Earthworks",
   },
-  screenshot: batch3cScreenshots.siteDocs,
+  screenshot: {
+    src: "/images/device/m-plan-viewer.webp",
+    alt: "CivDocs plan viewer on a phone zoomed into a drainage plan",
+    caption: "CivDocs plan viewer on a phone zoomed into a drainage plan",
+    width: 940,
+    height: 2000,
+    device: "phone",
+  },
   sections: [
     {
       id: "paper-plans-in-the-back-of-the-ute",

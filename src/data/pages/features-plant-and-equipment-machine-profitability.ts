@@ -19,11 +19,12 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
     attribution: "Morgan, Fogarty Earthmoving",
   },
   screenshot: {
-    src: "/images/pages/wave2-machine-profitability.webp",
-    alt: "CivDocs Earnings and Upkeep for Kenworth 909 showing total revenue, total costs, net profit, operator wages, maintenance and estimated fuel",
-    caption: "Earnings and upkeep shows what a machine earned and cost over the time frame you pick.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-machine-earnings.webp",
+    alt: "CivDocs Earnings and upkeep for a machine showing revenue, costs, repayments and net profit",
+    caption: "CivDocs Earnings and upkeep for a machine showing revenue, costs, repayments and net profit",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -46,11 +47,12 @@ export const featuresPlantAndEquipmentMachineProfitability: ContentPageData = {
       h2: "Real profit per machine on the dashboard",
       body: "The [owner dashboard](/features/dashboard) shows real profit per machine too. Set each machine up as owned (enter repayments) or hired in (enter the hire rate). CivDocs then tracks the revenue it earns against its costs, including repayments or hire, fuel and levies, and shows the actual profit or loss for every machine and the whole fleet each month.\n\nThe plant hire dashboard view is focused on machine utilisation, and you can set a target for how many hours you want each machine to work.",
       screenshot: {
-        src: "/images/pages/features-dashboard-lower.webp",
-        alt: "CivDocs dashboard fleet and crew section showing machine utilisation, employee utilisation and services due",
-        caption: "Fleet figures on the dashboard, including machine utilisation and services due.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone logging machine hours that feed the machine's earnings",
+        caption: "CivDocs logbook on a phone logging machine hours that feed the machine's earnings",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

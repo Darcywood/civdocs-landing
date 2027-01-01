@@ -27,7 +27,15 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
     {
       "id": "stop-missing-services-because-nobody-tracked-the-hours",
       "h2": "Stop missing services because nobody tracked the hours",
-      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr, 500 hr or 1,000 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far)."
+      "body": "When hours sit in paper prestart books, a machine can blow 150 hours past its 250 hr, 500 hr or 1,000 hr service before anyone notices. In CivDocs, every daily prestart updates the machine's hours and checks the reading against the last prestart (warning the operator if the number goes backwards or jumps too far).",
+      "screenshot": {
+        "src": "/images/device/m-dashboard-home.webp",
+        "alt": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "caption": "CivDocs mobile dashboard showing Services Due Soon for GRD-019",
+        "width": 940,
+        "height": 2000,
+        "device": "phone"
+      },
     },
     {
       "id": "machine-service-schedules-and-email-reminders",
@@ -44,11 +52,12 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
       "h2": "Overdue services on the dashboard and machine timeline",
       "body": "- **Main Dashboard:** The **Services due and open faults** section lists every machine overdue for a service by hours or kilometres alongside open prestart faults, so you can act straight from the dashboard.\n- **Machine Service history timeline:** Any overdue planned service is highlighted with a **red outline** next to the machine's current hours.",
       "screenshot": {
-        "src": "/images/pages/features-plant-and-equipment-detail.webp",
-        "alt": "CivDocs machine page for GRD-019 showing current hours, next service due at 2,000 hours and a Service overdue flag",
-        "caption": "A machine page shows its current hours and when the next service is due.",
-        "width": 1440,
-        "height": 804
+        "src": "/images/device/d-machine-profile.webp",
+        "alt": "CivDocs machine page for GRD-019 showing next service due and a service overdue alert",
+        "caption": "CivDocs machine page for GRD-019 showing next service due and a service overdue alert",
+        "width": 1600,
+        "height": 1064,
+        "device": "desktop"
       }
     },
     {
@@ -82,11 +91,12 @@ export const featuresPlantAndEquipmentServiceReminders: ContentPageData = {
   },
   "dateModified": "2026-12-30",
   "screenshot": {
-    "src": "/images/pages/wave2-custom-prestarts.webp",
-    "alt": "CivDocs Plant and equipment settings, with Service reminder listed beside Pre-starts, Archived machines and Test and tag",
-    "caption": "Plant and equipment settings, where service reminders are set for the fleet.",
-    "width": 1440,
-    "height": 804
+    "src": "/images/device/d-service-reminder-settings.webp",
+    "alt": "CivDocs service reminder settings with how far ahead to warn before a service is due",
+    "caption": "CivDocs service reminder settings with how far ahead to warn before a service is due",
+    "width": 1600,
+    "height": 1064,
+    "device": "desktop"
   },
   "relatedLinks": [
     {

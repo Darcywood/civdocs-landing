@@ -19,11 +19,12 @@ export const featuresFormsAndSafetyCustomFormBuilder: ContentPageData = {
     attribution: "Cirsty, Bono's Excavations",
   },
   screenshot: {
-    src: "/images/pages/wave2-forms-swms.webp",
-    alt: "CivDocs Forms screen with Plant and Equipment, WHS, Compliance, Requests and Approvals, and More forms tabs",
-    caption: "CivDocs Forms, where company forms including SWMS and custom forms are kept.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-form-builder.webp",
+    alt: "CivDocs custom form builder with question types, a signature block and a PDF upload field",
+    caption: "CivDocs custom form builder with question types, a signature block and a PDF upload field",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -46,11 +47,12 @@ export const featuresFormsAndSafetyCustomFormBuilder: ContentPageData = {
       h2: "Forms that pop up on the dashboard",
       body: "When you assign certain people to fill out a form, it pops up on their dashboard. So the person who needs to fill it out sees it where they start their day.",
       screenshot: {
-        src: "/images/pages/features-dashboard.webp",
-        alt: "CivDocs owner dashboard showing Ready to claim, Ready to invoice, forecast to claim and jobs over budget",
-        caption: "The CivDocs dashboard, where assigned work shows at the start of the day.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-forms-list.webp",
+        alt: "CivDocs Forms home on a phone showing custom forms ready to fill in",
+        caption: "CivDocs Forms home on a phone showing custom forms ready to fill in",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

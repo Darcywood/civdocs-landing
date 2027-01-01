@@ -18,11 +18,12 @@ export const featuresPrestarts: ContentPageData = {
     attribution: "Jacko, Elev8 Earthworks",
   },
   screenshot: {
-    src: "/images/pages/features-prestarts.webp",
-    alt: "CivDocs Forms screen listing completed prestarts for machines and a truck, with view and share buttons",
-    caption: "Completed prestarts in CivDocs Forms, ready to open or share.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/m-prestart-checklist.webp",
+    alt: "CivDocs prestart checklist on a phone with inspection items marked OK",
+    caption: "CivDocs prestart checklist on a phone with inspection items marked OK",
+    width: 940,
+    height: 2000,
+    device: "phone",
   },
   sections: [
     {
@@ -35,11 +36,12 @@ export const featuresPrestarts: ContentPageData = {
       h2: "The 3-step prestart",
       body: "Operators work through a 3-step checklist. It has to be done in one go: there's no saving halfway and coming back.\n\n**Step 1: Details.** The operator name and company name are auto-filled. The operator selects the machine (the whole fleet is listed) and the job they're working on, and enters the machine hours. Hours are checked against the last prestart for that machine. If they go backwards or jump way up, a pop-up asks if they're sure they want to overwrite it. Then they tap Next.\n\n**Step 2: Checklist.** There are about 19 standard checklist items. Each item is marked OK, N/A or Fault, and a photo or note can be added to any item.\n\n**Step 3: Sign off.** The name is auto-filled. The signature is auto-filled after they've signed the first time.",
       screenshot: {
-        src: "/images/pages/features-prestarts-detail.webp",
-        alt: "Completed CivDocs prestart checklist showing inspection items marked OK, with Download and Share buttons",
-        caption: "A completed prestart checklist with each item marked OK.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-prestart-step1.webp",
+        alt: "CivDocs prestart step 1 on a phone with the machine, job and machine hours entered",
+        caption: "CivDocs prestart step 1 on a phone with the machine, job and machine hours entered",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {
@@ -51,6 +53,14 @@ export const featuresPrestarts: ContentPageData = {
       id: "custom-prestarts-for-each-machine-type",
       h2: "Custom prestarts for each machine type",
       body: "Admins can edit the standard items or build their own custom prestart forms. Different prestarts can be set up for different machine types. There are about 20 machine types, like graders, excavators, rollers, loaders and dozers, so a roller gets the checks that matter for a roller.",
+      screenshot: {
+        src: "/images/device/d-prestart-templates.webp",
+        alt: "CivDocs Plant and equipment settings showing custom prestart templates for graders, excavators and trucks",
+        caption: "CivDocs Plant and equipment settings showing custom prestart templates for graders, excavators and trucks",
+        width: 1600,
+        height: 1064,
+        device: "desktop",
+      },
     },
     {
       id: "where-a-prestart-goes",

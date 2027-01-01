@@ -45,11 +45,12 @@ export const civilContractorsHourlyWorkInvoicing: ContentPageData = {
       h2: "What goes on the invoice",
       body: "Create invoice shows all the machine and plant hours, materials and charges ready to invoice. On the invoice, each line shows the docket number in the description, and the invoice lands as a draft so you can make changes in your accounting software before sending.\n\nFor plant hire jobs, the same invoice builder is used from the job, see [construction invoicing](/features/invoicing) and [day dockets attached to the invoice](/features/invoicing/dockets-attached).",
       screenshot: {
-        src: "/images/pages/features-invoicing-builder.webp",
-        alt: "CivDocs Create Invoice screen with master docket line items, day totals and additional fees and charges",
-        caption: "Create Invoice, with docket line items and fees and charges ready to add.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-day-docket-preview.webp",
+        alt: "CivDocs project day docket on a phone with labour and machine hours",
+        caption: "CivDocs project day docket on a phone with labour and machine hours",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

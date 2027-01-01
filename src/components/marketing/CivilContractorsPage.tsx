@@ -129,18 +129,15 @@ export default function CivilContractorsPage() {
             </div>
 
             <div className="mt-12 flex items-center justify-center">
-              <div className="w-full max-w-[230px] sm:max-w-[270px] md:max-w-[310px]">
+              <div className="w-full max-w-4xl">
                 <OptimizedImage 
-                  src="/homepage/dashboardcostreport.png" 
-                  alt="Desktop cost tracking dashboard" 
-                  width={400}
-                  height={800}
-                  className="w-full h-auto drop-shadow-lg md:drop-shadow-2xl"
-                  style={{ 
-                    transform: 'translateZ(0)',
-                    backfaceVisibility: 'hidden',
-                    willChange: 'transform'
-                  }}
+                  src="/images/device/d-project-costs.webp" 
+                  alt="CivDocs project cost tracking showing labour, plant and materials costs rolled up by project scope" 
+                  width={1600}
+                  height={1064}
+                  className="h-auto w-full rounded-2xl shadow-md"
+                  sizes="(max-width: 1024px) 100vw, 896px"
+                  priority
                 />
               </div>
             </div>
@@ -341,7 +338,15 @@ export default function CivilContractorsPage() {
             </div>
 
             {/* Right Column - Phone Placeholder with Video */}
-            <div className="flex items-center justify-center">
+            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:items-end">
+              <OptimizedImage
+                src="/images/device/m-site-diary-day.webp"
+                alt="CivDocs site diary on a phone with the day's notes, photos, plant and labour for a civil project"
+                width={940}
+                height={2000}
+                className="h-auto w-[min(100%,220px)] sm:w-[240px]"
+                sizes="(max-width: 640px) 220px, 240px"
+              />
               <button
                 onClick={() => setIsCostVideoModalOpen(true)}
                 className="relative w-full max-w-[200px] sm:max-w-[240px] md:max-w-[280px] cursor-pointer hover:scale-105 transition-transform duration-200 focus:outline-none focus:ring-2 focus:ring-[#FF8C32] focus:ring-offset-2 rounded-2xl"
@@ -949,7 +954,15 @@ export default function CivilContractorsPage() {
                 </button>
               </div>
             </div>
-            <div className="flex items-center justify-center lg:justify-end shrink-0">
+            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:items-end lg:justify-end shrink-0">
+              <OptimizedImage
+                src="/images/device/m-prestart-checklist.webp"
+                alt="CivDocs prestart checklist on a phone with each inspection item marked OK"
+                width={940}
+                height={2000}
+                className="h-auto w-[min(100%,220px)] sm:w-[240px]"
+                sizes="(max-width: 640px) 220px, 240px"
+              />
               <button
                 onClick={() => setIsPrestartVideoModalOpen(true)}
                 className="relative w-full max-w-[200px] sm:max-w-[240px] md:max-w-[280px] cursor-pointer hover:scale-105 transition-transform duration-200 focus:outline-none focus:ring-2 focus:ring-[#FF8C32] focus:ring-offset-2 rounded-2xl"

@@ -19,11 +19,12 @@ export const featuresPlantAndEquipmentAttachments: ContentPageData = {
     attribution: "Reece, Glade Civil",
   },
   screenshot: {
-    src: "/images/pages/wave2-attachments.webp",
-    alt: "CivDocs Plant Attachments list showing hammers, GPS, UTS and other attachments with daily or hourly rates",
-    caption: "Every attachment in one list, with its daily or hourly rate.",
-    width: 1440,
-    height: 804,
+    src: "/images/device/d-attachments.webp",
+    alt: "CivDocs Plant Attachments list showing GPS, UTS and hammers with daily or hourly rates",
+    caption: "CivDocs Plant Attachments list showing GPS, UTS and hammers with daily or hourly rates",
+    width: 1600,
+    height: 1064,
+    device: "desktop",
   },
   sections: [
     {
@@ -41,11 +42,12 @@ export const featuresPlantAndEquipmentAttachments: ContentPageData = {
       h2: "How operators charge an attachment on the day",
       body: "In the [logbook](/features/logbook), attachments are the step after logging hours. If the operator used an attachment, they add it, enter how long it was used, or the day if it's a flat rate, and it lands on the day docket and the job automatically.\n\nFor example, if someone logs 10 hours on a grader with UTS, they can add the grader and the UTS attachment as well. When you go to do your invoicing, you select it all and it pushes through as an invoice.\n\nFloat shifts are also added from the attachments section of the logbook. See [float fee charges](/features/plant-and-equipment/float-fees).",
       screenshot: {
-        src: "/images/pages/features-logbook.webp",
-        alt: "CivDocs logbook showing a completed prestart, hours logged, and a UTS attachment added for a full day",
-        caption: "An operator adds the attachment in the logbook, and it rolls onto the day docket.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-logbook-day.webp",
+        alt: "CivDocs logbook on a phone with a UTS attachment added for the day",
+        caption: "CivDocs logbook on a phone with a UTS attachment added for the day",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {

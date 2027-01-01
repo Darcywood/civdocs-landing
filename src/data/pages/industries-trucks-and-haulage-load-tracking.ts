@@ -35,11 +35,12 @@ export const industriesTrucksAndHaulageLoadTracking: ContentPageData = {
       h2: "How load counting works on site",
       body: "1. **Add each truck by number plate:** Either the truck captain running the trucks for the day or the truck drivers themselves can add number plates.\n2. **Pick the materials:** Add the materials being carted for the day. Materials can be changed at any time if the crew switches from rock to fill.\n3. **Tap Add load:** Every load records tonnes or cubic metres and stamps the exact time.\n4. **Attach the docket photo (optional):** Snap a time-stamped photo of the quarry or tip docket straight against that load.\n5. **Fix mistakes on the spot:** Anything can be edited or corrected if someone taps a load by mistake.",
       screenshot: {
-        src: "/images/pages/wave2-site-diary.webp",
-        alt: "CivDocs Site Works view linking daily site activity, dockets and load records",
-        caption: "Truck Tracking sits under Site Works alongside Site Diary and Site Equipment.",
-        width: 1440,
-        height: 804,
+        src: "/images/device/m-truck-loads-export.webp",
+        alt: "CivDocs end of day loads export on a phone with timestamps and total tonnes",
+        caption: "CivDocs end of day loads export on a phone with timestamps and total tonnes",
+        width: 940,
+        height: 2000,
+        device: "phone",
       },
     },
     {
