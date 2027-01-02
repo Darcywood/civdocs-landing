@@ -57,6 +57,11 @@ export default function Footer() {
                     </a>
                   </li>
                   <li>
+                    <a href="/civil-contractors/crew-scheduling-software" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
+                      Crew scheduling software
+                    </a>
+                  </li>
+                  <li>
                     <a href="/crank-ai" className="text-gray-600 hover:text-[#FF8C32] transition-colors text-sm">
                       Crank.ai
                     </a>

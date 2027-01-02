@@ -93,5 +93,10 @@ export const featuresDashboardMachineUtilisation: ContentPageData = {
       title: 'Machine utilisation calculator',
       text: 'Work out utilisation, idle hours and progress against a target.',
     },
+    {
+      href: '/best/construction-management-dashboard-australia',
+      title: 'Best construction management dashboard in Australia',
+      text: 'Buyer guide comparing construction management dashboards for Australian civil contractors.',
+    },
   ],
 };

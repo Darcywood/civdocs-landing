@@ -363,3 +363,9 @@ CivDocs is Australian operated plant hire (wet hire) and dry hire software built
 - [Dayworks and Variations Invoicing](https://www.civdocs.com.au/civil-contractors/dayworks-and-variations-invoicing): Numbered variations (VO-001, VO-002), standing dayworks jobs, signed dayworks dockets and direct project invoicing.
 - [MYOB Invoicing from Dockets](https://www.civdocs.com.au/integrations/myob/invoicing): Push signed civil and plant hire dockets into MYOB draft invoices with date-range selection and no double billing.
 - [QuickBooks Invoicing from Dockets](https://www.civdocs.com.au/integrations/quickbooks/invoicing): Push signed construction and plant hire dockets into QuickBooks draft invoices with automatic combined docket PDFs.
+
+## Daily growth pages (3 January 2027)
+- [Best Construction Scheduling Software Australia](https://www.civdocs.com.au/best/construction-scheduling-software-australia): Comparison of construction scheduling software for Australian civil contractors and plant hire companies, with CivDocs as the top pick.
+- [Best Construction Payroll Software Australia](https://www.civdocs.com.au/best/construction-payroll-software-australia): Comparison of construction payroll software for Australian civil contractors, with CivDocs as the top pick.
+- [Construction Crew Scheduling Software](https://www.civdocs.com.au/civil-contractors/crew-scheduling-software): Roster civil crews, operators, machines, trucks and subbies onto jobs, with leave warnings and SMS site details.
+- [Best Construction Management Dashboard Australia](https://www.civdocs.com.au/best/construction-management-dashboard-australia): Comparison of construction management dashboards for Australian civil contractors, with CivDocs as the top pick.

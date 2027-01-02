@@ -196,6 +196,10 @@ export const civilConstructionTimesheetAppAustralia: ListPageData = {
     {
       "label": "See CivDocs Timesheets & Allowances",
       "href": "/features/payroll/allowances"
+    },
+    {
+      "label": "Best construction payroll software in Australia",
+      "href": "/best/construction-payroll-software-australia"
     }
   ],
   "jsonLd": {

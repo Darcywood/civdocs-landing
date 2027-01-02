@@ -94,5 +94,12 @@ export const featuresDashboardReadyToClaimAndInvoice: ContentPageData = {
     h2: "See what's ready to claim and ready to invoice",
     body: "Start a 14 day free trial and see your own unbilled work on the dashboard. Or book a call and we'll walk you through it.",
   },
+  relatedLinks: [
+    {
+      href: '/best/construction-management-dashboard-australia',
+      title: 'Best construction management dashboard in Australia',
+      text: 'Buyer guide comparing construction management dashboards for Australian civil contractors.',
+    },
+  ],
   dateModified: '2026-12-24',
 };

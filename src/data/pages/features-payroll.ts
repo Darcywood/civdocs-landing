@@ -129,6 +129,11 @@ export const featuresPayroll: ContentPageData = {
       title: 'Customer story',
       text: 'How Campbell Earthmoving cut admin from around 30 hours a week to 2.',
     },
+    {
+      href: '/best/construction-payroll-software-australia',
+      title: 'Best construction payroll software in Australia',
+      text: 'Buyer guide comparing construction payroll software for Australian civil contractors.',
+    },
   ],
   dateModified: '2026-12-24',
 };

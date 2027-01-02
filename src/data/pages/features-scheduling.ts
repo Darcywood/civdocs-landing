@@ -114,6 +114,16 @@ export const featuresScheduling: ContentPageData = {
       title: "Leave and double-booking clash warnings",
       text: "Warnings when someone is on approved leave or already scheduled on another job that day.",
     },
+    {
+      href: "/best/construction-scheduling-software-australia",
+      title: "Best construction scheduling software in Australia",
+      text: "Buyer guide comparing construction scheduling software for Australian civil contractors and plant hire companies.",
+    },
+    {
+      href: "/civil-contractors/crew-scheduling-software",
+      title: "Construction crew scheduling software",
+      text: "Roster civil crews, operators, machines, trucks and subbies onto jobs.",
+    },
   ],
   dateModified: '2026-12-24',
 };
