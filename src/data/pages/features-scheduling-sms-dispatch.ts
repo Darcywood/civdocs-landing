@@ -89,5 +89,12 @@ export const featuresSchedulingSmsDispatch: ContentPageData = {
     h2: "Send the crew their day by SMS",
     body: "Start a 14 day free trial and release your first schedule. Or book a call and we'll show you scheduling and the dispatch SMS.",
   },
+  relatedLinks: [
+    {
+      href: "/civil-contractors/crew-scheduling-software",
+      title: "Construction crew scheduling software",
+      text: "Roster civil crews, operators, machines, trucks and subbies onto jobs.",
+    },
+  ],
   dateModified: "2026-12-24",
 };

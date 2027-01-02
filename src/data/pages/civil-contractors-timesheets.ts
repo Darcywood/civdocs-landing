@@ -107,5 +107,10 @@ export const civilContractorsTimesheets: ContentPageData = {
       title: 'Free weekly timesheet template',
       text: 'A blank weekly timesheet with hours for each day and blank allowance fields.',
     },
+    {
+      href: '/best/construction-payroll-software-australia',
+      title: 'Best construction payroll software in Australia',
+      text: 'Buyer guide comparing construction payroll software for Australian civil contractors.',
+    },
   ],
 };

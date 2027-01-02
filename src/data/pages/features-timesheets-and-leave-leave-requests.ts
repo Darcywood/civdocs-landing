@@ -92,6 +92,11 @@ export const featuresTimesheetsAndLeaveLeaveRequests: ContentPageData = {
       title: "Payroll",
       text: "How signed-off hours flow to Xero, MYOB and QuickBooks payroll.",
     },
+    {
+      href: "/civil-contractors/crew-scheduling-software",
+      title: "Construction crew scheduling software",
+      text: "Roster civil crews, operators, machines, trucks and subbies onto jobs.",
+    },
   ],
   dateModified: "2026-12-26",
 };

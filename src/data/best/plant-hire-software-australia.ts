@@ -351,6 +351,10 @@ export const plantHireSoftwareAustralia: ListPageData = {
     {
       "label": "Crane hire software",
       "href": "/plant-hire/crane-hire-software"
+    },
+    {
+      "label": "Best construction scheduling software in Australia",
+      "href": "/best/construction-scheduling-software-australia"
     }
   ],
   "jsonLd": {

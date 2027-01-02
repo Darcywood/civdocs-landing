@@ -92,6 +92,11 @@ export const featuresSchedulingClashWarnings: ContentPageData = {
       title: "Dry hire scheduling",
       text: "Scheduling a machine or attachment onto a job adds dry hire revenue automatically.",
     },
+    {
+      href: "/civil-contractors/crew-scheduling-software",
+      title: "Construction crew scheduling software",
+      text: "Roster civil crews, operators, machines, trucks and subbies onto jobs.",
+    },
   ],
   dateModified: "2026-12-26",
 };

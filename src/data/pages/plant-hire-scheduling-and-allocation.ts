@@ -96,6 +96,10 @@ export const plantHireSchedulingAndAllocation: ContentPageData = {
     {
       "href": "/plant-hire/crane-scheduling-and-dispatch",
       "title": "Crane scheduling and dispatch"
+    },
+    {
+      "href": "/best/construction-scheduling-software-australia",
+      "title": "Best construction scheduling software in Australia"
     }
   ],
   "dateModified": "2026-12-29",

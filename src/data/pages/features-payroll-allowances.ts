@@ -107,5 +107,10 @@ export const featuresPayrollAllowances: ContentPageData = {
       title: 'Best civil construction timesheet app in Australia',
       text: 'Buyer guide comparing civil construction timesheet apps, with CivDocs listed first.',
     },
+    {
+      href: '/best/construction-payroll-software-australia',
+      title: 'Best construction payroll software in Australia',
+      text: 'Buyer guide comparing construction payroll software for Australian civil contractors.',
+    },
   ],
 };

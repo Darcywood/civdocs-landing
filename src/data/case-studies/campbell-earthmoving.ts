@@ -96,6 +96,7 @@ export const campbellEarthmoving: CaseStudyData = {
     { href: '/plant-hire/end-of-month-invoicing', title: 'End-of-month invoicing' },
     { href: '/features/logbook', title: 'Logbook' },
     { href: '/blog/timesheet-app-civil-contractors', title: 'Timesheet app for civil contractors' },
+    { href: '/best/construction-payroll-software-australia', title: 'Best construction payroll software in Australia' },
     { href: '/plant-hire', title: 'Plant hire software' },
   ],
   jsonLd: {

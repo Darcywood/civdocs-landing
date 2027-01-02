@@ -134,6 +134,11 @@ export const featuresDashboard: ContentPageData = {
       title: "Best construction budget tracking software",
       text: "Compare how civil contractors can track project budgets.",
     },
+    {
+      href: "/best/construction-management-dashboard-australia",
+      title: "Best construction management dashboard in Australia",
+      text: "Buyer guide comparing construction management dashboards for Australian civil contractors.",
+    },
   ],
   dateModified: '2026-12-24',
 };

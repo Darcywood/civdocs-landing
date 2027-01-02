@@ -138,6 +138,10 @@ const varicon: ComparisonData = {
     {
       label: "CivDocs vs Prestartr",
       href: "/compare/civdocs-vs-prestartr"
+    },
+    {
+      label: "Best construction scheduling software in Australia",
+      href: "/best/construction-scheduling-software-australia"
     }
   ],
   heroCtas: [

@@ -155,6 +155,7 @@ const CONTENT_PAGE_PATHS = new Set([
   '/case-studies/tex-fox-landscapes',
   '/case-studies/egh-grader-hire',
   '/case-studies/litcon-earthworks',
+  '/civil-contractors/crew-scheduling-software',
 ]);
 
 const PLANT_HIRE_UPDATED_PATHS = new Set([
@@ -414,6 +415,7 @@ const STATIC_PATHS = [
   '/privacy',
   '/security',
   '/terms',
+  '/civil-contractors/crew-scheduling-software',
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -448,6 +450,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return {
         url,
         lastModified: new Date('2026-12-31'),
+      };
+    }
+    if (path === '/civil-contractors/crew-scheduling-software') {
+      return {
+        url,
+        lastModified: new Date('2027-01-03'),
       };
     }
     if (CONTENT_PAGE_PATHS.has(path)) {
@@ -535,5 +543,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   ];
 
-  return [...staticEntries, ...compareEntries, ...alternativesAndBestEntries, ...blogEntries];
+  const dailyGrowth20270103Entries: MetadataRoute.Sitemap = [
+    { url: `${SITE}/best/construction-scheduling-software-australia`, lastModified: new Date('2027-01-03') },
+    { url: `${SITE}/best/construction-payroll-software-australia`, lastModified: new Date('2027-01-03') },
+    { url: `${SITE}/best/construction-management-dashboard-australia`, lastModified: new Date('2027-01-03') },
+  ];
+
+  return [...staticEntries, ...compareEntries, ...alternativesAndBestEntries, ...dailyGrowth20270103Entries, ...blogEntries];
 }
